@@ -13,80 +13,93 @@
 @plugin "tailwindcss-animate";
 @plugin "@tailwindcss/typography";
 
-/* define design tokens (light mode) - Perfume Theme */
+/* define design tokens (light mode) - Purple & Gold Theme inspired by wykopAKA visuals */
 :root {
-  --background: hsl(0 0% 100%);
-  --foreground: hsl(280 15% 15%);
-  --card: hsl(0 0% 100%);
-  --card-foreground: hsl(280 15% 15%);
-  --popover: hsl(0 0% 100%);
-  --popover-foreground: hsl(280 15% 15%);
-  --primary: hsl(320 65% 55%);
+  /* neutral surfaces */
+  --background: hsl(285 25% 12%);
+  --foreground: hsl(0 0% 100%);
+  --card: hsl(285 20% 16%);
+  --card-foreground: hsl(0 0% 100%);
+  --popover: hsl(285 20% 16%);
+  --popover-foreground: hsl(0 0% 100%);
+
+  /* main brand colors */
+  --primary: hsl(285 60% 45%); /* deep purple */
   --primary-foreground: hsl(0 0% 100%);
-  --secondary: hsl(320 20% 96%);
-  --secondary-foreground: hsl(280 15% 20%);
-  --muted: hsl(320 15% 96%);
-  --muted-foreground: hsl(280 10% 45%);
-  --accent: hsl(320 40% 92%);
-  --accent-foreground: hsl(280 15% 20%);
+  --secondary: hsl(285 30% 24%); /* slightly lighter purple */
+  --secondary-foreground: hsl(0 0% 100%);
+
+  /* supporting colors */
+  --muted: hsl(285 20% 26%);
+  --muted-foreground: hsl(38 75% 72%); /* soft gold on muted areas */
+  --accent: hsl(38 80% 55%); /* gold accents (buttons, highlights) */
+  --accent-foreground: hsl(285 40% 15%);
   --destructive: hsl(0 84.2% 60.2%);
   --destructive-foreground: hsl(0 0% 98%);
-  --border: hsl(320 20% 88%);
-  --input: hsl(320 20% 88%);
-  --ring: hsl(320 65% 55%);
-  --chart-1: hsl(320 70% 60%);
-  --chart-2: hsl(280 60% 55%);
-  --chart-3: hsl(340 65% 58%);
-  --chart-4: hsl(300 50% 65%);
-  --chart-5: hsl(310 55% 62%);
-  --sidebar-background: hsl(320 15% 98%);
-  --sidebar-foreground: hsl(280 15% 25%);
-  --sidebar-primary: hsl(320 65% 55%);
+
+  --border: hsl(285 25% 30%);
+  --input: hsl(285 25% 30%);
+  --ring: hsl(38 80% 55%);
+
+  /* charts tuned to purple & gold */
+  --chart-1: hsl(285 65% 50%);
+  --chart-2: hsl(275 55% 55%);
+  --chart-3: hsl(295 60% 52%);
+  --chart-4: hsl(38 80% 55%);
+  --chart-5: hsl(38 70% 65%);
+
+  --sidebar-background: hsl(285 25% 16%);
+  --sidebar-foreground: hsl(0 0% 100%);
+  --sidebar-primary: hsl(285 60% 45%);
   --sidebar-primary-foreground: hsl(0 0% 100%);
-  --sidebar-accent: hsl(320 30% 94%);
-  --sidebar-accent-foreground: hsl(280 15% 20%);
-  --sidebar-border: hsl(320 20% 90%);
-  --sidebar-ring: hsl(320 65% 55%);
+  --sidebar-accent: hsl(38 80% 55%);
+  --sidebar-accent-foreground: hsl(285 40% 15%);
+  --sidebar-border: hsl(285 25% 30%);
+  --sidebar-ring: hsl(38 80% 55%);
   /* border radius unit */
   --radius: 0.5rem;
-  --sidebar: hsl(320 15% 98%);
+  --sidebar: hsl(285 25% 16%);
 }
 
-/* define design tokens (dark mode) - Perfume Theme */
+/* define design tokens (dark mode) - deeper Purple & Gold */
 .dark {
-  --background: hsl(280 15% 8%);
-  --foreground: hsl(320 10% 95%);
-  --card: hsl(280 15% 10%);
-  --card-foreground: hsl(320 10% 95%);
-  --popover: hsl(280 15% 10%);
-  --popover-foreground: hsl(320 10% 95%);
-  --primary: hsl(320 70% 65%);
-  --primary-foreground: hsl(280 20% 10%);
-  --secondary: hsl(280 12% 18%);
-  --secondary-foreground: hsl(320 10% 95%);
-  --muted: hsl(280 12% 18%);
-  --muted-foreground: hsl(320 8% 65%);
-  --accent: hsl(280 15% 20%);
-  --accent-foreground: hsl(320 10% 95%);
+  --background: hsl(285 30% 8%);
+  --foreground: hsl(45 35% 92%);
+  --card: hsl(285 28% 10%);
+  --card-foreground: hsl(45 35% 92%);
+  --popover: hsl(285 28% 10%);
+  --popover-foreground: hsl(45 35% 92%);
+
+  --primary: hsl(285 70% 60%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(285 25% 18%);
+  --secondary-foreground: hsl(45 35% 92%);
+
+  --muted: hsl(285 22% 20%);
+  --muted-foreground: hsl(38 70% 70%);
+  --accent: hsl(38 80% 55%);
+  --accent-foreground: hsl(285 40% 15%);
   --destructive: hsl(0 62.8% 30.6%);
   --destructive-foreground: hsl(0 0% 98%);
-  --border: hsl(280 12% 20%);
-  --input: hsl(280 12% 20%);
-  --ring: hsl(320 70% 65%);
-  --chart-1: hsl(320 75% 65%);
-  --chart-2: hsl(280 70% 60%);
-  --chart-3: hsl(340 75% 68%);
-  --chart-4: hsl(300 65% 70%);
-  --chart-5: hsl(310 70% 67%);
-  --sidebar-background: hsl(280 15% 12%);
-  --sidebar-foreground: hsl(320 10% 90%);
-  --sidebar-primary: hsl(320 70% 65%);
-  --sidebar-primary-foreground: hsl(280 20% 10%);
-  --sidebar-accent: hsl(280 15% 22%);
-  --sidebar-accent-foreground: hsl(320 10% 90%);
-  --sidebar-border: hsl(280 12% 20%);
-  --sidebar-ring: hsl(320 70% 65%);
-  --sidebar: hsl(280 15% 12%);
+  --border: hsl(285 25% 26%);
+  --input: hsl(285 25% 26%);
+  --ring: hsl(38 80% 55%);
+
+  --chart-1: hsl(285 70% 60%);
+  --chart-2: hsl(275 65% 60%);
+  --chart-3: hsl(295 70% 62%);
+  --chart-4: hsl(38 80% 55%);
+  --chart-5: hsl(38 70% 65%);
+
+  --sidebar-background: hsl(285 30% 10%);
+  --sidebar-foreground: hsl(45 35% 92%);
+  --sidebar-primary: hsl(285 70% 60%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(38 80% 55%);
+  --sidebar-accent-foreground: hsl(285 40% 15%);
+  --sidebar-border: hsl(285 25% 26%);
+  --sidebar-ring: hsl(38 80% 55%);
+  --sidebar: hsl(285 30% 10%);
 }
 
 /* define theme */

@@ -10,7 +10,7 @@ import { ChatHeader } from "@/components/chat-header";
 import { useArtifactSelector } from "@/hooks/use-artifact";
 import { useAutoResume } from "@/hooks/use-auto-resume";
 import { useChatVisibility } from "@/hooks/use-chat-visibility";
-import type { Vote } from "@/lib/db/schema";
+import type { Perfume, Vote } from "@/lib/db/schema";
 import { ChatSDKError } from "@/lib/errors";
 import type { Attachment, ChatMessage } from "@/lib/types";
 import type { AppUsage } from "@/lib/usage";
@@ -50,6 +50,7 @@ export function Chat({
 
   const [input, setInput] = useState<string>("");
   const [usage, setUsage] = useState<AppUsage | undefined>(initialLastContext);
+  const [perfumes, setPerfumes] = useState<Perfume[] | null>(null);
   const [currentModelId, setCurrentModelId] = useState(initialChatModel);
   const currentModelIdRef = useRef(currentModelId);
 
@@ -87,8 +88,18 @@ export function Chat({
     }),
     onData: (dataPart) => {
       setDataStream((ds) => (ds ? [...ds, dataPart] : []));
-      if (dataPart.type === "data-usage") {
-        setUsage(dataPart.data);
+
+      const dataType = (dataPart as { type?: string }).type;
+
+      if (dataType === "data-usage") {
+        const usageData = (dataPart as { data: AppUsage }).data;
+        setUsage(usageData);
+        return;
+      }
+
+      if (dataType === "data-perfumes") {
+        const perfumesData = (dataPart as unknown as { data: Perfume[] }).data;
+        setPerfumes(perfumesData);
       }
     },
     onFinish: () => {
@@ -156,6 +167,19 @@ export function Chat({
           status={status}
           votes={votes}
         />
+
+        {perfumes && perfumes.length > 0 && (
+          <div className="mx-auto w-full max-w-4xl px-2 pb-3 text-xs md:px-4">
+            <div className="rounded-lg border bg-muted/60 p-3">
+              <p className="mb-2 font-medium text-muted-foreground">
+                Surowe wyniki wyszukiwania perfum (JSON)
+              </p>
+              <pre className="max-h-64 overflow-y-auto whitespace-pre-wrap">
+                {JSON.stringify(perfumes, null, 2)}
+              </pre>
+            </div>
+          </div>
+        )}
 
         <div className="sticky bottom-0 z-1 mx-auto flex w-full max-w-4xl gap-2 border-t-0 bg-background px-2 pb-3 md:px-4 md:pb-4">
           {!isReadonly && (

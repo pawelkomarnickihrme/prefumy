@@ -1,6 +1,4 @@
-import { geolocation } from "@vercel/functions";
 import {
-  convertToModelMessages,
   createUIMessageStream,
   JsonToSseTransformStream,
   smoothStream,
@@ -17,8 +15,8 @@ import { fetchModels } from "tokenlens/fetch";
 import { getUsage } from "tokenlens/helpers";
 import { auth, type UserType } from "@/app/(auth)/auth";
 import type { VisibilityType } from "@/components/visibility-selector";
-import { entitlementsByUserType } from "@/lib/ai/entitlements";
 import { generateEmbedding } from "@/lib/ai/embeddings";
+import { entitlementsByUserType } from "@/lib/ai/entitlements";
 import type { ChatModel } from "@/lib/ai/models";
 import { myProvider } from "@/lib/ai/providers";
 import { isProductionEnvironment } from "@/lib/constants";
@@ -27,17 +25,15 @@ import {
   deleteChatById,
   getChatById,
   getMessageCountByUserId,
-  getMessagesByChatId,
   saveChat,
   saveMessages,
   searchPerfumesByEmbedding,
   updateChatLastContextById,
 } from "@/lib/db/queries";
-import type { DBMessage } from "@/lib/db/schema";
 import { ChatSDKError } from "@/lib/errors";
 import type { ChatMessage } from "@/lib/types";
 import type { AppUsage } from "@/lib/usage";
-import { convertToUIMessages, generateUUID, getTextFromMessage } from "@/lib/utils";
+import { generateUUID, getTextFromMessage } from "@/lib/utils";
 import { generateTitleFromUserMessage } from "../../actions";
 import { type PostRequestBody, postRequestBodySchema } from "./schema";
 
@@ -122,14 +118,11 @@ export async function POST(request: Request) {
     }
 
     const chat = await getChatById({ id });
-    let messagesFromDb: DBMessage[] = [];
 
     if (chat) {
       if (chat.userId !== session.user.id) {
         return new ChatSDKError("forbidden:chat").toResponse();
       }
-      // Only fetch messages if chat already exists
-      messagesFromDb = await getMessagesByChatId({ id });
     } else {
       const title = await generateTitleFromUserMessage({
         message,
@@ -144,7 +137,7 @@ export async function POST(request: Request) {
       // New chat - no need to fetch messages, it's empty
     }
 
-    const uiMessages = [...convertToUIMessages(messagesFromDb), message];
+    // const uiMessages = [...convertToUIMessages(messagesFromDb), message];
 
     await saveMessages({
       messages: [
@@ -179,27 +172,34 @@ export async function POST(request: Request) {
             limit: 5,
           });
 
+          // Wyślij surowy JSON z wynikami wyszukiwania do UI (np. do podglądu w czacie)
+          dataStream.write({
+            type: "data-perfumes",
+            data: perfumes,
+          });
+
           // Przygotuj kontekst z znalezionymi perfumami
-          const perfumesContext = perfumes.length > 0
-            ? perfumes
-                .map(
-                  (p) =>
-                    `**${p.perfume_name}**${p.brand ? ` (${p.brand})` : ""}\n` +
-                    `${p.description ? `Opis: ${p.description}\n` : ""}` +
-                    `${p.rating ? `⭐ Ocena: ${p.rating}/5${p.rating_count ? ` (${p.rating_count} opinii)` : ""}\n` : ""}` +
-                    `${p.notes ? `Nuty zapachowe: ${Array.isArray(p.notes) ? p.notes.join(", ") : JSON.stringify(p.notes)}\n` : ""}` +
-                    `${p.season ? `Sezon: ${Array.isArray(p.season) ? p.season.join(", ") : JSON.stringify(p.season)}\n` : ""}` +
-                    `${p.gender ? `Dla: ${Array.isArray(p.gender) ? p.gender.join(", ") : JSON.stringify(p.gender)}\n` : ""}` +
-                    `${p.longevity ? `Trwałość: ${JSON.stringify(p.longevity)}\n` : ""}` +
-                    `${p.sillage ? `Sillage: ${JSON.stringify(p.sillage)}\n` : ""}` +
-                    `${p.timeOfDay ? `Pora dnia: ${Array.isArray(p.timeOfDay) ? p.timeOfDay.join(", ") : JSON.stringify(p.timeOfDay)}\n` : ""}` +
-                    `${p.valueForMoney ? `Stosunek jakości do ceny: ${JSON.stringify(p.valueForMoney)}\n` : ""}` +
-                    `${p.pros ? `Zalety: ${Array.isArray(p.pros) ? p.pros.join(", ") : JSON.stringify(p.pros)}\n` : ""}` +
-                    `${p.cons ? `Wady: ${Array.isArray(p.cons) ? p.cons.join(", ") : JSON.stringify(p.cons)}\n` : ""}` +
-                    `${p.similarPerfumes ? `Podobne perfumy: ${Array.isArray(p.similarPerfumes) ? p.similarPerfumes.join(", ") : JSON.stringify(p.similarPerfumes)}\n` : ""}`
-                )
-                .join("\n\n---\n\n")
-            : "";
+          const perfumesContext =
+            perfumes.length > 0
+              ? perfumes
+                  .map(
+                    (p) =>
+                      `**${p.perfume_name}**${p.brand ? ` (${p.brand})` : ""}\n` +
+                      `${p.description ? `Opis: ${p.description}\n` : ""}` +
+                      `${p.rating ? `⭐ Ocena: ${p.rating}/5${p.rating_count ? ` (${p.rating_count} opinii)` : ""}\n` : ""}` +
+                      `${p.notes ? `Nuty zapachowe: ${Array.isArray(p.notes) ? p.notes.join(", ") : JSON.stringify(p.notes)}\n` : ""}` +
+                      `${p.season ? `Sezon: ${Array.isArray(p.season) ? p.season.join(", ") : JSON.stringify(p.season)}\n` : ""}` +
+                      `${p.gender ? `Dla: ${Array.isArray(p.gender) ? p.gender.join(", ") : JSON.stringify(p.gender)}\n` : ""}` +
+                      `${p.longevity ? `Trwałość: ${JSON.stringify(p.longevity)}\n` : ""}` +
+                      `${p.sillage ? `Sillage: ${JSON.stringify(p.sillage)}\n` : ""}` +
+                      `${p.timeOfDay ? `Pora dnia: ${Array.isArray(p.timeOfDay) ? p.timeOfDay.join(", ") : JSON.stringify(p.timeOfDay)}\n` : ""}` +
+                      `${p.valueForMoney ? `Stosunek jakości do ceny: ${JSON.stringify(p.valueForMoney)}\n` : ""}` +
+                      `${p.pros ? `Zalety: ${Array.isArray(p.pros) ? p.pros.join(", ") : JSON.stringify(p.pros)}\n` : ""}` +
+                      `${p.cons ? `Wady: ${Array.isArray(p.cons) ? p.cons.join(", ") : JSON.stringify(p.cons)}\n` : ""}` +
+                      `${p.similarPerfumes ? `Podobne perfumy: ${Array.isArray(p.similarPerfumes) ? p.similarPerfumes.join(", ") : JSON.stringify(p.similarPerfumes)}\n` : ""}`
+                  )
+                  .join("\n\n---\n\n")
+              : "";
 
           // Generuj odpowiedź używając AI modelu do formatowania
           const systemPrompt = `Jesteś ekspertem w dziedzinie perfum - profesjonalnym asystentem perfumowym z głęboką wiedzą o zapachach, nutach zapachowych, kompozycjach i trendach w świecie perfum.
@@ -260,12 +260,22 @@ Pamiętaj: Zawsze odpowiadaj po polsku i bądź pomocny, profesjonalny i entuzja
                 }
 
                 const summary = getUsage({ modelId, usage, providers });
-                finalMergedUsage = { ...usage, ...summary, modelId } as AppUsage;
-                dataStream.write({ type: "data-usage", data: finalMergedUsage });
+                finalMergedUsage = {
+                  ...usage,
+                  ...summary,
+                  modelId,
+                } as AppUsage;
+                dataStream.write({
+                  type: "data-usage",
+                  data: finalMergedUsage,
+                });
               } catch (err) {
                 console.warn("TokenLens enrichment failed", err);
                 finalMergedUsage = usage;
-                dataStream.write({ type: "data-usage", data: finalMergedUsage });
+                dataStream.write({
+                  type: "data-usage",
+                  data: finalMergedUsage,
+                });
               }
             },
           });
@@ -281,7 +291,8 @@ Pamiętaj: Zawsze odpowiadaj po polsku i bądź pomocny, profesjonalny i entuzja
           console.error("Error in perfume search:", error);
           dataStream.write({
             type: "text-delta",
-            delta: "Przepraszam, wystąpił błąd podczas wyszukiwania perfum. Spróbuj ponownie.",
+            delta:
+              "Przepraszam, wystąpił błąd podczas wyszukiwania perfum. Spróbuj ponownie.",
             id: generateUUID(),
           });
           dataStream.write({ type: "finish" });

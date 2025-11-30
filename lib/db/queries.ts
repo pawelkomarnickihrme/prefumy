@@ -134,7 +134,7 @@ export async function deleteAllChatsByUserId({ userId }: { userId: string }) {
       return { deletedCount: 0 };
     }
 
-    const chatIds = userChats.map(c => c.id);
+    const chatIds = userChats.map((c) => c.id);
 
     await db.delete(vote).where(inArray(vote.chatId, chatIds));
     await db.delete(message).where(inArray(message.chatId, chatIds));
@@ -603,7 +603,7 @@ export async function searchPerfumesByEmbedding({
     // Używamy raw SQL dla vector search z pgvector
     // Formatujemy embedding jako string w formacie PostgreSQL vector
     const embeddingString = `[${queryEmbedding.join(",")}]`;
-    
+
     // Używamy sql template tag z postgres
     const results = await client`
       SELECT 
@@ -632,7 +632,9 @@ export async function searchPerfumesByEmbedding({
         1 - (embedding <=> ${embeddingString}::vector) as similarity
       FROM perfumes
       WHERE embedding IS NOT NULL
-      ORDER BY embedding <=> ${embeddingString}::vector
+      ORDER BY 
+        (rating_count)::int DESC NULLS LAST,
+        embedding <=> ${embeddingString}::vector
       LIMIT ${limit}
     `;
 
