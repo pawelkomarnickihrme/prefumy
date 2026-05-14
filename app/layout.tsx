@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Cormorant_Garamond, Geist, Geist_Mono } from "next/font/google";
 import { ThemeProvider } from "@/components/theme-provider";
 import { TooltipProvider } from "@/components/ui/tooltip";
 
@@ -28,6 +28,32 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
 });
 
+const serif = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
+  display: "swap",
+  variable: "--font-serif",
+});
+
+// Restores the saved palette + mode before hydration so the page never
+// flashes the default theme on reload. data-mode tracks next-themes'
+// resolved theme (stored under the `theme` key).
+const PALETTE_SCRIPT = `\
+(function() {
+  try {
+    var html = document.documentElement;
+    var palette = localStorage.getItem('perfumy-palette') || 'noir';
+    html.setAttribute('data-palette', palette);
+    var theme = localStorage.getItem('theme') || 'system';
+    var isDark =
+      theme === 'dark' ||
+      (theme === 'system' &&
+        window.matchMedia('(prefers-color-scheme: dark)').matches);
+    html.setAttribute('data-mode', isDark ? 'dark' : 'light');
+  } catch (e) {}
+})();`;
+
 const LIGHT_THEME_COLOR = "hsl(0 0% 100%)";
 const DARK_THEME_COLOR = "hsl(240deg 10% 3.92%)";
 const THEME_COLOR_SCRIPT = `\
@@ -55,7 +81,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      className={`${geist.variable} ${geistMono.variable}`}
+      className={`${geist.variable} ${geistMono.variable} ${serif.variable}`}
       lang="en"
       suppressHydrationWarning
     >
@@ -64,6 +90,12 @@ export default function RootLayout({
           // biome-ignore lint/security/noDangerouslySetInnerHtml: "Required"
           dangerouslySetInnerHTML={{
             __html: THEME_COLOR_SCRIPT,
+          }}
+        />
+        <script
+          // biome-ignore lint/security/noDangerouslySetInnerHtml: "Required"
+          dangerouslySetInnerHTML={{
+            __html: PALETTE_SCRIPT,
           }}
         />
       </head>

@@ -10,6 +10,7 @@ import { useDataStream } from "./data-stream-provider";
 import { SparklesIcon } from "./icons";
 import { MessageActions } from "./message-actions";
 import { MessageReasoning } from "./message-reasoning";
+import { PerfumeDetail } from "./perfume-detail";
 import { PerfumeResults } from "./perfume-results";
 import { PreviewAttachment } from "./preview-attachment";
 
@@ -170,7 +171,14 @@ const PurePreviewMessage = ({
       const { toolCallId, state } = part;
 
       if (state === "output-available") {
-        return null;
+        if ("error" in part.output) {
+          return null;
+        }
+        return (
+          <div className="w-full" key={toolCallId}>
+            <PerfumeDetail details={part.output} />
+          </div>
+        );
       }
 
       if (isProduction) {

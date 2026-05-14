@@ -38,7 +38,13 @@ type RawPerfume = {
     heartNotes?: string[];
     baseNotes?: string[];
   };
+  review?: string[];
 };
+
+// The catalog JSON's `review` field is the community comments array.
+function extractComments(raw: RawPerfume): string[] {
+  return (raw.review ?? []).map((r) => r.trim()).filter((r) => r.length > 0);
+}
 
 type Gender = "women" | "men" | "unisex";
 
@@ -150,6 +156,7 @@ async function main() {
           baseNotes,
           allNotes,
           searchText: buildSearchText(raw, gender, allNotes),
+          comments: extractComments(raw),
         });
       } catch (error) {
         skipped++;

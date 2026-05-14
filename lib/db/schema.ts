@@ -110,6 +110,10 @@ export const perfume = pgTable("Perfume", {
   allNotes: text("allNotes").array(),
   searchText: text("searchText").notNull(),
   embedding: vector("embedding", { dimensions: 1536 }),
+  // Community-sourced review comments, moved out of the ~94k-file
+  // perfumy_json/ dir so production doesn't read files at request time.
+  // Populated by scripts/ingest-perfumes.ts and backfill-perfume-comments.ts.
+  comments: text("comments").array(),
   createdAt: timestamp("createdAt").notNull().defaultNow(),
 });
 

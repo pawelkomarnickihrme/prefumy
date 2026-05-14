@@ -90,9 +90,10 @@ export function ActiveChatProvider({ children }: { children: ReactNode }) {
     { revalidateOnFocus: false }
   );
 
-  const initialMessages: ChatMessage[] = isNewChat
-    ? []
-    : (chatData?.messages ?? []);
+  const initialMessages: ChatMessage[] = useMemo(
+    () => (isNewChat ? [] : (chatData?.messages ?? [])),
+    [isNewChat, chatData?.messages]
+  );
   const visibility: VisibilityType = isNewChat
     ? "private"
     : (chatData?.visibility ?? "private");

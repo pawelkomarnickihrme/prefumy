@@ -5,11 +5,17 @@ import { useRouter } from "next/navigation";
 import type { User } from "next-auth";
 import { signOut, useSession } from "next-auth/react";
 import { useTheme } from "next-themes";
+import { useEffect, useState } from "react";
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
+  DropdownMenuRadioGroup,
+  DropdownMenuRadioItem,
   DropdownMenuSeparator,
+  DropdownMenuSub,
+  DropdownMenuSubContent,
+  DropdownMenuSubTrigger,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import {
@@ -29,10 +35,38 @@ function emailToHue(email: string): number {
   return Math.abs(hash) % 360;
 }
 
+const PALETTES = [
+  { id: "noir", label: "Noir & Gold" },
+  { id: "bordeaux", label: "Bordeaux & Brass" },
+  { id: "champagne", label: "Champagne" },
+  { id: "midnight", label: "Midnight & Copper" },
+] as const;
+
 export function SidebarUserNav({ user }: { user: User }) {
   const router = useRouter();
   const { data, status } = useSession();
   const { setTheme, resolvedTheme } = useTheme();
+  const [palette, setPalette] = useState("noir");
+
+  // Read the palette set by the pre-hydration script in app/layout.tsx.
+  useEffect(() => {
+    setPalette(
+      document.documentElement.getAttribute("data-palette") ?? "noir"
+    );
+  }, []);
+
+  // Keep data-mode (which drives the palette CSS) in sync with next-themes.
+  useEffect(() => {
+    if (resolvedTheme) {
+      document.documentElement.setAttribute("data-mode", resolvedTheme);
+    }
+  }, [resolvedTheme]);
+
+  const applyPalette = (next: string) => {
+    document.documentElement.setAttribute("data-palette", next);
+    localStorage.setItem("perfumy-palette", next);
+    setPalette(next);
+  };
 
   const isGuest = guestRegex.test(data?.user?.email ?? "");
 
@@ -85,6 +119,27 @@ export function SidebarUserNav({ user }: { user: User }) {
             >
               {`Toggle ${resolvedTheme === "light" ? "dark" : "light"} mode`}
             </DropdownMenuItem>
+            <DropdownMenuSub>
+              <DropdownMenuSubTrigger className="text-[13px]">
+                Palette
+              </DropdownMenuSubTrigger>
+              <DropdownMenuSubContent>
+                <DropdownMenuRadioGroup
+                  onValueChange={applyPalette}
+                  value={palette}
+                >
+                  {PALETTES.map((p) => (
+                    <DropdownMenuRadioItem
+                      className="cursor-pointer text-[13px]"
+                      key={p.id}
+                      value={p.id}
+                    >
+                      {p.label}
+                    </DropdownMenuRadioItem>
+                  ))}
+                </DropdownMenuRadioGroup>
+              </DropdownMenuSubContent>
+            </DropdownMenuSub>
             <DropdownMenuSeparator />
             <DropdownMenuItem asChild data-testid="user-nav-item-auth">
               <button

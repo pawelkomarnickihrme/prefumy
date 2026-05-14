@@ -107,3 +107,61 @@ export async function searchPerfumes({
 
   return rows;
 }
+
+export type PerfumeDetailsResult = {
+  slug: string;
+  name: string;
+  brand: string | null;
+  description: string | null;
+  imageUrl: string | null;
+  rating: number | null;
+  ratingCount: number | null;
+  topNotes: string[] | null;
+  heartNotes: string[] | null;
+  baseNotes: string[] | null;
+  comments: string[];
+};
+
+// Details for a single perfume, including the community comments read from
+// the Perfume.comments column instead of the perfumy_json/ files so it
+// works in production.
+export async function getPerfumeDetailsBySlug(
+  slug: string
+): Promise<PerfumeDetailsResult | null> {
+  const rows = await db
+    .select({
+      slug: perfume.slug,
+      name: perfume.name,
+      brand: perfume.brand,
+      description: perfume.description,
+      imageUrl: perfume.imageUrl,
+      rating: perfume.rating,
+      ratingCount: perfume.ratingCount,
+      topNotes: perfume.topNotes,
+      heartNotes: perfume.heartNotes,
+      baseNotes: perfume.baseNotes,
+      comments: perfume.comments,
+    })
+    .from(perfume)
+    .where(eq(perfume.slug, slug))
+    .limit(1);
+
+  const row = rows[0];
+  if (!row) {
+    return null;
+  }
+
+  return {
+    slug: row.slug,
+    name: row.name,
+    brand: row.brand,
+    description: row.description,
+    imageUrl: row.imageUrl,
+    rating: row.rating,
+    ratingCount: row.ratingCount,
+    topNotes: row.topNotes,
+    heartNotes: row.heartNotes,
+    baseNotes: row.baseNotes,
+    comments: row.comments ?? [],
+  };
+}

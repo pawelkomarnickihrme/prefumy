@@ -1,10 +1,12 @@
 "use client";
 
 import type { UseChatHelpers } from "@ai-sdk/react";
-import { Loader2Icon } from "lucide-react";
+import { ChevronRight, Loader2, Star } from "lucide-react";
 import { useState } from "react";
+import { cn } from "@/lib/utils";
 import type { ChatMessage } from "@/lib/types";
 
+// ─── Types ──────────────────────────────────────────────────────────────
 type PerfumeResult = {
   slug: string;
   name: string;
@@ -24,20 +26,112 @@ type PerfumeSearchOutput =
   | { results: PerfumeResult[]; message?: string }
   | { error: string };
 
-function NoteRow({ label, notes }: { label: string; notes: string[] | null }) {
-  if (!notes || notes.length === 0) {
-    return null;
-  }
+// ─── Bottle placeholder (SVG) ──────────────────────────────────────────
+function BottleArt({
+  brand,
+  name,
+  size = "md",
+}: {
+  brand: string | null;
+  name: string;
+  size?: "sm" | "md" | "lg";
+}) {
+  const dims =
+    size === "lg" ? { w: 160, h: 230 } : size === "sm" ? { w: 64, h: 96 } : { w: 96, h: 128 };
   return (
-    <div className="flex flex-wrap items-baseline gap-1.5 text-[12px]">
-      <span className="w-12 shrink-0 font-medium text-muted-foreground/70">
-        {label}
-      </span>
-      <span className="text-foreground/80">{notes.join(", ")}</span>
+    <div
+      aria-label={`${brand ?? ""} ${name}`}
+      className="bottle-ph shrink-0 relative overflow-hidden rounded-md ring-1 ring-border/50"
+      style={{
+        width: dims.w,
+        height: dims.h,
+        background:
+          "linear-gradient(180deg, color-mix(in oklab, var(--gold, var(--primary)) 14%, var(--card)) 0%, color-mix(in oklab, var(--gold, var(--primary)) 6%, var(--card)) 40%, var(--card) 100%)",
+      }}
+    >
+      <div className="absolute inset-0 grid place-items-center">
+        <svg className="h-[78%] w-auto" fill="none" viewBox="0 0 80 120">
+          <rect
+            fill="color-mix(in oklab, var(--gold, var(--primary)) 70%, transparent)"
+            height="10"
+            rx="1.5"
+            width="16"
+            x="32"
+            y="4"
+          />
+          <rect
+            fill="color-mix(in oklab, var(--gold, var(--primary)) 50%, transparent)"
+            height="6"
+            width="12"
+            x="34"
+            y="14"
+          />
+          <path
+            d="M22 26 L58 26 L62 38 L62 110 Q62 116 56 116 L24 116 Q18 116 18 110 L18 38 Z"
+            fill="color-mix(in oklab, var(--gold, var(--primary)) 16%, var(--card))"
+            stroke="color-mix(in oklab, var(--gold, var(--primary)) 60%, transparent)"
+            strokeWidth="1.2"
+          />
+          <rect
+            fill="color-mix(in oklab, var(--background) 60%, transparent)"
+            height="22"
+            rx="1"
+            stroke="color-mix(in oklab, var(--gold, var(--primary)) 40%, transparent)"
+            strokeWidth=".8"
+            width="28"
+            x="26"
+            y="74"
+          />
+          <text
+            fill="color-mix(in oklab, var(--gold, var(--primary)) 90%, var(--foreground))"
+            fontFamily='"Cormorant Garamond", serif'
+            fontSize="6"
+            letterSpacing="1.4"
+            textAnchor="middle"
+            x="40"
+            y="86"
+          >
+            {(brand ?? "Perfumes").slice(0, 12).toUpperCase()}
+          </text>
+          <text
+            fill="color-mix(in oklab, var(--foreground) 70%, transparent)"
+            fontFamily="Geist, sans-serif"
+            fontSize="3.4"
+            letterSpacing=".4"
+            textAnchor="middle"
+            x="40"
+            y="93"
+          >
+            {name.slice(0, 16)}
+          </text>
+        </svg>
+      </div>
     </div>
   );
 }
 
+// ─── Note row ───────────────────────────────────────────────────────────
+function NoteRow({
+  label,
+  notes,
+}: {
+  label: string;
+  notes: string[] | null;
+}) {
+  if (!notes || notes.length === 0) {
+    return null;
+  }
+  return (
+    <div className="grid grid-cols-[44px_1fr] gap-2 text-[12.5px] leading-snug">
+      <span className="pt-0.5 text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
+        {label}
+      </span>
+      <span className="truncate text-foreground/85">{notes.join(", ")}</span>
+    </div>
+  );
+}
+
+// ─── Card ───────────────────────────────────────────────────────────────
 function PerfumeCard({
   perfume,
   onSelect,
@@ -51,75 +145,86 @@ function PerfumeCard({
 }) {
   return (
     <button
-      className="group flex w-full gap-4 rounded-2xl border border-border/50 bg-card/40 p-4 text-left transition-all duration-200 hover:-translate-y-0.5 hover:border-border hover:bg-card/80 hover:shadow-[var(--shadow-card)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0 disabled:hover:bg-card/40 disabled:hover:shadow-none aria-busy:cursor-wait"
       aria-busy={isPending}
+      className={cn(
+        "group flex w-full gap-4 rounded-2xl border border-border bg-card p-4 text-left transition-all duration-200",
+        "hover:-translate-y-0.5 hover:bg-accent/50 hover:shadow-[var(--shadow-float)]",
+        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+        "disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0 disabled:hover:bg-card disabled:hover:shadow-none",
+        "aria-busy:cursor-wait",
+      )}
       disabled={isDisabled}
       onClick={() => onSelect(perfume)}
       type="button"
     >
       {perfume.imageUrl ? (
-        // biome-ignore lint/performance/noImgElement: remote catalog images, avoids next/image remote config
+        // biome-ignore lint/performance/noImgElement: remote catalog images
         <img
           alt={perfume.name}
-          className="h-32 w-24 shrink-0 rounded-lg object-cover ring-1 ring-border/40"
+          className="h-32 w-24 shrink-0 rounded-md object-cover ring-1 ring-border/50"
           loading="lazy"
           src={perfume.imageUrl}
         />
       ) : (
-        <div className="h-32 w-24 shrink-0 rounded-lg bg-muted" />
+        <BottleArt brand={perfume.brand} name={perfume.name} />
       )}
 
       <div className="flex min-w-0 flex-1 flex-col gap-2">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
-            <p className="font-semibold text-[15px] leading-tight">
+            <div className="mb-0.5 truncate text-[10.5px] uppercase tracking-[0.14em] text-muted-foreground">
+              {perfume.brand}
+            </div>
+            <div className="truncate font-serif text-[19px] leading-tight text-foreground">
               {perfume.name}
-            </p>
-            {perfume.brand && (
-              <p className="truncate text-[12px] text-muted-foreground">
-                {perfume.brand}
-              </p>
-            )}
+            </div>
           </div>
           {typeof perfume.rating === "number" && (
-            <span className="shrink-0 rounded-md bg-muted px-2 py-1 text-[11px] font-medium text-muted-foreground">
-              ★ {perfume.rating.toFixed(1)}
-              {perfume.ratingCount ? ` (${perfume.ratingCount})` : ""}
+            <span className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-md bg-muted px-1.5 py-1 text-[11px] font-medium text-foreground">
+              <Star className="size-3 fill-[var(--gold,currentColor)] text-[var(--gold,currentColor)]" />
+              {perfume.rating.toFixed(1)}
+              {perfume.ratingCount ? (
+                <span className="font-normal text-muted-foreground/80">
+                  ({perfume.ratingCount.toLocaleString("pl")})
+                </span>
+              ) : null}
             </span>
           )}
         </div>
 
         {perfume.description && (
-          <p className="line-clamp-2 text-[12px] leading-snug text-muted-foreground">
+          <p className="line-clamp-2 text-[12.5px] leading-snug text-muted-foreground">
             {perfume.description}
           </p>
         )}
 
-        <div className="flex flex-col gap-1">
+        <div className="flex flex-col gap-0.5">
           <NoteRow label="Top" notes={perfume.topNotes} />
-          <NoteRow label="Heart" notes={perfume.heartNotes} />
-          <NoteRow label="Base" notes={perfume.baseNotes} />
+          <NoteRow label="Serce" notes={perfume.heartNotes} />
+          <NoteRow label="Baza" notes={perfume.baseNotes} />
         </div>
 
-        <div className="mt-auto flex items-center justify-between gap-2 pt-1">
-          <div className="flex items-center gap-2">
-            {perfume.gender && (
-              <span className="w-fit rounded-full bg-muted px-2 py-0.5 text-[10px] text-muted-foreground capitalize">
-                {perfume.gender}
-              </span>
-            )}
-            <span className="w-fit rounded-full bg-muted px-2 py-0.5 text-[10px] text-muted-foreground">
-              {Math.round(perfume.similarity * 100)}% match
+        <div className="mt-auto flex flex-wrap items-center gap-2 pt-1">
+          {perfume.gender && (
+            <span className="rounded-full bg-muted px-2 py-0.5 text-[10.5px] capitalize text-muted-foreground">
+              {perfume.gender}
             </span>
-          </div>
+          )}
+          <span className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-border bg-card px-2 py-0.5 text-[10.5px] font-medium">
+            <span
+              className="h-1.5 w-1.5 rounded-full"
+              style={{ background: "var(--gold, currentColor)" }}
+            />
+            {`${Math.round(perfume.similarity * 100)}% dopasowanie`}
+          </span>
           {isPending ? (
-            <span className="flex items-center gap-1.5 text-[11px] font-medium text-foreground">
-              <Loader2Icon className="size-3 animate-spin" />
-              Loading reviews&hellip;
+            <span className="ml-auto inline-flex items-center gap-1.5 text-[11px] font-medium text-foreground">
+              <Loader2 className="size-3 animate-spin" />
+              Ładuję recenzje…
             </span>
           ) : (
-            <span className="text-[11px] font-medium text-muted-foreground/70 transition-colors group-hover:text-foreground">
-              Click for reviews &amp; details &rarr;
+            <span className="ml-auto inline-flex items-center gap-1 whitespace-nowrap text-[11.5px] font-medium text-muted-foreground/80 transition-colors group-hover:text-foreground">
+              Zobacz szczegóły <ChevronRight className="size-3" />
             </span>
           )}
         </div>
@@ -128,6 +233,7 @@ function PerfumeCard({
   );
 }
 
+// ─── PerfumeResults — entry rendered inside chat message ───────────────
 export function PerfumeResults({
   output,
   sendMessage,
@@ -145,8 +251,8 @@ export function PerfumeResults({
 
   if (output.results.length === 0) {
     return (
-      <div className="rounded-lg border border-border/50 bg-card/40 p-3 text-[13px] text-muted-foreground">
-        {output.message ?? "No matching perfumes found."}
+      <div className="rounded-lg border border-border bg-card/40 p-3 text-[13px] text-muted-foreground">
+        {output.message ?? "Nie znaleziono pasujących perfum."}
       </div>
     );
   }
@@ -164,8 +270,6 @@ function PerfumeList({
   const [pendingSlug, setPendingSlug] = useState<string | null>(null);
 
   const handleSelect = (perfume: PerfumeResult) => {
-    // Guard: a card can only fire once — clicking again (or another card)
-    // while a request is in flight is ignored.
     if (pendingSlug) {
       return;
     }
@@ -186,16 +290,35 @@ function PerfumeList({
   };
 
   return (
-    <div className="flex w-full flex-col gap-3">
-      {results.map((perfume) => (
-        <PerfumeCard
-          isDisabled={pendingSlug !== null}
-          isPending={pendingSlug === perfume.slug}
-          key={perfume.slug}
-          onSelect={handleSelect}
-          perfume={perfume}
-        />
-      ))}
+    <div className="flex w-full flex-col gap-2.5 rounded-2xl border border-border bg-card/30 p-3">
+      <div className="flex items-center justify-between px-1">
+        <div className="flex items-center gap-2 whitespace-nowrap">
+          <span className="text-[10.5px] uppercase tracking-[0.18em] text-muted-foreground">
+            Rekomendacje
+          </span>
+          <span className="text-[11px] text-muted-foreground/70">
+            {results.length} pozycji
+          </span>
+        </div>
+      </div>
+
+      <div className="flex flex-col gap-2.5">
+        {results.map((perfume) => (
+          <PerfumeCard
+            isDisabled={pendingSlug !== null}
+            isPending={pendingSlug === perfume.slug}
+            key={perfume.slug}
+            onSelect={handleSelect}
+            perfume={perfume}
+          />
+        ))}
+      </div>
+
+      <div className="px-1 pt-1">
+        <span className="text-[11px] text-muted-foreground/70">
+          Kliknij kartę aby zobaczyć recenzje, piramidę nut i głosy społeczności.
+        </span>
+      </div>
     </div>
   );
 }

@@ -498,3 +498,244 @@ textarea:focus-visible {
 [data-testid="artifact"] {
   isolation: isolate;
 }
+/* ─────────────────────────────────────────────────────────────────────────
+   PERFUMY — Exclusive palette extension.
+
+   Wklej ZAWARTOŚĆ tego pliku NA KOŃIEC app/globals.css.
+   Następnie aktywuj paletę w aplikacji ustawiając atrybuty na <html>:
+
+     document.documentElement.setAttribute('data-palette', 'noir');
+     document.documentElement.setAttribute('data-mode',    'dark');
+
+   data-palette: "noir" | "bordeaux" | "champagne" | "midnight"
+   data-mode:    "light" | "dark"
+
+   Default (jeśli atrybutów brak) — używa istniejących :root / .dark z globals.
+   Po dodaniu attr `data-palette` całość przejmie nowy zestaw zmiennych.
+   ───────────────────────────────────────────────────────────────────────── */
+
+  /* Dodatkowa zmienna: --gold (akcent ekskluzywny — złoto/mosiądz/miedź).
+   Komponenty PerfumeResults / PerfumeDetail używają tej zmiennej. */
+
+  /* ═══ NOIR & GOLD ════════════════════════════════════════════════════ */
+  [data-palette="noir"][data-mode="dark"],
+[data-palette="noir"]:not([data-mode="light"]) {
+  --background: oklch(0.13 0.005 60);
+  --foreground: oklch(0.94 0.012 80);
+  --card: oklch(0.165 0.006 60);
+  --card-foreground: oklch(0.94 0.012 80);
+  --popover: oklch(0.165 0.006 60);
+  --popover-foreground: oklch(0.94 0.012 80);
+  --primary: oklch(0.94 0.012 80);
+  --primary-foreground: oklch(0.13 0.005 60);
+  --secondary: oklch(0.2 0.008 60);
+  --secondary-foreground: oklch(0.78 0.012 80);
+  --muted: oklch(0.19 0.008 60);
+  --muted-foreground: oklch(0.62 0.012 80);
+  --accent: oklch(0.22 0.01 60);
+  --accent-foreground: oklch(0.94 0.012 80);
+  --border: oklch(0.26 0.01 60);
+  --input: oklch(0.24 0.01 60);
+  --ring: oklch(0.78 0.1 82);
+  --sidebar: oklch(0.105 0.004 60);
+  --sidebar-foreground: oklch(0.72 0.012 80);
+  --sidebar-border: oklch(0.22 0.008 60);
+  --gold: oklch(0.78 0.1 82);
+  --gold-foreground: oklch(0.13 0.005 60);
+}
+[data-palette="noir"][data-mode="light"] {
+  --background: oklch(0.975 0.008 82);
+  --foreground: oklch(0.16 0.004 60);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.16 0.004 60);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.16 0.004 60);
+  --primary: oklch(0.16 0.004 60);
+  --primary-foreground: oklch(0.975 0.008 82);
+  --secondary: oklch(0.92 0.012 82);
+  --secondary-foreground: oklch(0.3 0.005 60);
+  --muted: oklch(0.9 0.014 82);
+  --muted-foreground: oklch(0.42 0.008 60);
+  --accent: oklch(0.92 0.018 82);
+  --accent-foreground: oklch(0.16 0.004 60);
+  --border: oklch(0.84 0.014 80);
+  --input: oklch(0.88 0.014 80);
+  --ring: oklch(0.5 0.09 70);
+  --sidebar: oklch(0.94 0.012 82);
+  --sidebar-foreground: oklch(0.32 0.006 60);
+  --sidebar-border: oklch(0.84 0.014 80);
+  --gold: oklch(0.52 0.095 70);
+  --gold-foreground: oklch(0.975 0.008 82);
+}
+
+/* ═══ BORDEAUX & BRASS ═══════════════════════════════════════════════ */
+  [data-palette="bordeaux"][data-mode="dark"],
+[data-palette="bordeaux"]:not([data-mode="light"]) {
+  --background: oklch(0.17 0.045 18);
+  --foreground: oklch(0.95 0.015 70);
+  --card: oklch(0.21 0.052 18);
+  --card-foreground: oklch(0.95 0.015 70);
+  --popover: oklch(0.21 0.052 18);
+  --popover-foreground: oklch(0.95 0.015 70);
+  --primary: oklch(0.95 0.015 70);
+  --primary-foreground: oklch(0.17 0.045 18);
+  --secondary: oklch(0.26 0.06 18);
+  --secondary-foreground: oklch(0.8 0.015 70);
+  --muted: oklch(0.24 0.055 18);
+  --muted-foreground: oklch(0.66 0.025 30);
+  --accent: oklch(0.3 0.075 22);
+  --accent-foreground: oklch(0.95 0.015 70);
+  --border: oklch(0.32 0.07 20);
+  --input: oklch(0.29 0.065 20);
+  --ring: oklch(0.72 0.11 65);
+  --sidebar: oklch(0.14 0.04 18);
+  --sidebar-foreground: oklch(0.74 0.02 50);
+  --sidebar-border: oklch(0.28 0.06 18);
+  --gold: oklch(0.72 0.11 65);
+  --gold-foreground: oklch(0.17 0.045 18);
+}
+[data-palette="bordeaux"][data-mode="light"] {
+  --background: oklch(0.965 0.01 25);
+  --foreground: oklch(0.22 0.045 18);
+  --card: oklch(0.99 0.006 25);
+  --card-foreground: oklch(0.22 0.045 18);
+  --popover: oklch(0.99 0.006 25);
+  --popover-foreground: oklch(0.22 0.045 18);
+  --primary: oklch(0.22 0.045 18);
+  --primary-foreground: oklch(0.97 0.01 25);
+  --secondary: oklch(0.92 0.018 22);
+  --secondary-foreground: oklch(0.3 0.04 18);
+  --muted: oklch(0.91 0.02 22);
+  --muted-foreground: oklch(0.44 0.03 22);
+  --accent: oklch(0.93 0.024 22);
+  --accent-foreground: oklch(0.22 0.045 18);
+  --border: oklch(0.85 0.022 22);
+  --input: oklch(0.88 0.02 22);
+  --ring: oklch(0.46 0.14 22);
+  --sidebar: oklch(0.93 0.018 22);
+  --sidebar-foreground: oklch(0.34 0.04 18);
+  --sidebar-border: oklch(0.85 0.022 22);
+  --gold: oklch(0.5 0.13 60);
+  --gold-foreground: oklch(0.97 0.01 25);
+}
+
+/* ═══ CHAMPAGNE ══════════════════════════════════════════════════════ */
+  [data-palette="champagne"][data-mode="light"],
+[data-palette="champagne"]:not([data-mode="dark"]) {
+  --background: oklch(0.965 0.01 82);
+  --foreground: oklch(0.18 0.01 60);
+  --card: oklch(0.99 0.006 82);
+  --card-foreground: oklch(0.18 0.01 60);
+  --popover: oklch(0.99 0.006 82);
+  --popover-foreground: oklch(0.18 0.01 60);
+  --primary: oklch(0.18 0.01 60);
+  --primary-foreground: oklch(0.97 0.008 82);
+  --secondary: oklch(0.91 0.014 82);
+  --secondary-foreground: oklch(0.3 0.01 60);
+  --muted: oklch(0.89 0.016 82);
+  --muted-foreground: oklch(0.42 0.012 60);
+  --accent: oklch(0.92 0.02 82);
+  --accent-foreground: oklch(0.18 0.01 60);
+  --border: oklch(0.83 0.016 78);
+  --input: oklch(0.87 0.016 78);
+  --ring: oklch(0.52 0.09 65);
+  --sidebar: oklch(0.93 0.014 82);
+  --sidebar-foreground: oklch(0.32 0.01 60);
+  --sidebar-border: oklch(0.83 0.016 78);
+  --gold: oklch(0.52 0.09 65);
+  --gold-foreground: oklch(0.97 0.008 82);
+}
+[data-palette="champagne"][data-mode="dark"] {
+  --background: oklch(0.16 0.008 70);
+  --foreground: oklch(0.95 0.01 82);
+  --card: oklch(0.2 0.01 70);
+  --card-foreground: oklch(0.95 0.01 82);
+  --popover: oklch(0.2 0.01 70);
+  --popover-foreground: oklch(0.95 0.01 82);
+  --primary: oklch(0.95 0.01 82);
+  --primary-foreground: oklch(0.16 0.008 70);
+  --secondary: oklch(0.24 0.012 70);
+  --secondary-foreground: oklch(0.8 0.014 82);
+  --muted: oklch(0.22 0.012 70);
+  --muted-foreground: oklch(0.64 0.014 78);
+  --accent: oklch(0.26 0.014 70);
+  --accent-foreground: oklch(0.95 0.01 82);
+  --border: oklch(0.3 0.014 70);
+  --input: oklch(0.28 0.014 70);
+  --ring: oklch(0.78 0.1 82);
+  --sidebar: oklch(0.135 0.008 70);
+  --sidebar-foreground: oklch(0.74 0.014 78);
+  --sidebar-border: oklch(0.26 0.012 70);
+  --gold: oklch(0.82 0.1 86);
+  --gold-foreground: oklch(0.16 0.008 70);
+}
+
+/* ═══ MIDNIGHT & COPPER ══════════════════════════════════════════════ */
+  [data-palette="midnight"][data-mode="dark"],
+[data-palette="midnight"]:not([data-mode="light"]) {
+  --background: oklch(0.165 0.03 265);
+  --foreground: oklch(0.94 0.015 85);
+  --card: oklch(0.205 0.034 265);
+  --card-foreground: oklch(0.94 0.015 85);
+  --popover: oklch(0.205 0.034 265);
+  --popover-foreground: oklch(0.94 0.015 85);
+  --primary: oklch(0.94 0.015 85);
+  --primary-foreground: oklch(0.165 0.03 265);
+  --secondary: oklch(0.245 0.038 265);
+  --secondary-foreground: oklch(0.8 0.015 85);
+  --muted: oklch(0.225 0.036 265);
+  --muted-foreground: oklch(0.64 0.02 240);
+  --accent: oklch(0.275 0.045 265);
+  --accent-foreground: oklch(0.94 0.015 85);
+  --border: oklch(0.3 0.044 265);
+  --input: oklch(0.27 0.04 265);
+  --ring: oklch(0.66 0.13 48);
+  --sidebar: oklch(0.14 0.028 265);
+  --sidebar-foreground: oklch(0.74 0.02 240);
+  --sidebar-border: oklch(0.26 0.038 265);
+  --gold: oklch(0.66 0.13 48);
+  --gold-foreground: oklch(0.14 0.028 265);
+}
+[data-palette="midnight"][data-mode="light"] {
+  --background: oklch(0.965 0.012 245);
+  --foreground: oklch(0.2 0.04 265);
+  --card: oklch(0.99 0.006 245);
+  --card-foreground: oklch(0.2 0.04 265);
+  --popover: oklch(0.99 0.006 245);
+  --popover-foreground: oklch(0.2 0.04 265);
+  --primary: oklch(0.2 0.04 265);
+  --primary-foreground: oklch(0.97 0.012 245);
+  --secondary: oklch(0.92 0.02 250);
+  --secondary-foreground: oklch(0.32 0.04 265);
+  --muted: oklch(0.9 0.022 250);
+  --muted-foreground: oklch(0.44 0.03 255);
+  --accent: oklch(0.92 0.028 250);
+  --accent-foreground: oklch(0.2 0.04 265);
+  --border: oklch(0.84 0.024 250);
+  --input: oklch(0.88 0.022 250);
+  --ring: oklch(0.5 0.14 48);
+  --sidebar: oklch(0.93 0.02 250);
+  --sidebar-foreground: oklch(0.34 0.035 265);
+  --sidebar-border: oklch(0.84 0.024 250);
+  --gold: oklch(0.5 0.14 48);
+  --gold-foreground: oklch(0.97 0.012 245);
+}
+
+/* ═══ Cormorant Garamond — typografia akcentowa (serif headers) ════════
+   Dodaj to też do app/layout.tsx:
+
+   import { Cormorant_Garamond } from "next/font/google";
+   const serif = Cormorant_Garamond({
+     subsets: ["latin"],
+     weight: ["400", "500", "600"],
+     style: ["normal", "italic"],
+     variable: "--font-serif",
+   });
+   // ...
+   <html className={`${geist.variable} ${serif.variable}`}>
+   ═══════════════════════════════════════════════════════════════════════ */
+@layer base {
+  .font-serif {
+    font-family: var(--font-serif, "Cormorant Garamond", ui-serif, serif);
+  }
+}
