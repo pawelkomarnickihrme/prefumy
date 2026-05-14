@@ -2,8 +2,8 @@ import type { LanguageModel } from "ai";
 
 const mockResponses: Record<string, string> = {
   default: "This is a mock response for testing.",
-  weather: "The weather in San Francisco is sunny and 72°F.",
-  greeting: "Hello! How can I help you today?",
+  perfume: "Here are some fragrances that match what you're looking for.",
+  greeting: "Hello! How can I help you find your next fragrance?",
 };
 
 const mockUsage = {
@@ -14,8 +14,12 @@ const mockUsage = {
 function getResponseForPrompt(prompt: unknown): string {
   const promptStr = JSON.stringify(prompt).toLowerCase();
 
-  if (promptStr.includes("weather") || promptStr.includes("temperature")) {
-    return mockResponses.weather;
+  if (
+    promptStr.includes("perfume") ||
+    promptStr.includes("fragrance") ||
+    promptStr.includes("scent")
+  ) {
+    return mockResponses.perfume;
   }
   if (
     promptStr.includes("hello") ||

@@ -2,13 +2,16 @@ import type { InferSelectModel } from "drizzle-orm";
 import {
   boolean,
   foreignKey,
+  integer,
   json,
   pgTable,
   primaryKey,
+  real,
   text,
   timestamp,
   uuid,
   varchar,
+  vector,
 } from "drizzle-orm/pg-core";
 
 export const user = pgTable("User", {
@@ -70,53 +73,6 @@ export const vote = pgTable(
 
 export type Vote = InferSelectModel<typeof vote>;
 
-export const document = pgTable(
-  "Document",
-  {
-    id: uuid("id").notNull().defaultRandom(),
-    createdAt: timestamp("createdAt").notNull(),
-    title: text("title").notNull(),
-    content: text("content"),
-    kind: varchar("text", { enum: ["text", "code", "image", "sheet"] })
-      .notNull()
-      .default("text"),
-    userId: uuid("userId")
-      .notNull()
-      .references(() => user.id),
-  },
-  (table) => ({
-    pk: primaryKey({ columns: [table.id, table.createdAt] }),
-  })
-);
-
-export type Document = InferSelectModel<typeof document>;
-
-export const suggestion = pgTable(
-  "Suggestion",
-  {
-    id: uuid("id").notNull().defaultRandom(),
-    documentId: uuid("documentId").notNull(),
-    documentCreatedAt: timestamp("documentCreatedAt").notNull(),
-    originalText: text("originalText").notNull(),
-    suggestedText: text("suggestedText").notNull(),
-    description: text("description"),
-    isResolved: boolean("isResolved").notNull().default(false),
-    userId: uuid("userId")
-      .notNull()
-      .references(() => user.id),
-    createdAt: timestamp("createdAt").notNull(),
-  },
-  (table) => ({
-    pk: primaryKey({ columns: [table.id] }),
-    documentRef: foreignKey({
-      columns: [table.documentId, table.documentCreatedAt],
-      foreignColumns: [document.id, document.createdAt],
-    }),
-  })
-);
-
-export type Suggestion = InferSelectModel<typeof suggestion>;
-
 export const stream = pgTable(
   "Stream",
   {
@@ -134,3 +90,27 @@ export const stream = pgTable(
 );
 
 export type Stream = InferSelectModel<typeof stream>;
+
+// Perfume catalog — the RAG knowledge base the chat recommends from.
+// Indexes (HNSW on embedding, GIN on allNotes) are created in the
+// 0001_perfumes.sql migration since they need pgvector-specific operators.
+export const perfume = pgTable("Perfume", {
+  id: uuid("id").primaryKey().notNull().defaultRandom(),
+  slug: text("slug").notNull().unique(),
+  name: text("name").notNull(),
+  brand: text("brand"),
+  description: text("description"),
+  imageUrl: text("imageUrl"),
+  gender: varchar("gender", { enum: ["women", "men", "unisex"] }),
+  rating: real("rating"),
+  ratingCount: integer("ratingCount"),
+  topNotes: text("topNotes").array(),
+  heartNotes: text("heartNotes").array(),
+  baseNotes: text("baseNotes").array(),
+  allNotes: text("allNotes").array(),
+  searchText: text("searchText").notNull(),
+  embedding: vector("embedding", { dimensions: 1536 }),
+  createdAt: timestamp("createdAt").notNull().defaultNow(),
+});
+
+export type Perfume = InferSelectModel<typeof perfume>;
