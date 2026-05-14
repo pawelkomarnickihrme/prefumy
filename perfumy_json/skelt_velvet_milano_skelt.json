@@ -1,0 +1,230 @@
+{
+  "perfumeName": "Velvet Milano Skelt",
+  "brand": "Skelt",
+  "description": "Velvet Milano by Skelt is a Floral Fruity Gourmand fragrance for women. This is a new fragrance. Velvet Milano was launched in 2024. Top notes are Lemon, Bergamot, Orange and Apple; middle notes are Jasmine, Red Fruits and White Rose; base notes are Vanilla, Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100694.jpg",
+  "rating": 4.0,
+  "ratingCount": 30,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Bergamot",
+      "Orange",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Red Fruits",
+      "White Rose"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Pistachio Butter"
+    },
+    {
+      "name": "L'Occitane en Provence Eau de Miel"
+    },
+    {
+      "name": "Aroma Concepts Ginger Babe"
+    },
+    {
+      "name": "Place des Lices Safran Gourmand"
+    },
+    {
+      "name": "Bon Parfumeur 107 Nappa Tuberosa"
+    },
+    {
+      "name": "Estée Lauder Beyond Paradise"
+    },
+    {
+      "name": "Roja Dove Slytherin"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum"
+    },
+    {
+      "name": "Jul et Mad Paris Stilettos on Lex"
+    },
+    {
+      "name": "Pierre Guillaume Paris Musc Maori 04"
+    },
+    {
+      "name": "Maison Alhambra Jubilant Noir"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Amyris Homme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Signature",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Devotion",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Ilía Secreto",
+      "brand": "Natura"
+    },
+    {
+      "name": "Gigi",
+      "brand": "Avatim"
+    },
+    {
+      "name": "Bare Vanilla",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Una Blush",
+      "brand": "Natura"
+    },
+    {
+      "name": "212",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Amalfi Sunset",
+      "brand": "Skelt"
+    },
+    {
+      "name": "Ange ou Demon",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Libre Intense",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Pure Seduction",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Good Girl Blush",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Yum Boujee Marshmallow | 81",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Hello Hello by Nah Cardoso",
+      "brand": "Ciclo Cosméticos"
+    },
+    {
+      "name": "212 VIP Rosé",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Devotion",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Crave",
+      "brand": "We Pink"
+    },
+    {
+      "name": "L de Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Midnight Exotics Forbidden Vanilla",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "Yum Pistachio Gelato 33",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Agua Refrescante Siciliano Baunilha",
+      "brand": "Sensatio"
+    },
+    {
+      "name": "Affection",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Candy Land Sorvete de Baunilha",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "L Eau D Issey Pure Petale de Nectar",
+      "brand": "Issey Miyake"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 6,
+    "moderate": 11,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 16,
+    "moreFemale": 2,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 4,
+    "goodQuality": 13,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 100.0,
+    "summer": 70.0,
+    "fall": 80.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 70.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 10,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

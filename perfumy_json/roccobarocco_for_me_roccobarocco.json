@@ -1,0 +1,111 @@
+{
+  "perfumeName": "For Me Roccobarocco",
+  "brand": "Roccobarocco",
+  "description": "For Me by Roccobarocco is a fragrance for women. Top notes are Green Sap and Bitter Orange; middle notes are Tuberose, Jasmine, Cyclamen, Narcissus and Iris; base notes are Sandalwood, Musk and White Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73170.jpg",
+  "rating": 3.5,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Green Sap",
+      "Bitter Orange"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Jasmine",
+      "Cyclamen",
+      "Narcissus",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "White Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nishane Deziro"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Extreme"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2011"
+    },
+    {
+      "name": "Lattafa Perfumes Velvet Oud"
+    },
+    {
+      "name": "Rihanna RiRi"
+    },
+    {
+      "name": "Pomellato 67 Artemisia"
+    },
+    {
+      "name": "Gucci Fiori di Neroli"
+    },
+    {
+      "name": "DIME Beauty No. 1 Cologne"
+    },
+    {
+      "name": "Nishane Nefs"
+    },
+    {
+      "name": "Initio Parfums Prives Power Self"
+    },
+    {
+      "name": "Armaf Odyssey Artisto"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Gucci Bloom",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Tuberosa",
+      "brand": "Le Ricette dell Antica Farmacia del Cinghiale"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

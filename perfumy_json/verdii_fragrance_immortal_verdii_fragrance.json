@@ -1,0 +1,217 @@
+{
+  "perfumeName": "Immortal Verdii Fragrance",
+  "brand": "Verdii Fragrance",
+  "description": "Immortal by Verdii Fragrance is a Chypre Fruity fragrance for women and men. Immortal was launched in 2020. The nose behind this fragrance is Jérôme Epinette. Top notes are Bergamot, Apple, Pineapple and Black Currant; middle notes are Jasmine, Patchouli and Rose; base notes are Musk, Oakmoss, Amber and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69322.jpg",
+  "rating": 3.67,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Apple",
+      "Pineapple",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Patchouli",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Oakmoss",
+      "Amber",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Narcotica Maniac"
+    },
+    {
+      "name": "Fugazzi Vanilla Haze"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Maison Crivelli Patchouli Magnetik"
+    },
+    {
+      "name": "Henry Jacques Roi Sans Equipage"
+    },
+    {
+      "name": "BDK Parfums 312 Saint-Honoré"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Gisada Titanium"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Le Parfum"
+    },
+    {
+      "name": "Maison Crivelli Oud Maracujá"
+    },
+    {
+      "name": "L'Atelier Parfum Dose of Rose"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Toy Boy",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Moustache Eau de Parfum",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Trésor Midnight Rose",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Moschino Funny!",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Intense Cedrat Boise",
+      "brand": "Mancera"
+    },
+    {
+      "name": "This is Him",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "Gucci Guilty Absolute",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Light Blue Summer Vibes",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Touch of Pink",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Giambellino",
+      "brand": "V Canto"
+    },
+    {
+      "name": "Q by Dolce & Gabbana",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Dolce Shine",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Twilly d'Hermès Eau Poivrée Eau de Parfum",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Toy 2",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Néroli Amara",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Dolce Amalfi",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Narciso Rodriguez Fleur Musc for Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "King of Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Aventus 10th Anniversary",
+      "brand": "Creed"
+    },
+    {
+      "name": "Aventus Oil",
+      "brand": "Creed"
+    },
+    {
+      "name": "Hacivat X",
+      "brand": "Nishane"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 3,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 5,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 100.0,
+    "summer": 40.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "first"
+  ]
+}

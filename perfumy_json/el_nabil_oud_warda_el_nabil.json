@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Oud Warda El Nabil",
+  "brand": "El Nabil",
+  "description": "Oud Warda by El Nabil is a Woody Floral Musk fragrance for women and men. Top notes are Geranium and Rose; middle notes are Incense and Patchouli; base notes are Agarwood (Oud), Benzoin, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65013.jpg",
+  "rating": 3.17,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Geranium",
+      "Rose"
+    ],
+    "heartNotes": [
+      "Incense",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Benzoin",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": ".Oddity Dead Air"
+    },
+    {
+      "name": "Portals Parfums Light Shower"
+    },
+    {
+      "name": "Initio Parfums Prives Addictive Vibration"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "Juliet Rose Alice & The Rabbit"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Mancera Xplicit Vanilla"
+    },
+    {
+      "name": "Sospiro Perfumes Vibrato"
+    },
+    {
+      "name": "Serge Lutens La Religieuse"
+    },
+    {
+      "name": "Ajmal L'eau Blu"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Pistache"
+    },
+    {
+      "name": "Room 1015 Wavechild"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

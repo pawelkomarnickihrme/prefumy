@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Fleur d'Oranger Florame",
+  "brand": "Florame",
+  "description": "Fleur d'Oranger by Florame is a Floral Green fragrance for women. Top notes are Bitter Orange, Bergamot and Neroli; middle notes are Lily of the Valley and Orange Blossom; base notes are Vetiver and Cistus Incanus.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83893.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bitter Orange",
+      "Bergamot",
+      "Neroli"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Cistus Incanus"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hermès 24 Faubourg"
+    },
+    {
+      "name": "Tom Ford Ombré Leather (2018)"
+    },
+    {
+      "name": "Amouage Opus XIV – Royal Tobacco"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Dior Sauvage Eau Forte"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Maison Alhambra Victoria Flower Orchid"
+    },
+    {
+      "name": "Lattafa Perfumes Mayar Cherry Intense"
+    },
+    {
+      "name": "Michael Kors Pour Homme Absolu"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Banana Republic Tobacco & Tonka Bean"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

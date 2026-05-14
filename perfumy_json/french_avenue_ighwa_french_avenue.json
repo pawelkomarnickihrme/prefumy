@@ -1,0 +1,243 @@
+{
+  "perfumeName": "Ighwa French Avenue",
+  "brand": "French Avenue",
+  "description": "Ighwa by French Avenue is a Leather fragrance for women and men. This is a new fragrance. Ighwa was launched in 2024. Top notes are Pink Pepper, Coriander and Mandarin Orange; middle notes are Violet Leaves, Patchouli, Rose and Cedarwood; base notes are Amber Xtreme, Leather, Musk, Vanilla and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95410.jpg",
+  "rating": 4.43,
+  "ratingCount": 30,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Coriander",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Violet Leaves",
+      "Patchouli",
+      "Rose",
+      "Cedarwood"
+    ],
+    "baseNotes": [
+      "Amber Xtreme",
+      "Leather",
+      "Musk",
+      "Vanilla",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Derek Lam 10 Crosby Hi-Fi"
+    },
+    {
+      "name": "Commodity Moss +"
+    },
+    {
+      "name": "Armaf Odyssey Mega Man"
+    },
+    {
+      "name": "Commodity Milk Orchid"
+    },
+    {
+      "name": "Gerini Sweet Vanilla"
+    },
+    {
+      "name": "Ibraheem AlQurashi Greek Tobacco"
+    },
+    {
+      "name": "Tom Ford Black Orchid Reserve"
+    },
+    {
+      "name": "Tom Ford Black Orchid Parfum"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel"
+    },
+    {
+      "name": "Tom Ford Café Rose (2023)"
+    },
+    {
+      "name": "Kayali Fragrances Vanilla | 28"
+    },
+    {
+      "name": "PARIS CORNER Khair"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Liquid Brun",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Miraj Absolu",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Royal Blend",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Aether",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "MYSLF Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Spectre Ghost",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Herod",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Vulcan Feu",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Emeer",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Kayaan Classic",
+      "brand": "Al Wataniah"
+    },
+    {
+      "name": "Bottled Absolu",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Arsh",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Maahir Legacy",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Light Blue Forever pour Homme",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Bleu de Chanel Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Turathi Blue",
+      "brand": "Afnan"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Tuxedo",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Suits",
+      "brand": "Fragrance World"
+    },
+    {
+      "name": "The Tux",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Rifaaqat Adorn",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Turathi Brown",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Nayel Oud",
+      "brand": "Arabiyat Prestige"
+    },
+    {
+      "name": "Tuxedo Sharp Patchouli",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Fahrenheit Le Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Kaaf",
+      "brand": "Ahmed Al Maghribi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 9,
+    "longLasting": 7,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 4,
+    "moreMale": 10,
+    "male": 4,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 4,
+    "goodQuality": 9,
+    "excellentQuality": 4,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 94.1176,
+    "summer": 11.7647,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 94.1176,
+    "night": 88.2353,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 10,
+    "strong": 7,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "I like it. Leans masculine scent. I get violet, amber and patchouli. Well mixed. Pleasant. Could be a signature scent.",
+    "I only have YSL Tuxedo Sharp Patchouli, but I have read that its the exact same so this review is based off of this. Ighra is a beast of a projector! 5 sprays and it was announcing itself 5'. This is the same projection I had off of the OG. It only lasted 2 hours though and was a skin scent for maybe another 30min. The OG has a skin scent for about 6 hours. French Avenue nailed the Patchouli scent. I am hard pressed to tell a difference in that regard, however with performance like this, you need to carry around a decant with you. For $50, its not worth it. Id scoop it up in a heartbeat for $30! This blows Winsome/Tux out of the water. I have a bottle of it and it smells nothing like the OG. That bottle was a waste of $20!",
+    "French Avenue Igwha is a very solid clone of YSL Tuxedo and is incredibly close to the original in scent profile. It captures that rich amber patchouli spice blend beautifully, delivering the same elegant yet slightly edgy character that makes Tuxedo so addictive. Performance is strong, with noticeable projection in the first couple of hours and a solid 6 to 7 hours of total longevity. It carries a classy masculine vibe that works perfectly for nights out, special occasions, or whenever you want to make a refined impression. If you love Tuxedo but want something that smells almost identical for a fraction of the price, Igwha is a fantastic choice.",
+    "I have 3 of these clones, Rochas Moustache, Fragrance World Suits and this one. As others pointed out, it's fairly smoothly blended, nothing sticks out (for a while at least), and longevity is good. HOWEVER, to me this one only does the Tuxedo thing (the peppery, slighlty boozy freshly ironed clothes feel) only for a short time (3-4 hours), then heavily leans into a sweet, sugary vanilla, which completly destroys the classiness this scent profile should have. This is more inline with how every new designer fragrance has to be these days: sweet and very vanillic, and I really don't like it. To me Rochas Moustache is the clear winner from the Tuxedo clones (I have), as it very heavily leans into the elegant part of the scent profile, and while it doesn't last forever it is neither overly sweet or vanillic. That said, if you like to smell of sweet vanilla all day, this might be the winner for you.",
+    "This is honestly so good I wanted to gatekeep but also need this to blow up already so it doesn't get discontinued. It's a 1:1 Tuxedo clone lasting 12+ hours on my skin (4 sprays, straight out of the box)... need I say more? I was scared it would be too synthetic but it's very well blended and not screechy at all. It projects pretty well too. I don't really care for boxes but the packaging feels luxurious and as for the bottle, it's quite heavy and not made from cheap materials at all. However I'd prefer the bottle and name were less arabic because I think this is the reason nobody talks about this fragrance as the presentation might be misleading and make people think it's an oriental perfume while there are no oriental notes in the scent so I don't really get it.",
+    "It is the closest to the perfume it is inspired by, with 99% accuracy, so faithful that you can't distinguish between it and the original unless you smell both from a distance of 1 cm to detect the difference in the quality of the oils. I own the Original, Suits from FW, The Tux from Maison Alhambra, Moustache from Rochas, and Rifaaqat Adorn from Paris Corner, and among all of these, Ighwa stands at the top in terms of quality and performance (currently lasting 12 hours on the skin and 24 hours on clothes), but it comes at a higher price. If you're willing to pay a premium for the closest experience, then go for Ighwa. Otherwise, go for either Moustache or The Tux, as Suits seems weak to me compared to the two. If you prefer a version with an emphasis on woody notes, then go for Rifaaqat Adorn.",
+    "It is the closest to the perfume it is inspired by, with 99% accuracy, so faithful that you can't distinguish between it and the original unless you smell both from a distance of 1 cm to detect the difference in the quality of the oils. I own the Original, Suits from FW, The Tux from Maison Alhambra, Moustache from Rochas, and Rifaaqat Adorn from Paris Corner, and among all of these, Ighwa stands at the top in terms of quality and performance (currently lasting 12 hours on the skin and 24 hours on clothes), but it comes at a higher price. If you're willing to pay a premium for the closest experience, then go for Ighwa. Otherwise, go for either Moustache or The Tux, as Suits seems weak to me compared to the two. If you prefer a version with an emphasis on woody notes, then go for Rifaaqat Adorn.",
+    "French Avenue Igwha is a very solid clone of YSL Tuxedo and is incredibly close to the original in scent profile. It captures that rich amber patchouli spice blend beautifully, delivering the same elegant yet slightly edgy character that makes Tuxedo so addictive. Performance is strong, with noticeable projection in the first couple of hours and a solid 6 to 7 hours of total longevity. It carries a classy masculine vibe that works perfectly for nights out, special occasions, or whenever you want to make a refined impression. If you love Tuxedo but want something that smells almost identical for a fraction of the price, Igwha is a fantastic choice.",
+    "I only have YSL Tuxedo Sharp Patchouli, but I have read that its the exact same so this review is based off of this. Ighra is a beast of a projector! 5 sprays and it was announcing itself 5'. This is the same projection I had off of the OG. It only lasted 2 hours though and was a skin scent for maybe another 30min. The OG has a skin scent for about 6 hours. French Avenue nailed the Patchouli scent. I am hard pressed to tell a difference in that regard, however with performance like this, you need to carry around a decant with you. For $50, its not worth it. Id scoop it up in a heartbeat for $30! This blows Winsome/Tux out of the water. I have a bottle of it and it smells nothing like the OG. That bottle was a waste of $20!",
+    "I like it. Leans masculine scent. I get violet, amber and patchouli. Well mixed. Pleasant. Could be a signature scent."
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "perfumeName": "Close to me Gonzel",
+  "brand": "Gonzel",
+  "description": "Close to me by Gonzel is a Aromatic fragrance for women and men. Close to me was launched in 2021. The nose behind this fragrance is Nina Lamaison. Top notes are Blackberry, Lime and Lavender; middle notes are Lily, Violet, Salt and Neroli; base notes are Caramel, Cedar, Tonka Bean, Woody Notes and Incense.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76283.jpg",
+  "rating": 4.31,
+  "ratingCount": 36,
+  "notes": {
+    "topNotes": [
+      "Blackberry",
+      "Lime",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Lily",
+      "Violet",
+      "Salt",
+      "Neroli"
+    ],
+    "baseNotes": [
+      "Caramel",
+      "Cedar",
+      "Tonka Bean",
+      "Woody Notes",
+      "Incense"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Victoria's Secret Pure Seduction Untamed"
+    },
+    {
+      "name": "Givenchy Gentleman Society Eau de Parfum Ambrée"
+    },
+    {
+      "name": "Boy Smells Coco Cream"
+    },
+    {
+      "name": "Armaf Yum Yum"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Bath & Body Works All Eyes On Her"
+    },
+    {
+      "name": "Bath & Body Works Pink Obsessed"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Amouage Interlude Man"
+    },
+    {
+      "name": "Imaginary Authors A Whiff of Wafflecone"
+    },
+    {
+      "name": "Prada Prada Paradoxe Virtual Flower"
+    },
+    {
+      "name": "Dior Eau Sauvage"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Kenzo Homme Eau de Toilette Intense",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Dior Homme Sport 2021",
+      "brand": "Dior"
+    },
+    {
+      "name": "Toy Boy",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Acqua di Giò Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Le Beau Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Scandal Pour Homme",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Emporio Armani Stronger With You Intensely",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Le Beau",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "A*Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Allure Homme Sport",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "Le Male Elixir",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Gentleman Eau de Parfum",
+      "brand": "Givenchy"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Scandal Pour Homme",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "1 Million Lucky",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Armani Code Eau de Parfum",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Scandal Pour Homme Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Hayaati Gold Elixir",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Gaultier 2",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Bad Boy",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Salt Caramel",
+      "brand": "Shay Blue London"
+    },
+    {
+      "name": "Colonial Club Signature",
+      "brand": "Jeanne Arthes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 0,
+    "moderate": 10,
+    "longLasting": 15,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 12,
+    "moreMale": 15,
+    "male": 2,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 1,
+    "fair": 6,
+    "goodQuality": 16,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 71.4286,
+    "spring": 82.1429,
+    "summer": 32.1429,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 89.2857,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 20,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Hermoso aroma, dulce, limpio y muy agradable, cumple lo que promete, muy recomendable, Gonza y Nina dos genios",
+    "Hermoso aroma, dulce, limpio y muy agradable, cumple lo que promete, muy recomendable, Gonza y Nina dos genios"
+  ]
+}

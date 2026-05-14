@@ -1,0 +1,187 @@
+{
+  "perfumeName": "Chagrin Reflexion",
+  "brand": "Reflexion",
+  "description": "Chagrin by Reflexion is a Leather fragrance for women and men. The nose behind this fragrance is Eugene Firsanov. Top notes are Leather and Tonka Bean; middle notes are Leather, Almond and White Tobacco; base notes are Leather and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48027.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Leather",
+      "Tonka Bean"
+    ],
+    "heartNotes": [
+      "Leather",
+      "Almond",
+      "White Tobacco"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dolce&Gabbana Light Blue Pour Homme Summer Vibes"
+    },
+    {
+      "name": "French Avenue Grecia Rosa Extrait"
+    },
+    {
+      "name": "Atkinsons Born for Eternity"
+    },
+    {
+      "name": "French Avenue Vulcan Sable"
+    },
+    {
+      "name": "PARIS CORNER Minya"
+    },
+    {
+      "name": "Rayhaan Tropical Vibe"
+    },
+    {
+      "name": "Jo Malone London Green Almond & Redcurrant Cologne (2023)"
+    },
+    {
+      "name": "Giorgio Armani Sì Parfum"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Elixir"
+    },
+    {
+      "name": "Creed Tabarome"
+    },
+    {
+      "name": "Tiziana Terenzi Borea"
+    },
+    {
+      "name": "James Heeley Bubblegum Chic"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "White Moon (Белая Луна)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Moon Color Flowers (Цветы цвета Луны)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Killing Me Slowly",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Alien Eau Extraordinaire",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Enchanted Forest",
+      "brand": "The Vagabond Prince"
+    },
+    {
+      "name": "Russian Fairytale Русская Сказка",
+      "brand": "Ladanika"
+    },
+    {
+      "name": "Black Eyes Очи Черные",
+      "brand": "Ladanika"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Palau Flores",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "The Dark River (Тёмная Река)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Reflection (Отражение)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Erato (Эрато)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Petals In The Grass (Лепестки B Траве)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Frida",
+      "brand": "Siordia Parfums"
+    },
+    {
+      "name": "Garden Of The Sun Сад Солнца",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "9 Chrysanthemums (9 Хризантем)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Willow Иван-Чай",
+      "brand": "Ladanika"
+    },
+    {
+      "name": "Marrakech (Марракеш)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Glaros",
+      "brand": "Incarna parfums"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

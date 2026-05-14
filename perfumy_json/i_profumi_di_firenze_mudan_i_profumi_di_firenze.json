@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Mudan I Profumi di Firenze",
+  "brand": "I Profumi di Firenze",
+  "description": "Mudan by I Profumi di Firenze is a fragrance for women and men. Top notes are Peach, Cardamom, Lemon and Pear; middle notes are Rose and Peony; base notes are Tonka Bean, Vanilla, Cedar and Oud. Between dream and reality. An intense and sunny fragrance. Inspired by an imaginary world full of colors immersed in nature. Reality and imagination blend in a dreamlike vision. It represents the enchanting lightness of being that cannot do without passions and spirituality. The opening reveals a gourmand accord of tonka bean, chocolate, peach, vanilla, and pear, introducing a warm heart composed of a blend of peony, rose, and tuberose. In the base, oud, cedarwood, and amber, almost imperceptible to the nose, give the heart an incredible persistence. Lemon and cardamom in the top notes make it as light as air.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84983.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Cardamom",
+      "Lemon",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vanilla",
+      "Cedar",
+      "Oud"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Phlur Missing Person"
+    },
+    {
+      "name": "Calvin Klein Eternity For Men"
+    },
+    {
+      "name": "Lattafa Perfumes Lail Maleki"
+    },
+    {
+      "name": "MAISON ASRAR Faris Al Arab"
+    },
+    {
+      "name": "Parfums Vintage Emperor Eau de Parfum"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Rasasi Hawas Verde"
+    },
+    {
+      "name": "Milestone Perfumes All Yours Homme Sport"
+    },
+    {
+      "name": "Immortal Perfumes Pemberley"
+    },
+    {
+      "name": "Oakcha Choco Break"
+    },
+    {
+      "name": "Maison Crivelli Ambre Chromatique"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

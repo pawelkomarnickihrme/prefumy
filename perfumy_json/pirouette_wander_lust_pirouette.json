@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Wander Lust Pirouette",
+  "brand": "Pirouette",
+  "description": "Wander Lust by Pirouette is a Woody Aromatic fragrance for women and men. Top notes are Black Tea, Saffron, Ambrette (Musk Mallow) and Palisander Rosewood; middle notes are Leather, Cacao and Pine Tree; base notes are Tobacco, Sandalwood, Cypriol Oil or Nagarmotha and Spicy Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24575.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Black Tea",
+      "Saffron",
+      "Ambrette (Musk Mallow)",
+      "Palisander Rosewood"
+    ],
+    "heartNotes": [
+      "Leather",
+      "Cacao",
+      "Pine Tree"
+    ],
+    "baseNotes": [
+      "Tobacco",
+      "Sandalwood",
+      "Cypriol Oil or Nagarmotha",
+      "Spicy Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Camara Perfumes Velvet Candy"
+    },
+    {
+      "name": "The Merchant of Venice Venetian Jade"
+    },
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Arabiyat Prestige Nayel Her Majesty"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods"
+    },
+    {
+      "name": "Elizabeth Arden Green Tea"
+    },
+    {
+      "name": "Welton London Keemun Eau de Parfum"
+    },
+    {
+      "name": "Lush No Way To Say Goodbye"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "La Perla Possibilities"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

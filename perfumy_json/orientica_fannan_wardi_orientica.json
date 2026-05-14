@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Fannan Wardi Orientica",
+  "brand": "Orientica",
+  "description": "Fannan Wardi by Orientica is a Oriental Floral fragrance for women. Fannan Wardi was launched in 2018. Top notes are Black Currant, Orange Blossom and Pear; middle notes are Praline, Iris and Jasmine; base notes are Tonka Bean, Vanilla and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55903.jpg",
+  "rating": 4.0,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Black Currant",
+      "Orange Blossom",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Praline",
+      "Iris",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vanilla",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Scandal Pour Homme Absolu"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Loewe Agua Drop"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Bourbon"
+    },
+    {
+      "name": "Armaf Odyssey Aqua Edition"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Superz. Flamingo Fizz"
+    },
+    {
+      "name": "Versace Eros Energy"
+    },
+    {
+      "name": "Dossier Lost Americana"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    },
+    {
+      "name": "FZOTIC Five Squared"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ishraq Gold",
+      "brand": "Orientica"
+    },
+    {
+      "name": "Oyuny",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Delicate",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Choco Musk",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Ishraq",
+      "brand": "Orientica"
+    },
+    {
+      "name": "Zahrat Hawai",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Gypsy Water",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Molecule 02",
+      "brand": "Escentric Molecules"
+    },
+    {
+      "name": "Tam Dao Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "White Musk",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Ari",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Tonka",
+      "brand": "Solinotes"
+    },
+    {
+      "name": "Cheirosa '68",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Yes I Am Delicious",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Sheikha",
+      "brand": "Orientica"
+    },
+    {
+      "name": "Belle",
+      "brand": "Al Haramain Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancome"
+    },
+    {
+      "name": "La Vie Est Belle L Eau de Parfum Intense",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 6,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 7,
+    "moreFemale": 4,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 7,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 80.0,
+    "summer": 80.0,
+    "fall": 80.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 80.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 7,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

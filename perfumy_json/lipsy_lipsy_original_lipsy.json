@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Lipsy Original Lipsy",
+  "brand": "Lipsy",
+  "description": "Lipsy Original by Lipsy is a Floral Fruity fragrance for women. Lipsy Original was launched in 2018. Top note is Tangerine; middle note is Violet; base note is Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62504.jpg",
+  "rating": 4.33,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Violet"
+    ],
+    "baseNotes": [
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Memo Paris Marfa"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "By Corel Perfumes Dialma"
+    },
+    {
+      "name": "Banana Republic Tuberose Overdose"
+    },
+    {
+      "name": "Arabiyat Sugar Chocolate Ganache"
+    },
+    {
+      "name": "Lalique Lalique Le Parfum"
+    },
+    {
+      "name": "Zara Sunrise on the Red Sand Dunes Intense"
+    },
+    {
+      "name": "Kayali Fragrances Vanilla Candy Rock Sugar | 42"
+    },
+    {
+      "name": "By Kilian Love Don't Be Shy"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Paris Hilton Just Me"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Passion Dance",
+      "brand": "Avon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 10,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 16.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 5,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "The violet is really present here. The drydown is soapy and powdery. Girly scent 🌸"
+  ]
+}

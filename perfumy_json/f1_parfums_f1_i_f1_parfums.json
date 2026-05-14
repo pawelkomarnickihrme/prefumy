@@ -1,0 +1,123 @@
+{
+  "perfumeName": "F1 I F1 Parfums",
+  "brand": "F1 Parfums",
+  "description": "F1 I by F1 Parfums is a Woody Aromatic fragrance for women and men. F1 I was launched in 2020. Top notes are Bergamot, Lemon and Nashi Pear; middle notes are Pink Pepper and Elemi resin; base notes are Akigalawood and Ambroxan.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.58701.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Nashi Pear"
+    ],
+    "heartNotes": [
+      "Pink Pepper",
+      "Elemi resin"
+    ],
+    "baseNotes": [
+      "Akigalawood",
+      "Ambroxan"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bvlgari BLV Notte Pour Homme"
+    },
+    {
+      "name": "Zoologist Perfumes Bee"
+    },
+    {
+      "name": "Commodity Milk -"
+    },
+    {
+      "name": "Billie Eilish Eilish No 2"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud Tonka"
+    },
+    {
+      "name": "Monotheme Venezia Wisteria"
+    },
+    {
+      "name": "Dolce&Gabbana D&G Anthology L'Imperatrice 3"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Parfum"
+    },
+    {
+      "name": "Bvlgari BLV Notte Pour Femme"
+    },
+    {
+      "name": "PARIS CORNER Khair Felicity"
+    },
+    {
+      "name": "Profumum Roma Arso"
+    },
+    {
+      "name": "Lattafa Perfumes Art Of Universe"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Le Male Elixir",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Absolu Aventus",
+      "brand": "Creed"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 3,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

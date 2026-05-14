@@ -1,0 +1,142 @@
+{
+  "perfumeName": "Parliament Platinum Parfums Genty",
+  "brand": "Parfums Genty",
+  "description": "Parliament Platinum by Parfums Genty is a Woody Spicy fragrance for men. Top notes are Sage, Lavender, Rosemary, Galbanum, Petitgrain and Tarragon; middle notes are Geranium, Jasmine and Cloves; base notes are Cedar, Moss, Sandalwood, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51083.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Sage",
+      "Lavender",
+      "Rosemary",
+      "Galbanum",
+      "Petitgrain",
+      "Tarragon"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Jasmine",
+      "Cloves"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Moss",
+      "Sandalwood",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Atkinsons Born for Eternity"
+    },
+    {
+      "name": "French Avenue Vulcan Sable"
+    },
+    {
+      "name": "PARIS CORNER Minya"
+    },
+    {
+      "name": "Rayhaan Tropical Vibe"
+    },
+    {
+      "name": "Jo Malone London Green Almond & Redcurrant Cologne (2023)"
+    },
+    {
+      "name": "Giorgio Armani Sì Parfum"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Elixir"
+    },
+    {
+      "name": "Creed Tabarome"
+    },
+    {
+      "name": "Tiziana Terenzi Borea"
+    },
+    {
+      "name": "James Heeley Bubblegum Chic"
+    },
+    {
+      "name": "Hermès Jour d'Hermes Absolu"
+    },
+    {
+      "name": "Guerlain La Petite Robe Noire"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Nuit d’Issey",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Parliament",
+      "brand": "Parfums Genty"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "White Touch",
+      "brand": "Franck Olivier"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 5,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

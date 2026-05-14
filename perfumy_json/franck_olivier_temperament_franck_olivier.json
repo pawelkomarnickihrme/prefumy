@@ -1,0 +1,225 @@
+{
+  "perfumeName": "Temperament Franck Olivier",
+  "brand": "Franck Olivier",
+  "description": "Temperament by Franck Olivier is a Aromatic Spicy fragrance for women and men. Temperament was launched in 1999. Top notes are Melon, Watermelon, Lavender, Pineapple, Green Apple, Bergamot and Coriander; middle notes are Geranium, Jasmine, Orange Blossom and Magnolia; base notes are Musk, Cedar, Sandalwood, Iris, Woody Notes and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26105.jpg",
+  "rating": 3.9,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Melon",
+      "Watermelon",
+      "Lavender",
+      "Pineapple",
+      "Green Apple",
+      "Bergamot",
+      "Coriander"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Jasmine",
+      "Orange Blossom",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedar",
+      "Sandalwood",
+      "Iris",
+      "Woody Notes",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "BDK Parfums 312 Saint-Honoré"
+    },
+    {
+      "name": "Grimoire Parfums Nephilim"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Qaed Al Fursan"
+    },
+    {
+      "name": "Thomas Kosmala Nº4 Neon"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '87"
+    },
+    {
+      "name": "Une Nuit Nomade Fleur des Fleurs"
+    },
+    {
+      "name": "Initio Parfums Prives Can't Get Enough"
+    },
+    {
+      "name": "Roja Dove Diaghilev"
+    },
+    {
+      "name": "Calvin Klein My Euphoria"
+    },
+    {
+      "name": "Commodity Milk +"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Z Zegna",
+      "brand": "Ermenegildo Zegna"
+    },
+    {
+      "name": "Chic",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Ralph Lauren Blue",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Versace Woman",
+      "brand": "Versace"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Aqua Allegoria Pamplelune",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Pleasures",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "XS",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Allure Homme Edition Blanche",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Jacomo de Jacomo",
+      "brand": "Jacomo"
+    },
+    {
+      "name": "Encre Noire Sport",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Xeryus",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Pure Turquoise",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Midnight Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Tabu",
+      "brand": "Dana"
+    },
+    {
+      "name": "Paloma Picasso",
+      "brand": "Paloma Picasso"
+    },
+    {
+      "name": "Blue Jeans",
+      "brand": "Versace"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "L espoir",
+      "brand": "George Kordahi"
+    },
+    {
+      "name": "Invictus Intense",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Tardes",
+      "brand": "Carner Barcelona"
+    },
+    {
+      "name": "Karl Lagerfeld for Him",
+      "brand": "Karl Lagerfeld"
+    },
+    {
+      "name": "L Executif",
+      "brand": "George Kordahi"
+    },
+    {
+      "name": "Fierce",
+      "brand": "Abercrombie Fitch"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 100.0,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

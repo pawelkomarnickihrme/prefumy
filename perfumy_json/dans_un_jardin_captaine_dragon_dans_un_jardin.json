@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Captaine Dragon Dans un Jardin",
+  "brand": "Dans un Jardin",
+  "description": "Captaine Dragon by Dans un Jardin is a Floral Fruity Gourmand fragrance for women. Captaine Dragon was launched in 2014. Top notes are Lemon Peel, Orange, Cherry and Pear; middle notes are Violet, Banana, Sugar, Pineapple and Grapes; base notes are Caramel, Vanilla Sugar and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42848.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Lemon Peel",
+      "Orange",
+      "Cherry",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Banana",
+      "Sugar",
+      "Pineapple",
+      "Grapes"
+    ],
+    "baseNotes": [
+      "Caramel",
+      "Vanilla Sugar",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Stéphane Humbert Lucas 777 Wish Come True"
+    },
+    {
+      "name": "Electimuss Astrum Nova"
+    },
+    {
+      "name": "Odette Parfum Co Pas de Chat"
+    },
+    {
+      "name": "Pacifica Tibetan Mountain Temple"
+    },
+    {
+      "name": "Oriza L. Legrand Relique D'Amour"
+    },
+    {
+      "name": "Oriza L. Legrand Reve d'Ossian"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Riiffs Perfumes Freeze"
+    },
+    {
+      "name": "Pineward Perfumes Ponderosa"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Prada Infusion d'Amande"
+    },
+    {
+      "name": "Liis Studied"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

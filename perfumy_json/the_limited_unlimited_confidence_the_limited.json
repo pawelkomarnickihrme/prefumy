@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Unlimited Confidence The Limited",
+  "brand": "The Limited",
+  "description": "Unlimited Confidence by The Limited is a Aromatic Fruity fragrance for women. Unlimited Confidence was launched in 2012. Top notes are Citruses, Blood Orange and Blood Grapefruit; middle notes are Woody Notes, Jasmine and Peony; base notes are Woody Notes, Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.17226.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Citruses",
+      "Blood Orange",
+      "Blood Grapefruit"
+    ],
+    "heartNotes": [
+      "Woody Notes",
+      "Jasmine",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Balenciaga Incense Perfumum"
+    },
+    {
+      "name": "Monsillage Wazo"
+    },
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Lush Lord of Misrule"
+    },
+    {
+      "name": "Jovan Amber Delight"
+    },
+    {
+      "name": "Marc-Antoine Barrois Tilia"
+    },
+    {
+      "name": "Kayali Fragrances Vanilla | 28"
+    },
+    {
+      "name": "Unique'e Luxury Hidden Accords"
+    },
+    {
+      "name": "Mugler Womanity"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Oud for Glory"
+    },
+    {
+      "name": "Atralia Sugar Mallow"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Marshmallow"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Missoni Eau de Toilette",
+      "brand": "Missoni"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

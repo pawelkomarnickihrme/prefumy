@@ -1,0 +1,211 @@
+{
+  "perfumeName": "One Click Casaniche",
+  "brand": "Casaniche",
+  "description": "One Click by Casaniche is a Floral Fruity fragrance for women and men. One Click was launched in 2023. One Click was created by Maximiliano Cifuentes and Chris Maurice. Top notes are Passionfruit and Litchi; middle notes are Passionfruit and Pomelo; base notes are Calone, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78935.jpg",
+  "rating": 4.12,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Passionfruit",
+      "Litchi"
+    ],
+    "heartNotes": [
+      "Passionfruit",
+      "Pomelo"
+    ],
+    "baseNotes": [
+      "Calone",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Moroccanoil L'Originale"
+    },
+    {
+      "name": "5 Sens Happy Tears"
+    },
+    {
+      "name": "Grossmith Hasu-no-Hana"
+    },
+    {
+      "name": "Maracujá Brasil Pralinê & Vanilla"
+    },
+    {
+      "name": "Rabanne Olympéa"
+    },
+    {
+      "name": "Parfums Dusita Le Pavillon D'Or"
+    },
+    {
+      "name": "Versace Yellow Diamond"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Fleurit Parfums Gâteau des Anges"
+    },
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Boadicea the Victorious Blue Sapphire Supercharged"
+    },
+    {
+      "name": "M. Micallef Notorious XO"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Make you feel",
+      "brand": "Casaniche"
+    },
+    {
+      "name": "Cappuccino Gourmand",
+      "brand": "Casaniche"
+    },
+    {
+      "name": "Gentleman Eau de Toilette Intense",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "The One for Men Eau de Parfum",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "9.0 Zara",
+      "brand": "Zara"
+    },
+    {
+      "name": "Uomo Salvatore Ferragamo Signature",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "Piña Colada",
+      "brand": "Casaniche"
+    },
+    {
+      "name": "Sticky Fingers",
+      "brand": "Francesca Bianchi"
+    },
+    {
+      "name": "Gris Charnel",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Ani",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Ambre Tabac",
+      "brand": "Daniel Josier"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Iris 1934",
+      "brand": "Casaniche"
+    },
+    {
+      "name": "Tapis Volant",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Atacama Bloom",
+      "brand": "Casaniche"
+    },
+    {
+      "name": "Harvest Mouse",
+      "brand": "Zoologist Perfumes"
+    },
+    {
+      "name": "Gentleman Eau de Parfum Reserve Privée",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Vibrant Leather Eau de Parfum",
+      "brand": "Zara"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dahab",
+      "brand": "Kajal"
+    },
+    {
+      "name": "Wonka",
+      "brand": "Cinematic Infusions"
+    },
+    {
+      "name": "Marejada",
+      "brand": "Casaniche"
+    },
+    {
+      "name": "Arancia Rossa",
+      "brand": "Laboratorio Olfattivo"
+    },
+    {
+      "name": "Ajayeb Dubai Portrait",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 6,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 4,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 85.7143,
+    "summer": 100.0,
+    "fall": 71.4286,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 28.5714,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

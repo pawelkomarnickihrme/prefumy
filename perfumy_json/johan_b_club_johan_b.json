@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Club Johan B",
+  "brand": "Johan B",
+  "description": "Club by Johan B is a Aromatic Fougere fragrance for men. Top notes are Basil, Coriander and Citruses; middle notes are Sage and Lavender; base notes are Tonka Bean, Musk and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22095.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Basil",
+      "Coriander",
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Sage",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Musk",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Narciso Rodriguez Wild Tuberose"
+    },
+    {
+      "name": "Bath & Body Works Peppermint Bark Truffle"
+    },
+    {
+      "name": "Clue Perfumery Dandelion Butter"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Khadlaj Perfumes Caffe Latte"
+    },
+    {
+      "name": "d'Annam Princess of China"
+    },
+    {
+      "name": "So...? Sweet Pea Water Jasmine & Vanilla"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Absolutely"
+    },
+    {
+      "name": "d'Annam Pomelo Oolong"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "Hanae Mori Hanae Mori"
+    },
+    {
+      "name": "Nishane Hundred Silent Ways X"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Pour Un Homme de Caron",
+      "brand": "Caron"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Fresh, clean, classy and high quality soapy perfume. Exactly reminds me of pour un homme de Caron. It’s a bit sweeter and has better performance compared to its latest version. Due to the reasonable price and remarkable quality, it has a very high purchase value."
+  ]
+}

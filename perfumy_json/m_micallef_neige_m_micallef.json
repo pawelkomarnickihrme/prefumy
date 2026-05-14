@@ -1,0 +1,203 @@
+{
+  "perfumeName": "Neige M. Micallef",
+  "brand": "M. Micallef",
+  "description": "Neige by M. Micallef is a fragrance for women. Top notes are Ylang-Ylang, Peach and Green Notes; middle notes are Narcissus, Iris, Jasmine and Violet; base notes are Vanilla, Sandalwood, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39757.jpg",
+  "rating": 3.17,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Ylang-Ylang",
+      "Peach",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Narcissus",
+      "Iris",
+      "Jasmine",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfums de Marly Valaya Exclusif"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "By / Rosie Jane Rosie"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir Absolu"
+    },
+    {
+      "name": "Yves Saint Laurent Tuxedo Sharp Patchouli"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Extreme"
+    },
+    {
+      "name": "Aurora Scents Cherry in The Woods"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Elixir"
+    },
+    {
+      "name": "Flavia Kiss Me for Women"
+    },
+    {
+      "name": "Xerjoff Torino24"
+    },
+    {
+      "name": "Amouage Jubilation 40 Man"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Epic Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Néa",
+      "brand": "Jul et Mad Paris"
+    },
+    {
+      "name": "Bottega Veneta",
+      "brand": "Bottega Veneta"
+    },
+    {
+      "name": "Coeur de Vanille",
+      "brand": "Antonio Visconti"
+    },
+    {
+      "name": "Un Bois Vanille",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Oud Fleur",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Fate Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Sensual Tuberose",
+      "brand": "Bois 1920"
+    },
+    {
+      "name": "Intense Cafe",
+      "brand": "Montale"
+    },
+    {
+      "name": "Mon Nom est Rouge",
+      "brand": "Majda Bekkali"
+    },
+    {
+      "name": "Ombre Mercure",
+      "brand": "Terry de Gunzburg"
+    },
+    {
+      "name": "Mon Precieux Nectar",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Santal Majuscule",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Beloved Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "So Pretty",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Hajj",
+      "brand": "SoOud"
+    },
+    {
+      "name": "Watch",
+      "brand": "M. Micallef"
+    },
+    {
+      "name": "Pure Gold",
+      "brand": "Montale"
+    },
+    {
+      "name": "Back to Black",
+      "brand": "By Kilian"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Soleil Neige Parfum",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Teint de Neige",
+      "brand": "Lorenzo Villoresi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

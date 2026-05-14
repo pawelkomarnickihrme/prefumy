@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Follow me! Bibliothèque de Parfum",
+  "brand": "Bibliothèque de Parfum",
+  "description": "Follow me! by Bibliothèque de Parfum is a Oriental fragrance for women and men. Top notes are Bergamot, Juniper, Pepper and Lemon; middle notes are Frankincense, Orris Root and Pine; base notes are Sandalwood, Vanilla and Amber. Follow me! by Bibliothèque de Parfum is a fragrance designed for both women and men. The scent features a blend of bergamot, juniper, lemon, and pepper as top notes, with frankincense, orris root, and pine needle forming the heart. The base is composed of amber, sandalwood, and vanilla, creating a balanced and inviting aroma.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99431.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Juniper",
+      "Pepper",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Frankincense",
+      "Orris Root",
+      "Pine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Barbie Barbie Sirena"
+    },
+    {
+      "name": "ZARKOPERFUME MOLéCULE 234.38"
+    },
+    {
+      "name": "Yves Rocher Pur Desir de Rose"
+    },
+    {
+      "name": "Room 1015 Wavechild"
+    },
+    {
+      "name": "Yves Rocher Pivoine"
+    },
+    {
+      "name": "Patek Maison Luminous Ghost"
+    },
+    {
+      "name": "Essential Parfums The Musc"
+    },
+    {
+      "name": "Zara Pistachio Butter"
+    },
+    {
+      "name": "L'Occitane en Provence Eau de Miel"
+    },
+    {
+      "name": "Aroma Concepts Ginger Babe"
+    },
+    {
+      "name": "Place des Lices Safran Gourmand"
+    },
+    {
+      "name": "Bon Parfumeur 107 Nappa Tuberosa"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

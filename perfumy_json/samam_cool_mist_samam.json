@@ -1,0 +1,208 @@
+{
+  "perfumeName": "Cool Mist Samam",
+  "brand": "Samam",
+  "description": "Cool Mist by Samam is a Woody Aromatic fragrance for men. This is a new fragrance. Cool Mist was launched in 2024. Top notes are Pink Pepper, Grapefruit, Bergamot and Orange; middle notes are Neroli and Almond; base notes are Vetiver and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100169.jpg",
+  "rating": 4.29,
+  "ratingCount": 24,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Grapefruit",
+      "Bergamot",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Neroli",
+      "Almond"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "CZAR Trend X Antoine Cotton"
+    },
+    {
+      "name": "Versace Blue Jeans"
+    },
+    {
+      "name": "Tiziana Terenzi Hale Bopp"
+    },
+    {
+      "name": "Acorelle Tendre Patchouli"
+    },
+    {
+      "name": "Floraïku In The Dark"
+    },
+    {
+      "name": "Alûstre Spectre 565 - 248 Ode To The Mandarin"
+    },
+    {
+      "name": "Initio Parfums Prives Paragon"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    },
+    {
+      "name": "Dries Van Noten Camomille Satin"
+    },
+    {
+      "name": "American Perfumer Colorado"
+    },
+    {
+      "name": "Maison Alhambra Decadent Wonder"
+    },
+    {
+      "name": "Acorelle Sublime Tubéreuse"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Chaos",
+      "brand": "Samam"
+    },
+    {
+      "name": "Kiss & Sea Vanilla Vortex",
+      "brand": "Samam"
+    },
+    {
+      "name": "Leader",
+      "brand": "Samam"
+    },
+    {
+      "name": "Art",
+      "brand": "Samam"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "Royal Blend",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Hawas Ice",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Oud",
+      "brand": "Samam"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Toy Boy",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Kiss & Sea Red Prive",
+      "brand": "Samam"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Turathi Blue",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Caramelore",
+      "brand": "Samam"
+    },
+    {
+      "name": "Platine Blanc",
+      "brand": "Aromatix X French Avenue"
+    },
+    {
+      "name": "Le Male Elixir Absolu",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Al Petra",
+      "brand": "Samam"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "L Homme Ideal Cologne",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "L Homme Ideal Platine Prive",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Guerlain Homme Eau de Parfum 2016",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "L Homme Ideal Cool",
+      "brand": "Guerlain"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 7,
+    "longLasting": 7,
+    "eternal": 4,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 4,
+    "male": 10,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 9,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 12.5,
+    "spring": 75.0,
+    "summer": 87.5,
+    "fall": 43.75,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 68.75,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 7,
+    "strong": 6,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

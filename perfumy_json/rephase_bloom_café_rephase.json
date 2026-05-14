@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Bloom Café Rephase",
+  "brand": "Rephase",
+  "description": "Bloom Café by Rephase is a Floral Fruity Gourmand fragrance for women and men. Bloom Café was launched in 2019. Top notes are Amber, Apricot, Grapes, Lemon, Bergamot and Grapefruit; middle notes are Almond, Ambergris, Jasmine, Rose, Cinnamon and Roasted Coffee Beans; base notes are Vanilla, Guaiac Wood, Musk, Powdery Notes and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69076.jpg",
+  "rating": 4.5,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Amber",
+      "Apricot",
+      "Grapes",
+      "Lemon",
+      "Bergamot",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Almond",
+      "Ambergris",
+      "Jasmine",
+      "Rose",
+      "Cinnamon",
+      "Roasted Coffee Beans"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Guaiac Wood",
+      "Musk",
+      "Powdery Notes",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "d'Annam Pho Breakfast"
+    },
+    {
+      "name": "Byredo Animalique"
+    },
+    {
+      "name": "Stora Skuggan Monkeyflower"
+    },
+    {
+      "name": "Etat Libre d'Orange Exit The King"
+    },
+    {
+      "name": "Marc Jacobs Perfect"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion Intense"
+    },
+    {
+      "name": "Maison Crivelli Oud Stallion"
+    },
+    {
+      "name": "Nusuk Ana Al Awwal Golden"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Maison Crivelli Safran Secret"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Barry Lyndon",
+      "brand": "Maria Candida Gentile"
+    },
+    {
+      "name": "Menta y Menta",
+      "brand": "Miller et Bertaux"
+    },
+    {
+      "name": "Cuir Pampas",
+      "brand": "Frassai"
+    },
+    {
+      "name": "El Descanso",
+      "brand": "Frassai"
+    },
+    {
+      "name": "Pluie Sur Ha Long",
+      "brand": "Ella K Parfums"
+    },
+    {
+      "name": "Mortel",
+      "brand": "Trudon"
+    },
+    {
+      "name": "Frangipane e Cocco",
+      "brand": "I Profumi di Firenze"
+    },
+    {
+      "name": "Idyllwild",
+      "brand": "Ineke"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Wildfire",
+      "brand": "Malbrum Parfums"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Psychotrope",
+      "brand": "Malbrum Parfums"
+    },
+    {
+      "name": "Sucre Noir",
+      "brand": "Arte Profumi"
+    },
+    {
+      "name": "Oud",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Cuir Blanc",
+      "brand": "Evody Parfums"
+    },
+    {
+      "name": "Yuzu",
+      "brand": "Olibanum."
+    },
+    {
+      "name": "L'Eau Guillerette",
+      "brand": "Anatole Lebreton"
+    },
+    {
+      "name": "Neva Winged Lions",
+      "brand": "Alghabra Parfums"
+    },
+    {
+      "name": "Gueule de Bois",
+      "brand": "Versatile Paris"
+    },
+    {
+      "name": "Culot Thé",
+      "brand": "Versatile Paris"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 66.6667,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

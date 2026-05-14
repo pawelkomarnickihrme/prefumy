@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Mandalay Parfums et Senteurs du Pays Basque",
+  "brand": "Parfums et Senteurs du Pays Basque",
+  "description": "Mandalay by Parfums et Senteurs du Pays Basque is a Aromatic Spicy fragrance for women and men. Mandalay was launched in 2009. Top notes are elemi and Tea; middle note is Patchouli; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19121.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "elemi",
+      "Tea"
+    ],
+    "heartNotes": [
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Noyz Love Club"
+    },
+    {
+      "name": "Jimmy Choo I Want Choo With Love"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Men"
+    },
+    {
+      "name": "Nemat International Vanilla Musk Eau de Parfum"
+    },
+    {
+      "name": "Armaf Blue Sky"
+    },
+    {
+      "name": "Ariana Grande Wicked For Good – Glinda Bubbly Pink"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Voyage"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Le Labo The Noir 29"
+    },
+    {
+      "name": "Maison Martin Margiela Never-ending Summer"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Gucci Gucci Bloom Intense"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Cuir Tabac",
+      "brand": "David Jourquin"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

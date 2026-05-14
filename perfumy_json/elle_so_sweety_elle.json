@@ -1,0 +1,109 @@
+{
+  "perfumeName": "So Sweety! Elle",
+  "brand": "Elle",
+  "description": "So Sweety! by Elle is a Floral Woody Musk fragrance for women. So Sweety! was launched in 2015. Top notes are Green Almond, Apple and Lemon; middle notes are Freesia, Ylang-Ylang and Lotus; base notes are White Musk and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30605.jpg",
+  "rating": 3.83,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Green Almond",
+      "Apple",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Freesia",
+      "Ylang-Ylang",
+      "Lotus"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Geparlys Parfums Bleu Royal"
+    },
+    {
+      "name": "Rabanne Million Gold For Her"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    },
+    {
+      "name": "Ralph Lauren Polo"
+    },
+    {
+      "name": "Nos Republic Moon Child"
+    },
+    {
+      "name": "Estée Lauder Bronze Goddess Nuit"
+    },
+    {
+      "name": "Khadlaj Perfumes Nuha Vanilla Pearl"
+    },
+    {
+      "name": "Régime des Fleurs Blood Spider Orchids 2025"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Yves Saint Laurent Y Eau de Parfum Intense"
+    },
+    {
+      "name": "Parfums de Marly Valaya"
+    },
+    {
+      "name": "Estée Lauder Bronze Goddess Aegea"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

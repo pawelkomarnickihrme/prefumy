@@ -1,0 +1,161 @@
+{
+  "perfumeName": "Tamburello Narcisse Taormina",
+  "brand": "Narcisse Taormina",
+  "description": "Tamburello by Narcisse Taormina is a fragrance for women and men. This is a new fragrance. Tamburello was launched in 2024. Top notes are Peach, Cassis, Lemon and Cedar Leaves; middle notes are Frangipani, Lily, Jasmine and Rose; base notes are Cedarwood, Sweet Almond, Sugar, Sandalwood and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91037.jpg",
+  "rating": 3.78,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Cassis",
+      "Lemon",
+      "Cedar Leaves"
+    ],
+    "heartNotes": [
+      "Frangipani",
+      "Lily",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Cedarwood",
+      "Sweet Almond",
+      "Sugar",
+      "Sandalwood",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "AXE Gold (Oud Wood and Dark Vanilla)"
+    },
+    {
+      "name": "L'Occitane en Provence Néroli & Orchidée"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Jinx Smells Rayong Fleur"
+    },
+    {
+      "name": "Zaharoff IBÈRÈ"
+    },
+    {
+      "name": "Maison Alhambra Megara"
+    },
+    {
+      "name": "AXE Dark Temptation"
+    },
+    {
+      "name": "Zaharoff Seamless Soul"
+    },
+    {
+      "name": "Ellis Brooklyn Bee"
+    },
+    {
+      "name": "Guerlain Mon Guerlain Eau de Parfum Intense"
+    },
+    {
+      "name": "Banana Republic Dark Cherry & Amber"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Etoile d'Oranger",
+      "brand": "Les Nereides"
+    },
+    {
+      "name": "Burro di Jophiel",
+      "brand": "Dedé Arte Profumata"
+    },
+    {
+      "name": "Printemps Blanc",
+      "brand": "Maison Mataha"
+    },
+    {
+      "name": "The Heart of Leo",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Vanille 12:00",
+      "brand": "Francesca dell'Oro"
+    },
+    {
+      "name": "Ambraliquida",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Devotion",
+      "brand": "Dolce&Gabbana"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fresh Laundry",
+      "brand": "Clean"
+    },
+    {
+      "name": "Beachfront Blanket",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "California Reverie",
+      "brand": "Van Cleef Arpels"
+    },
+    {
+      "name": "Plumeria",
+      "brand": "Bath Body Works"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 25.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

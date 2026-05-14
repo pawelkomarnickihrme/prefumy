@@ -1,0 +1,404 @@
+{
+  "perfumeName": "Strawberry Malin+Goetz",
+  "brand": "Malin+Goetz",
+  "description": "Strawberry by Malin+Goetz is a fragrance for women and men. Strawberry was launched in 2021. Top notes are Strawberry, Pink Pepper and Bergamot; middle notes are Green Notes, Milk and Jasmine; base notes are Musk, Oakmoss, Orris and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65982.jpg",
+  "rating": 3.68,
+  "ratingCount": 525,
+  "notes": {
+    "topNotes": [
+      "Strawberry",
+      "Pink Pepper",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Green Notes",
+      "Milk",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Oakmoss",
+      "Orris",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Avon Casbah"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Oud for Glory"
+    },
+    {
+      "name": "Parfums de Marly Carlisle"
+    },
+    {
+      "name": "Zara Gleam Of The Moon (Into The Gourmand)"
+    },
+    {
+      "name": "Malin+Goetz Strawberry"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "Ibraheem AlQurashi Blue Diamond Aqua"
+    },
+    {
+      "name": "Aromatic Families Grey"
+    },
+    {
+      "name": "Hiram Green Slowdive"
+    },
+    {
+      "name": "PARIS CORNER Mawj Appletini"
+    },
+    {
+      "name": "EPC Experimental Perfume Club Bergamot Incense"
+    },
+    {
+      "name": "Maison Martin Margiela By the Fireplace"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "You",
+      "brand": "Glossier"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Gris Charnel",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Dark Rum",
+      "brand": "Malin+Goetz"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Vanilla | 28",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "L'Eau Papier",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Not A Perfume",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "The Noir 29",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Jazz Club",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Blanche Bête",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Mojave Ghost",
+      "brand": "Byredo"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Versace Pour Femme Dylan Blush Pink",
+      "brand": "Versace"
+    },
+    {
+      "name": "Daisy Black Edition",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "O Unknown",
+      "brand": "Imaginary Authors"
+    },
+    {
+      "name": "Ameline Eau de Parfum",
+      "brand": "Phlur"
+    },
+    {
+      "name": "Ameline",
+      "brand": "Phlur"
+    },
+    {
+      "name": "Starwalker",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Fraaagola Saalaaata",
+      "brand": "Hilde Soliani"
+    },
+    {
+      "name": "Bellissima Acqua di Primavera",
+      "brand": "Blumarine"
+    },
+    {
+      "name": "Burberry Her Eau de Toilette",
+      "brand": "Burberry"
+    },
+    {
+      "name": "B Balenciaga",
+      "brand": "Balenciaga"
+    },
+    {
+      "name": "Rose Morning",
+      "brand": "Fresh"
+    },
+    {
+      "name": "Alenushkin s Fairytales Alenuskiny Skazki",
+      "brand": "Ladanika"
+    },
+    {
+      "name": "Byredo",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Gucci Bamboo",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Freedomland",
+      "brand": "Mandarina Duck"
+    },
+    {
+      "name": "Go Fresh Pomegranate Lemon Verbena",
+      "brand": "Dove"
+    },
+    {
+      "name": "Club de Nuit Milestone",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Albizia",
+      "brand": "Phaedon"
+    },
+    {
+      "name": "Les Heures de Cartier L Heure Convoitee II",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Daisy",
+      "brand": "Marc Jacobs"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 34,
+    "weak": 70,
+    "moderate": 112,
+    "longLasting": 15,
+    "eternal": 3,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 45,
+    "moreFemale": 95,
+    "unisex": 110,
+    "moreMale": 6,
+    "male": 3,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 13,
+    "overpriced": 43,
+    "fair": 101,
+    "goodQuality": 40,
+    "excellentQuality": 7,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 8.82353,
+    "spring": 100.0,
+    "summer": 93.6275,
+    "fall": 20.098,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 92.6471,
+    "night": 13.7255,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 143,
+    "moderate": 72,
+    "strong": 9,
+    "enormous": 2,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "This is so girly and refreshing! The strawberry isn't overripe or artificial, it's clean and white, and smells like youth, and spring, a new t-shirt and a fresh start",
+    "Honestly I could barely smell this, even overspraying. There is a generic floral fruity muskiness but that’s it.",
+    "The strawberry in this is very natural, not in the least confectionery or bubble-bath-esque but it is just a tad under-ripe and needs a little something to go with it. I am wearing it layered with Paul Smith's Rose (while I can still get it - damn you gods of discontinuity!) which provides exactly the right kind of sweetness to bring out both the key notes of the Malin and Goetz fragrance.",
+    "got a sample size & not sure if i got a dud, but it smells terrible from the rollerball, but ok on skin",
+    "Playful, fruity and juvenile with the slightest hint of some sophisticated, high-class 'lounge'. I can faintly smell Dylan Purple by Versace in the background. Kind of Victoria's Secret body spray -esque but not too cheap or offensively 'defined'.",
+    "Oftentimes, a gourmand scent is best enjoyed when abstracted to some degree from the food of its inspiration. If the scent (or rather its note pyramid) doesn't sufficiently abstract itself, then the one smelling it may need to do their own legwork. The opening of Malin + Goetz Strawberry is a case in point, for immediately one is confronted with two very oppositional (and reddish) olfactory objects, a realistically green-sweet strawberry accord and pink pepper oil. 'But I don't like pink pepper on strawberries!\" I hear you complain. ...Now some might criticize such plebian conservatism of taste, but I for one, will concur that the fruits of Fragaria x ananassa and Schinus molle do not readily enhance one another in most gustatory recipes. But this is exactly when one must mentally abstract the scents from their sources, be they real or implied. If on is able to do so, he or she might then find that the combination of greenish sweetness and burning spiciness, do create a curious (pleasant?) melange of coolness and heat. He or she might, there are no guarantees. It certainly is intriguing to smell this odd combination of notes, though, for me, wearing it out and about all day might become annoying. Still everybody is different. If you're one of those people who enjoy chile pepper-infused chocolate bars and red-hot cinnamon candies, then this might be right up your alley. Later: For awhile the pink pepper note really did become too strong to be enjoyable, instead becoming something of a nasal irritant. I recall a disappointing ELDO fragrance that had a similar effect. Eventually the pepper did burn off. The deep drydown was a pleasant, though unremarkable, blend of musky, mossy, and sweet.",
+    "Weak af. Glad I didn't blind bought a bottle",
+    "Very cute clean soft feminine leaning scent, reminiscent of strawberry shampoo. Perfect for the office",
+    "I have the sample kit from Malin + Goetz. They are all peppery scents to varying degrees, and they all seem to tilt masculine, but Strawberry impressed me as unique enough to warrant a full bottle. It is faint and watery but I have been addicted to it during the summer heat. I appreciate that it isn't sticky sweet, actually it reminds me of a dragon's blood incense I used to like, though I doubt dragon's blood is one of the notes. I don't mind that it isn't strong, but it would be nice if it lasted longer. I have been layering it with Kuumba Made Water Lily, and even that little grocery store cheapie outlives it, but it is a fun combo while it lasts.",
+    "I have it. Like with many perfumes in my collection, I think it's exactly what I'm looking for when I smell it in a store, but when it's in my possession, it's not exactly as I thought or there are aspects I failed to note. It's a light, green, non-sweet green floral. The strawberry is more like the leaves or unripe fruit smelled from a distance. There's a soapiness to it, almost reminding me of shampoo. I wanted something sheer, unsweetened, good for hot days. It is basically that, but it's actually heavier and longer lasting than I thought. There's also a somewhat ashy note that makes it smell a bit \"gray\". I don't love that. After a number of wears, I've decided that it smells like a rather generic \"perfume\". Almost like a generic smell of one if those paper sample strips in a magazine that has been opened and sitting around for a while. Not a love, but I like to spray it in my hair for a freshly washed smell.",
+    "This is one of the best perfumes I’ve ever smelled, realistic fresh strawberry with the leafs and all, feminine, clean, fresh, fruity. BUT it does not last 😭😭😭 such a shame",
+    "I mixed this with Le Labo Another 13 and it smells like green tea with a faint hint of strawberry. very pleasant. It doesn’t smell very laconic to me, i dont pick up on the milk note much. very fresh kinda matcha-y",
+    "This perfume and Sebastian’s review of this was the reason I have decided to order the discovery set from Malin+Goetz. Turns out that I don’t see the hype with Strawberry, nut I’ve discovered a new love from this brand: Leather!! Strawberry is a green, fresh, mossy, earthy, spicy, sweet strawberry dominant perfume, but I don’t love it. It’s ok, doesn’t not smell like a plasticky strawberry, but it’s not something that I enjoy wearing often during summer season. It’s a fairly light scent, like all Malin+Goetz scents seem to be, and going towards feminine side. It’s an interesting combination of notes that’s having strawberry in the centre, but it’s not my jam. Overpriced and very light!",
+    "Opens with a hint of strawberry (i would not have sensed strawberry if it wasn't in the name) and soon becomes a very generic masculine scent....dissapointed, I shouldn't have trusted Sebastian...no summer fresh fruity vibe here",
+    "I love the green spin on a strawberry scent. It's light and refreshing, slightly milky. However, this does not last. As it dries it also fades into a more generic floral scent, which is disappointing",
+    "Not what I was hoping for. The green smell take center stage. The strawberry is in the background on me, and smells kind of like a melting strawberry creamsicle type thing. Green with faint, heavy milky strawberry.",
+    "If you're looking for a succulent sweet strawberry this is not it HOWEVER, as someone who lives in humid and hot parts of asia, this scent is fantastic as a \"your skin, but better\" kind of fragrance, the kind of scent you use out of the shower to run errands, i'd arguably put this in the same category as Glossier \"You\", if you like that kind of scent profile you'd find this pleasant. This scent imo is not meant to push boundaries, some of us do just simply enjoy a linear simple scent thats great all year around and this serves just that, all of you have to remember that Main & Goetz is known for their bath/shower and candles, these are all related to 'home' and this scent does exactly that, its comforting and not massive and overly sweet. Some would say this scent leans feminine, but as young man in his late 20s id gladly wear this on days where i \"don't want to wear perfume\". This scent is green, inoffensive, office safe, somewhat musky towards dry down and evokes (huge emphasis on the word 'evokes') the image of you walking past strawberry bushes on a clear windy day, what you get is not the fruit itself, but the shrubbery. I'd probably pick this up once i finish my bottle of Glossier, \"You\".",
+    "Smells like hay tastes (if you are an ent you know)",
+    "Lovely realistic strawberry and green scent. Many reviews say it’s like walking in a strawberry field in summer and I agree. A little green and earthy and not too sweet. Not getting the classic sweet artificial strawberry that I feared with most strawberry scents. Only wish it was stronger and lasted longer. Not sure if I became anosmic quickly or it wore off.",
+    "If there's anyone based in Belgium and willing to commute to Antwerp... I'm selling a barely used 50ml bottle :) dm me!",
+    "This is the first Malin+Goetz fragrance that I tried that's really just... okay. It smells like Abercrombie perfume tbh. it's not offensive but no \"wow\" factor either. this does want to make me go searching for Hadley by Abercrombie & Fitch though...",
+    "The name is a misnomer. Only a faint mist trail of the ghost of a strawberry. This scent is fresh, green, slightly floral. Pretty & pleasant. Perfect Spring/Summer everyday scent from office to errands to garden party. 🌿💐",
+    "I knew beforehand that Strawberry wasn’t going to be a typical strawberry scent. And that’s why I decided to try it. This is only based on a first impression. It never fully develops into something. A diluted lactonic note and a bit green, combined with the ghost of a strawberry. I had to give up on this fragrance once I realized that I was forcing myself to like it. I should wait and give it another try.",
+    "Forget all the other reviews, this is pretty much a rendition of Marc Jacob's daisy. It smells near just like it with a subtle added pepper presence. If you have daisy you don't need this. As someone who's moved away from florals this isn't exactly what I wanted it to be... the jasmine is very present. The strawberry is also there, if you compare Daisy it also has Strawberry, Jasmine, musk etc. This is more floral to me than anything else... I was hoping for something a bit more different.",
+    "Does not last. I had to spray 60 sprays in total no joke to smell this for ages. Any less and it barely lasts and I've never did this with any other perfume",
+    "Incredibly fresh and innocent. The strawberry notes are not at all synthetic or childish sickly sweet. Very green, reminds me of walking through a garden. Impressive longevity for a rollerball. Wore it on my wedding day.",
+    "This fragrance grew on me in the last few months since I’ve had it. It’s actually so pretty it’s all i want to wear lately. I can’t really smell strawberries in it but more like dewy strawberries leaves , very aquatic and natural smelling. Smells like morning dew and i find it quite similar to mojave ghost. Performance on me is great and it lingers on clothes for days.",
+    "reminded me of an abercrombie store in a GOOD way. i really like this but not what i expected at all. i’ve been wanting to smell for a while and i thought it would be a nice green strawberry but that note is hidden by the base notes (if it’s truly there). i do love it though, just glad i sampled first haha",
+    "foraging wild strawberries barefooted off a dewy green bush at the break of dawn- upd: the oil formula lasts 7+ (heavenly) hours on my skin",
+    "Not sure why its called strawberry. Very musky and green more like a basil or tomato sort of plant. Not a feminine or sweet fragrance by any means. I would enjoy this more if it leaned further into fruitiness than the greeness. Like most MalinGoetz the scent wears away within an hour and has minimal sillage. I wouldn't buy the full size.",
+    "Doesn't smell like strawberry at all to me. It's mostly green. Smells like the idea of a perfume and not much else. Smells like a whole lot of nothing. More earthy and soapy than anything. Doesn't last very long. Super intimate. Just not for me.",
+    "sampled on paper. predominantly musky and sweet, with a lean towards the powdery and creamy from the orris and milk. the fruity element from the strawberry is sweet, vague, and a little waxy. i don’t get much of the green notes (they should formulate tomato for skin!) this reminds me of the dry down of light blue, actually, the musk has a similar feel my review is for the edp, the oil smelled wildly different to me, but i didn’t put it on skin so i don’t know",
+    "Wow, what an interesting fragrance! I was expecting something like the smell of the \"Strawberry Shortcake\" doll. Instead, this is a very elegant, unusual iris and jasmine fragrance with fruity notes. Very green overall. A little tiny bit laconic. Reminds me of something out of the lineup from Celine - it's powdery, cool, and restrained. At the same time, it's more imaginative and fun than the Celine fragrances, which I find to be very self-serious perfumes. Smells fantastic, super creative, and affordable. It gets high marks from me!",
+    "i got this fragrance a while ago and up until recently, i thought i disliked it. i tried it again today and i feel as though it smells entirely different than the first time i tried it. the reason i didn't reach for it was because i kept smelling a faint note that was almost like parsley? this time around, i gave it a real chance and actually like it a decent amount. like many reviews say, its definitely not a typical, sweet, candy-like strawberry. its a real strawberry scent, as if you were to pick one out of a patch. theres a soft sweetness that does linger on me, but it is mostly overpowered by the green notes. if you're looking for a sweet strawberry scent, this is definitely not the one. if you have this already and want it to lean a little more on the sweet side, you could get a vanilla scented oil and layer this over it!! i accidentally applied this after forgetting i had the vanilla scent on my wrist and it ended up being the perfect mix 8/10",
+    "this smells like the dry down of LV Afternoon Swim, 8.75/10",
+    "This doesn’t smell as expected, I’m not getting much strawberry. It’s very lightweight & fresh not over powering at all but to me it’s more of a masculine fragrance, reminds me of Moschino Toy Boy & Dior Fahrenheit, not your typical fruity floral this is a more complex herbal palma violet and green strawberry leaf fragrance.",
+    "Was recently gifted a roller of this fragrance, and I believe I've been converted to Malin + Goetz for life. The strawberry note is astonishingly photorealistic, evoking the earthy freshness of just-picked strawberries from a garden. On my skin, it also reveals a delightful woody undertone, reminiscent of green wood. This scent is remarkably versatile and perfect for both men and women. Notably, for a roller, it boasts impressive sillage, but after about two hours, it settles into a creamy and sweet skin scent.",
+    "Trying their discovery kit and began with this scent. It’s acrid and synthetic smelling on my skin. It smells like I’m wearing perfume (in a bad way). Not sure if my skin chemistry is suited to this. I had high hopes but I never want this touching my skin again. It’s also possible I over-sprayed; trying again. This time it’s milder. A bit more pleasant. I get a hint of strawberry. Maybe the M&G perfumes need a lighter hand. Now I kind of like it. I get it more. There’s hints of strawberry, but I still get a “perfumy” smell I can’t place. I guess maybe I mean like the alcohol scent. I want so badly to like this.",
+    "like with most malin + goetz fragrances, i say, GET THE OIL!!! this is the most gorgeous skin scent. the florals give it an almost milky yet fresh quality. the pink pepper at the opening gives the strawberry just enough sharpness. not too sweet but still very yummy. just wish the journey was a bit longer",
+    "This doesn't smell like strawberry. It's clean, green and aquatic. It lowkey reminds me of Fahrenheit by Dior.",
+    "I keep reaching for this. It’s fresh and really smells like a strawberry just picked in the field. It’s green, it’s fruity, it’s earthy, I like it! It’s NOT very sweet at all, imo.",
+    "I don't love it but I generally don't like fruity scents. Still, kind of wish they managed to make it as icy and green as the ad campaign.",
+    "it’s like if glossier you was sharper and more refined. there’s clear intention with this smell and i appreciate that though i couldn’t rly see myself wearing it",
+    "This is such a weird smell. If it didn't say strawberry, I wouldn't guess strawberry. It's green, sour and cold. However, it does actually smell like a strawberry, but the white part near the stem/leaves. It's prickly too, like some supermarket strawberries are. It's cool, grassy, viney, tart and not sweet at all. Completely unisex, but it's so odd and sour I'm not really sure who would wear this. Daytime wear, meh longevity and it becomes a skin scent almost immediately. It's worth a sniff because how strange, all these synthetic notes come together to make a photo-realistic underripe, prickly, supermarket strawberry. But does anyone want to actually smell like that? I can appreciate the thought that went into this though. 6/10",
+    "Very tart, I get mostly currant leaf and sadly no strawberry - doesn’t translate sweet at all on my skin - perhaps strawberry leaves, if that. It is exactly like another perfume — this is driving me crazy as I cannot recall which one - will add if it comes to me. Fresh and tart green crushed leaves with some oakmoss sourness at the base. Its nice but quite linear and doesn’t have a great longevity. This is a kind of grab a perfume quickly in the morning and spritz on and forget about it scent. Pleasant in its green tartness but not unforgettable.",
+    "Like the review states below ...a very humble and photorealistic strawberry scent! It's not a candy, it's not a juice or a gourmand but it's a green, tart and dewy strawberry. It's a darling scent. However, on my skin it becomes literally undetectable after an hour so I can't really say I'm picking up on any milk or oak moss in the dry down. If I press my nose to my skin I get an adorable little musky sweetness that remains plump and playful... Shame about the longevity.",
+    "Not the strawberry we’re imagining or idealizing, but the reality of the humble and fresh strawberry, red, plump, and fresh from bright green vines glittered with fresh blossoms that have yet to fruit. It’s juicy and tart and green but still sweet and not cloyingly so. It’s a great everyday fragrance and I’ll never get sick of it. It’s so beautiful it’s much different from what I imagined but just as wonderful. I’m shocked and honestly impressed. Malin+Goetz really do put their soul into each scent. They never disappoint.",
+    "trying out the oil roller, for some reason i was surprised at the sweetness because of all i've read about the musky and green notes; at the end of the day, this is a sweet fruity bordering on floral scent. i do really like it though and it feels well-balanced. i prefer \"rounder\" sweet scents and tend to go for gourmands or juicier fruity scents that stay away from citrus and florals, but there is something about this that keeps it from feeling aggressively sweet. there's something almost biscuit-y that reminds me of a strawberry muffin, and the greenness makes me think of a picnic. it doesn't feel like me necessarily, but it feels like the person i want to be on a sunny spring day. fresh, fun, lively, cute.",
+    "I love this perfume so much. I just wish it lasted longer on me!",
+    "This is very nice, though weak in projection. Perhaps, it's easier to describe it by comparison: it's similar to 724 even though that is more citrus-y. There's a laundromat vibe to this, a green, clean and fresh note that I find really enjoyable. But I own 724 and so this is redundant for me. Great concoction folks, worth a test and full bottle unless, like me, you own another number that is similar in genre. Beautiful.",
+    "super interesting and rather complex scent. It starts off rather aquatic and dries down into a warm, musky, strawberry while still retaining this aquatic vibe. I blind bought this and though I didnt love it immediately(just because im not normally a fan of aquatic scents) it really has grown on me.",
+    "this scent is so musky yet so tart and juicy- the perfect spring/summer layering frag that is so inoffensive and soft and comforting that it can really be worn for any occasion! it reminds me of strawberry nerds combined with the most creamy orris and linen. the pink pepper makes it a bit reminiscent of glossier you, but it definitely is quite a bit more sweet and fresh- the oakmoss gives it a bit of a green facet too. such a gem, can't wait to layer this with liis studied or arizona bloom <3 EDIT - Don't let this oil sit for too long otherwise it starts to go bad and smell a bit sour (in a bad way...)",
+    "This is a bit reminiscent of Marc Jacobs Daisy and even Glossier You to my nose, but distant cousins. I find it more appealing, more unique, more unisex. There is a bright effervescence to it. The bergamot and pink pepper make it juicy, but the greenery, cedar and oak moss make it earthy and interesting. I can’t say I “smell milk”, but I do sense a sort of milky texture in it when I get a deep huff. I wonder if it’s the orris? I saw an interview with one of the perfumers and he said this is meant to smell like a fresh strawberry in your garden - the dirt, stem, leaves, berry, rain and sun. The idea alone sold me 😅",
+    "I was first gifted the candle version of this scent, but the Parfum is even better. It's a unique scent in its hero strawberry note, but it goes beyond that with a really warm base that prevents it from being cloying. Overall it's a bit more feminine, but I enjoy that.",
+    "Another very unique fragrance from Malin Goetz . I saw an interview about this and they said that they didn't use any strawberry . They just found the combo that gave out strawberry notes . Which makes sense when you smell it . You get the strawberry notes with the bergamot then that pink pepper punch that keeps this from getting too sweet and feminine. I must say that the notes on here for this fragrance are very spot on . The pink pepper mid green notes and jasmine really keep this fragrance alive throughout the day . It is definitely not for everyone but it is a very unique scent that is very well balanced with fruit, spice and earthy notes . Scent - 8.0 Complexity - 8.5 Quality - 8.0 Performance -7.5 Bottle- 3.0 ( feels cheap, cheap cap, ok atomizer)",
+    "I don't know if I got a dud from FabFitFun, but I don't smell half of the stated notes. It smells like a very generic shampoo or hand cream. Absolutely nothing unique, doesn't even smell like strawberry. In my opinion, it's not a perfume. It's just an aromatizer that is added to some other cosmetic products... If you expect strawberry or milk notes or even greenery - skip it.",
+    "It’s aquatic fresh strawberry. So it’s not sugary sweet. No note throws me off. But because of the freshness, it feels somewhat like heavily perfumed shampoo.",
+    "First impression is fresh, not overly sweet strawberry with a subtle green note. I'm rating the perfume oil rollie. Likeable, but unsure of sillage and longevity, as it seemed to fade quickly on my skin. Will test it a few more times.",
+    "This is what I have wanted every strawberry perfume to smell like. It’s not dessert-y or syrupy or lactonic in the slightest, nor does it smell synthetic like chapstick. This is a strawberry picked off the bush in the garden and plucked in your mouth the morning after a rain storm. It’s dewy and green but still distinctively strawberry. Wearing it makes me feel like a Beatrix Potter bunny rabbit.",
+    "I like it! This is a very light, milky strawberry perfume with beautiful green notes. I do enjoy the berries a lot. They are soft, natural, slightly herbal. The perfume is not intense at all. It is very direct, straightforward and light. This is a perfect unisex perfume!",
+    "This is what I hoped Jo Malone’s strawberry leaf + parsley would be. It’s green but tart and slightly sour strawberry is predominant. It’s not a strong perfume and it’s not meant to be. Some scents don’t translate well into home fragrance but this one easily could.",
+    "Starts sweet-tart, sour really, but quickly settles into a very calm and quiet blend. Clean, transparent woods with a constant complement of subtle, natural sweetness and crisp green notes. Eddie Buliqi called it fruit made \"lonely and meditative\" and I agree. I always get a sense of almost austere cleanliness and simplicity from the brand's presentation. This fragrance beautifully matches my usual woods-green-natural-fruit scent profile while filling a gap in my collection. It's the skin scent I never thought I'd find.",
+    "A groundbreaking powdery fragrance. Smells like strawberry, as one may assume, but the perfume stays powdery all along. Doesn't last long, however.",
+    "This is a little baby strawberry, nestled comfortably in the green vines and leaves after the rain, surrounded by mature cedar and tall grasses. It's a soft freshness, not an overwhelming saccharine sweetness. The grounding woods and orris with that touch of oakmoss create a warmly tart presence that's not sour or damp. Instead, it resonates as an arid breeze, still fresh and vibrant. Somehow, this has both a warm and cool disposition. And that pop of pink pepper is so playful. I think the accords listed are somewhat misleading, as fruit and sweet are tied to the presence of strawberry. Because this is balanced so beautifully with woodland greens, cedar and just a hint of jasmine, this is anything but overly sweet. So if you're opposed to sweet or even fruity fragrances, don't let that deter you. I don't get any milk or lactonic notes, just a gentle and quiet creaminess. But it never veers into milkshake territory. I'm amazed I can wear this, given the oakmoss and my skin's tendency to accentuate it so strongly. But here we are. A beautifully balanced fresh and woody green berry that dries to a gentle warm woods. Quiet throughout its wear, and that's what I prefer.",
+    "Smells like the soil the strawberries were planted in and yet when you go to pluck your fruit you realize the local bunnies snatched them all up. An hour is a far reach for how little this dry dirt smell lasts",
+    "I tried this fully expecting to hate it. I was expecting synthetic strawberry screech but it's really not bad. More like a strawberry patch (is that a thing?) or strawberry bush, versus a sweet strawberry fruit. Beyond that, I get iris, vetiver and woods. It's not super complex but not bad. Unfortunately, it's extremely short lived and starts leaving my skin after 30-40 minutes, and it's completely gone in about an hour. Scent 6.6/10 Performance 1/10",
+    "Strawberry, but rather synthetic. It's an okay smell, but kind of boring, nothing special. Doesn't hold longer than an hour, if even. More female.",
+    "I have been looking for a green, realistic strawberry note rather than a strawberry note drowned out by a cacophony of gourmand costars. This was unfortunately not it. Green, yes. Peppery, non-specific green notes is exactly the right description. No specific leaf or plant, not galbanum, just vague greenness. This is not bad but… there is nothing like a strawberry in this. I suppose now that I look, the promo shots shows pale, unripened berries nestled between lots of green. That tracks. There’s a general tartness which feels more citrusy than berry-like. Cucumber-y calone notes feel prominent to my nose. Something powdery, vaguely floral, but also earth-like rests at the base, I guess that’s the orris. If you like clean and fresh and uncontroversial, you may like this. Definitely not for me.",
+    "This was an unexpected hit for me. The strawberry is very green initially upon first application but it changes to a fruity baby doll makeup scent. In the end you’re left with a musky powdery almost skin scent. I suspect it’s the Orris note that gives that powdery drydown. I normally don’t enjoy powder notes but this doesn’t smell mature or heavy. This is an easy everyday wear. I wish the opening strawberry note lasted throughout the wear of this fragrance. Otherwise it would be a 10/10.",
+    "I am in love with this. I use the oil version and it’s creamier than the more green spray version. I’d say it’s almost perfect for me, it’s just missing something more masculine or cologne like. Something that lifts it up. Maybe I wish there was some ambroxan or one of those molecules in the mix. It’s so good though, it’s not very fruity to me at all. It’s juicy, but not that sweet. It’s green but not in a way that makes your nose tingle. It’s got the pink pepper that gives it light and a bit of edge. It’s got the lactonic notes and the jasmin to give it heart and a slight warmth. It has a musky, sort of powdery orris base to sit on. I love it, like I said. The oil lasts alright, not the best, but with scents like this you can’t expect 9 hours of wear from them, or you’d have to heavy down the smell. I do still think there’s just something missing in it for me! I wish i could figure it out. It’s 100% a skin scent and fits into the category of Glossier You I’d say. definitely will appeal to people who don’t usually like perfume.",
+    "This is a very light fragrance. You might need a few more sprays than usual, and do spray on clothes. Its a citrusy, some ozonic and fruity (understandably mainly strawberry) scent. Suitable for most occasions. I could see this one being a daily driver. At the same time could be used for special occasions. Despite being EDP, I am just left wanting a little bit more intensity in the fragrance, especially upon first sprays and first few hours. Longevity wise I would say 3-4 hours before it becomes a skin scent, which I can smell whiffs off from time to time. More sprays needed if in warmer climates. It is a little on the high price side for what it offers.",
+    "A group of BARBIE friends at a \"you pick\" Strawberry field. NOT a jammy or ripe strawberry. It's a FIELD of strawberries, fresh, that when picked you get what is, THIS perfume. REALLY! It's sweet but in the most sophisticated way. One of my favorite strawberry scents, a cold weather favorite of mine. It also gives NEW Barbie glossy PLASTIC vibes. I think it's beautiful. Perfect for going out wine tasting, Christmas parties, DATE nights, out for some drinks, a NIGHT or day COLD weather perfume. The opening is fresh Strawberries and Barbie. All dolled up wearing expensive lipstick, walking around with cash in their hands because they're getting ready to pay. The dry down is so creamy, probably saving some for a strawberry MILK bath at night. With the fireplace on because you have a rich DADDY that lives out in the country (no neighbors for miles) I love it. Just picked strawberries, new Barbie, CASH, lipstick, milk & a cozy fireplace. Chefs kiss. Baby sister to Mojave Ghost. The most realistic strawberry perfume EVER. Fresh, earthy and creamy. Not warm, but does turn cozy. BISOUS",
+    "I am so underwhelmed. I was prepared for the fact this was not a typical fruity scent but rather a wee green number due to a whole plant approach. I am utterly deflated by the performance. After a good spray I struggled to smell ANYTHING! I will admit that I did become aware of a pleasant scent after about an hour. I so desperately want to love this so I am trying real hard to find positives. My only hope is that I tested this on a baltic day in early winter in Scotland. So...in the spirit of desperation, I am going to put away and retry when the sun and the warmth return. Maybe then I will find the love I crave for this fragrance. Edit: I retested this in Summer and it was lovely! Fresh, green, fruity - just perfect for a hot day! I am delighted!!!",
+    "trying so hard to like it but I can't smell the strawberries... fresh and greeny though",
+    "Piss weak",
+    "Sampled at Nordstrom. Found the strawberry note pleasant and clean but the scent overall is vague and without personality",
+    "I was dying to try this and now im trying to return it. Super powdery on my skin, gave me a bit of a headache. I wish I could pick up on the lactonic and woody notes that made this scent sound so unique but the powder was so overpowering. If you are sensitive to powdery notes TRY BEFORE YOU BUY!",
+    "An easy wearing strawberry scent, remarkable in that it doesn’t smell like it was made in a lab. Along with the strawberry note, I’m picking up the green texture as well as a clean, white musk. I thought I was going to hate this scent but this is well done, so I like it. I prefer to eat strawberries over wearing them, so this won’t be a purchase for me. I can see this working for a lot of people though.",
+    "I'm surprised by how much I like this perfume as I am normally a gourmand lover. This scent smells like a fresh strawberry plant, it is definitely a green scent. There is a slight sweetness from the strawberry but I mainly get green scents from this. It smells very nice and is perfect for spring.",
+    "So, I love this. This is a surprise to me, as I generally hate fruity scents, and dislike tooth achingly sweet scents. Most fragrances that have strawberry in them are far too sweet for me. Not this. I smell the strawberry loud and clear, and find it sweet but not too sweet. I also find it very feminine, and I have to agree with the \"doll head\" comment made by someone else here. Or, a strawberry scented eraser, mixed with some grass. But, I love it! It's nostalgic for me, not too sweet, fresh, and lovely. Perfect daytime summer scent to run errands. I do wish it lasted longer on skin, although it lasts for 8+ hours on clothes for me. I got a sample, went through it, and got a full bottle. This is my childhood in a fragrance and such a happy pick me up.",
+    "the most photorealistic strawberry scent ever. this is what plucking a ripe strawberry off a stem and immediately eating it feels like. absolutely perfect.",
+    "Predominately gentle, musky orris with a slight fruitiness. It feels almost savory in the dry down because there’s a salty lactonic quality to it. Super similar to Tanagra by Maison Violet, but I much prefer Tanagra because it’s a little fruitier and doesn’t have any salt.",
+    "I was on the hunt for a Glossier You dupe and I saw a comment somewhere that this is similar, and got myself a sample. Upon first application I was so happy because I thought I found \"the one\", because the pink pepper notes in the beginning give off very similar vibes. I was also surprised to not get as much green-ness as others were talking about, it felt very musky and quite heavy from the get go. Compared to Glossier You the drydown is much much more cedar-heavy and masculine leaning. As for “strawberry” I feel like I need to try pretty hard to convince myself this smells anything reminiscent of a strawberry. All in all it has some good moments but a little too woody for my liking. + I just realized this reminds me of Byredo Gypsy Water, maybe it's the orris note.",
+    "maybe it's how it sits on my skin, but i don't get very much strawberry. on me it's VERY green, with some of the bergamot and the oakmossy finish. i think the strawberry is being used to just sweeten it a bit and keep it from leaning too masculine and keeping it in that unisex range. that being said, i love it as a daily fragrance, but i wear it as a green fragrance and not a fruity one. my best description would be if you took the whole strawberry plant out, (leaves, roots, berries, flowers, and all) and smelled that, this smells like how that would. so if you're looking for a very fruity strawberry, my answer is no. you won't like this. but if you are looking for the whole strawberry plant, something refreshing, and you don't mind having to reapply once or twice, i think you'll enjoy this.",
+    "Don't waste your money. Might as well be $40.00 bottle of water. Verrrry disappointed. (can you tell? lol) Hardly any scent at all. Do not detect ANY strawberry. Horrible regretful purchase.",
+    "I don't know what I got, but certainly no strawberries... at all, even after I tried to delude myself and seek it out. A kind of green cedary milky musk, I couldn't pick out any strong notes. Leans slightly feminine as it dries down, getting sweeter and cleaner. I found this really boring and rather characterless. It lasts a really long time though, which is nice.",
+    "I don’t usually like strawberry scents but I was drawn to the display at Sephora that said it was a “deconstructed” strawberry. I really enjoyed the dry-down after using the tester on my wrist so bought a full bottle. It opens with a fresh burst of strawberry, but it’s the strawberry popsicle variety of strawberry. It’s not sickly or cloyingly sweet, though, and has just the right amount of sweetness to uplift the mood. For me the strawberry scent lingers for its entire lifespan, while the greenness of the opening dies down and jasmine/musky dry-down appears. The dry-down isn’t overly musky or woody though, because the strawberry scent is still there. It projects moderately (maybe a foot around me) for 2-3 hours and becomes a skin scent that lasts a couple more hours. I don’t like loud scents so it’s the perfect amount of sillage for my taste, safe for work, public transit, etc. It has the right mix of greenness, strawberry, little bit of floral notes, and musk that I can’t stop smelling my wrist throughout the day. I’m actually bummed on days when I’m trying out other scents that I can’t smell this one. It took me a couple tries even after the tester to really get into it but I’m glad I took the plunge and bought a full-size.",
+    "i liked this so much on paper i kept coming back to it, so of course i ended up trying it on my skin once when i swung by a sephora. i was surprised by how disappointed i became... on me it just turned into a boring musk with nothing else to call me back to it. bummer because this was my favourite of the malin+goetz at first spray",
+    "This opens up with the most delicious, fresh opening. It’s the smell of an underripe strawberry plant, leaves and all, and the rain-drenched soil that surrounds it. Fresh, and slightly sweet, as well as ever so slightly dirty. I absolutely LOVE the opening, and find myself craving it as I would a glass of cool water on a hot summer day. Unfortunately after a couple hours, those beautiful top notes die down and you're left with a more musk/cedar drydown, which leans a tad on the masculine side. It also doesn't last much longer than a few hours on my skin. Overall I still think this is a great scent for hot summer days, or places you don't want to smell overpowering (such as the office). It would work well for either man or woman. I purchased a bottle and plan on keeping it as it's so different than anything else in my collection. My boyfriend also enjoys it a lot on me. Side note: Someone below mentioned that it smells like Marc Jacobs “Daisy” and I can definitely see a resemblance in the opening (both have strawberry as a note), although this one is *much* less sweet and cloying. Personally, I find the dry down reminds me immensely of Lanvin’s Eclat D’Arpège.",
+    "based on the notes listed, the scent is definitely not what i expected it to be. in my mind i was imagining a sugary artificial lactonic strawberry, but it’s crisp and green. its a light musky cedar basically. i can see how they were aiming for strawberry, but there is no strawberry in here. the milk note is faint but it’s more in the background. i honestly wouldve loved a more artificial sweet take on it, but it’s just a synthetic mess. maybe it’s my fault for projecting, but it’s not bad or offensive at all, just lackluster. it performs terribly; wont last you more than an hour. lovely for warm weather i guess",
+    "i tried this from the discovery set and oddly enough, it smells JUST like marc jacobs daisy to me. i would like to own a full size because i feel like it's a good scent to spray after a shower or when you're out & about on a warm day. i would say it doesn't have a strong presence and definitely is not worth paying retail price for it. try to get your hand on a sample/decant first.",
+    "I get absolutely no strawberry from this. It just smells like green lawn clippings and burnt plastic. Gross.",
+    "Smells like strawberry-flavored children's fluoride foam they use in fluoride trays... which makes me cringe, so when I smelled this fragrance it too made me cringe",
+    "migraine-inducing strawberry cucumber barbie head",
+    "very misleading name, the green notes and bergamot are much louder than the strawberry. maybe its very hard to apply strawberry into perfume unless its artificial. Its a skin scent I have to sniff on my wrist to smell it.",
+    "On my skin, this ends up smelling like cucumbers…but more like the pickled kind, unfortunately…🥒🫙 It’s not a bad smell, it’s fresh and summery but it is more on the savory side of things which is why I’d rather not wear it…it’s a pass for me… Oh well…thank goodness for samples!",
+    "I got the malin + goetz discovery set because I was excited about this perfume, but to my surprise there's nothing strawberry-like about it. I asked my family too, who agrees, and we used to grow our own... just a bit green and fresh but it barely smells like anything tbh. super disappointing",
+    "This is the classic Clinique Happy perfume with added strawberry. 🍓🌞 Nostalgic with a simple but yummy twist. I remember I loved my mini Happy perfume as a kid, it was so cute.",
+    "Smells like the white interior of a red strawberry, or better yet it's a transparent strawberry. At first I didn't get much of anything, then a brief minty vibe and a cold musk. Next appeared a reminder that this is supposed to be fruity scent, just a light powdery sweetness hinting at \"berry.\" Unisex but honestly more masculine.",
+    "like a dirty, grassy strawberry. I love this scent - I want to gatekeep it for myself. I get more compliments when wearing this perfume than any other. its fresh but deep and grounded at the same time.",
+    "Finally got to spray this on my arm at Nordstrom's. I love it! It's a pleasant, musky and grassy strawberry that really redefines what strawberry smells like. To me, it's like the whole strawberry plant shebang. You get the creamy, sweet strawberry flesh peaking out of tender green leaves. It's fresh and green while also being a cozy skin scent. The longevity isn't great, but I think that makes it a very wearable fragrance for almost all seasons. I sprayed it on my wrist on a hot summer's day and it wasn't cloying at all. This was pretty unbelievable to me, as I'm all too familiar with syrupy, jammy strawberry scents that lean juvenile. This is a lovely scent, and IMO, more interesting than Hilde Soliani's Fragola Salata.",
+    "I write my reviews for my own future reference. I usually test blindly but with only two left in this discovery set it is obvious which this is, but I'm definitely not getting as much strawberry as I hoped for. I love strawberries, especially a fresh bowl tossed with sugar and how after a few minutes it's sweetness glistens in the air. I grew up with strawberries in the garden as well, but unfortunately no memories in my subconscious are being evoked here. All I really get is an intimate, slightly fresh and floral scent with a minimal air of where strawberries may have once grown. I pulled out my strawberry essential oil - and yeah - that's strawberry! I don't expect the same cloying obviousness here, but if this is supposed to be a quiet strawberry I still need more than a brief murmur. Clearly close to the skin, and intimate. Ok, if that's your take. I don't get much longevity, maybe 3-4 hours. I don't think it leans feminine, but I imagine many may, based upon its name alone. It's ok. I'm personally disappointed.",
+    "The muskiest strawberry in all of the land.",
+    "Really clean scent! You can't really go wrong with this. It fades really fast and becomes a skin scent. I see someone calling this a masculine fragrance, I really disagree.",
+    "This smells so good, it smells like literally strawberry, the actual fruit with the leaves and everything I LOVE IT",
+    "You’re at your 1st grade bff’s backyard birthday party. You’re busy eating grocery store vanilla cake, there’s frosting all over your face. Some strawberry pez falls out of your pocket onto the grass and you bend to pick it up. The grassy/green notes dissipate pretty quickly, <1hr",
+    "Green musky strawberry that is very masculine. Nothing sweet about this fragrance. The strawberry note is also very light. No milkiness either.",
+    "Bright, juicy, green opening unfortunately the dry down is too musky for my liking. I can see this being too dense for summer with how musky it sits.",
+    "This smelled like Gucci Pour Homme II to me. But not in a way where it felt original or exciting. I was excited to try because I do like most of the Malin + Goetz line, but the last couple have confused me i.e. this one and Stem. Love Cannabis, PetitGrain, and Dark Rum forever.",
+    "I have Malin & Goetz Petitgrain and I adore it! So when I saw they came out with Strawberry I couldn’t have been more excited. Mmmm the sound of smelling like a big fresh strawberry and milk sounded delightful, but sadly the dry down smelled nothing like that. On paper I could smell the milky strawberry but on skin it’s smelled nothing like that. It smelled like a very sharp masculine cologne ( I know the scent is “unisex”, but to me it smelled all masculine). Also it lasted all day and I just wanted it to wash off .",
+    "I was expecting a glossier you + strawberry fragrance but to my surprise, it's straight jasmine! The more it dries down the more strawberry I get, which is pretty unusual. Still, I would say this is a fresh laundry scent definitely not fruity by any means. Longevity is sub-par but it is a beautiful and uplifting fragrance.",
+    "On me its mostly bergamot and pink pepper then it gets muskier in the dry down. Partially this just doesn’t work with my skin chemistry because I only like it at the top note stage but even the top notes on my skin dont smell as good as when I smell it directly from the bottle. I also sprayed this on paper and while it smelled better than on my skin, its still mostly bergamot and I cant detect any strawberry or lactonic note. I wish I could smell that artificial strawberry that other comments are iffy about because I’d prefer that to what I’m smelling :/ I’m gonna try it again in the summer but if I’d been able to test it instead of blind buying (during Nordstroms black friday sale) I wouldn’t have gotten it. I’m hoping only spraying it on my clothing and layering it with the body shop strawberry yogurt lotion will give me what I expected from this perfume",
+    "This smells so good. I can't wait for it to be Summer again so I can wear it.",
+    "I can barely smell it. Bergamot bergamot bergamot. Than milk with a shadow of strawberry gummy in the background. I like what I smell but I can barely detect it even when overspraying. I bought it directly from the brand so it's the real deal. Disappointing to say the least.",
+    "A very sad blind buy; based on reviews and notes listed, I was *sure* this would be a love for me. Someone recently asked my for a recommendation for a frag that smelled like the aroma of perfectly ripe strawberries. I didn't have an answer, but the olfactive image remained in my brain, and I was on the hunt. I was hopeful this would be it. I also am a fan of several other M+G fragrances (give me Rum and Leather all day, every day) so I felt like they were a great brand to accomplish the task... Nope; similar to _danield below, this is nothing more than a synthetic floral frag with hints at best of a synthetic strawberry. It has a strawberry note the same way any other fruity floral has a strawberry note and I think the name is a misnomer. I also don't find it similar to Glossier You by any means. Aside from being disappointed with lack of strawberry, the fragrance itself is nothing special. Will be returning. My hunt for a perfect natural strawberry frag continues.",
+    "I blind bought this thinking it would smell like fresh cut strawberries but I all I get is Strawberry Nesquick powder. Very artificial smelling I had to return it.",
+    "If you’re looking for a sweet, sugary, juicy strawberry then I strongly advise you don’t buy this in hopes that’s what it will be, as you will be sorely disappointed. I went in expecting it to be what it was based off what I had heard about it and I am delighted. This is bergamot, strawberry plant, milky goodness. So fresh, so addictive — it’s really a pleasure — a rare successful blind buy for me. I really didn’t have much hopes for longevity and sillage based on some other M+G but Strawberry is good. Sprayed 12 hours ago and it’s still there, although faint now. It was really strong for the first 4-5 hours though, I know this as I couldn’t stop sniffing myself. Sillage is moderate, as is projection but longevity is definitely there. Layers sooo well with Molecule 01.",
+    "Don’t think about it, just try it Planning to make this my staple for the summer. This isn’t a linear body mist type of scent. The strawberry is there, but not the most prominent note throughout the fragrance. It’s bright, uplifting, almost acidic, but sweet in the opening thanks to the strawberry and bergamot. The mid is more like fresh cut strawberries with a sweet cream. It sounds super sweet but it’s really not. Just a creamy (pause) strawberry accord that’s well balanced and pleasant. The dry down is woodsy with the most pleasant and clean musk not I’ve ever come across. Overall this scent is sophisticated, layered, yet easy to pair with other freshies if you’re into layering scents. Both my girlfriend and I have worn it with ease. I’ve paired this a few times with Moss by Commodity, while she’s paired it with both Cream and Bergamot by Philosophy. I’ve reviewed this as well as Dark Rum on my channel. Definitely a nice break from all the Creed and Dior Sauvage clones lately.",
+    "Most natural strawberry I’ve ever smelled. Think of fresh strawberries with the stem still attached. Add in a lime rind for those who’ve never smelled bergamot and that’s the opening. I definitely pick up the pink pepper and green notes. I don’t get a lactonic vibe. As it dries down I get the orris, cedar, and musk. I’ll definitely be wearing this in the spring and try it out in the summer.",
+    "Most natural strawberry I’ve ever smelled. Think of fresh strawberries with the stem still attached. Add in a lime rind for those who’ve never smelled bergamot and that’s the opening. I definitely pick up the pink pepper and green notes. I don’t get a lactonic vibe. As it dries down I get the orris, cedar, and musk. I’ll definitely be wearing this in the spring and try it out in the summer.",
+    "like a dirty, grassy strawberry. I love this scent - I want to gatekeep it for myself. I get more compliments when wearing this perfume than any other. its fresh but deep and grounded at the same time.",
+    "This smells so good, it smells like literally strawberry, the actual fruit with the leaves and everything I LOVE IT",
+    "So, I love this. This is a surprise to me, as I generally hate fruity scents, and dislike tooth achingly sweet scents. Most fragrances that have strawberry in them are far too sweet for me. Not this. I smell the strawberry loud and clear, and find it sweet but not too sweet. I also find it very feminine, and I have to agree with the \"doll head\" comment made by someone else here. Or, a strawberry scented eraser, mixed with some grass. But, I love it! It's nostalgic for me, not too sweet, fresh, and lovely. Perfect daytime summer scent to run errands. I do wish it lasted longer on skin, although it lasts for 8+ hours on clothes for me. I got a sample, went through it, and got a full bottle. This is my childhood in a fragrance and such a happy pick me up.",
+    "I was expecting a glossier you + strawberry fragrance but to my surprise, it's straight jasmine! The more it dries down the more strawberry I get, which is pretty unusual. Still, I would say this is a fresh laundry scent definitely not fruity by any means. Longevity is sub-par but it is a beautiful and uplifting fragrance.",
+    "A very sad blind buy; based on reviews and notes listed, I was *sure* this would be a love for me. Someone recently asked my for a recommendation for a frag that smelled like the aroma of perfectly ripe strawberries. I didn't have an answer, but the olfactive image remained in my brain, and I was on the hunt. I was hopeful this would be it. I also am a fan of several other M+G fragrances (give me Rum and Leather all day, every day) so I felt like they were a great brand to accomplish the task... Nope; similar to _danield below, this is nothing more than a synthetic floral frag with hints at best of a synthetic strawberry. It has a strawberry note the same way any other fruity floral has a strawberry note and I think the name is a misnomer. I also don't find it similar to Glossier You by any means. Aside from being disappointed with lack of strawberry, the fragrance itself is nothing special. Will be returning. My hunt for a perfect natural strawberry frag continues.",
+    "You’re at your 1st grade bff’s backyard birthday party. You’re busy eating grocery store vanilla cake, there’s frosting all over your face. Some strawberry pez falls out of your pocket onto the grass and you bend to pick it up. The grassy/green notes dissipate pretty quickly, <1hr",
+    "Smells like the soil the strawberries were planted in and yet when you go to pluck your fruit you realize the local bunnies snatched them all up. An hour is a far reach for how little this dry dirt smell lasts",
+    "I get absolutely no strawberry from this. It just smells like green lawn clippings and burnt plastic. Gross.",
+    "I have Malin & Goetz Petitgrain and I adore it! So when I saw they came out with Strawberry I couldn’t have been more excited. Mmmm the sound of smelling like a big fresh strawberry and milk sounded delightful, but sadly the dry down smelled nothing like that. On paper I could smell the milky strawberry but on skin it’s smelled nothing like that. It smelled like a very sharp masculine cologne ( I know the scent is “unisex”, but to me it smelled all masculine). Also it lasted all day and I just wanted it to wash off ."
+  ]
+}

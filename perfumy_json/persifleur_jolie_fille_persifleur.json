@@ -1,0 +1,153 @@
+{
+  "perfumeName": "Jolie Fille Persifleur",
+  "brand": "Persifleur",
+  "description": "Jolie Fille by Persifleur is a Chypre fragrance for women. Jolie Fille was launched in 2017. Top notes are Tangerine, Bergamot, Pink Pepper and Grapefruit; middle notes are Rose, Jasmine, Violet and Pomegranate; base notes are Patchouli, Vetiver, Vanilla and Amber. \"Formulated with the beautiful and timeless rose with mysterious shades, this scent has been created to trouble your senses definitely.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48492.jpg",
+  "rating": 2.2,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Tangerine",
+      "Bergamot",
+      "Pink Pepper",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Violet",
+      "Pomegranate"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vetiver",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Loree Rodkin Gothic II"
+    },
+    {
+      "name": "Tom Ford Noir Extreme"
+    },
+    {
+      "name": "Lush Turmeric Latte Perfume"
+    },
+    {
+      "name": "Maison Francis Kurkdjian APOM Pour Femme"
+    },
+    {
+      "name": "Sorce Ephemera"
+    },
+    {
+      "name": "Lush Super Fairy"
+    },
+    {
+      "name": "DedCool Milk"
+    },
+    {
+      "name": "Nishane Nefs"
+    },
+    {
+      "name": "Santa Maria Novella Acqua di Sicilia"
+    },
+    {
+      "name": "Alfred Ritchy Nassau"
+    },
+    {
+      "name": "Fragrance World Soir"
+    },
+    {
+      "name": "Santa Maria Novella Acqua Della Regina"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Chance Eau Vive",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Fabulous",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Eau des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Orange Sanguine",
+      "brand": "Atelier Cologne"
+    },
+    {
+      "name": "Eau de Rhubarbe Ecarlate",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Eau des Merveilles Bleue",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "My Burberry",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Romantica",
+      "brand": "Anna Sui"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

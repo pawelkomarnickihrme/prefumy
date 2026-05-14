@@ -1,0 +1,220 @@
+{
+  "perfumeName": "Mister Lomani Lomani",
+  "brand": "Lomani",
+  "description": "Mister Lomani by Lomani is a fragrance for men. Top notes are Bergamot, Lemon Peel, Pine, Caraway, Fruity Notes and Green Notes; middle notes are Guaiac Wood, Cardamom, Jasmine, Sweet Orange, Woody Notes, Sandalwood, Cedar and Lily-of-the-Valley; base notes are Amber, Moss, Leather and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20017.jpg",
+  "rating": 3.93,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon Peel",
+      "Pine",
+      "Caraway",
+      "Fruity Notes",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Guaiac Wood",
+      "Cardamom",
+      "Jasmine",
+      "Sweet Orange",
+      "Woody Notes",
+      "Sandalwood",
+      "Cedar",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Moss",
+      "Leather",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Escentric Molecules Escentric 02"
+    },
+    {
+      "name": "Daise Fragrance Sunny Daise"
+    },
+    {
+      "name": "Jinkoh Store Grand Emperor Tarakan"
+    },
+    {
+      "name": "LuNiche Aziza Fig Yourself X Daniel René"
+    },
+    {
+      "name": "Chanel Allure Homme Sport Superleggera"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent For Him Magnetic"
+    },
+    {
+      "name": "Serge Lutens A La Nuit"
+    },
+    {
+      "name": "Valentino Valentino Uomo Born in Roma Ivory"
+    },
+    {
+      "name": "Executive Shaving Lomond"
+    },
+    {
+      "name": "Tom Ford Ébène Fumé"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Preferred Stock",
+      "brand": "Coty"
+    },
+    {
+      "name": "Grey Flannel",
+      "brand": "Geoffrey Beene"
+    },
+    {
+      "name": "Bogart Pour Homme",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Lomani pour Homme",
+      "brand": "Lomani"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "One Man Show Oud Edition",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Vince Camuto for Men",
+      "brand": "Vince Camuto"
+    },
+    {
+      "name": "Vince Camuto Homme",
+      "brand": "Vince Camuto"
+    },
+    {
+      "name": "Lapidus Pour Homme",
+      "brand": "Ted Lapidus"
+    },
+    {
+      "name": "Ferrari Uomo",
+      "brand": "Ferrari"
+    },
+    {
+      "name": "Mambo for Men",
+      "brand": "Liz Claiborne"
+    },
+    {
+      "name": "Starwalker",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Derby Club House Blanche",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Pino Silvestre Original",
+      "brand": "Pino Silvestre"
+    },
+    {
+      "name": "Sculpture Homme",
+      "brand": "Nikos"
+    },
+    {
+      "name": "Vince Camuto Solare",
+      "brand": "Vince Camuto"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "1 Million Lucky",
+      "brand": "Rabanne"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Roadster",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Armani Code Sport",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Emporio Armani Lui",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Polo Double Black",
+      "brand": "Ralph Lauren"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 8,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 4,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 37.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 7,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "This is Chanel allure homme sports"
+  ]
+}

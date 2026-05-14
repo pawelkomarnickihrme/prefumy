@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Elysees Sport Elysees Fashion",
+  "brand": "Elysees Fashion",
+  "description": "Elysees Sport by Elysees Fashion is a Oriental Fougere fragrance for men. Top notes are Lemon and Mandarin Orange; middle notes are Lavender, Nutmeg and Clary Sage; base notes are Tonka Bean, Vanilla and Nutmeg.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27208.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Nutmeg",
+      "Clary Sage"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vanilla",
+      "Nutmeg"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Day Three Midnight Raspberry"
+    },
+    {
+      "name": "JAFRA Meet Me In Dubai"
+    },
+    {
+      "name": "Rayhaan Tiger"
+    },
+    {
+      "name": "Merit Retrospect"
+    },
+    {
+      "name": "Burberry My Burberry Blush"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Armaf Club de Nuit Precieux I"
+    },
+    {
+      "name": "Dior Sauvage Eau Forte"
+    },
+    {
+      "name": "Orto Parisi Boccanera"
+    },
+    {
+      "name": "Zara Cocoa Bliss"
+    },
+    {
+      "name": "Louis Vuitton Sur la Route"
+    },
+    {
+      "name": "Al-Rehab Spanish Vanilla Concentrated Perfume Oil"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

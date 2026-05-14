@@ -1,0 +1,136 @@
+{
+  "perfumeName": "Pink Novae Plus",
+  "brand": "Novae Plus",
+  "description": "Pink by Novae Plus is a Floral Fruity fragrance for women. Pink was launched in 2013. Top notes are Kiwi, Papaya, Pomegranate and Bamboo; middle notes are Orchid, Hibiscus and Lily-of-the-Valley; base notes are Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.17787.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Kiwi",
+      "Papaya",
+      "Pomegranate",
+      "Bamboo"
+    ],
+    "heartNotes": [
+      "Orchid",
+      "Hibiscus",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Heretic Parfum Blood Berry"
+    },
+    {
+      "name": "Louis Vuitton City Of Stars"
+    },
+    {
+      "name": "Serge Lutens Tubereuse Criminelle"
+    },
+    {
+      "name": "Scent-Organix So Serene"
+    },
+    {
+      "name": "Khadlaj Perfumes La Fede Opera Rose L'Or"
+    },
+    {
+      "name": "Carolina Herrera Good Girl"
+    },
+    {
+      "name": "Maison Alhambra Victoria Flower Orchid"
+    },
+    {
+      "name": "Jessica Simpson Fancy"
+    },
+    {
+      "name": "Orebella Window2Soul"
+    },
+    {
+      "name": "Juliette Has A Gun Miami Shake"
+    },
+    {
+      "name": "Yves Saint Laurent Yves Saint Laurent Pour Homme"
+    },
+    {
+      "name": "Armaf Odyssey Mandarin Sky"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Pink Panther Fragrance",
+      "brand": "House Of Sillage"
+    },
+    {
+      "name": "Vanquish",
+      "brand": "Boadicea the Victorious"
+    },
+    {
+      "name": "Cloud Pink",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Gucci Guilty Elixir de Parfum pour Femme",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Yara Tous",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Cosmic Kylie Jenner",
+      "brand": "Kylie Cosmetics"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

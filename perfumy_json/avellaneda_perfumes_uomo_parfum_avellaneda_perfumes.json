@@ -1,0 +1,173 @@
+{
+  "perfumeName": "Uomo Parfum Avellaneda Perfumes",
+  "brand": "Avellaneda Perfumes",
+  "description": "Uomo Parfum by Avellaneda Perfumes is a Oriental fragrance for men. Uomo Parfum was launched in 2021. Top notes are Cardamom, Bergamot and Artemisia; middle notes are Lavender and Cinnamon; base notes are Vanilla, Amber, Woodsy Notes and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68370.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Bergamot",
+      "Artemisia"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Woodsy Notes",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Baruti Mono No Aware"
+    },
+    {
+      "name": "Lancôme La Vie est Belle L'Elixir"
+    },
+    {
+      "name": "Kyse Perfumes Frangipane al Pistacchio"
+    },
+    {
+      "name": "Calvin Klein Obsession for Men"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Gulf Orchid Mango Ice"
+    },
+    {
+      "name": "MAISON ASRAR Rosé Absolute"
+    },
+    {
+      "name": "Fantôme Astaroth"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Forte Rosa Rossa"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle Vanille Nude"
+    },
+    {
+      "name": "Guerlain Mon Guerlain Eau de Parfum Intense"
+    },
+    {
+      "name": "Etat Libre d'Orange The Ghost In The Shell"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Armani Code",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Homem Verum",
+      "brand": "Natura"
+    },
+    {
+      "name": "Hazor",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Volcano",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Homem Essence",
+      "brand": "Natura"
+    },
+    {
+      "name": "Lord Town",
+      "brand": "In The Box"
+    },
+    {
+      "name": "Essencial Oud Vanilla",
+      "brand": "Natura"
+    },
+    {
+      "name": "Sr. N",
+      "brand": "Natura"
+    },
+    {
+      "name": "Sr. N Cedro",
+      "brand": "Natura"
+    },
+    {
+      "name": "Malbec Gold",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Homem Cor.Agio",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Glacier Le Noir",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 66.6667,
+    "summer": 0.0,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

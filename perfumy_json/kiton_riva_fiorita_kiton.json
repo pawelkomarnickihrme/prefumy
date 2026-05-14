@@ -1,0 +1,134 @@
+{
+  "perfumeName": "Riva Fiorita Kiton",
+  "brand": "Kiton",
+  "description": "Riva Fiorita by Kiton is a Citrus Aromatic fragrance for men. Riva Fiorita was launched in 2022. Top notes are Grapefruit, Bergamot, Orange and Lemon; middle notes are Lavender, Cardamom, Violet, Pepper and Basil; base notes are Woody Notes and Nutmeg. Riva Fiorita is a sophisticated and refined fragrance that offers a complex and intoxicating balance of citrus scents with a spicy and floral heart. An energizing wave of orange, grapefruit, lemon, and bergamot forms a crisp, airy accord, while lavender, pepper, violet, cardamom, and basil notes create a fusion of elegance and sensuality. Nutmeg and woody notes lend unparalleled intensity, making it a tribute to elegant, understated class.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98847.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Bergamot",
+      "Orange",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Cardamom",
+      "Violet",
+      "Pepper",
+      "Basil"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Nutmeg"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff Louis XV 1722 Rosé"
+    },
+    {
+      "name": "Horace Vintage Vanilla"
+    },
+    {
+      "name": "Billie Eilish Your Turn"
+    },
+    {
+      "name": "Arabiyat Prestige Al Noor"
+    },
+    {
+      "name": "Dior Fahrenheit Le Parfum"
+    },
+    {
+      "name": "Pantheon Roma Anniversario"
+    },
+    {
+      "name": "Mugler Angel Fantasm"
+    },
+    {
+      "name": "Tom Ford Noir Extreme"
+    },
+    {
+      "name": "Jessica Simpson Fancy"
+    },
+    {
+      "name": "Zara Romance d'Iris"
+    },
+    {
+      "name": "Bath & Body Works Milk Bar Birthday Cake"
+    },
+    {
+      "name": "Nest Santa Barbara Strawberry"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Kiton Black",
+      "brand": "Kiton"
+    },
+    {
+      "name": "Kiton Men",
+      "brand": "Kiton"
+    },
+    {
+      "name": "Red",
+      "brand": "Kiton"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Speed Legends Living on the edge",
+      "brand": "Ex Nihilo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

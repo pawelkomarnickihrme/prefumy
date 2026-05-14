@@ -1,0 +1,217 @@
+{
+  "perfumeName": "Live Couture Emper",
+  "brand": "Emper",
+  "description": "Live Couture by Emper is a Floral Woody Musk fragrance for women. Top notes are Ylang-Ylang, Orange Blossom and Hyacinth; middle notes are Sandalwood, Jasmine, Rose and Orris; base notes are Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22134.jpg",
+  "rating": 3.46,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Ylang-Ylang",
+      "Orange Blossom",
+      "Hyacinth"
+    ],
+    "heartNotes": [
+      "Sandalwood",
+      "Jasmine",
+      "Rose",
+      "Orris"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jacques Bogart One Man Show"
+    },
+    {
+      "name": "The House of Oud Dates Delight"
+    },
+    {
+      "name": "Overose Clean Matcha"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Nissaba LES ALPES"
+    },
+    {
+      "name": "4711 4711 Acqua Colonia Goji & Cactus Extract"
+    },
+    {
+      "name": "Lush Cardamom Coffee"
+    },
+    {
+      "name": "Versace Versace Pour Homme Dylan Blue"
+    },
+    {
+      "name": "Guerlain Habit Rouge Eau de Toilette"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Franck Boclet Vanille"
+    },
+    {
+      "name": "Oriflame Divine Dark Velvet"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Reveal",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Amethyst",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Paul Smith Rose",
+      "brand": "Paul Smith"
+    },
+    {
+      "name": "Raindrops",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Rose Tonnerre",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "L'Instant de Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Lady Avebury",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Gucci Rush",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Dali Parfum de Toilette",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Laguna",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Purplelips Sensual",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Lalique Le Parfum",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Passion Dance",
+      "brand": "Avon"
+    },
+    {
+      "name": "True Religion",
+      "brand": "True Religion"
+    },
+    {
+      "name": "Club de Nuit Woman",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Krizia Pour Femme",
+      "brand": "Krizia"
+    },
+    {
+      "name": "The One Desire",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Selena Gomez Eau de Parfum",
+      "brand": "Selena Gomez"
+    },
+    {
+      "name": "Mauboussin Rose Pour Elle",
+      "brand": "Mauboussin"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "L Air du Temps",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "L Air du Temps Zenith",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Madame Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Chanel No 5 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "24 Faubourg",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Innamorata",
+      "brand": "O Boticario"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

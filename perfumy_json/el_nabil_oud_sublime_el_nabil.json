@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Oud Sublime El Nabil",
+  "brand": "El Nabil",
+  "description": "Oud Sublime by El Nabil is a Floral Fruity Gourmand fragrance for women and men. Top notes are Jasmine, Ylang-Ylang, Bergamot, Black Currant and Truffle; middle notes are Orchid, Gardenia, Lotus and Fruity Notes; base notes are Vanilla, Patchouli, Sandalwood, Vetiver, Olibanum and Dark Chocolate.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64890.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Jasmine",
+      "Ylang-Ylang",
+      "Bergamot",
+      "Black Currant",
+      "Truffle"
+    ],
+    "heartNotes": [
+      "Orchid",
+      "Gardenia",
+      "Lotus",
+      "Fruity Notes"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Patchouli",
+      "Sandalwood",
+      "Vetiver",
+      "Olibanum",
+      "Dark Chocolate"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Initio Parfums Prives High Frequency"
+    },
+    {
+      "name": "Jul et Mad Paris Aqua Sextius"
+    },
+    {
+      "name": "Arabian Oud Zumorod"
+    },
+    {
+      "name": "Nest Madagascar Vanilla"
+    },
+    {
+      "name": "Rania J Musc Moschus"
+    },
+    {
+      "name": "Ralph Lauren Polo"
+    },
+    {
+      "name": "Bvlgari Rose Goldea"
+    },
+    {
+      "name": "Maison Alhambra Jean Lowe Immortal"
+    },
+    {
+      "name": "Lattafa Perfumes Tharwah Gold"
+    },
+    {
+      "name": "Juliette Has A Gun Not A Perfume"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

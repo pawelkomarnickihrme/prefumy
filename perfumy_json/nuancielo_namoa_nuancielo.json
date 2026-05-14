@@ -1,0 +1,225 @@
+{
+  "perfumeName": "Namoa Nuancielo",
+  "brand": "Nuancielo",
+  "description": "Namoa by Nuancielo is a Chypre Floral fragrance for women. Namoa was launched in 2021. Top notes are Red Fruits and Yuzu; middle notes are Jasmine, Magnolia and Violet; base notes are Vanilla, Tonka Bean, Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70570.jpg",
+  "rating": 3.9,
+  "ratingCount": 50,
+  "notes": {
+    "topNotes": [
+      "Red Fruits",
+      "Yuzu"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Magnolia",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "NuancieloRose Fairy"
+    },
+    {
+      "name": "NuancieloJocker"
+    },
+    {
+      "name": "NuancieloLike A Boss"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Fairy",
+      "brand": "Nuancielo"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Ilía Laços",
+      "brand": "Natura"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Floratta in Blue",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "La Belle",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Mystic Fairy",
+      "brand": "Nuancielo"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Signature",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Narciso Poudree",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Kriska Drama",
+      "brand": "Natura"
+    },
+    {
+      "name": "212",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Una Artisan",
+      "brand": "Natura"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "Ma Chérie",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "212 VIP Rosé",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Rouge Intense",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Daisy Twinkle",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Yes I Am",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "CH Beauties",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Amyi 2 15",
+      "brand": "Amyi"
+    },
+    {
+      "name": "Hypnotic",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Pussy Deluxe",
+      "brand": "Pussy Deluxe"
+    },
+    {
+      "name": "Loverdose",
+      "brand": "Diesel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 2,
+    "moderate": 7,
+    "longLasting": 15,
+    "eternal": 4,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 20,
+    "moreFemale": 2,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 5,
+    "fair": 7,
+    "goodQuality": 10,
+    "excellentQuality": 9,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 83.3333,
+    "spring": 91.6667,
+    "summer": 58.3333,
+    "fall": 91.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 79.1667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 17,
+    "strong": 6,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,216 @@
+{
+  "perfumeName": "Ivy Gant",
+  "brand": "Gant",
+  "description": "Ivy by Gant is a Woody Spicy fragrance for men. This is a new fragrance. Ivy was launched in 2024. Top notes are Sage, Grapefruit and Pepper; middle notes are Ivy, Geranium and Cedarwood; base notes are Patchouli and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96015.jpg",
+  "rating": 3.74,
+  "ratingCount": 19,
+  "notes": {
+    "topNotes": [
+      "Sage",
+      "Grapefruit",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Ivy",
+      "Geranium",
+      "Cedarwood"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mugler A*Men Pure Havane"
+    },
+    {
+      "name": "Rochas Moustache Eau de Parfum"
+    },
+    {
+      "name": "Xerjoff Pikovaya Dama 2018"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum Rouge"
+    },
+    {
+      "name": "Celine Black Tie"
+    },
+    {
+      "name": "Gucci Guilty Elixir de Parfum pour Homme"
+    },
+    {
+      "name": "Juliette Has A Gun Not A Perfume"
+    },
+    {
+      "name": "Sawalef Madly in Love"
+    },
+    {
+      "name": "Marc-Antoine Barrois Encelade"
+    },
+    {
+      "name": "Armaf Club de Nuit Untold"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent"
+    },
+    {
+      "name": "Strangelove NYC Silence The Sea"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Emporio Armani Stronger With You Intensely",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Le Male Elixir Absolu",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Gentleman Eau de Parfum Reserve Privée",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "9pm",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Explorer",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Castley",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "MYSLF Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Gant (2023)",
+      "brand": "Gant"
+    },
+    {
+      "name": "The Most Wanted",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Phantom",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Toy Boy",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Bleu de Chanel Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Spicebomb Dark Leather",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "MYSLF L’Absolu",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Le Beau Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Full Recharge",
+      "brand": "Adidas"
+    },
+    {
+      "name": "Defy Eau de Parfum",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Green Irish Tweed",
+      "brand": "Creed"
+    },
+    {
+      "name": "Jimmy Choo Man Ice",
+      "brand": "Jimmy Choo"
+    },
+    {
+      "name": "Amber Oud Carbon Edition",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 6,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 5,
+    "male": 5,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 3,
+    "goodQuality": 2,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 30.0,
+    "spring": 100.0,
+    "summer": 60.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 4,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

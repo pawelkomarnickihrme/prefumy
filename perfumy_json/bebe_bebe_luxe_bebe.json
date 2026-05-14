@@ -1,0 +1,228 @@
+{
+  "perfumeName": "Bebe Luxe Bebe",
+  "brand": "Bebe",
+  "description": "Bebe Luxe by Bebe is a Floral fragrance for women. Bebe Luxe was launched in 2019. Top notes are Mango and Rose de Mai; middle notes are Pea, Jasmine and Peony; base notes are Cedar, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67993.jpg",
+  "rating": 3.7,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Mango",
+      "Rose de Mai"
+    ],
+    "heartNotes": [
+      "Pea",
+      "Jasmine",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lush Lord of Misrule"
+    },
+    {
+      "name": "Diptyque L’Ombre Dans L’Eau Eau de Parfum"
+    },
+    {
+      "name": "Akro Crush"
+    },
+    {
+      "name": "Serge Lutens Chergui"
+    },
+    {
+      "name": "Mugler Cuir Impertinent"
+    },
+    {
+      "name": "Amouage Beach Hut Man"
+    },
+    {
+      "name": "Tory Burch Divine Moon"
+    },
+    {
+      "name": "Maison Martin Margiela Never-ending Summer"
+    },
+    {
+      "name": "Bath & Body Works Vanilla Romance"
+    },
+    {
+      "name": "Coty Wild Musk"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Yves Saint Laurent L'Homme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Green Tea Lavender",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Cheirosa '40",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Dream Bright",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Snowflakes & Cashmere",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Jazz Club",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Choco Musk",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Haiku Kyoto Flower",
+      "brand": "Avon"
+    },
+    {
+      "name": "Solstice Bloom",
+      "brand": "Jennifer Aniston"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Lord of Misrule",
+      "brand": "Lush"
+    },
+    {
+      "name": "Good Fortune",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Passion",
+      "brand": "Elizabeth Taylor"
+    },
+    {
+      "name": "Bora Bora",
+      "brand": "Liz Claiborne"
+    },
+    {
+      "name": "Dark Kiss",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Sunflowers",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Haiku",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Musc de Soie",
+      "brand": "Van Cleef Arpels"
+    },
+    {
+      "name": "Venezia",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Warm Vanilla Sugar",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "White Musk",
+      "brand": "Jovan"
+    },
+    {
+      "name": "Her Golden Secret",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Gingham Glow",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Sauvage Rare Blend",
+      "brand": "Dior"
+    },
+    {
+      "name": "LouLou Blue",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Miami Sunrise",
+      "brand": "Precious Liquid"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 9,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 16.6667,
+    "spring": 83.3333,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 83.3333,
+    "night": 83.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

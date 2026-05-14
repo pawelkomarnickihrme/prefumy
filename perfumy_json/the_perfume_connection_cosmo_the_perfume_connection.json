@@ -1,0 +1,136 @@
+{
+  "perfumeName": "Cosmo The Perfume Connection",
+  "brand": "The Perfume Connection",
+  "description": "Cosmo by The Perfume Connection is a fragrance for women and men. Cosmo was launched in 2023. The nose behind this fragrance is Asim Al Qassim. Top notes are Bergamot, Rose, Floral Notes and Ginger flower; middle notes are Watery Notes, Violet and Pink Pepper; base notes are Vanilla Flower, White Sandalwood, Ambroxan and Solar Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88115.jpg",
+  "rating": 3.11,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Rose",
+      "Floral Notes",
+      "Ginger flower"
+    ],
+    "heartNotes": [
+      "Watery Notes",
+      "Violet",
+      "Pink Pepper"
+    ],
+    "baseNotes": [
+      "Vanilla Flower",
+      "White Sandalwood",
+      "Ambroxan",
+      "Solar Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jacques Fath Encens Copal"
+    },
+    {
+      "name": "Afnan Turathi Electric"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Rue Broca Théorème Matrix"
+    },
+    {
+      "name": "Azzaro Forever Wanted Elixir"
+    },
+    {
+      "name": "Jo Malone London Poppy & Barley"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "Prada Prada L'Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Jasmine Musc"
+    },
+    {
+      "name": "Dior Tobacolor"
+    },
+    {
+      "name": "Nasomatto Narcotic Venus"
+    },
+    {
+      "name": "Cartier Pur Lilas"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Very Sexy Sea",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "Laguna",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Basil Neroli",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Before The Rainbow",
+      "brand": "Fine ry"
+    },
+    {
+      "name": "Fleur de Portofino",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 5,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 28.5714,
+    "spring": 57.1429,
+    "summer": 100.0,
+    "fall": 42.8571,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 71.4286,
+    "night": 28.5714,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Really refreshing (cause of the aquatic notes), citrus and powder scent with a HINT of vanilla. Really enjoyable - especially during summer time."
+  ]
+}

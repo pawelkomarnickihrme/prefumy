@@ -1,0 +1,102 @@
+{
+  "perfumeName": "Suede Etnia",
+  "brand": "Etnia",
+  "description": "Suede by Etnia is a Woody Spicy fragrance for women and men. Suede was launched during the 2020's. Top note is Nutmeg; middle notes are Milk and Hazelnut; base notes are Cedar and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91615.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Nutmeg"
+    ],
+    "heartNotes": [
+      "Milk",
+      "Hazelnut"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Paris – Venise"
+    },
+    {
+      "name": "Régime des Fleurs Cacti"
+    },
+    {
+      "name": "Lattafa Perfumes Eternal Oud"
+    },
+    {
+      "name": "Milano Fragranze Brera"
+    },
+    {
+      "name": "Lattafa Perfumes Liam"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Oud Satin Mood"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Zefiro"
+    },
+    {
+      "name": "Armaf King"
+    },
+    {
+      "name": "Anna Sui Violet Vibe"
+    },
+    {
+      "name": "Dossier Citrus Tea"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "This is Her",
+      "brand": "Zadig Voltaire"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

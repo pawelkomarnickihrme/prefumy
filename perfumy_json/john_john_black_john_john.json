@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Black John John",
+  "brand": "John John",
+  "description": "Black by John John is a Oriental Spicy fragrance for men. Black was launched in 2014. Top notes are Bergamot, Cardamom and Watery Notes; middle notes are Rose, Incense and Patchouli; base notes are Vanilla, Vetiver and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78948.jpg",
+  "rating": 3.92,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Cardamom",
+      "Watery Notes"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Incense",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Vetiver",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bvlgari Petits et Mamans"
+    },
+    {
+      "name": "Kayali Fragrances The Wedding Velvet Santal | 35"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Tubbees Cookies & Cream"
+    },
+    {
+      "name": "Khadlaj Perfumes Titan"
+    },
+    {
+      "name": "Baruti Mono No Aware"
+    },
+    {
+      "name": "Lancôme La Vie est Belle L'Elixir"
+    },
+    {
+      "name": "Kyse Perfumes Frangipane al Pistacchio"
+    },
+    {
+      "name": "Calvin Klein Obsession for Men"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Gulf Orchid Mango Ice"
+    },
+    {
+      "name": "MAISON ASRAR Rosé Absolute"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Prada L'Homme",
+      "brand": "Prada"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "212 Sexy Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "L’Homme Idéal Cologne",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Armani Code Absolu",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Scandal Pour Homme",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Toy Boy",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Club de Nuit Milestone",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Le Male Elixir",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Devotion",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Tommy",
+      "brand": "Tommy Hilfiger"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Fabulous",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Fabulo Intense",
+      "brand": "Maison Alhambra"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 5,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 5,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 57.1429,
+    "summer": 14.2857,
+    "fall": 71.4286,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 28.5714,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

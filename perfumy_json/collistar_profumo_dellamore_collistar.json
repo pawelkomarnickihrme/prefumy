@@ -1,0 +1,217 @@
+{
+  "perfumeName": "Profumo dell’Amore Collistar",
+  "brand": "Collistar",
+  "description": "Profumo dell’Amore by Collistar is a Floral Fruity fragrance for women. Profumo dell’Amore was launched in 2016. Top notes are Mandarin Orange and Bergamot; middle notes are Red Fruits, Peony, Rose, Magnolia and Orchid; base notes are Musk and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42232.jpg",
+  "rating": 3.88,
+  "ratingCount": 42,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Red Fruits",
+      "Peony",
+      "Rose",
+      "Magnolia",
+      "Orchid"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Flirt"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Atralia Absolute Chill"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Risala Elite Aroosat Al Arab"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "BDK Parfums Tubereuse Imperiale"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Le Parfum",
+      "brand": "Elie Saab"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "L'Instant Magic",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Profumo della Felicità",
+      "brand": "Collistar"
+    },
+    {
+      "name": "Perles De Lalique",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Miss Dior Blooming Bouquet",
+      "brand": "Dior"
+    },
+    {
+      "name": "1881",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Allure Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Irresistible Givenchy Eau de Toilette",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Jeanne Lanvin",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Woman",
+      "brand": "Puma"
+    },
+    {
+      "name": "Memoires d une Palmeraie 08",
+      "brand": "FO AH"
+    },
+    {
+      "name": "Holy Peony",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 2,
+    "moderate": 4,
+    "longLasting": 6,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 9,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 3,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 95.0,
+    "summer": 65.0,
+    "fall": 20.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 5.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 8,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

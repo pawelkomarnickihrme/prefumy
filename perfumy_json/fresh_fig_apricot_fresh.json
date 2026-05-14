@@ -1,0 +1,217 @@
+{
+  "perfumeName": "Fig Apricot Fresh",
+  "brand": "Fresh",
+  "description": "Fig Apricot by Fresh is a Floral Fruity fragrance for women and men. Fig Apricot was launched in 2008. Top notes are Apricot, Peach and Litchi; middle notes are Fig Leaf, Petitgrain and Dandelion; base notes are Green Tea, Musk and Sea water. Fig Apricot is a fragrant creation by the house of Fresh presented in 2008. Top notes encompass Turkish apricot, litchi and peach bark, a heart adds fig leaf, petitgrain and dandelion, while green tea, musk and see notes can be found in a base. The perfume is available together with accompanying fragrant products: scented bath, soap and rich cream.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.4705.jpg",
+  "rating": 4.25,
+  "ratingCount": 138,
+  "notes": {
+    "topNotes": [
+      "Apricot",
+      "Peach",
+      "Litchi"
+    ],
+    "heartNotes": [
+      "Fig Leaf",
+      "Petitgrain",
+      "Dandelion"
+    ],
+    "baseNotes": [
+      "Green Tea",
+      "Musk",
+      "Sea water"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nusuk Sama"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Eau de Parfum"
+    },
+    {
+      "name": "Les Liquides Imaginaires Bloody Wood"
+    },
+    {
+      "name": "Note del Chianti Anima Libera"
+    },
+    {
+      "name": "Floral Street Sweet Almond Blossom"
+    },
+    {
+      "name": "Byredo Bibliothèque"
+    },
+    {
+      "name": "Dame Perfumery Soliflore Orange Flower"
+    },
+    {
+      "name": "Armaf Club De Nuit Lionheart Man"
+    },
+    {
+      "name": "Dior Poison"
+    },
+    {
+      "name": "Omanluxury Caden"
+    },
+    {
+      "name": "Room 1015 Wavechild"
+    },
+    {
+      "name": "Creed Wind Flowers"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Hermessence Ambre Narguile",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Le Baiser Du Dragon",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Hanae Mori",
+      "brand": "Hanae Mori"
+    },
+    {
+      "name": "Back to Black",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Feminité du Bois",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dalissime",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "White Fig",
+      "brand": "Oakcha"
+    },
+    {
+      "name": "Figuier Eden",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Philosykos Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Apricot Innocence",
+      "brand": "Simone Andreoli"
+    },
+    {
+      "name": "Italian Summer Fig",
+      "brand": "The Body Shop"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 1,
+    "moderate": 10,
+    "longLasting": 6,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 4,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 17.0732,
+    "spring": 41.4634,
+    "summer": 73.1707,
+    "fall": 21.9512,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 19.5122,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 8,
+    "moderate": 11,
+    "strong": 11,
+    "enormous": 5,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,136 @@
+{
+  "perfumeName": "Ginestra di Taormina TFS",
+  "brand": "TFS",
+  "description": "Ginestra di Taormina by TFS is a fragrance for women and men. Top note is Broom; middle notes are Broom, Rose, Ylang-Ylang, Jasmine, Heliotrope, Orange Blossom and Orchid; base notes are Incense, Vanilla, Musk and Orange Blossom.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76870.jpg",
+  "rating": 3.67,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Broom"
+    ],
+    "heartNotes": [
+      "Broom",
+      "Rose",
+      "Ylang-Ylang",
+      "Jasmine",
+      "Heliotrope",
+      "Orange Blossom",
+      "Orchid"
+    ],
+    "baseNotes": [
+      "Incense",
+      "Vanilla",
+      "Musk",
+      "Orange Blossom"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Couvent Maison de Parfum Heliaca"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue pour Homme"
+    },
+    {
+      "name": "Courrèges Rose de Courreges"
+    },
+    {
+      "name": "Rituals Maharaja d'Or"
+    },
+    {
+      "name": "Valentino Valentino Donna Born in Roma Green Stravaganza"
+    },
+    {
+      "name": "Tiziana Terenzi Kirke Overdose"
+    },
+    {
+      "name": "M. Micallef Ylang in Gold"
+    },
+    {
+      "name": "Jo Malone London Ginger Biscuit Cologne (2023)"
+    },
+    {
+      "name": "Akro Dark"
+    },
+    {
+      "name": "D’ORSAY Holy Berry"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Coach Coach Wild Rose"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Futur",
+      "brand": "Robert Piguet"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Jolie Madame",
+      "brand": "Pierre Balmain"
+    },
+    {
+      "name": "Royal Rose",
+      "brand": "Juicy Couture"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 2,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 75.0,
+    "summer": 25.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Oud Kamis El Nabil",
+  "brand": "El Nabil",
+  "description": "Oud Kamis by El Nabil is a Oriental fragrance for women and men. Top notes are Bergamot and Saffron; middle notes are Rose and Iris; base notes are Cypriol Oil or Nagarmotha and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64899.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Cypriol Oil or Nagarmotha",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Initio Parfums Prives High Frequency"
+    },
+    {
+      "name": "Jul et Mad Paris Aqua Sextius"
+    },
+    {
+      "name": "Arabian Oud Zumorod"
+    },
+    {
+      "name": "Nest Madagascar Vanilla"
+    },
+    {
+      "name": "Rania J Musc Moschus"
+    },
+    {
+      "name": "Ralph Lauren Polo"
+    },
+    {
+      "name": "Bvlgari Rose Goldea"
+    },
+    {
+      "name": "Maison Alhambra Jean Lowe Immortal"
+    },
+    {
+      "name": "Lattafa Perfumes Tharwah Gold"
+    },
+    {
+      "name": "Juliette Has A Gun Not A Perfume"
+    },
+    {
+      "name": "Kheir Fragrance House 7 Minutes"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

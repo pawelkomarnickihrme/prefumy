@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Rock'n Soul JAFRA",
+  "brand": "JAFRA",
+  "description": "Rock'n Soul by JAFRA is a Aromatic Fougere fragrance for men. Rock'n Soul was launched in 2014. Top notes are Grapefruit and Green Apple; middle notes are Cedar, Geranium and Vetiver; base notes are Patchouli and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37505.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Green Apple"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "Geranium",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ajmal Jewel Of Kimberly"
+    },
+    {
+      "name": "BDK Parfums 312 Saint-Honoré"
+    },
+    {
+      "name": "Grimoire Parfums Nephilim"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Qaed Al Fursan"
+    },
+    {
+      "name": "Thomas Kosmala Nº4 Neon"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '87"
+    },
+    {
+      "name": "Une Nuit Nomade Fleur des Fleurs"
+    },
+    {
+      "name": "Initio Parfums Prives Can't Get Enough"
+    },
+    {
+      "name": "Roja Dove Diaghilev"
+    },
+    {
+      "name": "Calvin Klein My Euphoria"
+    },
+    {
+      "name": "Commodity Milk +"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 100.0,
+    "summer": 40.0,
+    "fall": 20.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,140 @@
+{
+  "perfumeName": "Philos Creso",
+  "brand": "Creso",
+  "description": "Philos by Creso is a fragrance for women and men. Top notes are Rose and Davana; middle notes are Patchouli, Violet, Cloves and Pine Tree; base notes are White Musk, Vanilla, Berry Fruits and Ambergris.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64755.jpg",
+  "rating": 4.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Davana"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Violet",
+      "Cloves",
+      "Pine Tree"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Vanilla",
+      "Berry Fruits",
+      "Ambergris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Salvatore Ferragamo F by Ferragamo Black"
+    },
+    {
+      "name": "Zara Sugar Foam"
+    },
+    {
+      "name": "Zoologist Perfumes Rhinoceros Edition 2020"
+    },
+    {
+      "name": "Universal Flowering Holy Hell"
+    },
+    {
+      "name": "Tauer Perfumes L'Air Des Alpes Suisses"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Idle Cut-Continuum"
+    },
+    {
+      "name": "Coach Coach Gold"
+    },
+    {
+      "name": "Natura Vôvó"
+    },
+    {
+      "name": "Armaf Club De Nuit Urban Elixir"
+    },
+    {
+      "name": "Burberry Hero Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Uden",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Laudano Nero",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "LONG BOARD",
+      "brand": "MiN NEW YORK"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Alexandria II",
+      "brand": "Xerjoff"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 66.6667,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Super high quality fragrance. Sweet Jammy Rose with an ink like note. Similar to Portrait of a Lady."
+  ]
+}

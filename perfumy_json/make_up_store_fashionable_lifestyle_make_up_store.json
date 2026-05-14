@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Fashionable Lifestyle Make Up Store",
+  "brand": "Make Up Store",
+  "description": "Fashionable Lifestyle by Make Up Store is a Floral Fruity fragrance for women. Top notes are Pear and Lemon; middle notes are Green Notes, Violet and Lily; base notes are Sea Notes and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26426.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Green Notes",
+      "Violet",
+      "Lily"
+    ],
+    "baseNotes": [
+      "Sea Notes",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Falconé Perfumes Symphony Melody"
+    },
+    {
+      "name": "Natura Essencial Atrai"
+    },
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Armaf Odyssey Mandarin Sky"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 God of Fire"
+    },
+    {
+      "name": "Amouage Opus V – Woods Symphony"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "Louis Vuitton Les Sables Roses"
+    },
+    {
+      "name": "Sorce Strings of Light in the Forest"
+    },
+    {
+      "name": "Aesop Above Us, Steorra"
+    },
+    {
+      "name": "Philosophy Amazing Grace Snow Globe"
+    },
+    {
+      "name": "Natalie Noor LAIL"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

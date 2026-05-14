@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Cherry Crush HelloHelen",
+  "brand": "HelloHelen",
+  "description": "Cherry Crush by HelloHelen is a Floral Fruity fragrance for women. This is a new fragrance. Cherry Crush was launched in 2024. The nose behind this fragrance is Helen Nechyporuk. Top notes are Cherry, Lemon and Almond; middle notes are Rose, Patchouli and Orange Blossom; base notes are Vetiver and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97656.jpg",
+  "rating": 2.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Cherry",
+      "Lemon",
+      "Almond"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Patchouli",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Amouage Opus XIV – Royal Tobacco"
+    },
+    {
+      "name": "Arabiyat Prestige Uhud"
+    },
+    {
+      "name": "Reeh Al Madinah Rubesse"
+    },
+    {
+      "name": "Sarah Baker Perfumes Atlante"
+    },
+    {
+      "name": "Un Monde Nouveau Satan Instinct"
+    },
+    {
+      "name": "Ahmed Al Maghribi Oud Couture"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Paradise Garden"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Eau de Parfum Radiante"
+    },
+    {
+      "name": "Naughton & Wilson Old Money"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa 67"
+    },
+    {
+      "name": "Etat Libre d'Orange Frustration"
+    },
+    {
+      "name": "Afnan 9pm"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Rozovyj Rose",
+      "brand": "Novaa Zara The New Dawn"
+    },
+    {
+      "name": "Make Perfume Not War",
+      "brand": "Histoires de Parfums"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Winter Beach Scent by the Sea",
+  "brand": "Scent by the Sea",
+  "description": "Winter Beach by Scent by the Sea is a Aromatic Aquatic fragrance for women and men. Winter Beach was launched in 2010.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33531.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Roja Dove Diaghilev"
+    },
+    {
+      "name": "Calvin Klein My Euphoria"
+    },
+    {
+      "name": "Commodity Milk +"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Revlon Charlie Red"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Sisley Eau du Soir"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "PARIS CORNER North Stag Expressions IV QUATRE"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

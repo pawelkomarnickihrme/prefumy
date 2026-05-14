@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Floral Folli Follie",
+  "brand": "Folli Follie",
+  "description": "Floral by Folli Follie is a Floral Fruity Gourmand fragrance for women. Floral was launched in 2018. Top notes are Black Currant and Apricot; middle note is Rose; base note is Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51286.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Black Currant",
+      "Apricot"
+    ],
+    "heartNotes": [
+      "Rose"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "House of Brandt Guava Sorbet"
+    },
+    {
+      "name": "Lattafa Perfumes Yara"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Dreams"
+    },
+    {
+      "name": "Bon Parfumeur 502 Iris Cartagena"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Ahmed Al Maghribi Kaaf"
+    },
+    {
+      "name": "Francesca Bianchi Sticky Fingers"
+    },
+    {
+      "name": "Khadlaj Perfumes Azure Velvet"
+    },
+    {
+      "name": "House of Brandt London Fog"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Original Penguin Ice Blue"
+    },
+    {
+      "name": "Régime des Fleurs Chloë Sevigny Little Flower"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Si Rose Signature",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

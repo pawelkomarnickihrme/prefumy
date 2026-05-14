@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Legend Gulf Orchid",
+  "brand": "Gulf Orchid",
+  "description": "Legend by Gulf Orchid is a Woody Aromatic fragrance for men. Legend was launched in 2022. Top notes are Bergamot and Pepper; middle notes are Juniper Berries, Lavender and Cashmeran; base notes are Cedarwood, Musk and Amber. Legend Eau de Parfum is a woody aromatic fragrance that brings a warm, brilliant, and invigorating sensation. The fragrance features a trio of warm cedarwood oil, amber, and musk as its signature base, building up in a fresh and luminous crescendo. The vibrant opening of bergamot blends with pepper and juniper berries, creating an intense fusion of profound sensuality. The heart notes of lavender and cashmeran harmonize with bold juniper berry notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95916.jpg",
+  "rating": 3.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Juniper Berries",
+      "Lavender",
+      "Cashmeran"
+    ],
+    "baseNotes": [
+      "Cedarwood",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Khair Confection"
+    },
+    {
+      "name": "Orlov Paris Flame of Gold"
+    },
+    {
+      "name": "Gucci Gucci Rush"
+    },
+    {
+      "name": "Frederic Malle Carnal Flower"
+    },
+    {
+      "name": "Better World Fragrance House Summer Mink"
+    },
+    {
+      "name": "Khadlaj Perfumes La Fede Aura Manga Splash"
+    },
+    {
+      "name": "Chris Collins African Rooibos"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Asdaaf Ameerat Al Arab Prive Rose"
+    },
+    {
+      "name": "ŌURTE HEY BITCH!"
+    },
+    {
+      "name": "Parfums Dusita Melodie de L'Amour"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Sedley",
+      "brand": "Parfums de Marly"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

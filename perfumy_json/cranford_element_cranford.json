@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Element Cranford",
+  "brand": "Cranford",
+  "description": "Element by Cranford is a Oriental Woody fragrance for women and men. Top notes are Cardamom, Nutmeg, Angelica and Coffee; middle notes are Nutmeg, Cedar, Patchouli, Tobacco and Incense; base notes are Caramel and Balsamic Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89663.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Nutmeg",
+      "Angelica",
+      "Coffee"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Cedar",
+      "Patchouli",
+      "Tobacco",
+      "Incense"
+    ],
+    "baseNotes": [
+      "Caramel",
+      "Balsamic Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ormaie L'ivree Bleue"
+    },
+    {
+      "name": "Granado Expedição"
+    },
+    {
+      "name": "Creed Virgin Island Water 2007"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Clean Whipped Cherry"
+    },
+    {
+      "name": "Zimaya Mazaaj"
+    },
+    {
+      "name": "Sorce Ephemera"
+    },
+    {
+      "name": "Billie Eilish Eilish"
+    },
+    {
+      "name": "Maison Martin Margiela Under The Lemon Tree"
+    },
+    {
+      "name": "Maïssa Parfums Jardin de Baltchik"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum Boisée"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Intoxicated",
+      "brand": "By Kilian"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 66.6667,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

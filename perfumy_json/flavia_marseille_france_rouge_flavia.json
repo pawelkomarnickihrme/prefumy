@@ -1,0 +1,211 @@
+{
+  "perfumeName": "Marseille France Rouge Flavia",
+  "brand": "Flavia",
+  "description": "Marseille France Rouge by Flavia is a fragrance for women and men. Top notes are Incense, Cinnamon, Green Apple, Nutmeg, Saffron and White Pear; middle notes are Vanilla, Jasmine and Patchouli; base notes are Tobacco, White Musk, Amber, Guaiac Wood, Sandalwood and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.85221.jpg",
+  "rating": 4.2,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Incense",
+      "Cinnamon",
+      "Green Apple",
+      "Nutmeg",
+      "Saffron",
+      "White Pear"
+    ],
+    "heartNotes": [
+      "Vanilla",
+      "Jasmine",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Tobacco",
+      "White Musk",
+      "Amber",
+      "Guaiac Wood",
+      "Sandalwood",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Mancera Xplicit Vanilla"
+    },
+    {
+      "name": "Jinkoh Store Ambre Noir"
+    },
+    {
+      "name": "Kenzo Cèdre Secret"
+    },
+    {
+      "name": "Xerjoff P.33 Blank Page Edition"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Forte Bosca Vanilla"
+    },
+    {
+      "name": "PARIS CORNER Marshmallow Blush"
+    },
+    {
+      "name": "Memo Paris Flam"
+    },
+    {
+      "name": "Chanel Bleu de Chanel"
+    },
+    {
+      "name": "Armaf Odyssey Revolution"
+    },
+    {
+      "name": "Gissah La Luna"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Kismet Magic",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Supremacy Collector's Edition Pour Homme",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Détour Noir",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Supremacy Not Only Intense",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Turathi Blue",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Maahir Legacy",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Tobacco Leaf",
+      "brand": "Just Jack"
+    },
+    {
+      "name": "Liam",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Khamrah Qahwa",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Hercules",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Nasheet",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Hayaati Al Maleky",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Noir Endurance",
+      "brand": "Just Jack"
+    },
+    {
+      "name": "Ansaam Silver",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Hunter Killer Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Exclusif Tabac",
+      "brand": "Maison Alhambra"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 3,
+    "eternal": 5,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 3,
+    "male": 6,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 3,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 16.6667,
+    "fall": 83.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 83.3333,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 3,
+    "enormous": 6,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

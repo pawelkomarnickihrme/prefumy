@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Aroma Profundo Masca Parfums",
+  "brand": "Masca Parfums",
+  "description": "Aroma Profundo by Masca Parfums is a fragrance for women and men. This is a new fragrance. Aroma Profundo was launched in 2024. The nose behind this fragrance is Paolo Cerizza. Top notes are Yellow Mandarin, Orange and Salt; middle notes are Red Poppy, Jasmine and Ozonic notes; base notes are White Amber, Patchouli, Oakmoss and Amberwood. Aroma Profundo by Masca Parfums is a fragrance that balances freshness and warmth, offering an olfactory experience that enhances emotions. The scent opens with vibrant freshness from Yellow Mandarin and Orange zest, evolving into ethereal notes with Red Poppy and Jasmine. The base features comforting White Amber, Oakmoss, Patchouli, and Amber Woods, creating an intriguing sensuality.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.102138.jpg",
+  "rating": 1.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Yellow Mandarin",
+      "Orange",
+      "Salt"
+    ],
+    "heartNotes": [
+      "Red Poppy",
+      "Jasmine",
+      "Ozonic notes"
+    ],
+    "baseNotes": [
+      "White Amber",
+      "Patchouli",
+      "Oakmoss",
+      "Amberwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Amouage Memoir Woman"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Maïssa Parfums Tobacco"
+    },
+    {
+      "name": "Lush Super Milk"
+    },
+    {
+      "name": "The Eyes Are Always There Abduction"
+    },
+    {
+      "name": "Maïssa Parfums Oud Sakura"
+    },
+    {
+      "name": "Afnan Highness White"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa 67"
+    },
+    {
+      "name": "Binaurale Supersolid"
+    },
+    {
+      "name": "The Merchant of Venice Queen of The Night"
+    },
+    {
+      "name": "Lush Sticky Dates"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

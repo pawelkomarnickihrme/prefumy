@@ -1,0 +1,135 @@
+{
+  "perfumeName": "Crystal Bloom Blissful Breeze Jill Stuart",
+  "brand": "Jill Stuart",
+  "description": "Crystal Bloom Blissful Breeze by Jill Stuart is a Floral fragrance for women. Crystal Bloom Blissful Breeze was launched in 2018. Top notes are Apple, Bergamot, Sweet Pea and Pineapple; middle notes are Lily-of-the-Valley, Rose, Freesia, Magnolia and Jasmine; base notes are Musk, Tulle Accord and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49014.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Bergamot",
+      "Sweet Pea",
+      "Pineapple"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Rose",
+      "Freesia",
+      "Magnolia",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Tulle Accord",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mind Games Opera Mate"
+    },
+    {
+      "name": "Zimaya Sharaf The Club"
+    },
+    {
+      "name": "Initio Parfums Prives Musk Therapy"
+    },
+    {
+      "name": "Loree Rodkin Gothic II"
+    },
+    {
+      "name": "Tom Ford Noir Extreme"
+    },
+    {
+      "name": "Lush Turmeric Latte Perfume"
+    },
+    {
+      "name": "Maison Francis Kurkdjian APOM Pour Femme"
+    },
+    {
+      "name": "Sorce Ephemera"
+    },
+    {
+      "name": "Lush Super Fairy"
+    },
+    {
+      "name": "DedCool Milk"
+    },
+    {
+      "name": "Nishane Nefs"
+    },
+    {
+      "name": "Santa Maria Novella Acqua di Sicilia"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Blissful Moments",
+      "brand": "House Of Sillage"
+    },
+    {
+      "name": "Mademoiselle Amour",
+      "brand": "Fragonard"
+    },
+    {
+      "name": "Chloe Roses de Chloe",
+      "brand": "Chloe"
+    },
+    {
+      "name": "Pois de Senteur",
+      "brand": "Fragonard"
+    },
+    {
+      "name": "Blooming Passion",
+      "brand": "Penthouse"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 40.0,
+    "spring": 100.0,
+    "summer": 80.0,
+    "fall": 60.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

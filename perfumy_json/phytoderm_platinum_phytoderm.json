@@ -1,0 +1,215 @@
+{
+  "perfumeName": "Platinum Phytoderm",
+  "brand": "Phytoderm",
+  "description": "Platinum by Phytoderm is a Woody Aromatic fragrance for men. Platinum was launched in 2019. Top notes are Mint, Apple, Lemon and Sage; middle notes are Pineapple, Plum, Cinnamon, Lavender and Black Pepper; base notes are Leather, Vanilla, Cedar, Patchouli, Tobacco and Iso E Super.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61346.jpg",
+  "rating": 4.5,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Mint",
+      "Apple",
+      "Lemon",
+      "Sage"
+    ],
+    "heartNotes": [
+      "Pineapple",
+      "Plum",
+      "Cinnamon",
+      "Lavender",
+      "Black Pepper"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Vanilla",
+      "Cedar",
+      "Patchouli",
+      "Tobacco",
+      "Iso E Super"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "In The Box Terra"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Filippo Sorcinelli ENEA"
+    },
+    {
+      "name": "FOMOWA Paris Moonwalk SeaCoco"
+    },
+    {
+      "name": "Dark Tales Yaga"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Bath & Body Works Covered In Roses"
+    },
+    {
+      "name": "Amouage Jubilation 40 Man"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Armaf Legesi Homme"
+    },
+    {
+      "name": "Mugler Angel"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Homem",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Essence",
+      "brand": "Natura"
+    },
+    {
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Malbec",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Dark Temptation",
+      "brand": "AXE"
+    },
+    {
+      "name": "Egeo Bomb Black",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Kaiak",
+      "brand": "Natura"
+    },
+    {
+      "name": "Club 6",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Egeo Bomb For Him Caramel",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "CH Men Prive",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Peace",
+      "brand": "AXE"
+    },
+    {
+      "name": "Humor 6 Paz e Humor",
+      "brand": "Natura"
+    },
+    {
+      "name": "Malbec Magnetic",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Malbec Black",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Fierce",
+      "brand": "Abercrombie & Fitch"
+    },
+    {
+      "name": "Club 6 Voyage",
+      "brand": "Eudora"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Wanted",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Narcizo Strong",
+      "brand": "Abelha Rainha"
+    },
+    {
+      "name": "Yves Saint Laurent Kouros Silver",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Mercedes Benz CLUB",
+      "brand": "Mercedes Benz"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 7,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 5,
+    "male": 2,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 11.1111,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 55.5556,
+    "night": 88.8889,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 7,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

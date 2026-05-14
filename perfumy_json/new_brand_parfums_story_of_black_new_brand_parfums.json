@@ -1,0 +1,135 @@
+{
+  "perfumeName": "Story of Black New Brand Parfums",
+  "brand": "New Brand Parfums",
+  "description": "Story of Black by New Brand Parfums is a Aromatic Fruity fragrance for men. Story of Black was launched in 2020. Top notes are Lavender, Tangerine and Pineapple; middle notes are Red Fruits, Dried Fruits and Apple; base note is Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74020.jpg",
+  "rating": 3.89,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Tangerine",
+      "Pineapple"
+    ],
+    "heartNotes": [
+      "Red Fruits",
+      "Dried Fruits",
+      "Apple"
+    ],
+    "baseNotes": [
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Molten Caramel"
+    },
+    {
+      "name": "Maison Martin Margiela Autumn Vibes"
+    },
+    {
+      "name": "Lattafa Perfumes Ana Abiyedh Leather"
+    },
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Banoffi"
+    },
+    {
+      "name": "Azzaro Chrome Legend"
+    },
+    {
+      "name": "Maison Martin Margiela Under The Lemon Tree"
+    },
+    {
+      "name": "Argos Bacio Immortale"
+    },
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Maison Martin Margiela By the Fireplace"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Pistache"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "1 Million Parfum",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Enigma Blend",
+      "brand": "In The Box"
+    },
+    {
+      "name": "Kaiak Aero",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Legend Calligraphy Edition",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Legend",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Silver Man",
+      "brand": "Jeanne Arthes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 3,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 10,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 7,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 37.5,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 37.5,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

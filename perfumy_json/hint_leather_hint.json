@@ -1,0 +1,156 @@
+{
+  "perfumeName": "Leather Hint",
+  "brand": "Hint",
+  "description": "Leather by Hint is a fragrance for women and men. This is a new fragrance. Leather was launched in 2024. Top notes are Cardamom and Violet; middle notes are Cedarwood, Leather and Orris; base notes are Sandalwood, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93296.jpg",
+  "rating": 4.0,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Violet"
+    ],
+    "heartNotes": [
+      "Cedarwood",
+      "Leather",
+      "Orris"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Cartier La Panthere"
+    },
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "Zimaya INEKAS LUNA"
+    },
+    {
+      "name": "Byredo Oud Immortel"
+    },
+    {
+      "name": "Pana Dora Skadi"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Mischief Academy Hansel & Gretel"
+    },
+    {
+      "name": "Hermès Hermessence Ambre Narguile"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Noir Ambre"
+    },
+    {
+      "name": "Mugler Angel"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Mugler Alien Eau de Toilette"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Layton",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Wulóng Chá",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Alpha",
+      "brand": "HMNS"
+    },
+    {
+      "name": "Princess of Java",
+      "brand": "Project 1945"
+    },
+    {
+      "name": "Revered Oud",
+      "brand": "Kahf"
+    },
+    {
+      "name": "Koko Kink",
+      "brand": "Mine. Perfumery"
+    },
+    {
+      "name": "Metaverse",
+      "brand": "Hint"
+    },
+    {
+      "name": "S.O.T.B.",
+      "brand": "SAFF & Co."
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Santal 33",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Ombre Leather 2018",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 5,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 5,
+    "moreMale": 3,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 4,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 87.5,
+    "spring": 25.0,
+    "summer": 12.5,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 37.5,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 7,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

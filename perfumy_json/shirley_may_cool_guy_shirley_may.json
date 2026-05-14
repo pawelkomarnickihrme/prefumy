@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Cool Guy Shirley May",
+  "brand": "Shirley May",
+  "description": "Cool Guy by Shirley May is a Citrus fragrance for men. Top notes are Mandarin Orange, Birch Leaf, Bergamot and Green Notes; middle notes are Pepper, Cedar, Violet, Juniper Berries and Sandalwood; base notes are Vanilla, Amber, Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25742.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Birch Leaf",
+      "Bergamot",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Pepper",
+      "Cedar",
+      "Violet",
+      "Juniper Berries",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "BDK Parfums Tubereuse Imperiale"
+    },
+    {
+      "name": "Philosophy Snow Angel"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    },
+    {
+      "name": "Van Cleef & Arpels Orchidée Vanille"
+    },
+    {
+      "name": "Aquolina Pink Sugar Red Velvet"
+    },
+    {
+      "name": "Ledda 20 Bourbon Brûlée"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Cool Play",
+      "brand": "Lacoste Fragrances"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

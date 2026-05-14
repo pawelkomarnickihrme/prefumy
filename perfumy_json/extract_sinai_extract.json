@@ -1,0 +1,105 @@
+{
+  "perfumeName": "Sinai Extract",
+  "brand": "Extract",
+  "description": "Sinai by Extract is a fragrance for women. Sinai was launched in 2022. Top notes are Raspberry and Lemon Verbena; middle note is White Flowers; base notes are Patchouli, Amber and Sugar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83718.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Lemon Verbena"
+    ],
+    "heartNotes": [
+      "White Flowers"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amber",
+      "Sugar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Classique Xmas Limited Edition"
+    },
+    {
+      "name": "Tom Ford Santal Blush"
+    },
+    {
+      "name": "Chanel Chance Eau de Parfum"
+    },
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Candy"
+    },
+    {
+      "name": "Salvatore Ferragamo Uomo Salvatore Ferragamo"
+    },
+    {
+      "name": "Paris Hilton Iconic"
+    },
+    {
+      "name": "Maison Martin Margiela Matcha Meditation"
+    },
+    {
+      "name": "Rasasi Fattan"
+    },
+    {
+      "name": "Maison Alhambra The Artist No. 2"
+    },
+    {
+      "name": "Chloé Nomade"
+    },
+    {
+      "name": "Zara Deep Temptation"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

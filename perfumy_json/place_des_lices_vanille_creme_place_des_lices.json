@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Vanille Creme Place des Lices",
+  "brand": "Place des Lices",
+  "description": "Vanille Creme by Place des Lices is a Oriental Vanilla fragrance for women and men. Vanille Creme was launched in 2017. Top notes are Coconut and Heliotrope; middle note is Sugar; base notes are Vanilla, Guaiac Wood and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46745.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Coconut",
+      "Heliotrope"
+    ],
+    "heartNotes": [
+      "Sugar"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Guaiac Wood",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "Place des LicesSafran Gourmand"
+    },
+    {
+      "name": "Place des LicesRose au Sucre"
+    },
+    {
+      "name": "Place des LicesPomme Amoris"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

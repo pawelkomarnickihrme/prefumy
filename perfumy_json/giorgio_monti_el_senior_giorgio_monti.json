@@ -1,0 +1,112 @@
+{
+  "perfumeName": "El Senior Giorgio Monti",
+  "brand": "Giorgio Monti",
+  "description": "El Senior by Giorgio Monti is a Oriental Fougere fragrance for men. Top notes are Bergamot and Lavender; middle note is Geranium; base notes are Oakmoss and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19294.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bvlgari Mon Jasmin Noir L'Elixir Eau de Parfum"
+    },
+    {
+      "name": "Ex Nihilo French Affair"
+    },
+    {
+      "name": "Hilde Soliani Il Tempo Delle..."
+    },
+    {
+      "name": "Amouage Incense Rori"
+    },
+    {
+      "name": "Byredo Bal d'Afrique"
+    },
+    {
+      "name": "Sorce A Witch's Valentine"
+    },
+    {
+      "name": "Bath & Body Works On The Waves"
+    },
+    {
+      "name": "Imaginary Authors A Whiff of Wafflecone"
+    },
+    {
+      "name": "Zielinski & Rozen Pink Pepper, Elemi, Cinnamon, Leather"
+    },
+    {
+      "name": "Penhaligon's The Omniscient Mr Thompson"
+    },
+    {
+      "name": "Black Phoenix Alchemy Lab Dorian"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Poudree"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Zidan",
+      "brand": "Al Rehab"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 6,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

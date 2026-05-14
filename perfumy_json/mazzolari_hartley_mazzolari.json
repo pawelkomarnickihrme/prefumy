@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Hartley Mazzolari",
+  "brand": "Mazzolari",
+  "description": "Hartley by Mazzolari is a fragrance for women and men. Hartley was launched in 2014. Top notes are Bergamot and Lemon; middle notes are Jasmine, Rosemary and Lavender; base notes are Cedar, Patchouli and Sandalwood. Top Note: Bergamot, Lemon Heart Note: Jasmine, Rosemary, Lavender Tail Notes: Sandalwood, Patchouly, Cedar",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92383.jpg",
+  "rating": 5.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Rosemary",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hermès Eau de Basilic Pourpre"
+    },
+    {
+      "name": "PARIS CORNER Khair Confection"
+    },
+    {
+      "name": "Jean Jacques Vivier Signature"
+    },
+    {
+      "name": "Shmeem Elegant"
+    },
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Lattafa Perfumes Mayar"
+    },
+    {
+      "name": "Chambre52 Contre Ta Peau"
+    },
+    {
+      "name": "Le Monde Gourmand Fraise Fouettée"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "Baruti Chai"
+    },
+    {
+      "name": "Byredo Tobacco Mandarin"
+    },
+    {
+      "name": "Nasomatto Sadonaso"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Reflection Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 3,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

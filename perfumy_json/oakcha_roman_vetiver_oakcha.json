@@ -1,0 +1,125 @@
+{
+  "perfumeName": "Roman Vetiver Oakcha",
+  "brand": "Oakcha",
+  "description": "Roman Vetiver by Oakcha is a fragrance for women and men. Top notes are Eucalyptus, Bergamot, Lemon and Apple; middle notes are Sandalwood, Cyclamen, Cinnamon, Coconut and Plum; base notes are Patchouli, Vanilla, Vetiver, Amber and Musk. Roman Vetiver starts with a refreshing blend of Bergamot, Lemon, Apple, and Eucalyptus, transitions into a heart of Plum, Cinnamon, and Sandalwood, and settles into a warm base of Tonka Bean, Vanilla, and Musk. This scent masterfully balances fruity vibrance with a deep, musky allure. Oakcha's Barbershop Collection embodies the essence of a classic barbershop experience. Crafted by master perfumers, this line features fragrances reminiscent of fresh cuts and soothing aftershaves, blended with the warm undertones of wood and leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93048.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Eucalyptus",
+      "Bergamot",
+      "Lemon",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Sandalwood",
+      "Cyclamen",
+      "Cinnamon",
+      "Coconut",
+      "Plum"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Vetiver",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ghost Purity"
+    },
+    {
+      "name": "Dior Le Nectar de J'Adore"
+    },
+    {
+      "name": "Burberry Touch for Men"
+    },
+    {
+      "name": "Aaron Terence Hughes Hard Candy Elixir"
+    },
+    {
+      "name": "Hugo Boss Hugo Red"
+    },
+    {
+      "name": "Al-Rehab Tajal Aroosah"
+    },
+    {
+      "name": "Hermès Jour d’Hermes Gardenia"
+    },
+    {
+      "name": "Maison Alhambra Rose Origami"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Metallic Musk"
+    },
+    {
+      "name": "Lacoste Fragrances Style in Play"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 God of Fire"
+    },
+    {
+      "name": "French Connection UK Connect Him"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "A Barbershop On Fire",
+      "brand": "The Dua Brand"
+    },
+    {
+      "name": "Burning Barbershop",
+      "brand": "DS Durga"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

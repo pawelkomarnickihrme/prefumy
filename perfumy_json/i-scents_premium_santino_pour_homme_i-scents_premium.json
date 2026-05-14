@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Santino Pour Homme I-Scents Premium",
+  "brand": "I-Scents Premium",
+  "description": "Santino Pour Homme by I-Scents Premium is a Leather fragrance for men. Santino Pour Homme was launched in 2020. Top notes are Blueberry and Bergamot; middle notes are Chocolate, Roasted Coffee Beans and Hazelnut; base notes are Cedar and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71744.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Blueberry",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Chocolate",
+      "Roasted Coffee Beans",
+      "Hazelnut"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Khadlaj Perfumes Azure Velvet"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Al Haramain Perfumes Amber Oud Aqua Dubai"
+    },
+    {
+      "name": "Hot Topic The Twilight Saga Edward & Bella"
+    },
+    {
+      "name": "Cartier La Panthere"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Armaf Club de Nuit Bling"
+    },
+    {
+      "name": "Azzaro Chrome Legend"
+    },
+    {
+      "name": "Bath & Body Works Fairytale"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Que Chimba!"
+    },
+    {
+      "name": "Delta Goodrem Night"
+    },
+    {
+      "name": "Byredo Oud Immortel"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vintage",
+      "brand": "John Varvatos"
+    },
+    {
+      "name": "Eternity For Men",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Valentino Uomo",
+      "brand": "Valentino"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 4,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 33.3333,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

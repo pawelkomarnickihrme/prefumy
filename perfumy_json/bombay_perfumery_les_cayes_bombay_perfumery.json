@@ -1,0 +1,133 @@
+{
+  "perfumeName": "Les Cayes Bombay Perfumery",
+  "brand": "Bombay Perfumery",
+  "description": "Les Cayes by Bombay Perfumery is a Woody Aromatic fragrance for men. Les Cayes was launched in 2016. Top notes are Grapefruit, Lemon and Bergamot; middle notes are Nutmeg, Cedar and Guaiac Wood; base notes are Vetiver, Clary Sage and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.43726.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Cedar",
+      "Guaiac Wood"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Clary Sage",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Camara Perfumes Velvet Candy"
+    },
+    {
+      "name": "The Merchant of Venice Venetian Jade"
+    },
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Arabiyat Prestige Nayel Her Majesty"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods"
+    },
+    {
+      "name": "Elizabeth Arden Green Tea"
+    },
+    {
+      "name": "Welton London Keemun Eau de Parfum"
+    },
+    {
+      "name": "Lush No Way To Say Goodbye"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "La Perla Possibilities"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Vetiver",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Grey Vetiver",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 40.0,
+    "spring": 80.0,
+    "summer": 20.0,
+    "fall": 40.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Vetiver Galimard",
+  "brand": "Galimard",
+  "description": "Vetiver by Galimard is a fragrance for women and men. Vetiver was launched in 2021.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93886.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Roja Dove Diaghilev"
+    },
+    {
+      "name": "Parfum d'Empire Ambre Russe"
+    },
+    {
+      "name": "Dior Sauvage"
+    },
+    {
+      "name": "Acqua di Parma Osmanthus Eau de Parfum"
+    },
+    {
+      "name": "Snif Gentle Reminder"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Elie Saab Le Parfum in White"
+    },
+    {
+      "name": "Snif Hazel Split"
+    },
+    {
+      "name": "Bohoboco Coffee White Flowers"
+    },
+    {
+      "name": "Al Wataniah Khayaali"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Oud Satin Mood"
+    },
+    {
+      "name": "LR Pseudonym"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

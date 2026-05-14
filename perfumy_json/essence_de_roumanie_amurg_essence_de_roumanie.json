@@ -1,0 +1,126 @@
+{
+  "perfumeName": "Amurg Essence de Roumanie",
+  "brand": "Essence de Roumanie",
+  "description": "Amurg by Essence de Roumanie is a Floral fragrance for women and men. Amurg was launched in 2020. Top notes are Honey, Honeysuckle, Pink Pepper and Hyacinth; middle notes are Lime (Linden) Blossom, Tobacco Blossom and Lily; base notes are Resins and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77218.jpg",
+  "rating": 4.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Honey",
+      "Honeysuckle",
+      "Pink Pepper",
+      "Hyacinth"
+    ],
+    "heartNotes": [
+      "Lime (Linden) Blossom",
+      "Tobacco Blossom",
+      "Lily"
+    ],
+    "baseNotes": [
+      "Resins",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chris Collins Lust Oud Delice"
+    },
+    {
+      "name": "Amouage Honour Man"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Intense"
+    },
+    {
+      "name": "Dior J'adore"
+    },
+    {
+      "name": "Mugler Alien Goddess"
+    },
+    {
+      "name": "Versace Versace Pour Homme Dylan Blue"
+    },
+    {
+      "name": "Estée Lauder Azurée"
+    },
+    {
+      "name": "Hugo Boss Hugo Dark Blue"
+    },
+    {
+      "name": "Zoologist Perfumes Nightingale"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Sora Dora Mallow"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Dolce Amalfi",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 40.0,
+    "spring": 80.0,
+    "summer": 60.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 40.0,
+    "night": 60.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "This frag is this house's version of the \"thick, sweet, resinous tobacco scent\" - and a damn good one at that. Package could be better, but I'm surprised by the quality of the juice inside"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "perfumeName": "Diehard Man Estiara",
+  "brand": "Estiara",
+  "description": "Diehard Man by Estiara is a Aromatic Fougere fragrance for men. Top notes are Verbena, Mint, Basil and Rosemary; middle notes are Pineapple, Juniper and Coriander; base notes are Angelica, Cardamom and Wormwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27778.jpg",
+  "rating": 4.0,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Verbena",
+      "Mint",
+      "Basil",
+      "Rosemary"
+    ],
+    "heartNotes": [
+      "Pineapple",
+      "Juniper",
+      "Coriander"
+    ],
+    "baseNotes": [
+      "Angelica",
+      "Cardamom",
+      "Wormwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "BDK Parfums Vanille Caviar"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Dirty Rice"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Jorum Studio Healing Berry"
+    },
+    {
+      "name": "Pierre Guillaume Paris L'Eau Guerriere 20"
+    },
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez for Him Bleu Noir"
+    },
+    {
+      "name": "Nest Balinese Coconut Perfume Oil"
+    },
+    {
+      "name": "Rouge Bunny Rouge Embers"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Touch for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Aqva Pour Homme",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "1881 Men",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Nautica Voyage",
+      "brand": "Nautica"
+    },
+    {
+      "name": "Sculpture Homme",
+      "brand": "Nikos"
+    },
+    {
+      "name": "Aramis",
+      "brand": "Aramis"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Terre d'Hermes Eau Tres Fraiche",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Givenchy pour Homme",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Vetiver",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Boucheron Pour Homme",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Jaipur Homme",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Eau Sauvage Extreme",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dune Pour Homme",
+      "brand": "Dior"
+    },
+    {
+      "name": "Versace L'Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "A*Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "L'Eau Bleue d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Black Walnut",
+      "brand": "Banana Republic"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Green Irish Tweed",
+      "brand": "Creed"
+    },
+    {
+      "name": "Scuderia Ferrari Scuderia Club",
+      "brand": "Ferrari"
+    },
+    {
+      "name": "Tres Nuit",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Marbert Man Pure",
+      "brand": "Marbert"
+    },
+    {
+      "name": "Green Irish Tobacco",
+      "brand": "Happyland"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 6,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 80.0,
+    "summer": 80.0,
+    "fall": 40.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 9,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

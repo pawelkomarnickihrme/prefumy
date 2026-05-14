@@ -1,0 +1,118 @@
+{
+  "perfumeName": "London Calling C&A",
+  "brand": "C&A",
+  "description": "London Calling by C&A is a Woody Floral Musk fragrance for men. Top notes are Mahogany, Sage, Bergamot, Lemon and Sea Salt; middle notes are Nutmeg, Peach, Jasmine, Lily-of-the-Valley, Rose and Pine; base notes are Sandalwood, Amber, Musk, Moss and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.47914.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Mahogany",
+      "Sage",
+      "Bergamot",
+      "Lemon",
+      "Sea Salt"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Peach",
+      "Jasmine",
+      "Lily-of-the-Valley",
+      "Rose",
+      "Pine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Amber",
+      "Musk",
+      "Moss",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Penhaligon's The Impudent Cousin Matthew"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club Elixir"
+    },
+    {
+      "name": "Histoires de Parfums 1725"
+    },
+    {
+      "name": "Ex Nihilo Blue Talisman"
+    },
+    {
+      "name": "Valentino Valentino Donna Born In Roma Intense"
+    },
+    {
+      "name": "Maison Alhambra Decadent Wonder"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Le Parfum"
+    },
+    {
+      "name": "Burberry Oud Storm"
+    },
+    {
+      "name": "Xerjoff Erba Gold"
+    },
+    {
+      "name": "Memo Paris African Leather"
+    },
+    {
+      "name": "Gisada Ambassador Men"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

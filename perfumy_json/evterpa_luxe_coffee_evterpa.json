@@ -1,0 +1,101 @@
+{
+  "perfumeName": "Luxe Coffee Evterpa",
+  "brand": "Evterpa",
+  "description": "Luxe Coffee by Evterpa is a Oriental Spicy fragrance for men. Top notes are Bergamot, Grapefruit, Coriander and Basil; middle notes are Sequoia, Cardamom, Ginger and Orange Blossom; base notes are Patchouli, Musk, Cedar and Tobacco.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36304.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Grapefruit",
+      "Coriander",
+      "Basil"
+    ],
+    "heartNotes": [
+      "Sequoia",
+      "Cardamom",
+      "Ginger",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Musk",
+      "Cedar",
+      "Tobacco"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Avon Honey Bee"
+    },
+    {
+      "name": "Nusuk Al Mukhtalif Signature"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '76"
+    },
+    {
+      "name": "Le Labo Gaiac 10 Tokyo"
+    },
+    {
+      "name": "The Dua Brand Dua Boy"
+    },
+    {
+      "name": "Coty Emeraude"
+    },
+    {
+      "name": "Byredo Black Saffron"
+    },
+    {
+      "name": "Atyab Al Marshoud Marshoud 4 White"
+    },
+    {
+      "name": "Avon Christian Lacroix Rouge"
+    },
+    {
+      "name": "Hot Topic The Twilight Saga Edward & Bella"
+    },
+    {
+      "name": "Michael Malul London South Slope"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

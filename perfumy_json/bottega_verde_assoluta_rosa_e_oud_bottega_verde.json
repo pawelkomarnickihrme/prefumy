@@ -1,0 +1,128 @@
+{
+  "perfumeName": "Assoluta Rosa e Oud Bottega Verde",
+  "brand": "Bottega Verde",
+  "description": "Assoluta Rosa e Oud by Bottega Verde is a Oriental Floral fragrance for women. This is a new fragrance. Assoluta Rosa e Oud was launched in 2024. Top note is Rose; middle notes are Oud, Ambergris and Saffron; base notes are Tonka Bean, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101063.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Rose"
+    ],
+    "heartNotes": [
+      "Oud",
+      "Ambergris",
+      "Saffron"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Chance Eau Splendide"
+    },
+    {
+      "name": "BellaVita Oud Gold"
+    },
+    {
+      "name": "Afnan Turathi Blue"
+    },
+    {
+      "name": "Snif Hot Cakes"
+    },
+    {
+      "name": "OUAI Rue St Honore"
+    },
+    {
+      "name": "Maison Martin Margiela When the Rain Stops"
+    },
+    {
+      "name": "Mancera Aoud Lemon Mint"
+    },
+    {
+      "name": "Ariana Grande God Is A Woman"
+    },
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Kenzo Kenzo Homme Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Intense Cafe",
+      "brand": "Montale"
+    },
+    {
+      "name": "Arabians Tonka",
+      "brand": "Montale"
+    },
+    {
+      "name": "G OUD",
+      "brand": "Helan"
+    },
+    {
+      "name": "Carmina",
+      "brand": "Creed"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "beautiful rose/oud combo with a saffron hint that makes me melt 😫"
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "perfumeName": "Aquamarine Revlon",
+  "brand": "Revlon",
+  "description": "Aquamarine by Revlon is a Floral Aldehyde fragrance for women. Aquamarine was launched in 1946. Top notes are Aldehydes, Lily, Freesia, Bergamot and Citruses; middle notes are Ylang-Ylang, Rose, Jasmine, Cloves, Aromatic Notes, Galbanum and Honey; base notes are Tobacco, Amber, Oakmoss, Patchouli, Vetiver, Vanilla, Sandalwood and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77040.jpg",
+  "rating": 4.22,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Aldehydes",
+      "Lily",
+      "Freesia",
+      "Bergamot",
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Rose",
+      "Jasmine",
+      "Cloves",
+      "Aromatic Notes",
+      "Galbanum",
+      "Honey"
+    ],
+    "baseNotes": [
+      "Tobacco",
+      "Amber",
+      "Oakmoss",
+      "Patchouli",
+      "Vetiver",
+      "Vanilla",
+      "Sandalwood",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Solstice Scents Blossom Jam Tea Cakes"
+    },
+    {
+      "name": "Malin+Goetz Strawberry"
+    },
+    {
+      "name": "Malin+Goetz Leather"
+    },
+    {
+      "name": "Aaron Terence Hughes Tabac"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Rasasi Fattan"
+    },
+    {
+      "name": "Guerlain Fève Gourmande"
+    },
+    {
+      "name": "Van Cleef & Arpels Van Cleef & Arpels pour Homme"
+    },
+    {
+      "name": "Thomas Kosmala Après l’Amour"
+    },
+    {
+      "name": "Ormaie Tableau Parisien"
+    },
+    {
+      "name": "Jupilò Dominus"
+    },
+    {
+      "name": "Armaf Odyssey Mandarin Sky"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Youth-Dew",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Emeraude",
+      "brand": "Coty"
+    },
+    {
+      "name": "Un Jardin en Méditerranée",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Chypre Mousse",
+      "brand": "Oriza L. Legrand"
+    },
+    {
+      "name": "Khadine",
+      "brand": "Yardley"
+    },
+    {
+      "name": "Intimate",
+      "brand": "Revlon"
+    },
+    {
+      "name": "Après L'Ondée Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Fille en Aiguilles",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "The Dark Heart of Old Havana",
+      "brand": "4160 Tuesdays"
+    },
+    {
+      "name": "Eau de Courreges (new)",
+      "brand": "Courrèges"
+    },
+    {
+      "name": "L'Air du Temps",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Edwardian Bouquet",
+      "brand": "Floris"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Ciara",
+      "brand": "Revlon"
+    },
+    {
+      "name": "Ma Griffe Eau de Parfum (Vintage)",
+      "brand": "Carven"
+    },
+    {
+      "name": "Sunset Hour",
+      "brand": "Goldfield & Banks Australia"
+    },
+    {
+      "name": "Bal à Versailles",
+      "brand": "Jean Desprez"
+    },
+    {
+      "name": "Equipage",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Lust",
+      "brand": "Lush"
+    },
+    {
+      "name": "Poupee",
+      "brand": "Rochas"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "L Air du Temps",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "L Air du Temps Eau de Parfum",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Youth Dew",
+      "brand": "Estee Lauder"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 4,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 83.3333,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "I remember my mother having this. To a child's notes, it was sensory overload that instantly morphs into screechy. I imagine like other popular frags of that era (Emeraude, Ambush, Cinnabar), they were formulated this way because everyone smoked everywhere and their noses were so dulled that companies had to make perfumes this strong and with aldehydes for people to smell them. Nowadays they're often too complex and overpowering for people. What I can recall about what I remembered it smelling like then and comparing it to how I would describe it now would be that it would be pleasant to wear if it were less concentrated.",
+    "My bottle is light blue rubber coated. I suspect 1950s because it doesn’t have a zip code. I’m getting elements of the notes listed, but it primarily smells like band aids. (!!) I don’t know if this means the bottle is off, or what."
+  ]
+}

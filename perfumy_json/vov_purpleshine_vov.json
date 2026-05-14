@@ -1,0 +1,98 @@
+{
+  "perfumeName": "Purpleshine VOV",
+  "brand": "VOV",
+  "description": "Purpleshine by VOV is a Floral fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34673.jpg",
+  "rating": 3.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rare Beauty Rare"
+    },
+    {
+      "name": "Le Chameau Arabia Al Oud"
+    },
+    {
+      "name": "Jaguar Jaguar For Men Oud"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba"
+    },
+    {
+      "name": "Scents of Wood Mycelium in Chestnut"
+    },
+    {
+      "name": "Bond No 9 Saks Fifth Avenue for Her"
+    },
+    {
+      "name": "Pepe Jeans London Addictive Indulgence For Her"
+    },
+    {
+      "name": "Maison Alhambra Cerulean Blue"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2025"
+    },
+    {
+      "name": "Azzaro The Most Wanted"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

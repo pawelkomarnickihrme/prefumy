@@ -1,0 +1,197 @@
+{
+  "perfumeName": "His Highness The Royal Perfume",
+  "brand": "The Royal Perfume",
+  "description": "His Highness by The Royal Perfume is a Oriental fragrance for men. His Highness was launched in 2014. Top notes are Saffron, Raspberry and Thyme; middle notes are Jasmine and Olibanum; base notes are Agarwood (Oud), Patchouli, Vanilla and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36645.jpg",
+  "rating": 4.62,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Raspberry",
+      "Thyme"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Olibanum"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Patchouli",
+      "Vanilla",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Van Cleef & Arpels Orchidée Vanille"
+    },
+    {
+      "name": "Aquolina Pink Sugar Red Velvet"
+    },
+    {
+      "name": "Ledda 20 Bourbon Brûlée"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    },
+    {
+      "name": "Givenchy Irresistible Givenchy"
+    },
+    {
+      "name": "Michael Malul London Zest+Vetiver"
+    },
+    {
+      "name": "Rare Beauty Rare"
+    },
+    {
+      "name": "Le Chameau Arabia Al Oud"
+    },
+    {
+      "name": "Jaguar Jaguar For Men Oud"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Jubilation XXV Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "1740 Marquis de Sade",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "XJ 1861 Zefiro",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Gao",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Layton Exclusif",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "The Library Collection Opus V",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Laylati (Afgano Puro)",
+      "brand": "Sospiro Perfumes"
+    },
+    {
+      "name": "More Than Words",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Fetish Pour Homme",
+      "brand": "Roja Dove"
+    },
+    {
+      "name": "Black Gemstone",
+      "brand": "Stéphane Humbert Lucas 777"
+    },
+    {
+      "name": "Hatkora Wood",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Rudis",
+      "brand": "Nobile 1942"
+    },
+    {
+      "name": "Bel Ami",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Narciso Rodriguez for Him",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Memoir Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Apple Brandy",
+      "brand": "By Kilian"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Tuscan Leather",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 4,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 4,
+    "enormous": 5,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

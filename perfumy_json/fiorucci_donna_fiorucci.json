@@ -1,0 +1,228 @@
+{
+  "perfumeName": "Donna Fiorucci",
+  "brand": "Fiorucci",
+  "description": "Donna by Fiorucci is a Oriental Floral fragrance for women. Donna was launched in 2012. Top notes are Orange Blossom, Neroli and Mandarin Orange; middle notes are Jasmine and Lily-of-the-Valley; base notes are Vanila, Sandalwood and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34219.jpg",
+  "rating": 3.9,
+  "ratingCount": 52,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Neroli",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Vanila",
+      "Sandalwood",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Dior Homme Parfum 2025"
+    },
+    {
+      "name": "Rabanne Invictus Victory Elixir"
+    },
+    {
+      "name": "Victoria's Secret Bare Vanilla"
+    },
+    {
+      "name": "Patek Maison Merakái Passion"
+    },
+    {
+      "name": "Phlur Strawberry Letter"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Ellis Brooklyn Guava Granita"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Extreme"
+    },
+    {
+      "name": "Ralph Lauren Polo Blue Parfum"
+    },
+    {
+      "name": "Prin Burmite Honey"
+    },
+    {
+      "name": "Mancera French Riviera"
+    },
+    {
+      "name": "Byredo Alto Astral"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Egeo Choc",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Far Away Infinity",
+      "brand": "Avon"
+    },
+    {
+      "name": "Thaty",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "212",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Gabriela Sabatini",
+      "brand": "Gabriela Sabatini"
+    },
+    {
+      "name": "Luna",
+      "brand": "Natura"
+    },
+    {
+      "name": "Acqua Fresca",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Make Me Fever Gold",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Floratta Cerejeira em Flor",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Pur Blanca Charm",
+      "brand": "Avon"
+    },
+    {
+      "name": "Una Artisan",
+      "brand": "Natura"
+    },
+    {
+      "name": "Far Away Gold",
+      "brand": "Avon"
+    },
+    {
+      "name": "Elysée Nuit",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Ma Chérie",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Gabriela Sabatini",
+      "brand": "Gabriela Sabatini"
+    },
+    {
+      "name": "Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Tabu Flores",
+      "brand": "Dana"
+    },
+    {
+      "name": "Limiar",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kalanit",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Giorgio",
+      "brand": "Giorgio Beverly Hills"
+    },
+    {
+      "name": "Icy Fantasy",
+      "brand": "Fiorucci"
+    },
+    {
+      "name": "Violeta",
+      "brand": "Natura"
+    },
+    {
+      "name": "Fancy Girl",
+      "brand": "Jessica Simpson"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 13,
+    "longLasting": 7,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 10,
+    "moreFemale": 3,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 8,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 58.8235,
+    "spring": 100.0,
+    "summer": 52.9412,
+    "fall": 52.9412,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 64.7059,
+    "night": 76.4706,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 17,
+    "strong": 8,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Muaná Phebo",
+  "brand": "Phebo",
+  "description": "Muaná by Phebo is a Woody Aromatic fragrance for men. Muaná was launched in 2012. Top notes are Lavender, Sage, Thyme, Nutmeg, Artemisia, Violet Leaves, Bergamot and Mandarin Orange; middle notes are Sandalowood, Cedar and Patchouli; base notes are Amber, Leather, Myrhh, Balsamic Vinegar, Tonka Bean and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25335.jpg",
+  "rating": 4.14,
+  "ratingCount": 28,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Sage",
+      "Thyme",
+      "Nutmeg",
+      "Artemisia",
+      "Violet Leaves",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Sandalowood",
+      "Cedar",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Leather",
+      "Myrhh",
+      "Balsamic Vinegar",
+      "Tonka Bean",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zimaya Zahir Gold"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Afnan 9am pour Femme"
+    },
+    {
+      "name": "Lush Lord of Misrule Body Spray"
+    },
+    {
+      "name": "Clive Christian Matsukita"
+    },
+    {
+      "name": "Victoria's Secret Body by Victoria 2002"
+    },
+    {
+      "name": "Omnia Profumi Platino"
+    },
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    },
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Limão Siciliano",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "CH Men Prive",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Individuel",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "CH Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Guamá",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Polo",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Âmbar",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Vetiver",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "L’Homme Idéal Cologne",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Miss Dior Cherie",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 4,
+    "moderate": 4,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 80.0,
+    "summer": 90.0,
+    "fall": 70.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

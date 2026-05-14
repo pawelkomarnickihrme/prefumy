@@ -1,0 +1,211 @@
+{
+  "perfumeName": "Velvet Oud MPF",
+  "brand": "MPF",
+  "description": "Velvet Oud by MPF is a Oriental fragrance for women and men. Top notes are Ylang-Ylang, Bergamot and Black Currant; middle notes are Orchid and Lotus; base notes are Patchouli, Vanilla, Sandalwood, Dark Chocolate, Vetiver and Olibanum.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36683.jpg",
+  "rating": 4.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Ylang-Ylang",
+      "Bergamot",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Orchid",
+      "Lotus"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Sandalwood",
+      "Dark Chocolate",
+      "Vetiver",
+      "Olibanum"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Cra-yon The Dusk Daze"
+    },
+    {
+      "name": "Parfums de Marly Galloway"
+    },
+    {
+      "name": "Lush Cardamom Coffee"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Lush Lust"
+    },
+    {
+      "name": "Day Three Midnight Raspberry"
+    },
+    {
+      "name": "JAFRA Meet Me In Dubai"
+    },
+    {
+      "name": "Rayhaan Tiger"
+    },
+    {
+      "name": "Merit Retrospect"
+    },
+    {
+      "name": "Burberry My Burberry Blush"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Armaf Club de Nuit Precieux I"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Acqua di Parma Blu Mediterraneo - Mandorlo di Sicilia",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Fille en Aiguilles",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Ambre Russe",
+      "brand": "Parfum d'Empire"
+    },
+    {
+      "name": "Nuit de Megeve",
+      "brand": "EIGHT & BOB"
+    },
+    {
+      "name": "Aoud Musk",
+      "brand": "Montale"
+    },
+    {
+      "name": "Traversee du Bosphore",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Black Intensitive Aoud",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Club de Nuit Intense",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Cuirs",
+      "brand": "Carner Barcelona"
+    },
+    {
+      "name": "The Library Collection Opus VI",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Amyris Homme",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Orchid Soleil",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Noir Pour Femme",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Honey Aoud",
+      "brand": "Montale"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Oud 24 Hours",
+      "brand": "Ard Al Zaafaran"
+    },
+    {
+      "name": "Black Orchid Eau de Toilette",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Ombre Nomade",
+      "brand": "Louis Vuitton"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

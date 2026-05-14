@@ -1,0 +1,152 @@
+{
+  "perfumeName": "Scandal Farmasi",
+  "brand": "Farmasi",
+  "description": "Scandal by Farmasi is a Floral Fruity Gourmand fragrance for women. Top notes are Orchid, Jasmine, Apricot and Cassis; middle notes are Honey, Heliotrope and Orange Blossom; base notes are Vanilla, Patchouli and Benzoin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.43604.jpg",
+  "rating": 3.6,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Orchid",
+      "Jasmine",
+      "Apricot",
+      "Cassis"
+    ],
+    "heartNotes": [
+      "Honey",
+      "Heliotrope",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Patchouli",
+      "Benzoin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff Ceylon"
+    },
+    {
+      "name": "Cerchi Nell’Acqua Gingerbread"
+    },
+    {
+      "name": "Jean Paul Gaultier La Belle Paradise Garden"
+    },
+    {
+      "name": "Guerlain Eau de Guerlain"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Dolce&Gabbana The One for Men Eau de Parfum"
+    },
+    {
+      "name": "Dior Spice Blend"
+    },
+    {
+      "name": "Burberry Burberry Brit"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Guerlain Cuir Intense"
+    },
+    {
+      "name": "Xerjoff Deified Tony Iommi Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Today",
+      "brand": "Avon"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Precious Eau de Parfum",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Summer White Sunset",
+      "brand": "Avon"
+    },
+    {
+      "name": "Pur Blanca Blush",
+      "brand": "Avon"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Little Black Dress",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fame",
+      "brand": "Lady Gaga"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 4,
+    "longLasting": 3,
+    "eternal": 3,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 27.2727,
+    "summer": 18.1818,
+    "fall": 63.6364,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 81.8182,
+    "night": 36.3636,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 3,
+    "enormous": 7,
+    "mostVoted": "enormous"
+  },
+  "review": [
+    "First, it's a nice fruity, but then it gets bad unfortuanately."
+  ]
+}

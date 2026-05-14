@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Classic Black Reserved",
+  "brand": "Reserved",
+  "description": "Classic Black by Reserved is a Woody Aromatic fragrance for men. Classic Black was launched in 2018.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64670.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Idle Cut-Continuum"
+    },
+    {
+      "name": "Coach Coach Gold"
+    },
+    {
+      "name": "Natura Vôvó"
+    },
+    {
+      "name": "Armaf Club De Nuit Urban Elixir"
+    },
+    {
+      "name": "Burberry Hero Eau de Parfum"
+    },
+    {
+      "name": "Narciso Rodriguez Pure Musc For Her"
+    },
+    {
+      "name": "Lost Tribe Pan’s Labyrinth"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "House of Brandt London Fog"
+    },
+    {
+      "name": "Dior Dior Homme 2020"
+    },
+    {
+      "name": "Jimmy Choo Jimmy Choo Man Ice"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

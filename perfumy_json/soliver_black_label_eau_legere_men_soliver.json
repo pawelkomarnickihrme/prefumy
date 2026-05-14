@@ -1,0 +1,133 @@
+{
+  "perfumeName": "Black Label Eau Legere Men s.Oliver",
+  "brand": "s.Oliver",
+  "description": "Black Label Eau Legere Men by s.Oliver is a Woody Aromatic fragrance for men. Black Label Eau Legere Men was launched in 2020. Top notes are Lime, Star Anise and Cardamom; middle notes are Lavender, Cedar Needles and Sea Notes; base notes are Patchouli, Amber and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.58587.jpg",
+  "rating": 3.33,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Star Anise",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Cedar Needles",
+      "Sea Notes"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amber",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Tubbees Cookies & Cream"
+    },
+    {
+      "name": "Khadlaj Perfumes Titan"
+    },
+    {
+      "name": "Baruti Mono No Aware"
+    },
+    {
+      "name": "Lancôme La Vie est Belle L'Elixir"
+    },
+    {
+      "name": "Kyse Perfumes Frangipane al Pistacchio"
+    },
+    {
+      "name": "Calvin Klein Obsession for Men"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Gulf Orchid Mango Ice"
+    },
+    {
+      "name": "MAISON ASRAR Rosé Absolute"
+    },
+    {
+      "name": "Fantôme Astaroth"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Forte Rosa Rossa"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Cabotine Rose",
+      "brand": "Grès"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Gentleman Cologne",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Valentino Uomo Born in Roma",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Mr Burberry Eau de Parfum",
+      "brand": "Burberry"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

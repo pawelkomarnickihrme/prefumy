@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Primavera a Firenze I Profumi di Firenze",
+  "brand": "I Profumi di Firenze",
+  "description": "Primavera a Firenze by I Profumi di Firenze is a Chypre Fruity fragrance for women and men. Top notes are Pineapple, Rhubarb and Lemon; middle notes are Wisteria, Lily-of-the-Valley, Rose, Cardamom and Geranium; base notes are Cedar and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55313.jpg",
+  "rating": 4.46,
+  "ratingCount": 24,
+  "notes": {
+    "topNotes": [
+      "Pineapple",
+      "Rhubarb",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Wisteria",
+      "Lily-of-the-Valley",
+      "Rose",
+      "Cardamom",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Swiss Arabian Rose and Patchouli"
+    },
+    {
+      "name": "Room 1015 Love-O-Matic"
+    },
+    {
+      "name": "Massimo Dutti Black Evening"
+    },
+    {
+      "name": "Lush Salty"
+    },
+    {
+      "name": "Reef Perfumes REEF 36"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Divine Spirituelle"
+    },
+    {
+      "name": "Ariana Grande R.E.M. Cherry Eclipse"
+    },
+    {
+      "name": "Grandeur Iconic Nuit Pour Homme"
+    },
+    {
+      "name": "Goldfield & Banks Australia Mystic Bliss"
+    },
+    {
+      "name": "Zara Immortal Vanilla"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Pour Homme Summer Vibes"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "A Song For The Rose Eau de Parfum",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Cio Cio San",
+      "brand": "MDCI Parfums"
+    },
+    {
+      "name": "Iris",
+      "brand": "Olibanum."
+    },
+    {
+      "name": "1740 Marquis de Sade",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "Cœur Fou",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "This Is Not A Blue Bottle 1.2",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "Civet",
+      "brand": "Zoologist Perfumes"
+    },
+    {
+      "name": "1941",
+      "brand": "I Profumi di Firenze"
+    },
+    {
+      "name": "7753 Unexpected Mona",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "Rosam",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "Snowy Owl",
+      "brand": "Zoologist Perfumes"
+    },
+    {
+      "name": "La Belle Helene",
+      "brand": "MDCI Parfums"
+    },
+    {
+      "name": "Et Voilà",
+      "brand": "Teo Cabanel"
+    },
+    {
+      "name": "Tonka Venezuela",
+      "brand": "The Merchant of Venice"
+    },
+    {
+      "name": "1725",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "1828",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "Caterina de' Medici",
+      "brand": "I Profumi di Firenze"
+    },
+    {
+      "name": "Barkhane",
+      "brand": "Teo Cabanel"
+    },
+    {
+      "name": "Veni",
+      "brand": "Histoires de Parfums"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Peonia Nobile",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "English Pear Freesia",
+      "brand": "Jo Malone London"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 7,
+    "eternal": 7,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 3,
+    "unisex": 8,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 10,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 53.3333,
+    "spring": 93.3333,
+    "summer": 80.0,
+    "fall": 80.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 5,
+    "enormous": 10,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

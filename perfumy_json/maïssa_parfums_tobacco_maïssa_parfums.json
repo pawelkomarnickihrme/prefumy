@@ -1,0 +1,228 @@
+{
+  "perfumeName": "Tobacco Maïssa Parfums",
+  "brand": "Maïssa Parfums",
+  "description": "Tobacco by Maïssa Parfums is a Aromatic Spicy fragrance for women and men. Tobacco was launched in 2022. Top notes are Clove, Ginger, Balsamic Notes and elemi; middle notes are Ceylon Cinnamon, Plum, Cistus Incanus and Heliotrope; base notes are Vanilla, Amberwood, Gourmand Accord and Lactones.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81559.jpg",
+  "rating": 3.69,
+  "ratingCount": 48,
+  "notes": {
+    "topNotes": [
+      "Clove",
+      "Ginger",
+      "Balsamic Notes",
+      "elemi"
+    ],
+    "heartNotes": [
+      "Ceylon Cinnamon",
+      "Plum",
+      "Cistus Incanus",
+      "Heliotrope"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amberwood",
+      "Gourmand Accord",
+      "Lactones"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giorgio Armani Acqua di Giò Profumo"
+    },
+    {
+      "name": "Burberry London for Men"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Macaron Bourbon"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Initio Parfums Prives Paragon"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud Aswad"
+    },
+    {
+      "name": "Cacharel Yes I Am"
+    },
+    {
+      "name": "O Boticário Malbec"
+    },
+    {
+      "name": "Juicy Couture Bye Bye Blues"
+    },
+    {
+      "name": "Cartier Oud Vanille"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You"
+    },
+    {
+      "name": "Une Nuit Nomade Ambre Khandjar"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Chocolate Greedy",
+      "brand": "Montale"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "La Tulipe",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Tobacco",
+      "brand": "Franck Boclet"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Basilica",
+      "brand": "Milano Fragranze"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Tobacco Mandarin",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Winter Palace",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Gypsy Water",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Mixed Emotions",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Limitless Shopping Via della Spiga",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Bake",
+      "brand": "Akro"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Blanche Bête",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Paragon",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Inflorescence",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Tobacco",
+      "brand": "Franck Boclet"
+    },
+    {
+      "name": "Arabesque",
+      "brand": "The Merchant of Venice"
+    },
+    {
+      "name": "Tabac Gourmand",
+      "brand": "Patrice Martin"
+    },
+    {
+      "name": "Tobacco Mandarin",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Spicydelice",
+      "brand": "J U S Parfums"
+    },
+    {
+      "name": "Vanilla Whisper",
+      "brand": "Angeline"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 8,
+    "longLasting": 7,
+    "eternal": 6,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 18,
+    "moreMale": 2,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 5,
+    "fair": 5,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 95.0,
+    "spring": 30.0,
+    "summer": 35.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 65.0,
+    "night": 75.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 5,
+    "strong": 11,
+    "enormous": 3,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "Opens very spicy, but settles quickly. If I had to guess the notes without looking them up, I'd say fruity honey + smoky tobacco.",
+    "Warm, spicy and sweet. Very much like TF's Tobacco Vanille.",
+    "It's a nice flavor. It's like TF tobacco, yes. But still different, more spicy to me. Surprisingly there is no tobacco in the pyramid, the story is about it. From the blotter, besides tobacco and vanilla, clove and cinnamon stand out brightly. And on myself, I can smell rum from an oak barrel. Today I went out for a walk in it, ran into a cafe to drink a cappuccino with cinnamon. And felt the full harmony of flavors)"
+  ]
+}

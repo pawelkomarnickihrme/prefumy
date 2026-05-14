@@ -1,0 +1,192 @@
+{
+  "perfumeName": "Candy Drops Honey Lemon Jeanne Arthes",
+  "brand": "Jeanne Arthes",
+  "description": "Candy Drops Honey Lemon by Jeanne Arthes is a fragrance for women. Candy Drops Honey Lemon was launched in 2015. Top notes are Lemon and Mandarin Orange; middle notes are Honey, Black Currant and Watermelon; base note is Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35727.jpg",
+  "rating": 3.5,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Honey",
+      "Black Currant",
+      "Watermelon"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Estée Lauder Bronze Goddess Nuit"
+    },
+    {
+      "name": "Khadlaj Perfumes Nuha Vanilla Pearl"
+    },
+    {
+      "name": "Régime des Fleurs Blood Spider Orchids 2025"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Yves Saint Laurent Y Eau de Parfum Intense"
+    },
+    {
+      "name": "Parfums de Marly Valaya"
+    },
+    {
+      "name": "Estée Lauder Bronze Goddess Aegea"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Dkhoon Emirates ALHILAL 37"
+    },
+    {
+      "name": "Ormonde Jayne Levant"
+    },
+    {
+      "name": "Bath & Body Works Into the Wild"
+    },
+    {
+      "name": "Gucci Gucci Rush"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Scarlett",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Opium Eau de Parfum 2009",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Gucci Guilty",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Dali Parfum de Toilette",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Eden",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Anais Anais",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eau du Soir",
+      "brand": "Sisley"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Incandessence",
+      "brand": "Avon"
+    },
+    {
+      "name": "L'Instant de Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Cassandra Blanc",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "Journey",
+      "brand": "Mary Kay"
+    },
+    {
+      "name": "L'Or de Torrente Eau de Parfum",
+      "brand": "Torrente"
+    },
+    {
+      "name": "Essence Pure Pour Femme",
+      "brand": "S.T. Dupont"
+    },
+    {
+      "name": "Ispahan",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Miel Citron Honey Lemon",
+      "brand": "L Occitane en Provence"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 75.0,
+    "summer": 25.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 5,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

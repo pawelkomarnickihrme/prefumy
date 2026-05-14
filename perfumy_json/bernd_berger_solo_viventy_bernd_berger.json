@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Solo Viventy Bernd Berger",
+  "brand": "Bernd Berger",
+  "description": "Solo Viventy by Bernd Berger is a Floral Fruity fragrance for women. Top notes are Green Notes and Peach; middle notes are Lily, Rose and Jasmine; base notes are Vanilla, Cedar and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24517.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Green Notes",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Lily",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Cedar",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Zoologist Perfumes Bat Edition 2020"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Mugler A*Men Pure Tonka"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    },
+    {
+      "name": "Mancera Velvet Vanilla"
+    },
+    {
+      "name": "Juicy Couture Couture La La"
+    },
+    {
+      "name": "Fine'ry. Not Another Cherry"
+    },
+    {
+      "name": "Guess Guess Dare"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Givenchy Hot Couture"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Baiser Vole",
+      "brand": "Cartier"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 33.3333,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

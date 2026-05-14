@@ -1,0 +1,125 @@
+{
+  "perfumeName": "Eau de Parfum Pétillante Verveine Durance en Provence",
+  "brand": "Durance en Provence",
+  "description": "Eau de Parfum Pétillante Verveine by Durance en Provence is a fragrance for women and men. Top notes are Citruses, Lemon and Lemon Leaf; middle notes are Verbena, Mandarin Orange and Jasmine; base notes are Ambergris, Yuzu and Geranium.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81453.jpg",
+  "rating": 3.67,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Citruses",
+      "Lemon",
+      "Lemon Leaf"
+    ],
+    "heartNotes": [
+      "Verbena",
+      "Mandarin Orange",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Yuzu",
+      "Geranium"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jo Malone London Mimosa & Cardamom"
+    },
+    {
+      "name": "Giorgio Beverly Hills Giorgio Blue"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Cherry Baby"
+    },
+    {
+      "name": "Carolina Herrera Good Girl"
+    },
+    {
+      "name": "Fabbrica Della Musa Île Bourbon"
+    },
+    {
+      "name": "Billie Eilish Eilish"
+    },
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Phlur Missing Person"
+    },
+    {
+      "name": "Britney Spears Private Show"
+    },
+    {
+      "name": "Swiss Arabian Vanilla 01"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "Bogue Lita"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "4711 Acqua Colonia Lemon & Ginger",
+      "brand": "4711"
+    },
+    {
+      "name": "4711 Acqua Colonia Lime & Nutmeg",
+      "brand": "4711"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Verveine",
+      "brand": "L Occitane en Provence"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

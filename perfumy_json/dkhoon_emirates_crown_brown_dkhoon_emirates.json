@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Crown Brown Dkhoon Emirates",
+  "brand": "Dkhoon Emirates",
+  "description": "Crown Brown by Dkhoon Emirates is a Oriental Vanilla fragrance for women and men. Crown Brown was launched in 2021. Top notes are Wild Berries, Pink Pepper and Tamarind; middle notes are Flowers, Black Violet and Cacao; base notes are Patchouli, Mimosa, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76471.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Wild Berries",
+      "Pink Pepper",
+      "Tamarind"
+    ],
+    "heartNotes": [
+      "Flowers",
+      "Black Violet",
+      "Cacao"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Mimosa",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jo Malone London Vetiver & Golden Vanilla"
+    },
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "Carolina Herrera Very Good Girl"
+    },
+    {
+      "name": "Alghabra Parfums Neva Winged Lions"
+    },
+    {
+      "name": "Zara Vanilla Collection 02: Unique, Hypnotic, Seductive"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Mancera Amore Caffè"
+    },
+    {
+      "name": "Zimaya Sharaf Divine"
+    },
+    {
+      "name": "Clue Perfumery Dandelion Butter"
+    },
+    {
+      "name": "Mango Linen Vanilla"
+    },
+    {
+      "name": "Body Fantasies Vanilla"
+    },
+    {
+      "name": "Mango Suede Cream"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

@@ -1,0 +1,209 @@
+{
+  "perfumeName": "Barista Legendary Fragrances",
+  "brand": "Legendary Fragrances",
+  "description": "Barista by Legendary Fragrances is a Oriental Vanilla fragrance for women and men. Top notes are Coffee, Cappuccino and Coffee blossom; middle notes are Roasted Coffee Beans, Sandalwood and Cedar; base notes are Cardamom, Dark Chocolate and Mahogany.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22896.jpg",
+  "rating": 3.84,
+  "ratingCount": 219,
+  "notes": {
+    "topNotes": [
+      "Coffee",
+      "Cappuccino",
+      "Coffee blossom"
+    ],
+    "heartNotes": [
+      "Roasted Coffee Beans",
+      "Sandalwood",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Cardamom",
+      "Dark Chocolate",
+      "Mahogany"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff Richwood"
+    },
+    {
+      "name": "Tom Ford Soleil Blanc"
+    },
+    {
+      "name": "Parfums de Marly Althaïr"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Infinite"
+    },
+    {
+      "name": "VÛRV Royce Black"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Salvador Dali Dali Parfum de Toilette"
+    },
+    {
+      "name": "Fragrance World Barakkat Satin Oud"
+    },
+    {
+      "name": "Afnan Supremacy Not Only Intense"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Toilette"
+    },
+    {
+      "name": "French Avenue Spectre Wraith"
+    },
+    {
+      "name": "Snif Hot Cakes"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Un Bois Vanille",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Back to Black",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Noir de Noir",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Chocolate Greedy",
+      "brand": "Montale"
+    },
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Plum Japonais",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Hermessence Ambre Narguile",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Enchanted Forest",
+      "brand": "The Vagabond Prince"
+    },
+    {
+      "name": "Spiritueuse Double Vanille",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Intense Cafe",
+      "brand": "Montale"
+    },
+    {
+      "name": "Five O'Clock Au Gingembre",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Jeux de Peau",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Mama Joe",
+      "brand": "Ganache Parfums"
+    },
+    {
+      "name": "Followed",
+      "brand": "Kerosene"
+    },
+    {
+      "name": "Chocolat",
+      "brand": "Il Profvmo"
+    },
+    {
+      "name": "Saint Julep",
+      "brand": "Imaginary Authors"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 8,
+    "weak": 10,
+    "moderate": 38,
+    "longLasting": 22,
+    "eternal": 15,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 4,
+    "unisex": 40,
+    "moreMale": 3,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 5,
+    "overpriced": 8,
+    "fair": 22,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 86.6667,
+    "spring": 20.0,
+    "summer": 13.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 70.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 22,
+    "moderate": 56,
+    "strong": 25,
+    "enormous": 19,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,103 @@
+{
+  "perfumeName": "Il France ILMIN Parfums",
+  "brand": "ILMIN Parfums",
+  "description": "Il France by ILMIN Parfums is a fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67948.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Diptyque Orphéon Eau de Parfum"
+    },
+    {
+      "name": "Cave Sunset Caramel"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '59"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Bouquet | 27 Eau de Parfum"
+    },
+    {
+      "name": "Eris Parfums Green Spell"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle"
+    },
+    {
+      "name": "Sol de Janeiro Rio Radiance"
+    },
+    {
+      "name": "Calvin Klein Euphoria"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Side Effect",
+      "brand": "Initio Parfums Prives"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

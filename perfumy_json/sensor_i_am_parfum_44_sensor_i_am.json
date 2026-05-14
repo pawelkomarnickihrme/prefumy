@@ -1,0 +1,102 @@
+{
+  "perfumeName": "Parfum 44 Sensor I Am",
+  "brand": "Sensor I Am",
+  "description": "Parfum 44 by Sensor I Am is a fragrance for women and men. Parfum 44 was launched in 2022. Top note is Orris; middle notes are Cedar and Violet; base note is Precious Woods.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72801.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Orris"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Precious Woods"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dossier Woody Sandalwood"
+    },
+    {
+      "name": "Louis Varel Extreme Rose"
+    },
+    {
+      "name": "Montblanc Legend"
+    },
+    {
+      "name": "Lattafa Perfumes Ajwaa"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "One Direction Our Moment"
+    },
+    {
+      "name": "MAISON ASRAR Muharib"
+    },
+    {
+      "name": "Alexandria Fragrances Hafez's Cigar"
+    },
+    {
+      "name": "Armaf Dubai Nights Umbra"
+    },
+    {
+      "name": "Henry Rose Jake's House"
+    },
+    {
+      "name": "Armaf Odyssey Go Mango"
+    },
+    {
+      "name": "Diptyque L'Ombre Dans L'Eau Eau de Toilette"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Le Vent Gerard Monet Parfums",
+  "brand": "Gerard Monet Parfums",
+  "description": "Le Vent by Gerard Monet Parfums is a fragrance for women. Le Vent was launched in 2018. Top notes are Bergamot, Litchi, Mandarin Orange and Peach; middle notes are Jasmine, Lily, Lily-of-the-Valley and Plum; base notes are Amber, Musk, Vanilla and Vetiver. \"Le Vent is an alluring and magnificent perfume designed for the woman who is an ultimate diva. The perfume is described as oriental floral and fruity, but the unexpected hint of plum creates a warm and sensual perfume.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49352.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Litchi",
+      "Mandarin Orange",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Lily",
+      "Lily-of-the-Valley",
+      "Plum"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk",
+      "Vanilla",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Scandal Pour Homme Absolu"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Loewe Agua Drop"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Bourbon"
+    },
+    {
+      "name": "Armaf Odyssey Aqua Edition"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Superz. Flamingo Fizz"
+    },
+    {
+      "name": "Versace Eros Energy"
+    },
+    {
+      "name": "Dossier Lost Americana"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    },
+    {
+      "name": "FZOTIC Five Squared"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

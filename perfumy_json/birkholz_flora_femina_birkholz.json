@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Flora Femina Birkholz",
+  "brand": "Birkholz",
+  "description": "Flora Femina by Birkholz is a Floral fragrance for women. Flora Femina was launched in 2017. Top notes are Tangerine and Water Lily; middle notes are White Lily, Apricot, Rose, Stephanotis and Black Currant; base notes are Musk and Light Amber. \"Flora Femina is a lovely homage to the living style, with facets as diverse as a flower ensemble: floral, powdery and fruity. The scent of flowers is in the air. A silk scarf delicately and intensely plays around the cleavage. A guest enters the Salon des Gantier - the best glove maker in Paris. Gently touching your fingers, curiously touching the soft fabric, which releases a slightly powdery-floral fragrance. The hand-made maker happily says goodbye to the guest with the finely scented accessories for the upcoming evening in the theater.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.59850.jpg",
+  "rating": 3.35,
+  "ratingCount": 26,
+  "notes": {
+    "topNotes": [
+      "Tangerine",
+      "Water Lily"
+    ],
+    "heartNotes": [
+      "White Lily",
+      "Apricot",
+      "Rose",
+      "Stephanotis",
+      "Black Currant"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Light Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jimmy Choo I Want Choo"
+    },
+    {
+      "name": "Lattafa Perfumes Qaa'ed"
+    },
+    {
+      "name": "Prada Prada Paradoxe Intense"
+    },
+    {
+      "name": "Le Labo Another 13"
+    },
+    {
+      "name": "Byredo Animalique"
+    },
+    {
+      "name": "Lake & Skye 11 11"
+    },
+    {
+      "name": "Tosca Tosca"
+    },
+    {
+      "name": "Tom Ford Ombré Leather Parfum"
+    },
+    {
+      "name": "Giorgio Armani Si Passione Red Musk"
+    },
+    {
+      "name": "Giorgio Armani Musc Shamal"
+    },
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "PARIS CORNER Vibrant Vetiver Delight"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Zen",
+      "brand": "Shiseido"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Butterfly Mind",
+      "brand": "State of Mind"
+    },
+    {
+      "name": "Weekend for Women",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Jasmin et Cigarette",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Blackberry & Bay",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Dear Polly",
+      "brand": "Vilhelm Parfumerie"
+    },
+    {
+      "name": "Néroli Amara",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Aqua Allegoria Mandarine Basilic",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Cruel Gardénia",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Extravagance d'Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "White Suede",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Acqua di Parma Magnolia Nobile",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Moonlight Patchouli",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Elixir Charnel Floral Romantique",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Eclat d Arpege",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Love Story",
+      "brand": "Chloe"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 3,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 75.0,
+    "summer": 100.0,
+    "fall": 25.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 6,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Reminds me a bit of hair salon shampoo, Bush-era conceptions of middle class luxury",
+    "Flora Femina is a perfume that I expected to be sweet and floral: instead it stays really realistic, light, slightly spicy, something clean and seductive, almost like the soft skin of a beautiful woman. It remains very intimate, but I believe that in this way it totally reflects what it wants to communicate to us, which is the beauty of simplicity, which very often stands out even in those with more constructed sides. Ethereal, elegant, with that slight spiciness that makes it jaunty. I really liked it.",
+    "I really like this perfume. It is feminine and so whimsical. However I think I have wasted my money. After an hour I can no smell it anymore. My friend tried as well and the same story. After an hour the smell of the fragrance is gone. Such a shame. The price performance ratio is really bad. For this price point I would expect something better",
+    "Flora Femina is a perfume that I expected to be sweet and floral: instead it stays really realistic, light, slightly spicy, something clean and seductive, almost like the soft skin of a beautiful woman. It remains very intimate, but I believe that in this way it totally reflects what it wants to communicate to us, which is the beauty of simplicity, which very often stands out even in those with more constructed sides. Ethereal, elegant, with that slight spiciness that makes it jaunty. I really liked it."
+  ]
+}

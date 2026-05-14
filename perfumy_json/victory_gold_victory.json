@@ -1,0 +1,129 @@
+{
+  "perfumeName": "Gold Victory",
+  "brand": "Victory",
+  "description": "Gold by Victory is a fragrance for women and men. Gold was launched in 2020. Top note is Grapefruit; middle notes are Ginger and Ambrette (Musk Mallow); base notes are Musk, Patchouli and Vetiver. A fragrance that masterfully weaves a tapestry of fresh and earthy notes, capturing a unique essence of sophistication. It opens with the zesty, invigorating freshness of grapefruit, a lively introduction that awakens the senses. As the scent evolves, the heart reveals a spicy warmth from ginger, harmoniously blended with the subtle, musky nuances of ambrette, creating an enticing, softly contrasting core. The fragrance then settles into a rich, earthy base where musk's sensual depth, patchouli's dark, woody character, and vetiver's smoky undertones unite, forming a long-lasting, deeply grounding finish. Gold is a scent that embodies a harmonious balance between freshness and depth, perfect for those who appreciate the art of subtlety in strength.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89325.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Ginger",
+      "Ambrette (Musk Mallow)"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Scandal Le Parfum"
+    },
+    {
+      "name": "Etat Libre d'Orange Rien Intense Incense"
+    },
+    {
+      "name": "Thin Wild Mercury Zuma, 1975"
+    },
+    {
+      "name": "French Avenue Sweet Paradise"
+    },
+    {
+      "name": "Lattafa Perfumes Petra"
+    },
+    {
+      "name": "Dior Sauvage Rare Blend"
+    },
+    {
+      "name": "Jean Paul Gaultier Classique Xmas Limited Edition"
+    },
+    {
+      "name": "Tom Ford Santal Blush"
+    },
+    {
+      "name": "Chanel Chance Eau de Parfum"
+    },
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Candy"
+    },
+    {
+      "name": "Salvatore Ferragamo Uomo Salvatore Ferragamo"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Tygar",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Arrakis",
+      "brand": "Spirit Of Kings"
+    },
+    {
+      "name": "Turathi Blue",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Black Forest",
+      "brand": "Al Ambra"
+    },
+    {
+      "name": "Kajal III",
+      "brand": "Kajal"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

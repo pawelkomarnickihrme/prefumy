@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Les Fleurs Azure Marine Nouveau Paris Perfume",
+  "brand": "Nouveau Paris Perfume",
+  "description": "Les Fleurs Azure Marine by Nouveau Paris Perfume is a Floral Aquatic fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21991.jpg",
+  "rating": 3.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "LuNiche Aziza Fig Yourself X Daniel René"
+    },
+    {
+      "name": "Chanel Allure Homme Sport Superleggera"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent For Him Magnetic"
+    },
+    {
+      "name": "Serge Lutens A La Nuit"
+    },
+    {
+      "name": "Valentino Valentino Uomo Born in Roma Ivory"
+    },
+    {
+      "name": "Executive Shaving Lomond"
+    },
+    {
+      "name": "Tom Ford Ébène Fumé"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Number One Intense"
+    },
+    {
+      "name": "Reserve En Afrique 1934 Vanille Mafonja"
+    },
+    {
+      "name": "DedCool Mochi Milk"
+    },
+    {
+      "name": "Hilde Soliani Che Gnoca"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Clean Rain",
+      "brand": "Clean"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Fiore dell Onda",
+      "brand": "L Erbolario"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

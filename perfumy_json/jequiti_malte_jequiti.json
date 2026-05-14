@@ -1,0 +1,220 @@
+{
+  "perfumeName": "Malte Jequiti",
+  "brand": "Jequiti",
+  "description": "Malte by Jequiti is a Woody Aromatic fragrance for men. Malte was launched in 2009. Top notes are Mandarin Orange, Violet Leaf, Bergamot, Raisin, Nutmeg and Clary Sage; middle notes are Cedar, Jasmine, Oakmoss, Lily-of-the-Valley and Transparent Woods; base notes are Amber, Sandalwood, Oak, Musk and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25204.jpg",
+  "rating": 4.1,
+  "ratingCount": 30,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Violet Leaf",
+      "Bergamot",
+      "Raisin",
+      "Nutmeg",
+      "Clary Sage"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "Jasmine",
+      "Oakmoss",
+      "Lily-of-the-Valley",
+      "Transparent Woods"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Sandalwood",
+      "Oak",
+      "Musk",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Alhambra Minérale"
+    },
+    {
+      "name": "Tauer Perfumes 05 Incense Extreme"
+    },
+    {
+      "name": "Gulf Orchid Sweet Heaven Ice"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Bath & Body Works Midnight Addiction"
+    },
+    {
+      "name": "Matiere Premiere Santal Austral"
+    },
+    {
+      "name": "Ajmal Jewel Of Kimberly"
+    },
+    {
+      "name": "BDK Parfums 312 Saint-Honoré"
+    },
+    {
+      "name": "Grimoire Parfums Nephilim"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Qaed Al Fursan"
+    },
+    {
+      "name": "Thomas Kosmala Nº4 Neon"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Blue Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Malbec",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Malbec Noir",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Exclusivo",
+      "brand": "Natura"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Homem",
+      "brand": "Natura"
+    },
+    {
+      "name": "Club 6",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Portinari",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Malbec Club Intenso",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Coffee Man",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Uomini",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Quasar Classic",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Connexion",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Uomini Sport",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Egeo",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Kaiak Aventura",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Pulse Action",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Boss Bottled Intense",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Malte Blend",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Blue Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Solo Loewe",
+      "brand": "Loewe"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 11,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 61.1111,
+    "spring": 55.5556,
+    "summer": 33.3333,
+    "fall": 55.5556,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 44.4444,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 4,
+    "strong": 10,
+    "enormous": 4,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

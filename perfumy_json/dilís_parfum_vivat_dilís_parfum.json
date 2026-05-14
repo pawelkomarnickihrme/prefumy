@@ -1,0 +1,189 @@
+{
+  "perfumeName": "Vivat Dilís Parfum",
+  "brand": "Dilís Parfum",
+  "description": "Vivat by Dilís Parfum is a Woody Aquatic fragrance for men. Vivat was launched in 2014. Top notes are Sea Notes, Grapefruit and Mandarin Orange; middle notes are Bay Leaf and Jasmine; base notes are Guaiac Wood, Patchouli, Amber and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.31023.jpg",
+  "rating": 4.0,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Sea Notes",
+      "Grapefruit",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Bay Leaf",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Guaiac Wood",
+      "Patchouli",
+      "Amber",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Asad Elixir"
+    },
+    {
+      "name": "Flavia Kiss Me for Women"
+    },
+    {
+      "name": "Xerjoff Torino24"
+    },
+    {
+      "name": "Amouage Jubilation 40 Man"
+    },
+    {
+      "name": "Le Labo Rose 31"
+    },
+    {
+      "name": "Maison Mataha Escapade Gourmande"
+    },
+    {
+      "name": "Serge Lutens Sa Majeste la Rose"
+    },
+    {
+      "name": "Roja Dove Elysium Noir"
+    },
+    {
+      "name": "Nasomatto Blamage"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Avon Today Tomorrow Always Radiance"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Perles De Lalique",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Lady Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Alatau",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Amber Elixir Crystal",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Sì Passione",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "J'ai Osé",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Passion Dance",
+      "brand": "Avon"
+    },
+    {
+      "name": "Elvie",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Promenade",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Dance",
+      "brand": "Shakira"
+    },
+    {
+      "name": "Sensual Jasmine",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Sublime Nature Tuberose",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Mon Evidence",
+      "brand": "Yves Rocher"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "212 VIP Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Invictus Aqua",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 4,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 60.0,
+    "summer": 100.0,
+    "fall": 80.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

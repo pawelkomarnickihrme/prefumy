@@ -1,0 +1,133 @@
+{
+  "perfumeName": "Flowerbomb Fairy Tale Viktor&Rolf",
+  "brand": "Viktor&Rolf",
+  "description": "Flowerbomb Fairy Tale by Viktor&Rolf is a Oriental Floral fragrance for women. Flowerbomb Fairy Tale was launched in 2013. Top notes are Bergamot and Tea; middle notes are Rose, Orchid, Freesia and Jasmine; base note is Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28996.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Tea"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Orchid",
+      "Freesia",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sol de Janeiro Cheirosa '39"
+    },
+    {
+      "name": "Mind Games Opera Mate"
+    },
+    {
+      "name": "MDCI Parfums Cio Cio San"
+    },
+    {
+      "name": "Montblanc Extreme Leather"
+    },
+    {
+      "name": "Solinotes Vanille"
+    },
+    {
+      "name": "French Avenue Atlantis Extrait"
+    },
+    {
+      "name": "Montale Intense Cafe"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Rayhaan Pacific Aura"
+    },
+    {
+      "name": "Zimaya Sharaf The Club"
+    },
+    {
+      "name": "Initio Parfums Prives Musk Therapy"
+    },
+    {
+      "name": "Loree Rodkin Gothic II"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Coco Mademoiselle Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor Rolf"
+    },
+    {
+      "name": "Coco Mademoiselle Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Coco Mademoiselle Intense",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Coco Mademoiselle Hair Mist 2023",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

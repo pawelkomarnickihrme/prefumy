@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Весенний Харьков - Kharkov in Spring Харьковская парфюмерно-косметическая фабрика - Kharkov perfume factory",
+  "brand": "Харьковская парфюмерно-косметическая фабрика - Kharkov perfume factory",
+  "description": "Весенний Харьков - Kharkov in Spring by Харьковская парфюмерно-косметическая фабрика - Kharkov perfume factory is a Floral Woody Musk fragrance for women. Top notes are Geranium and Ylang-Ylang; middle notes are Violet, Carnation and Leather; base notes are Amber, Synthetic Civet, Incense and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.60523.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Geranium",
+      "Ylang-Ylang"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Carnation",
+      "Leather"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Synthetic Civet",
+      "Incense",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Adi Ale Van Hai Hui Flower Power Extrait"
+    },
+    {
+      "name": "Zara Rose Gourmand For Her"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Tom Ford Soleil de Feu"
+    },
+    {
+      "name": "Lattafa Perfumes Maharjan Gold"
+    },
+    {
+      "name": "Nishane Nanshe"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Mauboussin Mauboussin Homme"
+    },
+    {
+      "name": "Victoria's Secret Bare"
+    },
+    {
+      "name": "Rasasi Shuhrah Pour Femme"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Non Binary",
+      "brand": "The Greek Perfumer"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

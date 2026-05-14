@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Francesca Bagirro",
+  "brand": "Bagirro",
+  "description": "Francesca by Bagirro is a Floral fragrance for women. Francesca was launched in 2019. The nose behind this fragrance is Umid Asadov.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.60218.jpg",
+  "rating": 3.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Oud Satin"
+    },
+    {
+      "name": "Frederic Malle Acne Studios"
+    },
+    {
+      "name": "Al-Rehab Spanish Vanilla Concentrated Perfume Oil"
+    },
+    {
+      "name": "Lattafa Perfumes King Of Arabia"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Guess Guess By Marciano"
+    },
+    {
+      "name": "Christian Audigier Ed Hardy Love & Luck"
+    },
+    {
+      "name": "Montale Black Musk"
+    },
+    {
+      "name": "Juliette Has A Gun Not A Perfume"
+    },
+    {
+      "name": "Yves Saint Laurent Babycat"
+    },
+    {
+      "name": "Mauboussin Mauboussin Homme"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Marla",
+      "brand": "Bagirro"
+    },
+    {
+      "name": "Red Leather",
+      "brand": "Bagirro"
+    },
+    {
+      "name": "Tuxedo Blue",
+      "brand": "Bagirro"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Neroli Orchidee",
+      "brand": "L Occitane en Provence"
+    },
+    {
+      "name": "Neroli Amara",
+      "brand": "Van Cleef Arpels"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 33.3333,
+    "summer": 66.6667,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 3,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Vis Essence de Roumanie",
+  "brand": "Essence de Roumanie",
+  "description": "Vis by Essence de Roumanie is a Leather fragrance for women and men. Vis was launched in 2020. Top notes are Pink Pepper, Snowdrops, Rose and Fir Resin; middle notes are Carnation, Leather and Violet; base notes are Oakmoss and Animal notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77225.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Snowdrops",
+      "Rose",
+      "Fir Resin"
+    ],
+    "heartNotes": [
+      "Carnation",
+      "Leather",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Animal notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chris Collins Lust Oud Delice"
+    },
+    {
+      "name": "Amouage Honour Man"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Intense"
+    },
+    {
+      "name": "Dior J'adore"
+    },
+    {
+      "name": "Mugler Alien Goddess"
+    },
+    {
+      "name": "Versace Versace Pour Homme Dylan Blue"
+    },
+    {
+      "name": "Estée Lauder Azurée"
+    },
+    {
+      "name": "Hugo Boss Hugo Dark Blue"
+    },
+    {
+      "name": "Zoologist Perfumes Nightingale"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Sora Dora Mallow"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Bambooshka The Saltworks Company",
+  "brand": "The Saltworks Company",
+  "description": "Bambooshka by The Saltworks Company is a Woody Aquatic fragrance for women and men. Bambooshka was launched in 2024. Top note is White Peach; middle note is Bamboo Leaf; base note is Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99791.jpg",
+  "rating": 2.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "White Peach"
+    ],
+    "heartNotes": [
+      "Bamboo Leaf"
+    ],
+    "baseNotes": [
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Drazad London Sweet Passion"
+    },
+    {
+      "name": "Spiritica Weon"
+    },
+    {
+      "name": "Versace Versace Man Eau Fraiche Extreme"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man Limited Edition Parfum"
+    },
+    {
+      "name": "Spiritica Suscepto"
+    },
+    {
+      "name": "Versace Versace Pour Homme"
+    },
+    {
+      "name": "Mallo ORA"
+    },
+    {
+      "name": "Estée Lauder Beautiful Magnolia Fleur"
+    },
+    {
+      "name": "Spiritica Atmayatra"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Maison Alhambra Sensual Vanilla"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Irish Leather",
+      "brand": "Memo Paris"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 3,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Gran Gala Rito",
+  "brand": "Rito",
+  "description": "Gran Gala by Rito is a fragrance for women and men. Gran Gala was launched in 2023. The nose behind this fragrance is Miguel Matos. Top notes are Sandalwood and Gardenia; middle notes are Tuberose and Coconut; base notes are Vetiver, Ambergris, Animal notes, Tonka Bean, Musk and Tobacco.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88296.jpg",
+  "rating": 4.29,
+  "ratingCount": 31,
+  "notes": {
+    "topNotes": [
+      "Sandalwood",
+      "Gardenia"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Coconut"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Ambergris",
+      "Animal notes",
+      "Tonka Bean",
+      "Musk",
+      "Tobacco"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Brown Girl Jane Carousel"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Mind Games Kingside"
+    },
+    {
+      "name": "Pineward Perfumes Mint Cocoa"
+    },
+    {
+      "name": "L'Atelier Parfum Tobacco Volute"
+    },
+    {
+      "name": "Imaginary Authors The Language Of Glaciers"
+    },
+    {
+      "name": "Serge Lutens Baptême du Feu"
+    },
+    {
+      "name": "Volaré Esta Oro"
+    },
+    {
+      "name": "Jessica Simpson Jessica Simpson (Signature)"
+    },
+    {
+      "name": "Maison Crivelli Oud Cadenza"
+    },
+    {
+      "name": "Maison Crivelli Oud Maracujá"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Oud Satin Mood",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Ishq",
+      "brand": "Anfas"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Side Effect",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Almaz",
+      "brand": "Kajal"
+    },
+    {
+      "name": "Hibiscus Mahajád",
+      "brand": "Maison Crivelli"
+    },
+    {
+      "name": "Oud Maracujá",
+      "brand": "Maison Crivelli"
+    },
+    {
+      "name": "Jubilation XXV Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Alhambra Oud",
+      "brand": "Ramon Monegal"
+    },
+    {
+      "name": "Sex-Sea",
+      "brand": "Lorenzo Pazzaglia"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Absolute Aphrodisiac",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Overture Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Megamare",
+      "brand": "Orto Parisi"
+    },
+    {
+      "name": "Mangonifiscent",
+      "brand": "Unique'e Luxury"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Eden",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Reflection Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Tubereuse Astrale",
+      "brand": "Maison Crivelli"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 5,
+    "longLasting": 9,
+    "eternal": 7,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 6,
+    "unisex": 12,
+    "moreMale": 3,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 8,
+    "overpriced": 8,
+    "fair": 5,
+    "goodQuality": 6,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 73.3333,
+    "summer": 53.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 6,
+    "strong": 11,
+    "enormous": 4,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

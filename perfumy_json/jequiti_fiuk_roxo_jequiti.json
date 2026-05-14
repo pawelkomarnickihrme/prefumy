@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Fiuk Roxo Jequiti",
+  "brand": "Jequiti",
+  "description": "Fiuk Roxo by Jequiti is a Aromatic Fruity fragrance for men. Fiuk Roxo was launched in 2012. Top note is Tropical Fruits; middle note is Lily-of-the-Valley; base note is Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75764.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Tropical Fruits"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zadig & Voltaire This is Her! Burning Love"
+    },
+    {
+      "name": "Lattafa Perfumes Opulent Oud"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "PARIS CORNER Qissa Delicious"
+    },
+    {
+      "name": "Narciso Rodriguez All Of Me"
+    },
+    {
+      "name": "Al-Rehab Choco Musk"
+    },
+    {
+      "name": "Meo Fusciuni 1# nota di viaggio (rites de passage) (2025)"
+    },
+    {
+      "name": "Lattafa Perfumes Oud Mood"
+    },
+    {
+      "name": "Pineward Perfumes White Fir"
+    },
+    {
+      "name": "Kayali Fragrances Vanilla | 28"
+    },
+    {
+      "name": "Laboratorio Olfattivo Vanagloria"
+    },
+    {
+      "name": "Solinotes Thé Matcha"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Viva la Juicy",
+      "brand": "Juicy Couture"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

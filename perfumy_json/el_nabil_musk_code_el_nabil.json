@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Musk Code El Nabil",
+  "brand": "El Nabil",
+  "description": "Musk Code by El Nabil is a Woody Aromatic fragrance for men. Top notes are Ginger and Lemon; middle note is Cardamom; base notes are Vetiver, Tonka Bean, Amberwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64922.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Ginger",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Tonka Bean",
+      "Amberwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Babycat"
+    },
+    {
+      "name": "Mauboussin Mauboussin Homme"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Hellenist À l’Ombre d'Artémis"
+    },
+    {
+      "name": "Salle Privée Le Temps Perdu"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Maison Alhambra Jean Lowe Azure"
+    },
+    {
+      "name": "Van Cleef & Arpels Gardenia Petale"
+    },
+    {
+      "name": "French Connection UK 3 Him"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Sorce A Witch's Valentine"
+    },
+    {
+      "name": "Jimmy Choo I Want Choo"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Wanted",
+      "brand": "Azzaro"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,240 @@
+{
+  "perfumeName": "Elfe d’Or Les Contes",
+  "brand": "Les Contes",
+  "description": "Elfe d’Or by Les Contes is a Chypre Floral fragrance for women. Elfe d’Or was launched in 2019. Top notes are Saffron and Jasmine; middle note is Cedar; base notes are French pastries and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63862.jpg",
+  "rating": 4.06,
+  "ratingCount": 110,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Jasmine"
+    ],
+    "heartNotes": [
+      "Cedar"
+    ],
+    "baseNotes": [
+      "French pastries",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rochas Moustache Eau de Parfum"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle Intense"
+    },
+    {
+      "name": "Louis Vuitton Cosmic Cloud"
+    },
+    {
+      "name": "Billie Eilish Eilish"
+    },
+    {
+      "name": "Glossier You Fleur"
+    },
+    {
+      "name": "Montale White Musk"
+    },
+    {
+      "name": "Fragrance Du Bois Minuit et Demi"
+    },
+    {
+      "name": "Louis Vuitton Attrape-Rêves"
+    },
+    {
+      "name": "Guerlain Fève Gourmande"
+    },
+    {
+      "name": "Atralia Sugar Mallow"
+    },
+    {
+      "name": "Paris Hilton Love Rush"
+    },
+    {
+      "name": "Guerlain Tobacco Honey"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "La Tulipe",
+      "brand": "Byredo"
+    },
+    {
+      "name": "PINK MOLéCULE 090.09",
+      "brand": "ZARKOPERFUME"
+    },
+    {
+      "name": "Not A Perfume",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Good Girl Gone Bad",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Tilia",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Fleur Narcotique",
+      "brand": "Ex Nihilo"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Interlude Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Baccarat Rouge 540 Extrait de Parfum",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Burberry Her",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Stramonio",
+      "brand": "V Canto"
+    },
+    {
+      "name": "Spirito Fiorentino",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Tinhare",
+      "brand": "Le Couvent Maison de Parfum"
+    },
+    {
+      "name": "Floral Musk",
+      "brand": "Attar Collection"
+    },
+    {
+      "name": "Instant Crush",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Trajan",
+      "brand": "Electimuss"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc Antoine Barrois"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 10,
+    "moderate": 26,
+    "longLasting": 22,
+    "eternal": 13,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 50,
+    "moreFemale": 11,
+    "unisex": 13,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 10,
+    "overpriced": 12,
+    "fair": 36,
+    "goodQuality": 4,
+    "excellentQuality": 4,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 54.7619,
+    "summer": 28.5714,
+    "fall": 92.8571,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 64.2857,
+    "night": 47.619,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 11,
+    "moderate": 29,
+    "strong": 25,
+    "enormous": 10,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Very similar to baccarat, but softer, even milky. Strange that it is not mentioned among her \"clones\". In my opinion, the golden elf repeats its notes to the maximum. Paradoxically, but it flies off the skin in an hour, leaving something inarticulate behind. It stays on clothes for 24 hours, then leaves it without a trace. I liked to wear this fragrance in winter. In summer my hand does not reach for it. It started to feel very sweet.",
+    "For a long time I couldn't find just such a fragrance. I heard it for the first time in the store and immediately bought it in Rive Gauche. I couldn't believe how delicious it was. Yes, yes, there is a similarity with bacora, but he does not smell of bandages and iodine. I can't tolerate bacora on myself as my skin is cold. This fragrance is gorgeous. There's musk complemented by sweetness and a touch of cedar, the combination is fabulous. Really a golden elf from a fairy tale brought this wonderful fragrance. It is very tasty, I am often asked what kind of fragrance it is. Everything in it is gorgeous, but here is for me one but, personally it seems to me not enough persistent. But if you compare it to the same Bakara or Thomas Kosmala, this fragrance is absolutely beautiful in its non-shouting image. There are fragrances that make my head hurt, like kasmala, cocaine, kirke, they remind me of Arabic perfumes. But Elf is a different story, it's a fragrance of luxury and gold🥰",
+    "The fragrance is so obviously baccarat that there is no thought of coincidence of olfactory associations. Inspired, no other way :) In fact, I'm fine with Baccarat itself, I'm not looking for clones. I wanted to try Elf when I saw the brand in the store and remembered that I saw a glimpse of this bottle in the blog of a celebrity that I like)). I was even a little disappointed, that's what it means to make a lot of thoughts about who could be suitable for what fragrance according to our personal assessments)))) As for the perfume itself, it didn't open on me too curiously. There is no sugar candy that Baccarat is good for. The citrus(?) dessert glimmered for a moment and disappeared. Then everything went back to the proverbial \"saffron-metal\" theme. It even sounded more interesting on the blotter, I think. I'll still definitely go to the brand though, I thought they had enough interesting stuff.",
+    "100% in my \"I don't know what I want.\" I do not find any similarities with Baccarat, except for a glimpse of a metallic note and dissolve. The name fully corresponds to the contents) Light, weightless elf water, but surprisingly persistent. Incredibly delicate jasmine (nothing in common with Mugler's), a thin thread of musk, a minimum of sterility, woods and sweet pollen 🥰 Everything is perfectly harmonious for my taste. It's like taking all my favorite perfumes, picking the best and mixing it all 😅 Gone on a binge🙈",
+    "I don't feel any resemblance to baccarat, even though the pyramids are similar. It's a completely different sound. Each is beautiful in its own way. Elfe d'Or is a very delicate, absolutely feminine, surprisingly tender and a little bit gourmand flavor. Delicious, light, tantalizing. A kind of sunny bunny:) a real golden elf! The freshness of the forest and flowers echoes with really first-class airy meringues, marshmallows, meringue.... Such perfume, in my opinion, will not suffocate, even if you pour it from head to toe:) Good for any season.",
+    "Similar, very similar to Rouge 540. Only more delicate, more sensual. A beautifully assembled fragrance. Saffron is delicate and jasmine is delicate. The musk is soft without being cloying. Gourmand notes are more refined, without sticky sugar, like the best cake. The characterization of the fragrance is top notch. The consultant put it on the blotter and I went for a familiar scent. That's how I fell into the golden web of fragrance. I like it better than Burberry Her, it is not so shouty. I will not buy, there is a fragrance in this direction in the collection.",
+    "It's candy canes, or cotton candy. Something from my childhood. The smell is sweet, dry, noble, rich. Similar to barberry heugh and bacara. But softer. Persistence is excellent, a couple of days on clothes, even began to look for an inscription about the concentration on the bottle: and suddenly perfume. Earlier with this nonsense was not familiar, but would love to try something else. I finish the review after almost two years of use: I reach thirty, and save money, I will definitely buy another bottle. Chic, clothes in the closet smells for weeks (really weeks), from the fall jacket smelled, took it out in March and even surprised. Airy, complimentary",
+    "I wore it for a day on my wrist, met it at the airport. After that I realized that it was mine. I ordered it on the brand's website, as it was not available in my city. They sent it in three days and also put a hand cream with samples. Now Golden Elf is my favorite! It's ringing, warm, feminine. I feel especially beautiful in it!",
+    "I was lucky enough to win a bottle of this fragrance! And here I got it) Immediately came to admire the bottle: high-quality glass, on the sides of the drawn outlines of angels, golden round cap. The perfume itself is gourmand, cozy and perfect for winter and the holidays! I smell the scent of lemon lollipops, delicious and zingy. A little later I hear lemon pastries and musk. It goes on me like this all day long, it's very long lasting.",
+    "The first spritz on the blotter and I was hit with cotton candy. \"No, totally not my thing!\" - I thought. But still there was something in this fragrance that in a few minutes I asked the consultant to apply the perfume on my skin. And that's where the magic began! On me it's not sweet, gourmand, yes, it is. But there is not that suffocating sweetness that distinguishes some perfumes. The jasmine is not audible on me, but the saffron is clear. After about an hour, it gives way to cedar and gourmand notes. I don't hear any musk. The fragrance is rich, elegant, Elvish. What I call \"the fragrance of a refined lady\" (in my opinion). Now for the staying power... Oh my gods, persistence on me was forbidden (again, in my opinion). One spray on my skin survived repeated hand washing, dishwashing, showering .... Going to bed with my hand washed to a squeak, I could feel the echoes of the fragrance. The sleeve of my sweater, where a few drops got in, smells even after washing. Needless to say, I left the store in an embrace with Golden Elf!!!"
+  ]
+}

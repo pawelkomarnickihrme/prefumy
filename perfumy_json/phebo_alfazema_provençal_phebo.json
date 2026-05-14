@@ -1,0 +1,128 @@
+{
+  "perfumeName": "Alfazema Provençal Phebo",
+  "brand": "Phebo",
+  "description": "Alfazema Provençal by Phebo is a Aromatic fragrance for women and men. Alfazema Provençal was launched in 2022.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72393.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "PheboLimão Siciliano"
+    },
+    {
+      "name": "PheboIsolda Cajueiro"
+    },
+    {
+      "name": "PheboNectarina da Andaluzia"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Carioca",
+      "brand": "Granado"
+    },
+    {
+      "name": "Bianco Latte",
+      "brand": "Giardini Di Toscana"
+    },
+    {
+      "name": "Aurora",
+      "brand": "Granado"
+    },
+    {
+      "name": "Citrus Brasilis",
+      "brand": "Granado"
+    },
+    {
+      "name": "Mon Paris",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Gabrielle",
+      "brand": "Chanel"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

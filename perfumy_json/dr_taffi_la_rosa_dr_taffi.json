@@ -1,0 +1,211 @@
+{
+  "perfumeName": "La Rosa Dr. Taffi",
+  "brand": "Dr. Taffi",
+  "description": "La Rosa by Dr. Taffi is a Floral fragrance for women and men. Top notes are Lemon, Coconut and Melon; middle notes are Rose and Peach Blossom; base notes are Woody Notes and Amber. \"Irresistible, noble and sweet like a rose petal. Intoxicates, with the white femininity of its heart of roses and peach blossom, every movement of the soul. The initial breath of fruits is a flight in the Bolgheri spring with soothing tones. It transmits harmony and desire to live with its trail of sweet woods.\" -Brand Website.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56522.jpg",
+  "rating": 3.79,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Coconut",
+      "Melon"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Peach Blossom"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Swiss Arabian Rose and Patchouli"
+    },
+    {
+      "name": "Room 1015 Love-O-Matic"
+    },
+    {
+      "name": "Massimo Dutti Black Evening"
+    },
+    {
+      "name": "Lush Salty"
+    },
+    {
+      "name": "Reef Perfumes REEF 36"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Divine Spirituelle"
+    },
+    {
+      "name": "Ariana Grande R.E.M. Cherry Eclipse"
+    },
+    {
+      "name": "Grandeur Iconic Nuit Pour Homme"
+    },
+    {
+      "name": "Goldfield & Banks Australia Mystic Bliss"
+    },
+    {
+      "name": "Zara Immortal Vanilla"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Pour Homme Summer Vibes"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fracas",
+      "brand": "Robert Piguet"
+    },
+    {
+      "name": "Narciso Poudree",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Quelques Fleurs l'Original",
+      "brand": "Houbigant"
+    },
+    {
+      "name": "L'Eau Papier",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Joop! Homme",
+      "brand": "Joop!"
+    },
+    {
+      "name": "Eau Capitale Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Moonlight Patchouli",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Lady Vengeance",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "Labirinto",
+      "brand": "Pollini Profumi"
+    },
+    {
+      "name": "Un Jardin en Méditerranée",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Marla",
+      "brand": "Pollini Profumi"
+    },
+    {
+      "name": "Nuit Poudrée",
+      "brand": "Blancheide"
+    },
+    {
+      "name": "Vetiver",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Misia Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Boucheron",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Mademoiselle Ricci",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Izia La Nuit",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Hash Intense",
+      "brand": "LPDO"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Weekend for Women",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Rose Rush",
+      "brand": "Paris Hilton"
+    },
+    {
+      "name": "Rose d Argent",
+      "brand": "Les Parfums de Rosine"
+    },
+    {
+      "name": "Hudson Yards",
+      "brand": "Bond No 9"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 6,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 9,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 87.5,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

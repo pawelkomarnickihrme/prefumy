@@ -1,0 +1,283 @@
+{
+  "perfumeName": "Beautiful Eisenberg",
+  "brand": "Eisenberg",
+  "description": "Beautiful by Eisenberg is a Floral Fruity fragrance for women and men. Beautiful was launched in 2022. Top notes are Bergamot, Pink Pepper and Plum; middle notes are Fig and Cedar; base notes are Sandalwood, Iris, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73596.jpg",
+  "rating": 3.75,
+  "ratingCount": 227,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Pink Pepper",
+      "Plum"
+    ],
+    "heartNotes": [
+      "Fig",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Iris",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Byredo Animalique"
+    },
+    {
+      "name": "Lake & Skye 11 11"
+    },
+    {
+      "name": "Tosca Tosca"
+    },
+    {
+      "name": "Tom Ford Ombré Leather Parfum"
+    },
+    {
+      "name": "Giorgio Armani Si Passione Red Musk"
+    },
+    {
+      "name": "Giorgio Armani Musc Shamal"
+    },
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "PARIS CORNER Vibrant Vetiver Delight"
+    },
+    {
+      "name": "Mind Games Double Attack"
+    },
+    {
+      "name": "Dior Hypnotic Poison"
+    },
+    {
+      "name": "Mind Games Queening"
+    },
+    {
+      "name": "Atkinsons Ambre Royal"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "J'ose",
+      "brand": "Eisenberg"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Happy",
+      "brand": "Eisenberg"
+    },
+    {
+      "name": "La Tulipe",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Pure Musc For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "I Am",
+      "brand": "Eisenberg"
+    },
+    {
+      "name": "Fig Infusion",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "This is Her",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "Versense",
+      "brand": "Versace"
+    },
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Nomade",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Young",
+      "brand": "Eisenberg"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Mémoire d’une Odeur",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Let s Settle This Argument Like Adults In The Bedroom Naked",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Dolce Blue Jasmine",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Fig Infusion",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Fig Man",
+      "brand": "Carner Barcelona"
+    },
+    {
+      "name": "Figuier Eden",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Forest Noir",
+      "brand": "Badgley Mischka"
+    },
+    {
+      "name": "Rosabotanica",
+      "brand": "Balenciaga"
+    },
+    {
+      "name": "Green Tea Fig",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Athenean",
+      "brand": "James Heeley"
+    },
+    {
+      "name": "Avgoustos",
+      "brand": "Korres"
+    },
+    {
+      "name": "Ball",
+      "brand": "Avec Defi"
+    },
+    {
+      "name": "Boss Nuit Pour Femme",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Boise Fruite",
+      "brand": "Montale"
+    },
+    {
+      "name": "Guess 1981 Indigo for Men",
+      "brand": "Guess"
+    },
+    {
+      "name": "Wood Sage Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Cieli di Seta",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "3 cedar fig",
+      "brand": "Dilis Parfum"
+    },
+    {
+      "name": "Shake The Tree",
+      "brand": "Angeline"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 18,
+    "moderate": 47,
+    "longLasting": 15,
+    "eternal": 5,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 27,
+    "moreFemale": 26,
+    "unisex": 51,
+    "moreMale": 4,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 5,
+    "overpriced": 10,
+    "fair": 49,
+    "goodQuality": 10,
+    "excellentQuality": 14,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 26.7606,
+    "spring": 100.0,
+    "summer": 77.4648,
+    "fall": 63.3803,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 26.7606,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 27,
+    "moderate": 46,
+    "strong": 10,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Nice Fig note. Very juicy and sweet but also fresh. The cedar and sandalwood are very fresh and light. Great scent",
+    "Vegetable scent with some powdery accords:)",
+    "Fresh fruity scent with a touch of coconut and some sort of “green” sweetness. It has a bit of disturbing note (tart and bitter fig leaves maybe?), but overall it’s quite good, because it becomes soft over time. Follow me on IG: scent.guide",
+    "Bought this fragrance to add to my fig collection. There is little resemblance to Essentials Parfums (I have it), but there is a resemblance with Diptique. But Diptique, to my nose, is more dusty and \"dry\", Beautiful is more ringing and transparent. I feel more greenery and freshness in it. Watercolor, transparent, good for cool spring, when everything revives, at this moment it is very organic with nature. In short, a decent fig variant for not \"all the money in the world\".",
+    "I unexpectedly bought this perfume after two tests) Very unusual, there is something interesting in it, clinging, some nostalgia..At first I hear tobacco, tobacco with a little smoked plum. It's very much like a perfume from the '90s. There was Lady Blue in a blue box with flowers.) A little later there is a warm sweet wood...ambergris, probably, gives this sound. I didn't hear figs, musk and iris are very light. Persistence and trail is average, although in the evening a warm haze is heard from the hand. Wearing it now, in the heat of +30, not stifling. I wonder how they will sound at other times of the year Winter. Persistence pleases. The same tobacco woods, light sweetness (I still can't hear the promised raspberry from the consultant). The perfume did not disappoint",
+    "Reading and listening to reviews of this perfume, I feel more and more firmly that I have some kind of olfactory glitch on it, because I perceive it completely differently. Neither powdery, nor fresh, nor floral for me in it is not, to me it clearly smells like cigarette foil, wood and, in fact, cigarettes themselves, or rather their residual odor on hair and clothes / and no, I do not smoke and do not quit 😁, never smoked /.I bought them in the fall before going to a rock concert and in combination with the smell of a leather jacket, the autumn air and the energy of the crowd in the bar, it was just a perfect hit, one mood. I love it, wear it, have a double, but I continue to not understand why my feelings about it are so different from the others.",
+    "At first, the plum flesh with a slight sourness is more noticeable, and only then the sweet, slightly lactic fig flesh. It smells joyful. The base has an intelligent, slightly powdery sound of wood with musk and a drop of amber-fruity sweetness. There is no soap on my skin. Pleasant, everyday, comfortable fragrance of medium sillage. The sillage is medium at first, then closer to the skin.",
+    "Before getting acquainted with the Happiness line, I didn't know about Eisenberg. But I chose this fragrance for my birthday and that was it. I loved it. I couldn't imagine that this perfume would lie down like a native one and would be good for me at all stages of disclosure, no matter what I did. It's not stifling, it's not sour, it's not dusty. I love its freshness and sweetness, let it be my fragrant self right now. The citrus is very invigorating in the beginning, and my favorite fig and pink pepper warms me up, and all the way to the base I feel good in it, and always when I'm in it I hear \"how good you smell!\". There's no pretentiousness in it, no feeling that I haven't grown up or outgrown it. It's simple and beautiful.",
+    "Let me start with the fact that I love figs in principle, and in perfumery, in particular) This is a beautiful, not flat, one-dimensional, interesting fig! In company with cedar and musk, the fragrance becomes warming, cozy. Indeed there is some milky note, I agree with the reviews. And smoke) I fell in love with the fragrance in the fall, bought it immediately) So far I perceive it only as an autumn fragrance. Let's see how it will unfold in the warm season). Ps I found it the best of the whole line!",
+    "Awesome! The start is bitter-salty briny, fresh, but the fragrance opens up quite quickly and in the heart it turns into sweet tart powder. But the trail is bright sweet, floral-fruity, spicy, musky. Unexpectedly rare transformation. In general, the fragrance successfully balances and shimmers between all these seemingly incongruous notes. Milk fig, brine, powder and again powder, plum, bergamot, pepper, woody notes, amber, musk.... Rich, dense and at the same time fresh and light. Thanks to the ambergris, occasionally I even hear some oriental sound in it. Very persistent. I am glad to buy it. UPD: Beautyful has been on the blotter for 12 days! Not a bad result, right? On me, it's long-lasting and reveals properly - in stages. It's all about skin type (dry-oily, mixed, cold-warm-hot) or maybe it's hyposmia. The same fragrance behaves differently on each person. The type and chemistry of our skin (hormonal background and even what we eat) determines the sound and persistence of a fragrance.",
+    "Well.Finally today ordered.Already a hundred circles cut around it in the store, two blotter are lying and aromatize notebooks for more than a month.I do not know why it seemed to many unstable, because I have on my clothes it lasts more than 2 weeks, on the skin is not so long, of course. When I heard it for the first time I had a clear picture in front of my eyes: cloudy weather, summer, it just rained very fast and nailed the dust to the asphalt-smell of dusty-moist and dry sidewalk, I don't know how else to describe it).Dustiness gives iris, unobtrusive sweetness of plum, even rather prune is felt.In the base it becomes less dusty, strangely enough. This line of Eisenberg to my nose is very successful. I have 50-ku Young-love it. Happy seemed the most unforgettable and, as written below, inarticulate. My verdict-stable, the trail is sufficient, interesting dusty prunes. I complete the review, after 9 months.Something happened and I began to smell in it \"half a day baked pancakes\".This smell of the kitchen, fried and sweet.Not very inviting aroma, I must say.Can not wear, I will try at different air temperatures.Upset(",
+    "This is Philosykos diptique from which they removed the hated coconut spruce for the car, which I've longed for. And wet greens Florabotanica Balenciaga, which you can't find nowadays. A beautiful novelty, for a democratic price with its sound, lightness and atypicality wins the niche on my shelf. The main thing Eisenberg always passes me by, never impressed by their classic cubes. But this Beautiful conquered from the first chord",
+    "A branded sample, I got it by accident)) An everyday trivial fragrance. At the start, cool pepper, green figs and sandalwood play the main role here with cedar and iris in the background. All together, it sounds fine, until an hour or two later, the soap starts to come out. In addition, it is not very long-lasting and very close to the body. I give a neutral rating just for the unpleasant chemical soapiness. In the end, I can't say that the scent caught me in any way. It's wearable, but I wouldn't wear it again .",
+    "What a great new line from Eisenberg! I love the pink one the most. The most surprising thing for me is that it is very transformative in wear. At first, it's a milky fig with a little sweetness, and it cloys perfectly. But after a few hours (on fabric, on skin) I didn't recognize it (thank you, the blotter was signed) - the fig and milk green leaves, and there is a delicate base of fruit, iris and sandalwood - so the fragrance in the base seems fruity and nursing. I've approached it thoughtfully, already 3-4 times. I think next time I'll leave with a bottle. The fragrance is universal, but with a twist. Blue from this line - also good, more unisex, holds perfectly, in the heat will be the best. Yellow is the quietest, inarticulate one.",
+    "Nice Fig note. Very juicy and sweet but also fresh. The cedar and sandalwood are very fresh and light. Great scent",
+    "Fresh fruity scent with a touch of coconut and some sort of “green” sweetness. It has a bit of disturbing note (tart and bitter fig leaves maybe?), but overall it’s quite good, because it becomes soft over time. Follow me on IG: scent.guide",
+    "Vegetable scent with some powdery accords:)"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "perfumeName": "Londres Parfum Marie",
+  "brand": "Parfum Marie",
+  "description": "Londres by Parfum Marie is a Citrus Aromatic fragrance for men. Londres was launched in 2018. Top notes are Bergamot and Sicilian Lemon; middle notes are Star Anise, Olive Blossom and Guaiac Wood; base notes are Leather, Tobacco and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65821.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Sicilian Lemon"
+    ],
+    "heartNotes": [
+      "Star Anise",
+      "Olive Blossom",
+      "Guaiac Wood"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Tobacco",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "Parfum MarieToffee"
+    },
+    {
+      "name": "Parfum MarieFlorença"
+    },
+    {
+      "name": "Parfum MarieSafira"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Armani Code Absolu",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

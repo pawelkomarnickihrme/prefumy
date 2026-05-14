@@ -1,0 +1,148 @@
+{
+  "perfumeName": "Jujuba Thipos",
+  "brand": "Thipos",
+  "description": "Jujuba by Thipos is a Oriental Spicy fragrance for women. Jujuba was launched in 2022. Top notes are Wild Strawberry, Apple, Lemon, Orange, Lime and Grapefruit; middle notes are Raspberry, Jasmine, Orange Blossom and Caramel; base notes are Amber, Musk and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80325.jpg",
+  "rating": 3.5,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Wild Strawberry",
+      "Apple",
+      "Lemon",
+      "Orange",
+      "Lime",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Raspberry",
+      "Jasmine",
+      "Orange Blossom",
+      "Caramel"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "MAISON ASRAR Vanilla Seduction"
+    },
+    {
+      "name": "Imaginary Authors Untamable"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    },
+    {
+      "name": "Jessica Simpson Fancy Nights"
+    },
+    {
+      "name": "Dame Perfumery Pineapple Musk"
+    },
+    {
+      "name": "Xerjoff Yacht Club de Monaco"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Clive Christian Town & Country"
+    },
+    {
+      "name": "Miller Harris La Feuille"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Nasomatto Duro"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Egeo Vanilla Vibe",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Marshmallow",
+      "brand": "Thipos"
+    },
+    {
+      "name": "Morango com Chantilly",
+      "brand": "Thipos"
+    },
+    {
+      "name": "Sensação Chocolate e Morango",
+      "brand": "Thipos"
+    },
+    {
+      "name": "Chiclete",
+      "brand": "Thipos"
+    },
+    {
+      "name": "Prestígio Chocolate com Coco",
+      "brand": "Thipos"
+    },
+    {
+      "name": "Egeo E.Joy",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

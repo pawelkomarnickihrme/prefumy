@@ -1,0 +1,222 @@
+{
+  "perfumeName": "Zara Scent #2 Zara",
+  "brand": "Zara",
+  "description": "Zara Scent #2 by Zara is a Floral Fruity Gourmand fragrance for men. Zara Scent #2 was launched in 2015. Top notes are Sage and Lemon; middle notes are Pineapple and Violet; base notes are Dark Chocolate and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.31126.jpg",
+  "rating": 4.31,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Sage",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Pineapple",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Dark Chocolate",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jorum Studio Gorseland"
+    },
+    {
+      "name": "Jousset Parfums Accident À La Vanille"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '39"
+    },
+    {
+      "name": "Mind Games Opera Mate"
+    },
+    {
+      "name": "MDCI Parfums Cio Cio San"
+    },
+    {
+      "name": "Montblanc Extreme Leather"
+    },
+    {
+      "name": "Solinotes Vanille"
+    },
+    {
+      "name": "French Avenue Atlantis Extrait"
+    },
+    {
+      "name": "Montale Intense Cafe"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Rayhaan Pacific Aura"
+    },
+    {
+      "name": "Zimaya Sharaf The Club"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Pi",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Bleu de Chanel Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Oud Vanille",
+      "brand": "Franck Olivier"
+    },
+    {
+      "name": "Reflection Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "L'Instant de Guerlain pour Homme EDP",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Exclusive Oud",
+      "brand": "Zara"
+    },
+    {
+      "name": "Valentino Uomo Intense",
+      "brand": "Valentino"
+    },
+    {
+      "name": "L’Homme Idéal Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Eau d'Orient",
+      "brand": "Rituals"
+    },
+    {
+      "name": "Allure Homme Sport Eau Extreme",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Aqva Pour Homme",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "My Burberry Black Elixir de Parfum",
+      "brand": "Burberry"
+    },
+    {
+      "name": "A*Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Uomo Salvatore Ferragamo",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "A*Men Pure Tonka",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Habit Rouge Dress Code",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Givenchy Play Intense",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Noir Extreme",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dior Homme 2005",
+      "brand": "Dior"
+    },
+    {
+      "name": "Rochas Man",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Dior Homme",
+      "brand": "Dior"
+    },
+    {
+      "name": "Boss The Scent Pure Accord For Him",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Aquaman",
+      "brand": "Rochas"
+    },
+    {
+      "name": "The One for Men",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Potion",
+      "brand": "DSQUARED2"
+    },
+    {
+      "name": "Luna Rossa Carbon",
+      "brand": "Prada"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 3,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 77.7778,
+    "summer": 22.2222,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 55.5556,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 5,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

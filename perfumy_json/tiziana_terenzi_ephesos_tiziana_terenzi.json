@@ -1,0 +1,211 @@
+{
+  "perfumeName": "Ephesos Tiziana Terenzi",
+  "brand": "Tiziana Terenzi",
+  "description": "Ephesos by Tiziana Terenzi is a fragrance for women and men. Ephesos was launched in 2023. The nose behind this fragrance is Paolo Terenzi. Top notes are Tuberose, Passionfruit, Black Currant, Calabrian bergamot and Italian Lemon; middle notes are Blackberry leaf, Peach, Ylang-Ylang, Ceylon Cinnamon, Raspberry and Turkish Rose; base notes are oak moss, Ambergris, Tobacco, Australian Sandalwood, Haitian Vetiver, Bourbon Vanilla and Musk. Brazilian passion fruit, Calabrian bergamot ,French blackcurrant ,Italian lemon, Mexican tuberoseCeylon cinnamon, Italian blackberry leaf, Italian peach, Italian raspberry, Thai ylang-ylang, Turkish roseOrientalgris, Australian sandalwood, Bourbon vanilla, Haitian vetiver, Musk, Turkish tobacco, Tuscan oak moss",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87996.jpg",
+  "rating": 4.56,
+  "ratingCount": 18,
+  "notes": {
+    "topNotes": [
+      "Tuberose",
+      "Passionfruit",
+      "Black Currant",
+      "Calabrian bergamot",
+      "Italian Lemon"
+    ],
+    "heartNotes": [
+      "Blackberry leaf",
+      "Peach",
+      "Ylang-Ylang",
+      "Ceylon Cinnamon",
+      "Raspberry",
+      "Turkish Rose"
+    ],
+    "baseNotes": [
+      "oak moss",
+      "Ambergris",
+      "Tobacco",
+      "Australian Sandalwood",
+      "Haitian Vetiver",
+      "Bourbon Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nishane Mana"
+    },
+    {
+      "name": "Moschino Gold Fresh Couture"
+    },
+    {
+      "name": "Hermès 24 Faubourg"
+    },
+    {
+      "name": "Tom Ford Ombré Leather (2018)"
+    },
+    {
+      "name": "Amouage Opus XIV – Royal Tobacco"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Dior Sauvage Eau Forte"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Maison Alhambra Victoria Flower Orchid"
+    },
+    {
+      "name": "Lattafa Perfumes Mayar Cherry Intense"
+    },
+    {
+      "name": "Michael Kors Pour Homme Absolu"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Musk Therapy",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Blue Talisman",
+      "brand": "Ex Nihilo"
+    },
+    {
+      "name": "Imagination",
+      "brand": "Louis Vuitton"
+    },
+    {
+      "name": "Althaïr",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Herod",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "French Riviera",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Mefisto",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Side Effect",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Cedrat Boise",
+      "brand": "Mancera"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Do Son Eau de Toilette",
+      "brand": "Diptyque"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 3,
+    "eternal": 6,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 3,
+    "unisex": 7,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 7,
+    "overpriced": 2,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 62.5,
+    "night": 37.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 3,
+    "enormous": 5,
+    "mostVoted": "enormous"
+  },
+  "review": [
+    "به به! کاشکی زودتر خریده بودم... متفاوت و ماندگار",
+    "Much like Tughra, Ephesos is straight up a masterpiece. Whilst Tughra is old-timey and majestic, Ephesos is a modern elegant scent. This smells much like a luxury ballroom or an equally luxurious and elegant museum. Again, price isn’t justified however this is just top good to be missed on.",
+    "Much like Tughra, Ephesos is straight up a masterpiece. Whilst Tughra is old-timey and majestic, Ephesos is a modern elegant scent. This smells much like a luxury ballroom or an equally luxurious and elegant museum. Again, price isn’t justified however this is just top good to be missed on.",
+    "به به! کاشکی زودتر خریده بودم... متفاوت و ماندگار"
+  ]
+}

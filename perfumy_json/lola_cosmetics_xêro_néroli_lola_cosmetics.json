@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Xêro Néroli Lola Cosmetics",
+  "brand": "Lola Cosmetics",
+  "description": "Xêro Néroli by Lola Cosmetics is a Citrus Aromatic fragrance for women and men. Xêro Néroli was launched in 2023. Top notes are Sicilian Lemon and Bergamot; middle notes are Neroli, Tuberose, Lily of the Valley and Rose; base notes are Sandalwood, Patchouli, Vetiver and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94139.jpg",
+  "rating": 4.43,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Sicilian Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Neroli",
+      "Tuberose",
+      "Lily of the Valley",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Vetiver",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "MiN NEW YORK MOON DUST"
+    },
+    {
+      "name": "Les Liquides Imaginaires Âme Du Coeur"
+    },
+    {
+      "name": "Balenciaga B. Balenciaga"
+    },
+    {
+      "name": "MAC Asphalt Flower"
+    },
+    {
+      "name": "Guess Bella Vita"
+    },
+    {
+      "name": "Nilafar du Nil Rasheed"
+    },
+    {
+      "name": "WIDIAN Yasat"
+    },
+    {
+      "name": "French Avenue Veneno Scarlet"
+    },
+    {
+      "name": "BDK Parfums Velvet Tonka"
+    },
+    {
+      "name": "Natura Homem Absoluto"
+    },
+    {
+      "name": "Mes Bisous Passion Island"
+    },
+    {
+      "name": "Bath & Body Works Gingham"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Xêro Gengibre",
+      "brand": "Lola Cosmetics"
+    },
+    {
+      "name": "Xêro Figo",
+      "brand": "Lola Cosmetics"
+    },
+    {
+      "name": "Xêro Magnólia",
+      "brand": "Lola Cosmetics"
+    },
+    {
+      "name": "Amyi I",
+      "brand": "Amyi"
+    },
+    {
+      "name": "Amyi 2.15",
+      "brand": "Amyi"
+    },
+    {
+      "name": "Lime Basil & Mandarin",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "English Pear & Freesia",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Nectarina da Andaluzia",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Egeo Spicy Vibe",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Ilía Flor de Laranjeira",
+      "brand": "Natura"
+    },
+    {
+      "name": "Expedição",
+      "brand": "Granado"
+    },
+    {
+      "name": "Be. Laranja",
+      "brand": "Be. Colonias"
+    },
+    {
+      "name": "Be. Verde",
+      "brand": "Be. Colonias"
+    },
+    {
+      "name": "Una Infinito",
+      "brand": "Natura"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "CK Everyone Eau de Toilette",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Flor de Limão",
+      "brand": "L’Occitane Au Brésil"
+    },
+    {
+      "name": "Capim-Limão Alfazema",
+      "brand": "L’Occitane Au Brésil"
+    },
+    {
+      "name": "Egeo Pina Blast",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Neroli Portofino",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Nerolia Vetiver",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dior Homme Cologne 2022",
+      "brand": "Dior"
+    },
+    {
+      "name": "New Acqua Fresca",
+      "brand": "O Boticario"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

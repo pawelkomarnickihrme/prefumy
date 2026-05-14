@@ -1,0 +1,219 @@
+{
+  "perfumeName": "Neos Korres",
+  "brand": "Korres",
+  "description": "Neos by Korres is a Citrus fragrance for men. Neos was launched in 2015. Neos was created by George Korres and Lena Korres. Top note is Grapefruit; middle note is Lavender; base note is Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36498.jpg",
+  "rating": 3.92,
+  "ratingCount": 61,
+  "notes": {
+    "topNotes": [
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Armaf Club de Nuit Bling"
+    },
+    {
+      "name": "Parfums de Marly Delina Exclusif"
+    },
+    {
+      "name": "Natura Ilía Completa"
+    },
+    {
+      "name": "Avatim Sublime Lume"
+    },
+    {
+      "name": "VÛRV Royce Black"
+    },
+    {
+      "name": "Lattafa Perfumes Art Of Nature II"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Infinite Beauty Little Black Dress"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Flirt"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Atralia Absolute Chill"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Tharros",
+      "brand": "Korres"
+    },
+    {
+      "name": "Homem Essence",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Humor 6 Paz e Humor",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Exclusivo",
+      "brand": "Natura"
+    },
+    {
+      "name": "Blue Jeans",
+      "brand": "Versace"
+    },
+    {
+      "name": "Zaad",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Club 6",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Malbec Noir",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kaiak Aero",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Arbo",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Aktis",
+      "brand": "Korres"
+    },
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Animale Animale for Men",
+      "brand": "Animale"
+    },
+    {
+      "name": "Zaad Vision",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Cedro",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Boss Bottled Intense",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "212 VIP Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Strong Intention",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Joop Homme Wild",
+      "brand": "Joop"
+    },
+    {
+      "name": "VIP Men Club Edition",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 6,
+    "moderate": 19,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 6,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 5,
+    "goodQuality": 3,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 28.125,
+    "spring": 93.75,
+    "summer": 65.625,
+    "fall": 68.75,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 71.875,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 8,
+    "moderate": 21,
+    "strong": 6,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

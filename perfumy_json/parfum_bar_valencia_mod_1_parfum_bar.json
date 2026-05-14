@@ -1,0 +1,176 @@
+{
+  "perfumeName": "Valencia Mod. 1 Parfum Bar",
+  "brand": "Parfum Bar",
+  "description": "Valencia Mod. 1 by Parfum Bar is a Floral Fruity fragrance for women. Top notes are Grapefruit, Apple and Melon; middle notes are Magnolia, Lily-of-the-Valley and Tuberose; base notes are Fruity Notes, Musk and Resins.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25739.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Apple",
+      "Melon"
+    ],
+    "heartNotes": [
+      "Magnolia",
+      "Lily-of-the-Valley",
+      "Tuberose"
+    ],
+    "baseNotes": [
+      "Fruity Notes",
+      "Musk",
+      "Resins"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "BDK Parfums Tubereuse Imperiale"
+    },
+    {
+      "name": "Philosophy Snow Angel"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    },
+    {
+      "name": "Van Cleef & Arpels Orchidée Vanille"
+    },
+    {
+      "name": "Aquolina Pink Sugar Red Velvet"
+    },
+    {
+      "name": "Ledda 20 Bourbon Brûlée"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Especially Escada Delicate Notes",
+      "brand": "Escada"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Promesse",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Versense",
+      "brand": "Versace"
+    },
+    {
+      "name": "FlowerParty",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Acqua di Gioia",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Fluo",
+      "brand": "Masaki Matsushima"
+    },
+    {
+      "name": "Rose Fraiche",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Le Jardin de Monsieur Li",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Coach the Fragrance Eau de Toilette",
+      "brand": "Coach"
+    },
+    {
+      "name": "Lovely U",
+      "brand": "Liu Jo"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

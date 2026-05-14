@@ -1,0 +1,230 @@
+{
+  "perfumeName": "Air AXE",
+  "brand": "AXE",
+  "description": "Air by AXE is a Woody Aromatic fragrance for men. Air was launched in 2015. Top notes are Ginger and Lemon; middle note is Coconut; base note is Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.29911.jpg",
+  "rating": 3.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Ginger",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Coconut"
+    ],
+    "baseNotes": [
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Tabarome"
+    },
+    {
+      "name": "Tiziana Terenzi Borea"
+    },
+    {
+      "name": "James Heeley Bubblegum Chic"
+    },
+    {
+      "name": "Hermès Jour d'Hermes Absolu"
+    },
+    {
+      "name": "Guerlain La Petite Robe Noire"
+    },
+    {
+      "name": "English Laundry Oxford Bleu"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Absolutely"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "French Avenue Pinnace Noir"
+    },
+    {
+      "name": "Ariana Grande Wicked For Good – Elphaba Enchanted"
+    },
+    {
+      "name": "Toouch Creamy Tide"
+    },
+    {
+      "name": "Guerlain Shalimar Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "A*Men Pure Havane",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "CK One Shock For Him",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "L'Homme Parfum Intense",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Virgin Island Water 2007",
+      "brand": "Creed"
+    },
+    {
+      "name": "Mugler Cologne",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Terre d'Hermes Eau Tres Fraiche",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Dark Rebel",
+      "brand": "John Varvatos"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Pasha de Cartier Parfum",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Concentré d'Orange Verte",
+      "brand": "Hermès"
+    },
+    {
+      "name": "John Varvatos",
+      "brand": "John Varvatos"
+    },
+    {
+      "name": "Eau de Pamplemousse Rose",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Forest",
+      "brand": "AXE"
+    },
+    {
+      "name": "At The Barber's",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Comme des Garcons Series 3 Incense: Kyoto",
+      "brand": "Comme des Garcons"
+    },
+    {
+      "name": "L’Homme Cologne Gingembre",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Emperador I",
+      "brand": "Samy Andraus Fragrances"
+    },
+    {
+      "name": "Zephyr",
+      "brand": "Samy Andraus Fragrances"
+    },
+    {
+      "name": "Clix",
+      "brand": "AXE"
+    },
+    {
+      "name": "Farah For Men",
+      "brand": "Farah"
+    },
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Figuier Ardent",
+      "brand": "Atelier Cologne"
+    },
+    {
+      "name": "Costa Azzurra Acqua",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Forte Di Acqua",
+      "brand": "Samy Andraus Fragrances"
+    },
+    {
+      "name": "Acqua di Gio Profondo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Vento Alpino",
+      "brand": "Vadige"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "This one smells sooooo amazing!! It’s simple, yet sweet and bright because of the citrus. I even grabbed it just for myself because of how great it smells. It’s just so mellow and the coconut really makes it smell creamy rather than coconutty. It’s only mildly sweet as well. Perfect for everyday and anywhere!",
+    "Think virgin island water without ambroxan and add a huge iso e super and white musk note. It's not bad",
+    "Think virgin island water without ambroxan and add a huge iso e super and white musk note. It's not bad"
+  ]
+}

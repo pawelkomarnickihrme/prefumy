@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Princesse Jujube Dans un Jardin",
+  "brand": "Dans un Jardin",
+  "description": "Princesse Jujube by Dans un Jardin is a Floral Fruity Gourmand fragrance for women. Top notes are Blueberry and Orange; middle note is Strawberry;",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42845.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Blueberry",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Strawberry"
+    ],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Raghba Wood Intense"
+    },
+    {
+      "name": "Memo Paris Abu Dhabi"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Maison Alhambra Sceptre Malachite"
+    },
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Kayali Fragrances Eden Sparkling Lychee | 39 Eau de Parfum"
+    },
+    {
+      "name": "Maison Alhambra Delilah"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Mancera Red Tobacco"
+    },
+    {
+      "name": "Tom Ford Tobacco Oud"
+    },
+    {
+      "name": "By Kilian Moonlight in Heaven"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Crush",
+      "brand": "Rihanna"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 20.0,
+    "summer": 80.0,
+    "fall": 20.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

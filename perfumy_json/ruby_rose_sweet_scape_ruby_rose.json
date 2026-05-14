@@ -1,0 +1,219 @@
+{
+  "perfumeName": "Sweet Scape Ruby Rose",
+  "brand": "Ruby Rose",
+  "description": "Sweet Scape by Ruby Rose is a Chypre Floral fragrance for women. Sweet Scape was launched in 2021. The nose behind this fragrance is Felipe Del Vigna. Top notes are Pear, Cassis, Raspberry and Champaca; middle notes are Orange Blossom, Jasmine, Vanilla and Iris; base notes are Caramel, Vanilla Bean and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75543.jpg",
+  "rating": 3.85,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Cassis",
+      "Raspberry",
+      "Champaca"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Jasmine",
+      "Vanilla",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Caramel",
+      "Vanilla Bean",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Labo Gaiac 10 Tokyo"
+    },
+    {
+      "name": "Guerlain Mon Guerlain"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Sugar Kisses"
+    },
+    {
+      "name": "Maison Martin Margiela Jazz Club"
+    },
+    {
+      "name": "PARIS CORNER Molten Caramel"
+    },
+    {
+      "name": "Maison Martin Margiela Autumn Vibes"
+    },
+    {
+      "name": "Lattafa Perfumes Ana Abiyedh Leather"
+    },
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Banoffi"
+    },
+    {
+      "name": "Azzaro Chrome Legend"
+    },
+    {
+      "name": "Maison Martin Margiela Under The Lemon Tree"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "L'eau de Lily Soleil",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "LOV | U",
+      "brand": "Avon"
+    },
+    {
+      "name": "Luna",
+      "brand": "Natura"
+    },
+    {
+      "name": "Cecita Blossom",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Far Away Royale",
+      "brand": "Avon"
+    },
+    {
+      "name": "Dreamer",
+      "brand": "Ruby Rose"
+    },
+    {
+      "name": "Floratta Fleur d' Éclipse",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Floratta in Blue",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Ilía Completa",
+      "brand": "Natura"
+    },
+    {
+      "name": "Ma Chérie",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Far Away Beyond",
+      "brand": "Avon"
+    },
+    {
+      "name": "Acqua Fresca",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Ilía Secreto",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Floratta Rose Bouquet",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Tabu Flores",
+      "brand": "Dana"
+    },
+    {
+      "name": "Una Artisan",
+      "brand": "Natura"
+    },
+    {
+      "name": "Luna Intenso",
+      "brand": "Natura"
+    },
+    {
+      "name": "Free Hugs",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Idole",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Rainbow",
+      "brand": "Ciclo Cosmeticos"
+    },
+    {
+      "name": "Choice Power",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "Empire Woman",
+      "brand": "Hinode"
+    },
+    {
+      "name": "Paolla Oliveira Touch",
+      "brand": "JAFRA"
+    },
+    {
+      "name": "Feels Mood",
+      "brand": "Ruby Rose"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 6,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 2,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 6,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 22.2222,
+    "spring": 88.8889,
+    "summer": 77.7778,
+    "fall": 55.5556,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 22.2222,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 7,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

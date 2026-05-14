@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Seventh Sense The Fragrance Kitchen",
+  "brand": "The Fragrance Kitchen",
+  "description": "Seventh Sense by The Fragrance Kitchen is a Chypre Floral fragrance for women and men. This is a new fragrance. Seventh Sense was launched in 2024. Top notes are Melon, Citrus and Grapefruit; middle notes are Lily of the Valley and Jasmine; base notes are Musk, Patchouli, Oakmoss and Amber. Seventh Sense by The Fragrance Kitchen is a floral chypre fragrance designed for both women and men. This scent is crafted with a blend of grapefruit, melon, and citrus top notes, followed by a heart of jasmine and lily of the valley, and anchored by base notes of amber, musk, patchouli, and oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99641.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Melon",
+      "Citrus",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli",
+      "Oakmoss",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Alhambra Sensual Vanilla"
+    },
+    {
+      "name": "Spiritica LYNCH aka smoked styrax"
+    },
+    {
+      "name": "Azzaro The Most Wanted"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "Benefit My place or yours Gina"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Montale Infinity"
+    },
+    {
+      "name": "Lush Shade"
+    },
+    {
+      "name": "Barbie Barbie Sirena"
+    },
+    {
+      "name": "ZARKOPERFUME MOLéCULE 234.38"
+    },
+    {
+      "name": "Yves Rocher Pur Desir de Rose"
+    },
+    {
+      "name": "Room 1015 Wavechild"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

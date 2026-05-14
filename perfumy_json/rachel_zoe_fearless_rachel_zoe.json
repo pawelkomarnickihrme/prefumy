@@ -1,0 +1,260 @@
+{
+  "perfumeName": "Fearless Rachel Zoe",
+  "brand": "Rachel Zoe",
+  "description": "Fearless by Rachel Zoe is a Oriental Vanilla fragrance for women. Fearless was launched in 2021. Top notes are Mandarin Orange, Verbena and Cassis; middle notes are Coconut and Tuberose; base notes are Vanilla, Amber and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66640.jpg",
+  "rating": 3.89,
+  "ratingCount": 81,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Verbena",
+      "Cassis"
+    ],
+    "heartNotes": [
+      "Coconut",
+      "Tuberose"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Gulf Orchid Banana Split"
+    },
+    {
+      "name": "Roja Dove Oceania"
+    },
+    {
+      "name": "Chanel Coromandel Parfum"
+    },
+    {
+      "name": "Xerjoff Comandante"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Ellis Brooklyn Myth"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Initio Parfums Prives Musk Therapy"
+    },
+    {
+      "name": "Prada Infusion d'Oeillet"
+    },
+    {
+      "name": "PARIS CORNER Khair Confection"
+    },
+    {
+      "name": "Chris Collins African Rooibos Intens"
+    },
+    {
+      "name": "Serge Lutens L'orpheline"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Bonbon",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "La Belle",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Dulce",
+      "brand": "By / Rosie Jane"
+    },
+    {
+      "name": "Twilly d’Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Devotion",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Vanilla | 28",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Fantasy Intimate Edition",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Guess Seductive Noir Women",
+      "brand": "Guess"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Thank U, Next",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Vanilla Woods",
+      "brand": "The 7 Virtues"
+    },
+    {
+      "name": "Rebecca Minkoff",
+      "brand": "Rebecca Minkoff"
+    },
+    {
+      "name": "Viva la Juicy Gold Couture",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Reb'l Fleur",
+      "brand": "Rihanna"
+    },
+    {
+      "name": "Yes I Am",
+      "brand": "Cacharel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Alien Goddess",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Island Rush",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "Friction for Her",
+      "brand": "French Connection UK"
+    },
+    {
+      "name": "Holidays",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Leisure in Paradise",
+      "brand": "Simone Andreoli"
+    },
+    {
+      "name": "St Barts",
+      "brand": "OUAI"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Coconut Hibiscus",
+      "brand": "Bodycology"
+    },
+    {
+      "name": "Coconut Vanilla Orchid",
+      "brand": "Love Nature"
+    },
+    {
+      "name": "Sun Summer Edition 2020",
+      "brand": "Jil Sander"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Tuberose",
+      "brand": "Monotheme Venezia"
+    },
+    {
+      "name": "RiRi",
+      "brand": "Rihanna"
+    },
+    {
+      "name": "Dirty Coconut",
+      "brand": "Heretic Parfum"
+    },
+    {
+      "name": "Festival Nite For Her",
+      "brand": "Hollister"
+    },
+    {
+      "name": "Katy Perry s Mad Love",
+      "brand": "Katy Perry"
+    },
+    {
+      "name": "Harajuku Lovers Pop Electric G",
+      "brand": "Harajuku Lovers"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 6,
+    "weak": 22,
+    "moderate": 16,
+    "longLasting": 6,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 40,
+    "moreFemale": 10,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 3,
+    "fair": 8,
+    "goodQuality": 21,
+    "excellentQuality": 10,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 21.6216,
+    "spring": 51.3514,
+    "summer": 100.0,
+    "fall": 24.3243,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 75.6757,
+    "night": 29.7297,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 17,
+    "moderate": 32,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

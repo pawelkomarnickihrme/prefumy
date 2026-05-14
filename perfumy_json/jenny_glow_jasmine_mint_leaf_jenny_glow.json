@@ -1,0 +1,198 @@
+{
+  "perfumeName": "Jasmine & Mint Leaf Jenny Glow",
+  "brand": "Jenny Glow",
+  "description": "Jasmine & Mint Leaf by Jenny Glow is a fragrance for women. Top notes are Mint, Bergamot, Citruses and Cardamom; middle notes are Coriander, Jasmine and Ylang Ylang; base notes are Neroli, Musk and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.85250.jpg",
+  "rating": 3.22,
+  "ratingCount": 18,
+  "notes": {
+    "topNotes": [
+      "Mint",
+      "Bergamot",
+      "Citruses",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Coriander",
+      "Jasmine",
+      "Ylang Ylang"
+    ],
+    "baseNotes": [
+      "Neroli",
+      "Musk",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "O Boticário Malbec"
+    },
+    {
+      "name": "Juicy Couture Bye Bye Blues"
+    },
+    {
+      "name": "Cartier Oud Vanille"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You"
+    },
+    {
+      "name": "Une Nuit Nomade Ambre Khandjar"
+    },
+    {
+      "name": "Lattafa Perfumes Cookie Crave"
+    },
+    {
+      "name": "Florena Eau de Cologne"
+    },
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    },
+    {
+      "name": "Floral Street Arizona Bloom"
+    },
+    {
+      "name": "Rituals Voyage d'Ombre"
+    },
+    {
+      "name": "Cartier Pasha de Cartier Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Perles De Lalique",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Qaed Al Fursan Unlimited",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Elegantly Tokyo",
+      "brand": "Zara"
+    },
+    {
+      "name": "Sultan Or",
+      "brand": "Pascal Morabito"
+    },
+    {
+      "name": "Azalee",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Sultan Noir",
+      "brand": "Pascal Morabito"
+    },
+    {
+      "name": "Green Lover",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Florence",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Freesia & Pear",
+      "brand": "Jenny Glow"
+    },
+    {
+      "name": "Wood & Sage",
+      "brand": "Jenny Glow"
+    },
+    {
+      "name": "Ebony Wood",
+      "brand": "Zara"
+    },
+    {
+      "name": "Paradiso Azzurro",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Roberto Cavalli Eau de Parfum",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Amethyst",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Lovely",
+      "brand": "Sarah Jessica Parker"
+    },
+    {
+      "name": "Casmir",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Amethyst Exquise",
+      "brand": "Lalique"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Lalique Le Parfum",
+      "brand": "Lalique"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "154 Cologne",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Lucky",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 4,
+    "moderate": 7,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 4,
+    "unisex": 9,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 81.8182,
+    "summer": 100.0,
+    "fall": 27.2727,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 81.8182,
+    "night": 9.09091,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 7,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

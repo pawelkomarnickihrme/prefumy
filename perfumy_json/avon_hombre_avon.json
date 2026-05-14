@@ -1,0 +1,86 @@
+{
+  "perfumeName": "Hombre Avon",
+  "brand": "Avon",
+  "description": "Hombre by Avon is a Oriental fragrance for men. Hombre was launched during the 1990's.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82178.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rabanne Fame Parfum"
+    },
+    {
+      "name": "Mugler Angel Étoile des Rêves"
+    },
+    {
+      "name": "Glossier You Doux"
+    },
+    {
+      "name": "Avon Blueberry Party"
+    },
+    {
+      "name": "Versace Bright Crystal"
+    },
+    {
+      "name": "Montblanc Explorer Extreme"
+    },
+    {
+      "name": "Ariana Grande Moonlight"
+    },
+    {
+      "name": "Maksim Perfume Café Mystique"
+    },
+    {
+      "name": "Lattafa Perfumes Yara"
+    },
+    {
+      "name": "Aesop Above Us, Steorra"
+    },
+    {
+      "name": "Issey Miyake L’Eau d’Issey Pour Homme Eau & Cèdre"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Crème Ébène"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

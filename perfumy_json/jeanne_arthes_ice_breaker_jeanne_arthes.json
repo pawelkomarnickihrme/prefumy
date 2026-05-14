@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Ice Breaker Jeanne Arthes",
+  "brand": "Jeanne Arthes",
+  "description": "Ice Breaker by Jeanne Arthes is a Oriental Fougere fragrance for men. Top notes are Bergamot, Cypress and Lemon; middle notes are Cinnamon, Cloves, Ginger, Coriander and Geranium; base notes are Amber, Patchouli, Musk, Sandalwood, Cedar and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.10828.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Cypress",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Cloves",
+      "Ginger",
+      "Coriander",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli",
+      "Musk",
+      "Sandalwood",
+      "Cedar",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zorannah Luxury"
+    },
+    {
+      "name": "Afnan Rare Reef"
+    },
+    {
+      "name": "Profumum Roma Confetto"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Donna"
+    },
+    {
+      "name": "Maison Alhambra Hercules"
+    },
+    {
+      "name": "Yves Saint Laurent Babycat"
+    },
+    {
+      "name": "Maison Alhambra Russe Leather"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Beyond"
+    },
+    {
+      "name": "Givenchy Foudroyant"
+    },
+    {
+      "name": "Mendittorosa Orlo"
+    },
+    {
+      "name": "French Avenue Vulcan Baie"
+    },
+    {
+      "name": "Prada Prada L'Homme Intense"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

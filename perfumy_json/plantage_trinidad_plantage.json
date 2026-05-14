@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Trinidad Plantage",
+  "brand": "Plantage",
+  "description": "Trinidad by Plantage is a Oriental Vanilla fragrance for women and men. Trinidad was launched in 2023. Top notes are cannabis, Grapefruit and Caramel; middle notes are Cherry, Tobacco, Spices, Osmanthus, Green Apple and Peach; base notes are Ebony, Opoponax, Chocolate and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87472.jpg",
+  "rating": 3.81,
+  "ratingCount": 21,
+  "notes": {
+    "topNotes": [
+      "cannabis",
+      "Grapefruit",
+      "Caramel"
+    ],
+    "heartNotes": [
+      "Cherry",
+      "Tobacco",
+      "Spices",
+      "Osmanthus",
+      "Green Apple",
+      "Peach"
+    ],
+    "baseNotes": [
+      "Ebony",
+      "Opoponax",
+      "Chocolate",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Who is Elijah Rebel Rose"
+    },
+    {
+      "name": "Bvlgari Jasmin Noir"
+    },
+    {
+      "name": "Yves Rocher Voile d'Ocre"
+    },
+    {
+      "name": "Dries Van Noten Rock the Myrrh"
+    },
+    {
+      "name": "Dries Van Noten Soie Malaquais"
+    },
+    {
+      "name": "d'Annam Vietnamese Coffee"
+    },
+    {
+      "name": "Calvin Klein Euphoria"
+    },
+    {
+      "name": "Jo Malone London Wood Sage & Sea Salt"
+    },
+    {
+      "name": "Penhaligon's AIUla"
+    },
+    {
+      "name": "Tom Ford Santal Blush"
+    },
+    {
+      "name": "Jo Malone London English Pear & Freesia"
+    },
+    {
+      "name": "Riiffs Perfumes Seasons Rise"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Un Jardin en Méditerranée",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Opus XIV – Royal Tobacco",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Soleil de Jeddah",
+      "brand": "Stéphane Humbert Lucas 777"
+    },
+    {
+      "name": "Chicago High",
+      "brand": "Vilhelm Parfumerie"
+    },
+    {
+      "name": "Aziyade",
+      "brand": "Parfum d'Empire"
+    },
+    {
+      "name": "La Couche du Diable",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Signature Wild",
+      "brand": "Art de Parfum"
+    },
+    {
+      "name": "Memoir Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Chanel N°19",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Le Lion Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "I Vicoli Via Fiori Chiari",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Escentric 05",
+      "brand": "Escentric Molecules"
+    },
+    {
+      "name": "Ambre Khandjar",
+      "brand": "Une Nuit Nomade"
+    },
+    {
+      "name": "Eau de Rhubarbe Ecarlate",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Oud Satin Mood",
+      "brand": "Maison Francis Kurkdjian"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fil d Or No1",
+      "brand": "Laurent Mazzone Parfums"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 7,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 12,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 10,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 16.6667,
+    "summer": 41.6667,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 41.6667,
+    "night": 58.3333,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 6,
+    "strong": 4,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

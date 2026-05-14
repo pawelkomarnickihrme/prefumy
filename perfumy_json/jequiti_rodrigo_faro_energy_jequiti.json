@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Rodrigo Faro Energy Jequiti",
+  "brand": "Jequiti",
+  "description": "Rodrigo Faro Energy by Jequiti is a Woody fragrance for men. Rodrigo Faro Energy was launched in 2019. Rodrigo Faro Energy was created by Leandro Petit and Hernan Fígoli. Top notes are Mandarin Orange, Bergamot and Rosemary; middle notes are Rose, Violet and Cashmeran; base notes are Patchouli, Amber, Tonka Bean and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61007.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Bergamot",
+      "Rosemary"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Violet",
+      "Cashmeran"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amber",
+      "Tonka Bean",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "JequitiTurma da Mônica Cebolinha"
+    },
+    {
+      "name": "JequitiPatricia Abravanel Essence"
+    },
+    {
+      "name": "JequitiHello Kitty Estilosa"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Essential Night",
+      "brand": "Avon"
+    },
+    {
+      "name": "Malbec Ultra Bleu",
+      "brand": "O Boticario"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

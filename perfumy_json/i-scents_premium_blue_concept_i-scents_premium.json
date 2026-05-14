@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Blue Concept I-Scents Premium",
+  "brand": "I-Scents Premium",
+  "description": "Blue Concept by I-Scents Premium is a Woody fragrance for men. Blue Concept was launched in 2018. Top notes are Vetiver, Tropical Fruits and Rose; middle notes are Cedar, Grapefruit and Labdanum; base notes are Incense, Ginger and Sandalowood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62768.jpg",
+  "rating": 4.1,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Vetiver",
+      "Tropical Fruits",
+      "Rose"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "Grapefruit",
+      "Labdanum"
+    ],
+    "baseNotes": [
+      "Incense",
+      "Ginger",
+      "Sandalowood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jo Malone London Vetiver & Golden Vanilla"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Parfums Berdoues Musc Blanc & Lin"
+    },
+    {
+      "name": "Kylie Cosmetics Sweet Éclair"
+    },
+    {
+      "name": "Armaf Odyssey Spectra"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Maison Francis Kurkdjian APOM"
+    },
+    {
+      "name": "J-Scent On A Cloud"
+    },
+    {
+      "name": "Mondo Mondo Cowboy"
+    },
+    {
+      "name": "Rasasi Daarej pour Homme"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Tom Ford Bois Pacifique"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vodka Wild",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Colonial Club Signature",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Quasar Vision",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Malbec",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem",
+      "brand": "Natura"
+    },
+    {
+      "name": "Black Creek",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Extreme Story",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Humor 6 Paz e Humor",
+      "brand": "Natura"
+    },
+    {
+      "name": "Animale Seduction Homme",
+      "brand": "Animale"
+    },
+    {
+      "name": "Kaiak Aero",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Especiarias",
+      "brand": "Natura"
+    },
+    {
+      "name": "Malbec Noir",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Zaad Arctic",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Blue Jeans",
+      "brand": "Versace"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Essencial Sentir",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Quasar Evolution",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Ironstone",
+      "brand": "La Rive"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 5,
+    "moderate": 6,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 6,
+    "male": 4,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 6,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 87.5,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 5,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

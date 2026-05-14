@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Lelas Amber LELAS",
+  "brand": "LELAS",
+  "description": "Lelas Amber by LELAS is a Oriental Spicy fragrance for women and men. Lelas Amber was launched in 2019. Top notes are Saffron, Nutmeg, Cinnamon and Coriander; middle notes are Cade oil, Papyrus, Vetiver and Leather; base notes are Amber, Vanilla and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62254.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Nutmeg",
+      "Cinnamon",
+      "Coriander"
+    ],
+    "heartNotes": [
+      "Cade oil",
+      "Papyrus",
+      "Vetiver",
+      "Leather"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain La Petite Robe Noire"
+    },
+    {
+      "name": "Maison Crivelli Hibiscus Mahajád"
+    },
+    {
+      "name": "Sorce English Major"
+    },
+    {
+      "name": "Britney Spears Curious"
+    },
+    {
+      "name": "Les Liquides Imaginaires Blanche Bête"
+    },
+    {
+      "name": "Aquolina Pink Sugar"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Parfum"
+    },
+    {
+      "name": "Gulf Orchid Exotic Oud"
+    },
+    {
+      "name": "Bon Parfumeur 502 Iris Cartagena"
+    },
+    {
+      "name": "Dossier Woody Chestnut"
+    },
+    {
+      "name": "Louis Vuitton Fantasmagory"
+    },
+    {
+      "name": "Floris White Rose"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 33.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

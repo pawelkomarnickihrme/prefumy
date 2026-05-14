@@ -1,0 +1,197 @@
+{
+  "perfumeName": "Fleur de Délice Reminiscence",
+  "brand": "Reminiscence",
+  "description": "Fleur de Délice by Reminiscence is a fragrance for women and men. This is a new fragrance. Fleur de Délice was launched in 2024. Top notes are Mint, Bergamot and Rosemary; middle notes are Neroli, Jasmine and Petitgrain; base notes are Tonka Bean, Vanilla and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91473.jpg",
+  "rating": 4.25,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Mint",
+      "Bergamot",
+      "Rosemary"
+    ],
+    "heartNotes": [
+      "Neroli",
+      "Jasmine",
+      "Petitgrain"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vanilla",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Riiffs Perfumes Seasons Rise"
+    },
+    {
+      "name": "Tom Ford Noir Extreme Parfum"
+    },
+    {
+      "name": "MAISON ASRAR Majesty"
+    },
+    {
+      "name": "Fragrance World Vanilla So Sweet"
+    },
+    {
+      "name": "Phlur Heavy Cream"
+    },
+    {
+      "name": "Prissana Ma Nishtana"
+    },
+    {
+      "name": "French Avenue Vulcan Feu"
+    },
+    {
+      "name": "Ahmed Al Maghribi Mosaic"
+    },
+    {
+      "name": "Guerlain Djedi"
+    },
+    {
+      "name": "Ataraxia Perfumery Spinal Fluid"
+    },
+    {
+      "name": "Juliette Has A Gun Vanilla Vibes"
+    },
+    {
+      "name": "Arabiyat Prestige Marwa"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Un Bois Vanille",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Dulce Diablo",
+      "brand": "Narcotica"
+    },
+    {
+      "name": "Angélique Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Fire At Will",
+      "brand": "Jovoy Paris"
+    },
+    {
+      "name": "Under My Skin",
+      "brand": "Francesca Bianchi"
+    },
+    {
+      "name": "Trayee",
+      "brand": "Neela Vermeire Creations"
+    },
+    {
+      "name": "Ambre Precieux",
+      "brand": "Maitre Parfumeur et Gantier"
+    },
+    {
+      "name": "Ambre Mythique",
+      "brand": "Maitre Parfumeur et Gantier"
+    },
+    {
+      "name": "Ambre 114",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "01 Le Maroc Pour Elle",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Guimauve",
+      "brand": "Reminiscence"
+    },
+    {
+      "name": "Femme Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Anubis",
+      "brand": "Papillon Artisan Perfumes"
+    },
+    {
+      "name": "L'orpheline",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Odor 93",
+      "brand": "Meo Fusciuni"
+    },
+    {
+      "name": "Tubéreuses Castane",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Dent de Lait",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Iris Dragées",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Soie Malaquais",
+      "brand": "Dries Van Noten"
+    },
+    {
+      "name": "Talc Gourmand",
+      "brand": "Farmacia SS. Annunziata"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Guimauve",
+      "brand": "Reminiscence"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

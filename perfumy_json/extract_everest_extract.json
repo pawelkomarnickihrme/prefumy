@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Everest Extract",
+  "brand": "Extract",
+  "description": "Everest by Extract is a fragrance for men. Everest was launched in 2022. Top notes are Violet and Cedar; middle notes are Oakmoss and Vetiver; base notes are Musk and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83719.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Violet",
+      "Cedar"
+    ],
+    "heartNotes": [
+      "Oakmoss",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Classique Xmas Limited Edition"
+    },
+    {
+      "name": "Tom Ford Santal Blush"
+    },
+    {
+      "name": "Chanel Chance Eau de Parfum"
+    },
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Candy"
+    },
+    {
+      "name": "Salvatore Ferragamo Uomo Salvatore Ferragamo"
+    },
+    {
+      "name": "Paris Hilton Iconic"
+    },
+    {
+      "name": "Maison Martin Margiela Matcha Meditation"
+    },
+    {
+      "name": "Rasasi Fattan"
+    },
+    {
+      "name": "Maison Alhambra The Artist No. 2"
+    },
+    {
+      "name": "Chloé Nomade"
+    },
+    {
+      "name": "Zara Deep Temptation"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

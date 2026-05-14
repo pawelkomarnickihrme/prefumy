@@ -1,0 +1,106 @@
+{
+  "perfumeName": "Vanilla Island The Fruit Company",
+  "brand": "The Fruit Company",
+  "description": "Vanilla Island by The Fruit Company is a fragrance for women and men. This is a new fragrance. Vanilla Island was launched in 2024. Top note is Vanilla; middle notes are Clementine and Pear; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96138.jpg",
+  "rating": 3.71,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Vanilla"
+    ],
+    "heartNotes": [
+      "Clementine",
+      "Pear"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Essential Parfums The Musc"
+    },
+    {
+      "name": "Goldfield & Banks Australia Tales of Amber"
+    },
+    {
+      "name": "D’ORSAY Tonka Hysteria"
+    },
+    {
+      "name": "Ex Nihilo The Irreverents"
+    },
+    {
+      "name": "Moth and Rabbit Perfumes The Lobster"
+    },
+    {
+      "name": "Molton Brown Wild Mint & Lavandin"
+    },
+    {
+      "name": "Givenchy Gentleman (2017)"
+    },
+    {
+      "name": "BDK Parfums Rouge Smoking"
+    },
+    {
+      "name": "Byredo Gypsy Water"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Le Monarque Le Monarque I"
+    },
+    {
+      "name": "Laboratorio Olfattivo Tiglio Mirabilis"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 3,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

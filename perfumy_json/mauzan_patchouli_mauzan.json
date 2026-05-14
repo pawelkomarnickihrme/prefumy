@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Patchouli Mauzan",
+  "brand": "Mauzan",
+  "description": "Patchouli by Mauzan is a fragrance for women and men. Patchouli was launched in 2020. Top notes are Violet Leaf and Bergamot; middle notes are Lily of the Valley, Pink Pepper and Jasmine; base notes are Patchouli, Ambergris and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84364.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Violet Leaf",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Pink Pepper",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Ambergris",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "L'Occitane en Provence Osmanthus"
+    },
+    {
+      "name": "Chanel Chance Eau Tendre"
+    },
+    {
+      "name": "Guerlain L'instant Magic Eau de Parfum"
+    },
+    {
+      "name": "Claudio Zucca Parfums Cereal Break"
+    },
+    {
+      "name": "Serge Lutens L'orpheline"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Dreams"
+    },
+    {
+      "name": "Thin Wild Mercury Laurel Canyon, 1966"
+    },
+    {
+      "name": "Yardley English Rose Contemporary Edition"
+    },
+    {
+      "name": "Giorgio Armani Cuir Nu"
+    },
+    {
+      "name": "Imaginary Authors Yesterday Haze"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Dukhan"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

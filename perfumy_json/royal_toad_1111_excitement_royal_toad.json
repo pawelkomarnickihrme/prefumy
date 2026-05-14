@@ -1,0 +1,104 @@
+{
+  "perfumeName": "1111 Excitement Royal Toad",
+  "brand": "Royal Toad",
+  "description": "1111 Excitement by Royal Toad is a Oriental Spicy fragrance for women and men. 1111 Excitement was launched in 2019. The nose behind this fragrance is Oleg Razygrin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.54056.jpg",
+  "rating": 3.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Viktor&Rolf Spicebomb Night Vision Eau de Toilette"
+    },
+    {
+      "name": "Tabac Tabac Wild Ride"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Vyrao Witchy Woo"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Bjork and Berries White Forest"
+    },
+    {
+      "name": "Etat Libre d'Orange Frustration"
+    },
+    {
+      "name": "Matiere Premiere Neroli Oranger"
+    },
+    {
+      "name": "Jo Levin OdeJo"
+    },
+    {
+      "name": "Badar Oriental Rida"
+    },
+    {
+      "name": "Lattafa Perfumes Al Nashama Caprice"
+    },
+    {
+      "name": "Parfum d'Empire Mal-Aimé"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Le Male Pride Edition",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

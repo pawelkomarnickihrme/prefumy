@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Don't Stop! Helder Machado Perfumes",
+  "brand": "Helder Machado Perfumes",
+  "description": "Don't Stop! by Helder Machado Perfumes is a fragrance for women and men. Don't Stop! was launched in 2021. Top notes are Rose, Neroli, Mandarin Orange, Bergamot and Mint; middle notes are Agarwood (Oud), Cloves, Violet, Saffron, Nutmeg and Sichuan Pepper; base notes are Amberwood, Musk, Vetiver, Patchouli and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74602.jpg",
+  "rating": 2.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Neroli",
+      "Mandarin Orange",
+      "Bergamot",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Agarwood (Oud)",
+      "Cloves",
+      "Violet",
+      "Saffron",
+      "Nutmeg",
+      "Sichuan Pepper"
+    ],
+    "baseNotes": [
+      "Amberwood",
+      "Musk",
+      "Vetiver",
+      "Patchouli",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Alhambra Baroque Rouge 540"
+    },
+    {
+      "name": "Xerjoff P.33"
+    },
+    {
+      "name": "Nishane Fan Your Flames"
+    },
+    {
+      "name": "Maison Alhambra Lovely Chèrie"
+    },
+    {
+      "name": "Bentley Bentley for Men Intense"
+    },
+    {
+      "name": "Penhaligon's Much Ado About The Duke"
+    },
+    {
+      "name": "Le Monde Gourmand Crème Vanille"
+    },
+    {
+      "name": "Maison Alhambra Dark Aoud"
+    },
+    {
+      "name": "Acqua di Parma Acqua di Parma Blu Mediterraneo - Mandorlo di Sicilia"
+    },
+    {
+      "name": "Afnan 9pm"
+    },
+    {
+      "name": "Maison Crivelli Tubéreuse Astrale"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Portofino 97",
+      "brand": "Victoria Beckham Beauty"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

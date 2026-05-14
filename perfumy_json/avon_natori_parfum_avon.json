@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Natori Parfum Avon",
+  "brand": "Avon",
+  "description": "Natori Parfum by Avon is a Floral Woody Musk fragrance for women. Natori Parfum was launched in 1995. Top notes are Violet and Freesia; middle notes are Geranium, Orris Root and Rose; base notes are Benzoin, Sandalwood and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35207.jpg",
+  "rating": 4.0,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Violet",
+      "Freesia"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Orris Root",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Benzoin",
+      "Sandalwood",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Giardini Di Toscana Borabora"
+    },
+    {
+      "name": "Amouage Reflection 45 Man"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "French Avenue Grecia Rosa Extrait"
+    },
+    {
+      "name": "Coach Coach Blue"
+    },
+    {
+      "name": "Ramon Monegal Next To Me"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "d'Annam Pomelo Oolong"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Kayali Fragrances Fleur Majesty Rose Royale | 31"
+    },
+    {
+      "name": "Parfum d'Empire Un Bel Amour D’été"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Soft Musk",
+      "brand": "Avon"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Dali Parfum de Toilette",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Joy",
+      "brand": "Jean Patou"
+    },
+    {
+      "name": "Bal à Versailles",
+      "brand": "Jean Desprez"
+    },
+    {
+      "name": "Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "L'Heure Bleue Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chloé (Parfums Chloé)",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Gucci Rush",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Vanderbilt",
+      "brand": "Gloria Vanderbilt"
+    },
+    {
+      "name": "Tabu",
+      "brand": "Dana"
+    },
+    {
+      "name": "Rare Gold",
+      "brand": "Avon"
+    },
+    {
+      "name": "Ma Griffe Eau de Parfum (Vintage)",
+      "brand": "Carven"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Natori",
+      "brand": "Avon"
+    },
+    {
+      "name": "Flora by Gucci Generous Violet",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Lola Velvet",
+      "brand": "Marc Jacobs"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 20.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 80.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

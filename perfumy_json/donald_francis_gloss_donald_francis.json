@@ -1,0 +1,141 @@
+{
+  "perfumeName": "Gloss Donald Francis",
+  "brand": "Donald Francis",
+  "description": "Gloss by Donald Francis is a Floral Fruity Gourmand fragrance for women and men. Gloss was launched in 2023. Top notes are Orange, Peach and Bergamot; middle notes are Jasmine, Vanilla and Pear; base notes are White Musk, Amber and Madagascar Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88921.jpg",
+  "rating": 3.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Peach",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Vanilla",
+      "Pear"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Amber",
+      "Madagascar Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Moth and Rabbit Perfumes Melancholia"
+    },
+    {
+      "name": "Oakcha Night Whispers"
+    },
+    {
+      "name": "Elyon Dubai Aria"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods Elixir"
+    },
+    {
+      "name": "Dior New Look 2024"
+    },
+    {
+      "name": "Nishane Hundred Silent Ways"
+    },
+    {
+      "name": "Essential Parfums The Musc"
+    },
+    {
+      "name": "Goldfield & Banks Australia Tales of Amber"
+    },
+    {
+      "name": "D’ORSAY Tonka Hysteria"
+    },
+    {
+      "name": "Ex Nihilo The Irreverents"
+    },
+    {
+      "name": "Moth and Rabbit Perfumes The Lobster"
+    },
+    {
+      "name": "Molton Brown Wild Mint & Lavandin"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Good Girl Gone Bad",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Marfa",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Signature",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Cassiopea",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Erba Pura",
+      "brand": "Xerjoff"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 33.3333,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

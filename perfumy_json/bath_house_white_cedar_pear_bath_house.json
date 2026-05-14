@@ -1,0 +1,115 @@
+{
+  "perfumeName": "White Cedar & Pear Bath House",
+  "brand": "Bath House",
+  "description": "White Cedar & Pear by Bath House is a Chypre Fruity fragrance for women and men. White Cedar & Pear was launched in 2021. Top notes are Plum, Pear and Mandarin Orange; middle notes are Lily, Ylang-Ylang and Vanilla; base notes are Cloves and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78086.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Plum",
+      "Pear",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Lily",
+      "Ylang-Ylang",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Cloves",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ralph Lauren Polo Supreme Oud"
+    },
+    {
+      "name": "Maison Mataha Printemps Blanc"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Anfar London Midnight Frost Tangerine"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Tocca Colette"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    },
+    {
+      "name": "Al Haramain Perfumes Amber Oud Tobacco Edition"
+    },
+    {
+      "name": "By Kilian Imperial Tea (2024)"
+    },
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Vanilla Baby",
+      "brand": "Truly"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

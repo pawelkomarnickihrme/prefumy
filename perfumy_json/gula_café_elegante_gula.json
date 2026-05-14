@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Café Elegante Gula",
+  "brand": "Gula",
+  "description": "Café Elegante by Gula is a Floral Fruity Gourmand fragrance for women and men. Café Elegante was launched in 2023. The nose behind this fragrance is Mario Saldivar. Top notes are Orange Blossom and Patchouli; middle notes are Coffee, Milk and Lavender; base notes are Cedar, Vetiver, Vanilla and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95117.jpg",
+  "rating": 4.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Patchouli"
+    ],
+    "heartNotes": [
+      "Coffee",
+      "Milk",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Vetiver",
+      "Vanilla",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Labo Rose 31"
+    },
+    {
+      "name": "Fiele Fragrances Juniperus"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Cerchi Nell’Acqua Latte e Biscotti"
+    },
+    {
+      "name": "Byredo Mojave Ghost"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Roja Dove Diaghilev"
+    },
+    {
+      "name": "Mugler Angel Muse"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Caramel Dream"
+    },
+    {
+      "name": "Brioni Brioni Eau de Parfum Eclat"
+    },
+    {
+      "name": "Tom Ford Fabulous"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Coffee Break",
+      "brand": "Maison Martin Margiela"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 20.0,
+    "summer": 0.0,
+    "fall": 60.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 80.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

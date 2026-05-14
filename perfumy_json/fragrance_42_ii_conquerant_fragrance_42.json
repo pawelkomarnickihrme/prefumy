@@ -1,0 +1,139 @@
+{
+  "perfumeName": "II Conquerant Fragrance 42",
+  "brand": "Fragrance 42",
+  "description": "II Conquerant by Fragrance 42 is a fragrance for men. Top notes are Sea Notes, Mandarin Orange and Grapefruit; middle notes are Bay Leaf and Jasmine; base notes are Guaiac Wood, Oakmoss, Patchouli and Ambergris.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39337.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Sea Notes",
+      "Mandarin Orange",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Bay Leaf",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Guaiac Wood",
+      "Oakmoss",
+      "Patchouli",
+      "Ambergris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Asad Elixir"
+    },
+    {
+      "name": "Flavia Kiss Me for Women"
+    },
+    {
+      "name": "Xerjoff Torino24"
+    },
+    {
+      "name": "Amouage Jubilation 40 Man"
+    },
+    {
+      "name": "Le Labo Rose 31"
+    },
+    {
+      "name": "Maison Mataha Escapade Gourmande"
+    },
+    {
+      "name": "Serge Lutens Sa Majeste la Rose"
+    },
+    {
+      "name": "Roja Dove Elysium Noir"
+    },
+    {
+      "name": "Nasomatto Blamage"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Avon Today Tomorrow Always Radiance"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Mémoire d’une Odeur",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Aramis",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Antaeus",
+      "brand": "Chanel"
+    },
+    {
+      "name": "M7",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Шипр (Chypre)",
+      "brand": "Новая Заря (The New Dawn)"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

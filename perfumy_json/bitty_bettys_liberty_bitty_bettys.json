@@ -1,0 +1,143 @@
+{
+  "perfumeName": "Liberty Bitty Bettys",
+  "brand": "Bitty Bettys",
+  "description": "Liberty by Bitty Bettys is a Floral Aquatic fragrance for women. Liberty was launched in 2014. Top notes are Sea Notes, Bergamot, Mandarin Orange and Blood Grapefruit; middle notes are Raspberry Bloom, Orchid and Jasmine; base notes are Mimosa Petals, Magnolia, Lily and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.23526.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Sea Notes",
+      "Bergamot",
+      "Mandarin Orange",
+      "Blood Grapefruit"
+    ],
+    "heartNotes": [
+      "Raspberry Bloom",
+      "Orchid",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Mimosa Petals",
+      "Magnolia",
+      "Lily",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Mancera Red Tobacco"
+    },
+    {
+      "name": "Tom Ford Tobacco Oud"
+    },
+    {
+      "name": "By Kilian Moonlight in Heaven"
+    },
+    {
+      "name": "Guerlain L’Homme Idéal"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "PARIS CORNER December Ambar"
+    },
+    {
+      "name": "Roja Dove Aoud Extraordinaire"
+    },
+    {
+      "name": "Davidoff Cool Water Intense"
+    },
+    {
+      "name": "Lalique Encre Noire A L'Extreme"
+    },
+    {
+      "name": "Al-Jazeera Perfumes Magic"
+    },
+    {
+      "name": "Guerlain Spiritueuse Double Vanille"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Circus Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Dot",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Cindy",
+      "brand": "Bitty Bettys"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Hilfiger Woman",
+      "brand": "Tommy Hilfiger"
+    },
+    {
+      "name": "Bergamotto Positano",
+      "brand": "Floris"
+    },
+    {
+      "name": "Bergamotto di Positano",
+      "brand": "Floris"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

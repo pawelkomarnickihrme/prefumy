@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Himalaya Hegra",
+  "brand": "Hegra",
+  "description": "Himalaya by Hegra is a fragrance for women and men. This is a new fragrance. Himalaya was launched in 2024. Top notes are Eucalyptus and Mandarin Orange; middle notes are Green Notes, Cinnamon, Jasmine, Violet and Clove; base notes are Tonka Bean, Cedarwood and Amber. Himalaya is a fragrance that harmoniously blends sweet orange, jasmine, and violet with amber and cedarwood. Imagine sunlight dancing on mountain peaks in the mystical top notes, and discover notes that echo the tranquility of deserted mountain lakes in the heart notes. Finally, feel the warmth of ancient woods in the base notes, reminiscent of the Himalayan valley of sturdy trees that have stood the test of time.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97525.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Eucalyptus",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Green Notes",
+      "Cinnamon",
+      "Jasmine",
+      "Violet",
+      "Clove"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Cedarwood",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bath & Body Works Beach Nights"
+    },
+    {
+      "name": "Billie Eilish Your Turn II"
+    },
+    {
+      "name": "Prada Prada Paradoxe Intense"
+    },
+    {
+      "name": "Pacifica Beach Day"
+    },
+    {
+      "name": "Zara Vanilla Collection 02: Unique, Hypnotic, Seductive"
+    },
+    {
+      "name": "Jo Malone London English Pear & Freesia"
+    },
+    {
+      "name": "Mind Games Double Attack"
+    },
+    {
+      "name": "Swiss Arabian OPULENCE OF DUBAI"
+    },
+    {
+      "name": "Lalique Encre Noire A L'Extreme"
+    },
+    {
+      "name": "PARIS CORNER Emir Acadia Intenso"
+    },
+    {
+      "name": "Zara A Day Fragrance"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Coffeee Passion"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

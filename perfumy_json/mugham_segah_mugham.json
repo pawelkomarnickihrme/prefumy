@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Segah Mugham",
+  "brand": "Mugham",
+  "description": "Segah by Mugham is a fragrance for women and men. Segah was launched in 2020. Top notes are Jasmine, Peach and Orange Blossom; middle notes are Vanilla, Amber and Heliotrope; base notes are Cedar, Patchouli, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74533.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Jasmine",
+      "Peach",
+      "Orange Blossom"
+    ],
+    "heartNotes": [
+      "Vanilla",
+      "Amber",
+      "Heliotrope"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Body Fantasies Cupcake Swirl"
+    },
+    {
+      "name": "Mancera Wind Wood"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Beyond"
+    },
+    {
+      "name": "PARIS CORNER Ophidian Mango Bliss"
+    },
+    {
+      "name": "Dossier Citrus Matcha"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Olympic Orchids Artisan Perfumes Night Flyer"
+    },
+    {
+      "name": "Versace Eros Najim"
+    },
+    {
+      "name": "Versace Versace Pour Homme Dylan Blue"
+    },
+    {
+      "name": "Coty Sand & Sable"
+    },
+    {
+      "name": "Louis Vuitton Pacific Chill"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Oud for Greatness",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Bayati-Shiraz",
+      "brand": "Mugham"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

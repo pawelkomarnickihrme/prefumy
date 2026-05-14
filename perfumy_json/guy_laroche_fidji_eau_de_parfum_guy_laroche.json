@@ -1,0 +1,238 @@
+{
+  "perfumeName": "Fidji Eau de Parfum Guy Laroche",
+  "brand": "Guy Laroche",
+  "description": "Fidji Eau de Parfum by Guy Laroche is a Floral fragrance for women. Fidji Eau de Parfum was launched in 1966. Top notes are Violet Leaf and Cardamom; middle notes are Carnation, Jasmine, Spices, Iris, Ylang-Ylang and Bulgarian Rose; base notes are Musk, Sandalwood and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61675.jpg",
+  "rating": 4.24,
+  "ratingCount": 180,
+  "notes": {
+    "topNotes": [
+      "Violet Leaf",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Carnation",
+      "Jasmine",
+      "Spices",
+      "Iris",
+      "Ylang-Ylang",
+      "Bulgarian Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Jovoy Paris Ha Long Bay"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Lattafa Perfumes Mashrabya"
+    },
+    {
+      "name": "Rasasi Hawas Elixir"
+    },
+    {
+      "name": "Frederic Malle Promise"
+    },
+    {
+      "name": "Toskovat' Last Birthday Cake"
+    },
+    {
+      "name": "d'Annam Moonlight Samurai"
+    },
+    {
+      "name": "Rasasi Hawas for Him"
+    },
+    {
+      "name": "Lattafa Perfumes Ana Abiyedh Rouge"
+    },
+    {
+      "name": "Arabian Oud Centro"
+    },
+    {
+      "name": "Shay & Blue London Cotton Flower"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fidji Eau de Toilette",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Aromatics Elixir",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Paloma Picasso",
+      "brand": "Paloma Picasso"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Youth-Dew",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Rive Gauche",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Chanel No 19 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Knowing",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Chanel No 5 Eau de Parfum",
+      "brand": "Chanel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fidji Eau de Toilette",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Fidji Parfum",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "L Air du Temps Eau de Parfum",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Belyj Giacint White Hyacinth",
+      "brand": "Severnoe sianie"
+    },
+    {
+      "name": "One Man Show",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Oscar",
+      "brand": "Oscar de la Renta"
+    },
+    {
+      "name": "Papilio",
+      "brand": "Puredistance"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 13,
+    "moderate": 50,
+    "longLasting": 21,
+    "eternal": 3,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 58,
+    "moreFemale": 17,
+    "unisex": 21,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 2,
+    "fair": 38,
+    "goodQuality": 22,
+    "excellentQuality": 11,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 27.027,
+    "spring": 100.0,
+    "summer": 63.5135,
+    "fall": 72.973,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 91.8919,
+    "night": 41.8919,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 12,
+    "moderate": 53,
+    "strong": 23,
+    "enormous": 6,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "It seems I do not have any memories or nostalgia related to this perfume, so just would agree that it is old-school and probably interesting for history. But would also agree that comparing to modern stuff it smells horribly.",
+    "I blind bought this and loved it. It smells expensive, like a wealthy rich woman who’s well put together. It’s floral, spicy and last for 7+ hours on me. For the price you can’t go wrong. It’s great for day time, evenings, and can even layer with others e.g citrus scents to freshen it up during the day if needed. IG/Tiktok: @wilddew_vibes",
+    "Perfect light but elevated spring/summer perfume. Smells like a wealthy art student.",
+    "All my life, my grandma wore this perfume. It’s quite sophisticated and elegant to my nose, but perhaps this is because of the woman who wore it. It’s both a delicate yet ardent floral, and you can probably get away with using it all year round. I love this one immensely and I miss my grandma tremendously.",
+    "The eau de parfum arrived today. My first impression is of a classic, feminine, chypre floral fragrance with medium longevity and projection. I like. Reminds me of Nina Ricci and Dior style. I don't detect any sweetness. I will enjoy it and look forward to trying it again when the weather cools down.",
+    "This is a very nostalgic scent for me. My mam used to have the old vintage in a miniature from a collection box and I used to have a little dab of it now and then. I recently purchased a new bottle from a discount store for £26 and it smells exactly as I remember. It's very clean smelling and feminine. I'm not a great lover of overly floral fragrances but somehow this works. It's like a nice bath in a luxury spa with petals in the water. This guy is very strong and longlasting and can't wait to wear it in the spring. I dont think 3* c temperature is going to do this any favors atm. If you like to smell different from the crowd this is well worth a go. I guarantee somebody will notice you as you waft past. 👍👍",
+    "I recently bought this for my mum. It’s not something I’d wear but it suits her. It’s old school elegance. It is very soapy but the Jasmine is strong too and gives it a tropical vibe. It is absolutely perfect in hot weather. It has the best projection and longevity of any scent I can think of. This is also a nostalgic scent for my mum, who used to wear it when she was a young woman working in London. She felt at the time it was the height of chic and I wanted to transport her back to that. She was very happy with it!",
+    "A gorgeous spring, summer tropical getaway inspired perfume. To my mind, there is a similar vibe as Hibiscus Palm.",
+    "EDP! Nobody knows the new edp? Different composition. No hiacinth, no galbanum? No lemon? I think I would like it, lemon sometimes wins over others for me. Will it last longer? The edp version first appeared in my country, I have so many questions. I can't right now, but I'll have to buy as soon as possible.",
+    "This is a very nostalgic scent for me. My mam used to have the old vintage in a miniature from a collection box and I used to have a little dab of it now and then. I recently purchased a new bottle from a discount store for £26 and it smells exactly as I remember. It's very clean smelling and feminine. I'm not a great lover of overly floral fragrances but somehow this works. It's like a nice bath in a luxury spa with petals in the water. This guy is very strong and longlasting and can't wait to wear it in the spring. I dont think 3* c temperature is going to do this any favors atm. If you like to smell different from the crowd this is well worth a go. I guarantee somebody will notice you as you waft past. 👍👍",
+    "A gorgeous spring, summer tropical getaway inspired perfume. To my mind, there is a similar vibe as Hibiscus Palm.",
+    "The eau de parfum arrived today. My first impression is of a classic, feminine, chypre floral fragrance with medium longevity and projection. I like. Reminds me of Nina Ricci and Dior style. I don't detect any sweetness. I will enjoy it and look forward to trying it again when the weather cools down.",
+    "Perfect light but elevated spring/summer perfume. Smells like a wealthy art student.",
+    "It seems I do not have any memories or nostalgia related to this perfume, so just would agree that it is old-school and probably interesting for history. But would also agree that comparing to modern stuff it smells horribly."
+  ]
+}

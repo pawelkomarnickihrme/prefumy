@@ -1,0 +1,123 @@
+{
+  "perfumeName": "My Moments My Sunrise YOU & WORLD",
+  "brand": "YOU & WORLD",
+  "description": "My Moments My Sunrise by YOU & WORLD is a Floral Fruity fragrance for women. This is a new fragrance. My Moments My Sunrise was launched in 2024. Top notes are Blackcurrant, Pineapple, Mandarin and Apple; middle notes are Water Lily, Tuberose, Rose and Plum; base notes are Heliotrope, Peach, Musk and Gourmand Accord.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98041.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Blackcurrant",
+      "Pineapple",
+      "Mandarin",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Water Lily",
+      "Tuberose",
+      "Rose",
+      "Plum"
+    ],
+    "baseNotes": [
+      "Heliotrope",
+      "Peach",
+      "Musk",
+      "Gourmand Accord"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Issey Miyake L'Eau d'Issey pour Homme Solar Lavender"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Valentino Valentino Uomo Born in Roma"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme"
+    },
+    {
+      "name": "Kenzo Kenzo Homme Eau de Toilette Intense"
+    },
+    {
+      "name": "Ralph Lauren Polo Oud"
+    },
+    {
+      "name": "Issey Miyake Le Sel d’Issey"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Night Vision Eau de Parfum"
+    },
+    {
+      "name": "The Merchant of Venice Gyokuro"
+    },
+    {
+      "name": "Ralph Lauren Polo Red"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Azzaro Chrome"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Incanto Shine",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

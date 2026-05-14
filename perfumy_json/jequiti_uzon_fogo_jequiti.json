@@ -1,0 +1,166 @@
+{
+  "perfumeName": "Uzon Fogo Jequiti",
+  "brand": "Jequiti",
+  "description": "Uzon Fogo by Jequiti is a Woody Aromatic fragrance for men. Uzon Fogo was launched in 2012. Top notes are Lime, Green Apple, Mandarin Orange and Green Leaves; middle notes are Clary Sage, Lavender and Cardamom; base notes are Amber, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25243.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Green Apple",
+      "Mandarin Orange",
+      "Green Leaves"
+    ],
+    "heartNotes": [
+      "Clary Sage",
+      "Lavender",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Maison Alhambra Minérale"
+    },
+    {
+      "name": "Tauer Perfumes 05 Incense Extreme"
+    },
+    {
+      "name": "Gulf Orchid Sweet Heaven Ice"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Bath & Body Works Midnight Addiction"
+    },
+    {
+      "name": "Matiere Premiere Santal Austral"
+    },
+    {
+      "name": "Ajmal Jewel Of Kimberly"
+    },
+    {
+      "name": "BDK Parfums 312 Saint-Honoré"
+    },
+    {
+      "name": "Grimoire Parfums Nephilim"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Qaed Al Fursan"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Blue Jeans",
+      "brand": "Versace"
+    },
+    {
+      "name": "Carpe Diem",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Kaiak O2",
+      "brand": "Natura"
+    },
+    {
+      "name": "Joop! Homme",
+      "brand": "Joop!"
+    },
+    {
+      "name": "Malbec",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Mito",
+      "brand": "Avon"
+    },
+    {
+      "name": "Kaiak Aero",
+      "brand": "Natura"
+    },
+    {
+      "name": "Zaad Go",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "015",
+      "brand": "Avon"
+    },
+    {
+      "name": "Kaiak Oceano",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Musk Energy",
+      "brand": "Avon"
+    },
+    {
+      "name": "Ferrari Black",
+      "brand": "Ferrari"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

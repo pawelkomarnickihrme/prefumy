@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Accordo di Rosa Vellutata Deborah",
+  "brand": "Deborah",
+  "description": "Accordo di Rosa Vellutata by Deborah is a Floral fragrance for women. Accordo di Rosa Vellutata was launched in 2016. Top notes are Lemon and Peach; middle note is Rose; base notes are Musk, Cedar and Amberwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42548.jpg",
+  "rating": 3.17,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedar",
+      "Amberwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Dior Homme Intense 2011"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Van Cleef & Arpels Orchid Leather"
+    },
+    {
+      "name": "Versace Versace Pour Homme"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Parfum"
+    },
+    {
+      "name": "Trussardi Limitless Shopping Via della Spiga"
+    },
+    {
+      "name": "Amouage Reflection Woman"
+    },
+    {
+      "name": "Montblanc Signature"
+    },
+    {
+      "name": "The Master Perfumer Dark Tobacco No. 23"
+    },
+    {
+      "name": "Mine Perfume Lab Sahel"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Splendida Rose Rose",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "White Rose",
+      "brand": "Atkinsons"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

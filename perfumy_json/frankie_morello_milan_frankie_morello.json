@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Milan Frankie Morello",
+  "brand": "Frankie Morello",
+  "description": "Milan by Frankie Morello is a fragrance for women. Milan was launched in 2010.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.38481.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zaharoff Sun-Kissed Island"
+    },
+    {
+      "name": "Prissana Haxan"
+    },
+    {
+      "name": "Armaf Club de Nuit Blue Iconic"
+    },
+    {
+      "name": "Orto Parisi Bergamask"
+    },
+    {
+      "name": "Azzaro The Most Wanted Intense"
+    },
+    {
+      "name": "Body Fantasies Vanilla"
+    },
+    {
+      "name": "Rabanne Million Gold Elixir"
+    },
+    {
+      "name": "Zoologist Perfumes Tyrannosaurus Rex"
+    },
+    {
+      "name": "Omanluxury Caden"
+    },
+    {
+      "name": "Calvin Klein CK One"
+    },
+    {
+      "name": "Davidoff Davidoff Cool Water Women Ice Fresh"
+    },
+    {
+      "name": "Versace Versace Woman"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 50.0,
+    "summer": 25.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

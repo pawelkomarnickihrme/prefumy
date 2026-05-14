@@ -1,0 +1,203 @@
+{
+  "perfumeName": "Fruity Fusion Signature Fragrances",
+  "brand": "Signature Fragrances",
+  "description": "Fruity Fusion by Signature Fragrances is a fragrance for women and men. Fruity Fusion was launched in 2018. Top notes are Cherry, Plum and White Flowers; middle note is Iris; base notes are Vanilla, Honey and Amber. \"A fruity fusion that is a sweet and sensual scent. The notes are a combination of tangy black currant, mandarin orange, earthy praline and white musk. Its great for summer and captivates the senses like no other.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49684.jpg",
+  "rating": 3.96,
+  "ratingCount": 28,
+  "notes": {
+    "topNotes": [
+      "Cherry",
+      "Plum",
+      "White Flowers"
+    ],
+    "heartNotes": [
+      "Iris"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Honey",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfum d'Empire Un Bel Amour D’été"
+    },
+    {
+      "name": "Bath & Body Works Milk Bar Birthday Cake"
+    },
+    {
+      "name": "PARIS CORNER Khair Pistachio"
+    },
+    {
+      "name": "Hiram Green Slowdive"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "ÄRIÂZ Rizz"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Aqua Celestia Cologne Forte"
+    },
+    {
+      "name": "Elizabeth Arden White Tea Eau de Parfum"
+    },
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    },
+    {
+      "name": "Zara N°01 White Flower Posy"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Truefitt & Hill Sandalwood"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "One Umbrella for Two",
+      "brand": "Floraïku"
+    },
+    {
+      "name": "La Danza delle Libellule",
+      "brand": "Nobile 1942"
+    },
+    {
+      "name": "Cruz del Sur II",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Good Girl Gone Bad",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Sunshine Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Interlude Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Peche Cardinal",
+      "brand": "MDCI Parfums"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Sensual Orchid",
+      "brand": "Laurent Mazzone Parfums"
+    },
+    {
+      "name": "Bouquet Ideale",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Angélique Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Journey Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Psychedelic Love",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Baccarat Rouge 540 Extrait de Parfum",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Noir Pour Femme",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Glace Plums",
+      "brand": "Royal Fragrances London"
+    },
+    {
+      "name": "Pure Magie Le pouvoir du parfum",
+      "brand": "Galerie des Sens"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 7,
+    "eternal": 4,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 8,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 3,
+    "fair": 5,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 40.0,
+    "summer": 20.0,
+    "fall": 90.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 90.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 1,
+    "strong": 6,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Matteo Mazzolari",
+  "brand": "Mazzolari",
+  "description": "Matteo by Mazzolari is a fragrance for women and men. Top notes are Vanilla and Sea Notes; middle notes are Ylang-Ylang, Cardamom and Amber; base notes are Sandalwood and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79002.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Vanilla",
+      "Sea Notes"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Cardamom",
+      "Amber"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Prada Prada Paradoxe Virtual Flower"
+    },
+    {
+      "name": "Moroccanoil L'Originale"
+    },
+    {
+      "name": "5 Sens Happy Tears"
+    },
+    {
+      "name": "Grossmith Hasu-no-Hana"
+    },
+    {
+      "name": "Maracujá Brasil Pralinê & Vanilla"
+    },
+    {
+      "name": "Rabanne Olympéa"
+    },
+    {
+      "name": "Parfums Dusita Le Pavillon D'Or"
+    },
+    {
+      "name": "Versace Yellow Diamond"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Fleurit Parfums Gâteau des Anges"
+    },
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Boadicea the Victorious Blue Sapphire Supercharged"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "This is a weird one. This is a warm creamy vanilla ylang ylang marine scent with some freshness from the cardamon. Most marine scents are fresh like a fresh shower gel, this one not. at the start vanilla and marine combined with a tropical scent of ylang ylang with flowery bitterness gives an unusual formal chic vibe.This bitterness smooths out after 30 minutes or so. It becomes smooth tropical powdery and more ambery. The marine effect stays. Test first, no blind buy."
+  ]
+}

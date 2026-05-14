@@ -1,0 +1,211 @@
+{
+  "perfumeName": "Ella Fiorucci",
+  "brand": "Fiorucci",
+  "description": "Ella by Fiorucci is a Floral Fruity fragrance for women. Ella was launched in 2020. Top notes are Raspberry, Cassis and Orange; middle notes are Tuberose, Almond, Violet and Lily-of-the-Valley; base notes are Vanilla, Tonka Bean, Musk and Coffee.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64733.jpg",
+  "rating": 4.22,
+  "ratingCount": 27,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Cassis",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Almond",
+      "Violet",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Musk",
+      "Coffee"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "FiorucciFiorucci"
+    },
+    {
+      "name": "FiorucciDolce Amore"
+    },
+    {
+      "name": "FiorucciNuit Rose"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Egeo Choc",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Free Hugs",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Botica 214 Verano en Firenze",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Ilía Completa",
+      "brand": "Natura"
+    },
+    {
+      "name": "Floratta Red",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Sexy Woman Night",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Floratta in Rose",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Anni",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Egeo Dolce",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Hello Hello by Nah Cardoso",
+      "brand": "Ciclo Cosméticos"
+    },
+    {
+      "name": "Glamour",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Jasmim Sambac",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Exclusivo",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kriska Drama",
+      "brand": "Natura"
+    },
+    {
+      "name": "Luna",
+      "brand": "Natura"
+    },
+    {
+      "name": "Coffee Duo Woman",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Floratta Flores Secretas",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Pur Blanca My Essence",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Floratta Red",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Rose Bourbon",
+      "brand": "Princesse Marina De Bourbon"
+    },
+    {
+      "name": "Velvet Passion",
+      "brand": "Eudora"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 14,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 17,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 6,
+    "excellentQuality": 12,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 62.5,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 68.75,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 11,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

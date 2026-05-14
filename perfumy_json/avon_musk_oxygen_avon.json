@@ -1,0 +1,224 @@
+{
+  "perfumeName": "Musk Oxygen Avon",
+  "brand": "Avon",
+  "description": "Musk Oxygen by Avon is a Citrus fragrance for men. Musk Oxygen was launched in 2011. Top notes are Bergamot, Lime and Mandarin Orange; middle note is Lavender; base notes are Lavender, Patchouli, Amber and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34608.jpg",
+  "rating": 3.51,
+  "ratingCount": 43,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lime",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Lavender",
+      "Patchouli",
+      "Amber",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Goutal Ambre Fétiche"
+    },
+    {
+      "name": "Armaf Odyssey Go Mango"
+    },
+    {
+      "name": "Nobile 1942 Café Chantant"
+    },
+    {
+      "name": "Goutal Encens Flamboyant"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Eau de Toilette"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Renaissance"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "BDK Parfums Vanille Caviar"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Dirty Rice"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Arbo",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Kaiak",
+      "brand": "Natura"
+    },
+    {
+      "name": "Musk Marine",
+      "brand": "Avon"
+    },
+    {
+      "name": "Malbec",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Humor 6 Paz e Humor",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kaiak Aventura",
+      "brand": "Natura"
+    },
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Animale for Men",
+      "brand": "Animale"
+    },
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Zaad",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Humor 2",
+      "brand": "Natura"
+    },
+    {
+      "name": "Biografia",
+      "brand": "Natura"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Homem Essence",
+      "brand": "Natura"
+    },
+    {
+      "name": "Egeo",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "015",
+      "brand": "Avon"
+    },
+    {
+      "name": "Quasar Classic",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Sr. N",
+      "brand": "Natura"
+    },
+    {
+      "name": "Malbec Noir",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Aire Altitude",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Adidas Get Ready For Him",
+      "brand": "Adidas"
+    },
+    {
+      "name": "Mountain Pepper Bergamot Coriander",
+      "brand": "Korres"
+    },
+    {
+      "name": "Avon Luck for Him",
+      "brand": "Avon"
+    },
+    {
+      "name": "Free for Him",
+      "brand": "Avon"
+    },
+    {
+      "name": "Nautica Blue",
+      "brand": "Nautica"
+    },
+    {
+      "name": "Man",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Rummo Liberdade",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Aire Freedom",
+      "brand": "Jequiti"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 8,
+    "moderate": 11,
+    "longLasting": 8,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 2,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 69.5652,
+    "summer": 91.3043,
+    "fall": 17.3913,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 21.7391,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 14,
+    "moderate": 13,
+    "strong": 4,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,201 @@
+{
+  "perfumeName": "La Rouge Jardin de Parfums",
+  "brand": "Jardin de Parfums",
+  "description": "La Rouge by Jardin de Parfums is a Oriental Vanilla fragrance for women and men. This is a new fragrance. La Rouge was launched in 2024. Top notes are Mandarin, Coconut and Orange; middle notes are Poppy, Coriander, Saffron, Turkish Rose and Rose; base notes are Guaiac Wood, Praline, Vanilla, Patchouli and Musk. Step into the allure of a bygone era with La Rouge, a fragrance that embodies the glamour and intrigue of the golden age of Hollywood.This sophisticated scent opens with sparkling notes of citrus, evoking the flash of paparazzi and the allure of the red carpet. At its heart, La Rouge blooms with velvety rose, saffron, and poppy flowers, capturing the magnetic charm of celebrities of the time and a base of smooth vanilla, musk, and patchouli with a whisper of woods will captivate all those around you. It's not just a perfume--it's a performance.Wear La Rouge and steal the spotlight!",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100875.jpg",
+  "rating": 4.0,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Mandarin",
+      "Coconut",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Poppy",
+      "Coriander",
+      "Saffron",
+      "Turkish Rose",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Guaiac Wood",
+      "Praline",
+      "Vanilla",
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Britney Spears Fantasy"
+    },
+    {
+      "name": "Oriza L. Legrand Peau d'Espagne 1872"
+    },
+    {
+      "name": "Zaharoff Signature Tabac"
+    },
+    {
+      "name": "Moresque Perpetual"
+    },
+    {
+      "name": "Kayali Fragrances Yum Boujee Marshmallow | 81"
+    },
+    {
+      "name": "Bentley Bentley For Men Absolute"
+    },
+    {
+      "name": "Christian Louboutin Fétiche La Rose"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Avon Musk + Mineralis"
+    },
+    {
+      "name": "Prada Prada L'Homme"
+    },
+    {
+      "name": "Etat Libre d'Orange You Or Someone Like You"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Gumin",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Immortal Potion",
+      "brand": "Scentologia"
+    },
+    {
+      "name": "Zen’gi",
+      "brand": "Unique'e Luxury"
+    },
+    {
+      "name": "Dirty Heaven",
+      "brand": "BORNTOSTANDOUT®"
+    },
+    {
+      "name": "Leathedor",
+      "brand": "Sense of Scent"
+    },
+    {
+      "name": "God Save the Queen",
+      "brand": "Sense of Scent"
+    },
+    {
+      "name": "Sedley",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Dark Forest",
+      "brand": "The Woods Collection"
+    },
+    {
+      "name": "Tango",
+      "brand": "Masque Milano"
+    },
+    {
+      "name": "Istanbul's Soul",
+      "brand": "Alghabra Parfums"
+    },
+    {
+      "name": "Wonderland",
+      "brand": "Paradis des Sens"
+    },
+    {
+      "name": "Forest.Blends.",
+      "brand": "Scentologia"
+    },
+    {
+      "name": "Histria",
+      "brand": "Wesker"
+    },
+    {
+      "name": "Rosendo Mateu Nº 3 Neroli, Iris, White Musk",
+      "brand": "Rosendo Mateu Olfactive Expressions"
+    },
+    {
+      "name": "London's Calling",
+      "brand": "Sense of Scent"
+    },
+    {
+      "name": "Sense of Serenity",
+      "brand": "Sense of Scent"
+    },
+    {
+      "name": "Teatime",
+      "brand": "Sense of Scent"
+    },
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Masters",
+      "brand": "Emirates Pride Perfumes"
+    },
+    {
+      "name": "Tilia",
+      "brand": "Marc-Antoine Barrois"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Vapor",
+      "brand": "Morph"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

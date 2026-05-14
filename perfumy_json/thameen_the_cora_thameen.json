@@ -1,0 +1,207 @@
+{
+  "perfumeName": "The Cora Thameen",
+  "brand": "Thameen",
+  "description": "The Cora by Thameen is a fragrance for women and men. The Cora was launched in 2018. Top notes are Magnolia, Jasmine, Wisteria and Bulgarian Rose; middle notes are Lily-of-the-Valley, Vanilla, Carnation and Benzoin; base notes are Patchouli, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55051.jpg",
+  "rating": 3.78,
+  "ratingCount": 18,
+  "notes": {
+    "topNotes": [
+      "Magnolia",
+      "Jasmine",
+      "Wisteria",
+      "Bulgarian Rose"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Vanilla",
+      "Carnation",
+      "Benzoin"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rabanne 1 Million"
+    },
+    {
+      "name": "Guerlain L'Instant de Guerlain pour Homme EDP"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Caramel Dream"
+    },
+    {
+      "name": "Lush We Believe in Glinda"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "PARIS CORNER Marshmallow Blush"
+    },
+    {
+      "name": "Ralph Lauren Polo Supreme Oud"
+    },
+    {
+      "name": "Maison Mataha Printemps Blanc"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Anfar London Midnight Frost Tangerine"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "African Leather",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Silver Mountain Water",
+      "brand": "Creed"
+    },
+    {
+      "name": "Rouge Smoking",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Ombré Leather (2018)",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Noir Extreme",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Tonka Imperiale",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Terracotta Le Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dzing!",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Terra Mia",
+      "brand": "Carthusia"
+    },
+    {
+      "name": "Oud Bouquet Eau de Parfum",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Side Effect",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Psychedelic Love",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Eau de Memo",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Noir Exquis",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Oud Orange Intense",
+      "brand": "Fragrance Du Bois"
+    },
+    {
+      "name": "Bergamote 22",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "1270",
+      "brand": "Frapin"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Percival",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Red Potion",
+      "brand": "The Merchant of Venice"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 5,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 7,
+    "moreFemale": 2,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 3,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 62.5,
+    "summer": 37.5,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 62.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 6,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "I’d love to see an actual review on why this one is not popular - haven’t smelled it myself, but love wisteria.",
+    "6/10",
+    "6/10"
+  ]
+}

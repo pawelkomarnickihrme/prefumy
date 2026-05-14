@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Precious In Pink Pom Pom Collection",
+  "brand": "Pom Pom Collection",
+  "description": "Precious In Pink by Pom Pom Collection is a fragrance for women. Precious In Pink was launched in 2018. Top notes are Bergamot and Citruses; middle notes are Floral Notes, Jasmine, Palisander Rosewood, Ylang-Ylang and Orris Root; base notes are Woody Notes, Cedar, Musk, Animal notes and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51322.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Jasmine",
+      "Palisander Rosewood",
+      "Ylang-Ylang",
+      "Orris Root"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Cedar",
+      "Musk",
+      "Animal notes",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Outremer Vanille"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Zanzibar"
+    },
+    {
+      "name": "Ex Nihilo Blue Talisman Extrait de Parfum"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Toilette"
+    },
+    {
+      "name": "Parfums de Marly Delina"
+    },
+    {
+      "name": "Juliette Has A Gun Another Oud"
+    },
+    {
+      "name": "Reef Perfumes Reef 33"
+    },
+    {
+      "name": "Creed Absolu Aventus 2025"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Jasmine"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Portals Parfums Void"
+    },
+    {
+      "name": "By Kilian Princess"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

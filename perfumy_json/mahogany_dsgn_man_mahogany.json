@@ -1,0 +1,209 @@
+{
+  "perfumeName": "DSGN Man Mahogany",
+  "brand": "Mahogany",
+  "description": "DSGN Man by Mahogany is a Aromatic fragrance for men. DSGN Man was launched in 2018. Top notes are Melon, Petitgrain and Galbanum; middle notes are Sea Notes, Violet and Lavender; base notes are Oakmoss, Tonka Bean and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56327.jpg",
+  "rating": 4.07,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Melon",
+      "Petitgrain",
+      "Galbanum"
+    ],
+    "heartNotes": [
+      "Sea Notes",
+      "Violet",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Tonka Bean",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lush Turmeric Latte Perfume"
+    },
+    {
+      "name": "Maison Francis Kurkdjian APOM Pour Femme"
+    },
+    {
+      "name": "Sorce Ephemera"
+    },
+    {
+      "name": "Lush Super Fairy"
+    },
+    {
+      "name": "DedCool Milk"
+    },
+    {
+      "name": "Nishane Nefs"
+    },
+    {
+      "name": "Santa Maria Novella Acqua di Sicilia"
+    },
+    {
+      "name": "Alfred Ritchy Nassau"
+    },
+    {
+      "name": "Fragrance World Soir"
+    },
+    {
+      "name": "Santa Maria Novella Acqua Della Regina"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Humor 6 Paz e Humor",
+      "brand": "Natura"
+    },
+    {
+      "name": "212 VIP Black",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Kaiak Aero",
+      "brand": "Natura"
+    },
+    {
+      "name": "Allure Homme Sport",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Nautica Voyage",
+      "brand": "Nautica"
+    },
+    {
+      "name": "Quasar Brave",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Joop! Homme",
+      "brand": "Joop!"
+    },
+    {
+      "name": "Malbec Black",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Homem Verum",
+      "brand": "Natura"
+    },
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Homem Sagaz",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem",
+      "brand": "Natura"
+    },
+    {
+      "name": "Blue Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Malbec Noir",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Zaad Expedition",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Egeo Beat",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Mercedes Benz Club Black Eau de Toilette",
+      "brand": "Mercedes-Benz"
+    },
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Extreme Story",
+      "brand": "La Rive"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Vodka Brasil Yellow",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Aventure",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "214 Musk Cedro",
+      "brand": "O Boticario"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 5,
+    "moderate": 7,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 3,
+    "male": 4,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 3,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 12.5,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 10,
+    "strong": 4,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

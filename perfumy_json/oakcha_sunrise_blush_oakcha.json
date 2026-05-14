@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Sunrise Blush Oakcha",
+  "brand": "Oakcha",
+  "description": "Sunrise Blush by Oakcha is a fragrance for women and men. Top notes are Mandarin Orange, Orange Blossom, Bergamot and Orange; middle notes are Turkish Rose, Ylang Ylang, Jasmine and Mimosa; base notes are Tonka Bean, White Musk, Patchouli, Opoponax, Vanilla and Vetiver. Sunrise Blush by Oakcha is inspired by Tom Ford's Bitter Peach. This unisex fragrance opens with vibrant citrus notes, including zesty orange, mandarin orange, and the delicate essence of orange blossom, harmoniously accompanied by the refreshing aroma of bergamot. As the scent develops, a rich and alluring floral bouquet emerges, blending the softness of mimosa and jasmine with the captivating allure of Turkish rose and the exotic sweetness of ylang-ylang. The base notes create a warm and sensuous foundation, featuring the creamy and comforting tones of tonka bean and vanilla, intertwined with the earthy richness of patchouli and vetiver, and deepened by opoponax's resinous depth and the subtle, lingering embrace of white musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93070.jpg",
+  "rating": 3.6,
+  "ratingCount": 20,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Orange Blossom",
+      "Bergamot",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Turkish Rose",
+      "Ylang Ylang",
+      "Jasmine",
+      "Mimosa"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "White Musk",
+      "Patchouli",
+      "Opoponax",
+      "Vanilla",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mugler A*Men Pure Havane"
+    },
+    {
+      "name": "Rochas Moustache Eau de Parfum"
+    },
+    {
+      "name": "Xerjoff Pikovaya Dama 2018"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum Rouge"
+    },
+    {
+      "name": "Celine Black Tie"
+    },
+    {
+      "name": "Gucci Guilty Elixir de Parfum pour Homme"
+    },
+    {
+      "name": "Juliette Has A Gun Not A Perfume"
+    },
+    {
+      "name": "Sawalef Madly in Love"
+    },
+    {
+      "name": "Marc-Antoine Barrois Encelade"
+    },
+    {
+      "name": "Armaf Club de Nuit Untold"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent"
+    },
+    {
+      "name": "Strangelove NYC Silence The Sea"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Choco Musk Eau de Parfum",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Sinful",
+      "brand": "Oakcha"
+    },
+    {
+      "name": "Sweet Addict",
+      "brand": "Oakcha"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "L de Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Stella",
+      "brand": "Stella McCartney"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Angélique Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Spiritueuse Double Vanille",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Tihota",
+      "brand": "Indult"
+    },
+    {
+      "name": "Kabuki",
+      "brand": "Tokyo Milk Parfumerie Curiosite"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Orchidée Vanille",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Le Parfum",
+      "brand": "Elie Saab"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bitter Peach",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 6,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 2,
+    "unisex": 7,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 4,
+    "excellentQuality": 6,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 62.5,
+    "summer": 62.5,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 7,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

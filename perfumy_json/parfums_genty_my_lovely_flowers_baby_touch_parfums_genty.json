@@ -1,0 +1,107 @@
+{
+  "perfumeName": "My Lovely Flowers Baby Touch Parfums Genty",
+  "brand": "Parfums Genty",
+  "description": "My Lovely Flowers Baby Touch by Parfums Genty is a Floral Fruity fragrance for women. Top notes are Mandarin Orange and Bitter Orange; middle notes are Wild Strawberry and Gardenia; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51111.jpg",
+  "rating": 2.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Bitter Orange"
+    ],
+    "heartNotes": [
+      "Wild Strawberry",
+      "Gardenia"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Minya"
+    },
+    {
+      "name": "Rayhaan Tropical Vibe"
+    },
+    {
+      "name": "Jo Malone London Green Almond & Redcurrant Cologne (2023)"
+    },
+    {
+      "name": "Giorgio Armani Sì Parfum"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Elixir"
+    },
+    {
+      "name": "Creed Tabarome"
+    },
+    {
+      "name": "Tiziana Terenzi Borea"
+    },
+    {
+      "name": "James Heeley Bubblegum Chic"
+    },
+    {
+      "name": "Hermès Jour d'Hermes Absolu"
+    },
+    {
+      "name": "Guerlain La Petite Robe Noire"
+    },
+    {
+      "name": "English Laundry Oxford Bleu"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Absolutely"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

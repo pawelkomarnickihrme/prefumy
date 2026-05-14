@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Amberfume Lydeen",
+  "brand": "Lydeen",
+  "description": "Amberfume by Lydeen is a Oriental Woody fragrance for women and men. Amberfume was launched in 2021. Top notes are Absinthe, Davana, Ylang Ylang, Star Anise and Cardamom; middle notes are elemi, Mimosa and Rose; base notes are Vanilla, Incense, Fir, Labdanum, Benzoin, Cypriol, Patchouli, Vetiver and Tobacco. \"Flickering bonfire with amber smoke uprising, In the midnight of the endless Scandinavian Forest.\"",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101070.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Absinthe",
+      "Davana",
+      "Ylang Ylang",
+      "Star Anise",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "elemi",
+      "Mimosa",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Incense",
+      "Fir",
+      "Labdanum",
+      "Benzoin",
+      "Cypriol",
+      "Patchouli",
+      "Vetiver",
+      "Tobacco"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff Lira"
+    },
+    {
+      "name": "Creed Green Irish Tweed"
+    },
+    {
+      "name": "By Kilian Back to Black"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Parfum"
+    },
+    {
+      "name": "Yves Saint Laurent L'Homme"
+    },
+    {
+      "name": "Diane Castel Very Oud"
+    },
+    {
+      "name": "Maison Alhambra Jean Lowe Immortal"
+    },
+    {
+      "name": "Azzaro Wanted"
+    },
+    {
+      "name": "Xerjoff Deified Tony Iommi Parfum"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Balenciaga Paris",
+      "brand": "Balenciaga"
+    },
+    {
+      "name": "Babycat",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Reveal",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Simply Jil Sander",
+      "brand": "Jil Sander"
+    },
+    {
+      "name": "Ambre Gris",
+      "brand": "Pierre Balmain"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Paco",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Contradiction",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "L'Agent",
+      "brand": "Agent Provocateur"
+    },
+    {
+      "name": "Florabotanica",
+      "brand": "Balenciaga"
+    },
+    {
+      "name": "Mon Nom est Rouge",
+      "brand": "Majda Bekkali"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Eden",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Alaïa",
+      "brand": "Alaia Paris"
+    },
+    {
+      "name": "Angel Eau Croisière",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Hattai",
+      "brand": "Le Couvent Maison de Parfum"
+    },
+    {
+      "name": "Truth",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "D&G Anthology La Lune 18",
+      "brand": "Dolce&Gabbana"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

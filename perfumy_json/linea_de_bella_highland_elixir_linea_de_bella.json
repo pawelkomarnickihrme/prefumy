@@ -1,0 +1,124 @@
+{
+  "perfumeName": "Highland Elixir Linea De Bella",
+  "brand": "Linea De Bella",
+  "description": "Highland Elixir by Linea De Bella is a Leather fragrance for women and men. Top notes are Labdanum, Incense, Thyme, Rose and Sage; middle notes are Animal notes, Patchouli, Cedarwood, Leather and Violet; base notes are Amber, Oud and Dry Wood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92242.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Labdanum",
+      "Incense",
+      "Thyme",
+      "Rose",
+      "Sage"
+    ],
+    "heartNotes": [
+      "Animal notes",
+      "Patchouli",
+      "Cedarwood",
+      "Leather",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Oud",
+      "Dry Wood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Pierre Guillaume Paris Aqaysos Glass Bottle"
+    },
+    {
+      "name": "PARIS CORNER Khair Confection"
+    },
+    {
+      "name": "Orlov Paris Flame of Gold"
+    },
+    {
+      "name": "Gucci Gucci Rush"
+    },
+    {
+      "name": "Frederic Malle Carnal Flower"
+    },
+    {
+      "name": "Better World Fragrance House Summer Mink"
+    },
+    {
+      "name": "Khadlaj Perfumes La Fede Aura Manga Splash"
+    },
+    {
+      "name": "Chris Collins African Rooibos"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Asdaaf Ameerat Al Arab Prive Rose"
+    },
+    {
+      "name": "ŌURTE HEY BITCH!"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Irish Leather",
+      "brand": "Memo Paris"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

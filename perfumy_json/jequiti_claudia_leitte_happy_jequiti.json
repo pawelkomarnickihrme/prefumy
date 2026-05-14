@@ -1,0 +1,225 @@
+{
+  "perfumeName": "Claudia Leitte Happy Jequiti",
+  "brand": "Jequiti",
+  "description": "Claudia Leitte Happy by Jequiti is a Oriental fragrance for women. Claudia Leitte Happy was launched in 2021. Top notes are Red Fruits and Citruses; middle notes are Plum, Rose and Magnolia; base notes are Vanilla, Cashmeran, Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69967.jpg",
+  "rating": 4.0,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Red Fruits",
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Plum",
+      "Rose",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Cashmeran",
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dolce&Gabbana Dolce"
+    },
+    {
+      "name": "Hermès Bel Ami Vetiver"
+    },
+    {
+      "name": "Kayali Fragrances Lovefest Burning Cherry | 48 Eau de Parfum"
+    },
+    {
+      "name": "Goldfield & Banks Australia Mystic Bliss"
+    },
+    {
+      "name": "O Boticário Malbec Bleu"
+    },
+    {
+      "name": "Montblanc Individuel"
+    },
+    {
+      "name": "Joop! Joop! Homme"
+    },
+    {
+      "name": "Yves Saint Laurent La Nuit de l'Homme"
+    },
+    {
+      "name": "Orientica Premium Velvet Gold"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Montblanc Starwalker"
+    },
+    {
+      "name": "Al Haramain Perfumes Dhahab"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Frescor de Moça",
+      "brand": "Natura"
+    },
+    {
+      "name": "Far Away Splendoria",
+      "brand": "Avon"
+    },
+    {
+      "name": "Bem-Me-Quer Raio de Sol",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Imari Corset",
+      "brand": "Avon"
+    },
+    {
+      "name": "Surreal Love Garden",
+      "brand": "Avon"
+    },
+    {
+      "name": "Pur Blanca Serenity",
+      "brand": "Avon"
+    },
+    {
+      "name": "Désirée Lumière",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "LOV | U a Touch",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Claudia Leitte Secret",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Narciso",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor Rolf"
+    },
+    {
+      "name": "Eudora Noir",
+      "brand": "Eudora"
+    },
+    {
+      "name": "La Vie est Belle L Elixir",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Eudora Golden",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Sexy Secret",
+      "brand": "Jean Marc Paris"
+    },
+    {
+      "name": "Police Sweet Like Sugar",
+      "brand": "Police"
+    },
+    {
+      "name": "Egeo Dolce Colors",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Pink Ice",
+      "brand": "Omerta"
+    },
+    {
+      "name": "La Vie Est Belle Intensement",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Iraklia",
+      "brand": "Thera Cosmeticos"
+    },
+    {
+      "name": "Rainbow Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Luciana Gimenez",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Billion Woman Love",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Pink Femme",
+      "brand": "Contem 1g"
+    },
+    {
+      "name": "Animale Love",
+      "brand": "Animale"
+    },
+    {
+      "name": "Make B Universe Collection",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Arsenal Women",
+      "brand": "Gilles Cantuel"
+    },
+    {
+      "name": "Killer Queen",
+      "brand": "Katy Perry"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 2,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 4,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 87.5,
+    "spring": 62.5,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

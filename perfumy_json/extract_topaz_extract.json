@@ -1,0 +1,133 @@
+{
+  "perfumeName": "Topaz Extract",
+  "brand": "Extract",
+  "description": "Topaz by Extract is a fragrance for women. Topaz was launched in 2022. Top notes are Bergamot, Mango and Lotus; middle notes are Lemon, Carrot, Iris and Hyacinth; base notes are White Musk, Sandalwood and Frankincense.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84040.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Mango",
+      "Lotus"
+    ],
+    "heartNotes": [
+      "Lemon",
+      "Carrot",
+      "Iris",
+      "Hyacinth"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Sandalwood",
+      "Frankincense"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tiziana Terenzi Tughra"
+    },
+    {
+      "name": "Natura Humor 6 Paz e Humor"
+    },
+    {
+      "name": "Lush Super Milk"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Roja Dove Aoud Extraordinaire"
+    },
+    {
+      "name": "d'Annam Tokyo Nights"
+    },
+    {
+      "name": "Kenzo Flower by Kenzo"
+    },
+    {
+      "name": "Francesca Bianchi The Dark Side"
+    },
+    {
+      "name": "Adopt Parfums Fleur de Coton"
+    },
+    {
+      "name": "Vilhelm Parfumerie The Oud Affair"
+    },
+    {
+      "name": "Phlur Vanilla Skin"
+    },
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Chance Eau Fraiche Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Eclix",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Tiffany Co",
+      "brand": "Tiffany"
+    },
+    {
+      "name": "Nuee Bleue",
+      "brand": "Maison Violet"
+    },
+    {
+      "name": "Shalimar Philtre de Parfum",
+      "brand": "Guerlain"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

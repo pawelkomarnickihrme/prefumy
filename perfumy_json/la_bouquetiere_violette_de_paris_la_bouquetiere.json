@@ -1,0 +1,102 @@
+{
+  "perfumeName": "Violette de Paris La Bouquetiere",
+  "brand": "La Bouquetiere",
+  "description": "Violette de Paris by La Bouquetiere is a Floral fragrance for women. Violette de Paris is a delicate, fresh bouquet of violets, with a rose and heliotrope, which represents resurrection of the 15th century formula. It is available in bottles of 120 ml, together with a travel body lotion.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.9963.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "The Merchant of Venice Andalusian Soul"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Profondo"
+    },
+    {
+      "name": "Hiram Green Hyde"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Fragrance World Genuine Man Giovany Reserve"
+    },
+    {
+      "name": "Fugazzi Vanilla Haze"
+    },
+    {
+      "name": "Roja Dove Lost In Paris"
+    },
+    {
+      "name": "Byredo Eyes Closed"
+    },
+    {
+      "name": "Dolce&Gabbana Velvet Sicily"
+    },
+    {
+      "name": "Frederic Malle Carnal Flower Hair Mist"
+    },
+    {
+      "name": "Burberry Hero Parfum Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Fire On Ice"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Tendre est la Nuit",
+      "brand": "La Bouquetiere"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

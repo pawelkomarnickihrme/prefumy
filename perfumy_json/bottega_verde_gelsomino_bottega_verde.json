@@ -1,0 +1,203 @@
+{
+  "perfumeName": "Gelsomino Bottega Verde",
+  "brand": "Bottega Verde",
+  "description": "Gelsomino by Bottega Verde is a Oriental Floral fragrance for women. Top notes are Jasmine Sambac, Ylang-Ylang, Damask Rose and Lilac; middle notes are Tuberose, Peach, Nectarine, Honeysuckle, Artemisia, Red currant leaf and Bamboo; base notes are Sandalwood, Cashmeran and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.15805.jpg",
+  "rating": 3.5,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Jasmine Sambac",
+      "Ylang-Ylang",
+      "Damask Rose",
+      "Lilac"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Peach",
+      "Nectarine",
+      "Honeysuckle",
+      "Artemisia",
+      "Red currant leaf",
+      "Bamboo"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cashmeran",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Theodoros Kalotinis Pear Gelato"
+    },
+    {
+      "name": "Nasomatto Black Afgano"
+    },
+    {
+      "name": "Borouj Perlador"
+    },
+    {
+      "name": "Initio Parfums Prives Rehab"
+    },
+    {
+      "name": "Theodoros Kalotinis Cinnamon Rolls"
+    },
+    {
+      "name": "Parfums de Marly Pegasus"
+    },
+    {
+      "name": "Theodoros Kalotinis Lemon Tart"
+    },
+    {
+      "name": "Louis Vuitton L’Immensité"
+    },
+    {
+      "name": "Lattafa Perfumes Layaan"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "Xerjoff Dama Bianca"
+    },
+    {
+      "name": "Maison Crivelli Oud Maracujá"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Les Exclusifs de Chanel No 22",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Omnia Amethyste",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Gardénia",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chanel N°5 Eau Premiere",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Joy",
+      "brand": "Jean Patou"
+    },
+    {
+      "name": "Acqua di Parma Iris Nobile",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Giorgio",
+      "brand": "Giorgio Beverly Hills"
+    },
+    {
+      "name": "Fidji Eau de Toilette",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Mahora",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Fleurs de Rocaille",
+      "brand": "Caron"
+    },
+    {
+      "name": "Insolence Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Chanel N°5 Elixir Sensuel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Aqua Allegoria Jasminora",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dahlia Noir",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Baiser Vole",
+      "brand": "Cartier"
+    },
+    {
+      "name": "L'Instant de Guerlain Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Manifesto l'Elixir",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Terracotta Le Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dior Addict Eau de Parfum (2014)",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Une Touche de Naf Naf",
+      "brand": "NafNaf"
+    },
+    {
+      "name": "Gucci Bloom",
+      "brand": "Gucci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

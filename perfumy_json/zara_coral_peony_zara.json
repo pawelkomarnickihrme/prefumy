@@ -1,0 +1,195 @@
+{
+  "perfumeName": "Coral Peony Zara",
+  "brand": "Zara",
+  "description": "Coral Peony by Zara is a Floral fragrance for women. Coral Peony was launched in 2019. Top note is Litchi; middle note is Peony; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55083.jpg",
+  "rating": 3.73,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Litchi"
+    ],
+    "heartNotes": [
+      "Peony"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ligne St. Barth Vanille West Indies"
+    },
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Diptyque Eau Rose Eau De Parfum"
+    },
+    {
+      "name": "Calvin Klein CK One Essence"
+    },
+    {
+      "name": "Yves Saint Laurent 6 place Saint Sulpice"
+    },
+    {
+      "name": "Jacques Bogart Furyo"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Heretic Parfum Poltergeist"
+    },
+    {
+      "name": "Diptyque Tam Dao Eau de Parfum"
+    },
+    {
+      "name": "Ard Al Zaafaran Oud 24 Hours"
+    },
+    {
+      "name": "Lattafa Perfumes Dynasty"
+    },
+    {
+      "name": "Etat Libre d'Orange Remarkable People"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Scandal",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Bonbon",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Chance Eau Fraiche",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Monoi Eau des Vahines",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Quelques Notes d’Amour",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Boss The Scent For Her",
+      "brand": "Hugo Boss"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Sky di Gioia",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "FlowerParty",
+      "brand": "Yves Rocher"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 90.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 11,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

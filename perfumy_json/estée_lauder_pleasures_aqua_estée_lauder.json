@@ -1,0 +1,259 @@
+{
+  "perfumeName": "Pleasures Aqua Estée Lauder",
+  "brand": "Estée Lauder",
+  "description": "Pleasures Aqua by Estée Lauder is a Floral Aquatic fragrance for women. Pleasures Aqua was launched in 2016. Top notes are Watery Notes, Green Leaves, Honeysuckle and Freesia; middle notes are Lilac, Peony and Jasmine; base notes are Woodsy Notes, Musk and Ambroxan.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.32616.jpg",
+  "rating": 3.81,
+  "ratingCount": 73,
+  "notes": {
+    "topNotes": [
+      "Watery Notes",
+      "Green Leaves",
+      "Honeysuckle",
+      "Freesia"
+    ],
+    "heartNotes": [
+      "Lilac",
+      "Peony",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Woodsy Notes",
+      "Musk",
+      "Ambroxan"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guess Guess Dare"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Givenchy Hot Couture"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Issey Miyake L'eau d'Issey"
+    },
+    {
+      "name": "Henry Rose Boys of Summer"
+    },
+    {
+      "name": "Nemat International Amber Fragrance Oil"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Unlimited"
+    },
+    {
+      "name": "Maison IRFÉ Marshmallow Musk"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Pleasures",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Acqua di Gioia",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Clinique Happy",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Trésor Midnight Rose",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Narciso Rodriguez for Her Eau de Parfum",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Miss Dior Blooming Bouquet",
+      "brand": "Dior"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Daisy",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chance Eau Fraiche",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Idylle",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Manifesto",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Eternity Summer 2013",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Malaia",
+      "brand": "Hollister"
+    },
+    {
+      "name": "Pleasures",
+      "brand": "Estee Lauder"
+    },
+    {
+      "name": "En Passant",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Eclat d Arpege",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Blue Rise",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Happy In Bloom 2017",
+      "brand": "Clinique"
+    },
+    {
+      "name": "En Passant Limited Edition 2018",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Pleasures Exotic",
+      "brand": "Estee Lauder"
+    },
+    {
+      "name": "Laura",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Idylle",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Miss Dior Eau de Parfum 2017",
+      "brand": "Dior"
+    },
+    {
+      "name": "H M T Shirt Classic cotton",
+      "brand": "H M"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 11,
+    "moderate": 8,
+    "longLasting": 4,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 3,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 3,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 3.44828,
+    "spring": 68.9655,
+    "summer": 100.0,
+    "fall": 10.3448,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 93.1034,
+    "night": 10.3448,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 7,
+    "moderate": 22,
+    "strong": 6,
+    "enormous": 16,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "This was a limited edition I mourn for. Its the perfect aquatic floral to my nose, and it doesnt matter that it didnt last long or was \"generic\" because the notes simply worked for me. Its extremely feminine and fresh and clean, the perfect summer vibe for me. I miss it so much...",
+    "Pleasures Aqua is like a day at the beach. It's an EDP that acts like an EDT. Keep one in your gym bag to feel refreshed. Spray it on before a walk outside or gardening. It's a nice, green, musky, clean, light Estee Lauder scent for casual use only. The jasmine, freesia, and honeysuckle keep it light and springy, the wateriness evokes the seashore. Very evocative scent.",
+    "Typical aquatic scent, with a bit of greens and lilac. Refreshing and pleasant and that's it.",
+    "I'll be one more to say that this perfume is just nice and fresh but nothing special really... While the original Pleasures is perfectly inspiring, romantic and one of a kind (and so is Pleasures Intense or Delight), Pleasures Aqua does not really evoke my imagination. It is one of a milllion similar fresh aquatic scents. It's not really ozonic, just like fresh, slightly detergent-like but in a good way. It smells like freshness and cleanliness. I still want it but I don't think it will ever be on the top of my most-beloved-perfumes list.",
+    "Not too shabby for a free 1.7oz tester...wouldn't wear this out, just maybe fresh out of the shower before bed. Kinda comforting, but nothing special.",
+    "Just got it and the first thing I did was compare to Pleasures Exotic. They do not smell alike. And PE is better as it smells more flowery than Aqua. I notice lilac with water and green notes in Aqua. Pleasures Aqua= more water notes than flower notes while Exotic is all flower/citrus. However, would consider this one fresh and very sutle. I would think you'd need to spray tons if you want to be noticed since this is the lightest \"Pleasures\" I own.",
+    "Its really beautiful, almost watery and shower fresh, and yet a true to it self fragrance. I do believe its a safe buy if you're into fresh fragrances. sillage and longevity moderate. the lilac and the green notes are very dominant. And the dry down is musky and woody yet green. I want this for summer.",
+    "Its really beautiful, almost watery and shower fresh, and yet a true to it self fragrance. I do believe its a safe buy if you're into fresh fragrances. sillage and longevity moderate. the lilac and the green notes are very dominant. And the dry down is musky and woody yet green. I want this for summer.",
+    "Just got it and the first thing I did was compare to Pleasures Exotic. They do not smell alike. And PE is better as it smells more flowery than Aqua. I notice lilac with water and green notes in Aqua. Pleasures Aqua= more water notes than flower notes while Exotic is all flower/citrus. However, would consider this one fresh and very sutle. I would think you'd need to spray tons if you want to be noticed since this is the lightest \"Pleasures\" I own.",
+    "Typical aquatic scent, with a bit of greens and lilac. Refreshing and pleasant and that's it.",
+    "Not too shabby for a free 1.7oz tester...wouldn't wear this out, just maybe fresh out of the shower before bed. Kinda comforting, but nothing special.",
+    "This was a limited edition I mourn for. Its the perfect aquatic floral to my nose, and it doesnt matter that it didnt last long or was \"generic\" because the notes simply worked for me. Its extremely feminine and fresh and clean, the perfect summer vibe for me. I miss it so much..."
+  ]
+}

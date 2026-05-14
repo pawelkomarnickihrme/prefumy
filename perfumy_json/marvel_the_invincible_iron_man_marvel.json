@@ -1,0 +1,115 @@
+{
+  "perfumeName": "The Invincible Iron Man Marvel",
+  "brand": "Marvel",
+  "description": "The Invincible Iron Man by Marvel is a Aromatic Spicy fragrance for men. Top notes are elemi, Bergamot and Black Pepper; middle notes are Clary Sage and Cypress; base notes are White Musk, Tonka Bean and Ambroxan.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45628.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "elemi",
+      "Bergamot",
+      "Black Pepper"
+    ],
+    "heartNotes": [
+      "Clary Sage",
+      "Cypress"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Tonka Bean",
+      "Ambroxan"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Imaginary Authors A City On Fire"
+    },
+    {
+      "name": "PARIS CORNER Marshmallow Blush"
+    },
+    {
+      "name": "Estée Lauder Beautiful"
+    },
+    {
+      "name": "Essential Parfums Fig Infusion"
+    },
+    {
+      "name": "House Of Sillage Whispers of Admiration"
+    },
+    {
+      "name": "Lattafa Perfumes Peace & Love"
+    },
+    {
+      "name": "Diptyque Do Son Eau de Parfum"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Aaron Terence Hughes Requiem"
+    },
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Men"
+    },
+    {
+      "name": "Tom Ford Myrrhe Mystère"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Office For Men",
+      "brand": "Fragrance One"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Adventure Sports Style Parfum",
+  "brand": "Style Parfum",
+  "description": "Adventure Sports by Style Parfum is a Aromatic fragrance for men. Top notes are Bitter Orange and Lavender; middle notes are Clary Sage and Peppermint; base notes are Ambrette (Musk Mallow), Musk and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27805.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bitter Orange",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Clary Sage",
+      "Peppermint"
+    ],
+    "baseNotes": [
+      "Ambrette (Musk Mallow)",
+      "Musk",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Kayali Fragrances Oudgasm Vanilla Oud | 36 Eau de Parfum Intense"
+    },
+    {
+      "name": "Acqua di Parma Acqua di Parma Blu Mediterraneo - Mandorlo di Sicilia"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir Absolu"
+    },
+    {
+      "name": "Roja Dove Champagne At BG"
+    },
+    {
+      "name": "PARIS CORNER Ophidian Black Cherry"
+    },
+    {
+      "name": "Nemat International Vanilla Musk Eau de Parfum"
+    },
+    {
+      "name": "Yardley English Lavender Contemporary Edition"
+    },
+    {
+      "name": "Zara Ebony Wood"
+    },
+    {
+      "name": "Parfums de Marly Greenley"
+    },
+    {
+      "name": "BDK Parfums Wood Jasmin"
+    },
+    {
+      "name": "Commodity Milk"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Dark Leather"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Silver",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Oud 24 Hours",
+      "brand": "Ard Al Zaafaran"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Allure Homme Sport",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

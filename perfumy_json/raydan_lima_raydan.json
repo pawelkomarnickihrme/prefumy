@@ -1,0 +1,102 @@
+{
+  "perfumeName": "Lima Raydan",
+  "brand": "Raydan",
+  "description": "Lima by Raydan is a Oriental Floral fragrance for women and men. Lima was launched during the 2010's. Top notes are Frankincense, Pink Pepper and Myrrh; middle notes are Patchouli, Jasmine and Rose; base notes are Amber, Moss, Musk and Earthy Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90705.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Frankincense",
+      "Pink Pepper",
+      "Myrrh"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Moss",
+      "Musk",
+      "Earthy Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Givenchy Gentleman (2017)"
+    },
+    {
+      "name": "BDK Parfums Rouge Smoking"
+    },
+    {
+      "name": "Byredo Gypsy Water"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Le Monarque Le Monarque I"
+    },
+    {
+      "name": "Laboratorio Olfattivo Tiglio Mirabilis"
+    },
+    {
+      "name": "Creed Silver Mountain Water"
+    },
+    {
+      "name": "Goldfield & Banks Australia Sunset Hour"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Dior Fahrenheit"
+    },
+    {
+      "name": "Jacques Fath Encens Copal"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

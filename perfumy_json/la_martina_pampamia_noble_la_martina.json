@@ -1,0 +1,221 @@
+{
+  "perfumeName": "Pampamia Noble La Martina",
+  "brand": "La Martina",
+  "description": "Pampamia Noble by La Martina is a Aromatic Green fragrance for men. Pampamia Noble was launched in 2013. Top notes are Incense, Ylang-Ylang and Bergamot; middle notes are Iris, Violet and Lotus; base notes are Amber, Cedar and Styrax.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36342.jpg",
+  "rating": 3.91,
+  "ratingCount": 22,
+  "notes": {
+    "topNotes": [
+      "Incense",
+      "Ylang-Ylang",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Violet",
+      "Lotus"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Cedar",
+      "Styrax"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Pana Dora Orchestra"
+    },
+    {
+      "name": "Bond No 9 Central Park South"
+    },
+    {
+      "name": "Yves Saint Laurent Tuxedo"
+    },
+    {
+      "name": "Guerlain Liu"
+    },
+    {
+      "name": "Penhaligon's The Impudent Cousin Matthew"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club Elixir"
+    },
+    {
+      "name": "Histoires de Parfums 1725"
+    },
+    {
+      "name": "Ex Nihilo Blue Talisman"
+    },
+    {
+      "name": "Valentino Valentino Donna Born In Roma Intense"
+    },
+    {
+      "name": "Maison Alhambra Decadent Wonder"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Le Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Pi",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Zino Davidoff",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Casmir",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Encre Noire A L'Extreme",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eau des Baux",
+      "brand": "L'Occitane en Provence"
+    },
+    {
+      "name": "Prada",
+      "brand": "Prada"
+    },
+    {
+      "name": "Acqua di Giò Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Cuero",
+      "brand": "La Martina"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Aqva Amara",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Terre d'Hermes Parfum",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Luna Rossa Sport",
+      "brand": "Prada"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bois D Argent",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bois d Iris",
+      "brand": "Van Cleef Arpels"
+    },
+    {
+      "name": "L Oblio",
+      "brand": "Meo Fusciuni"
+    },
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Bois d Iris",
+      "brand": "Daniel Josier"
+    },
+    {
+      "name": "Governors Island",
+      "brand": "Bond No 9"
+    },
+    {
+      "name": "Adios Pampamia Hombre",
+      "brand": "La Martina"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 7,
+    "longLasting": 9,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 25.0,
+    "fall": 87.5,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 7,
+    "strong": 6,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

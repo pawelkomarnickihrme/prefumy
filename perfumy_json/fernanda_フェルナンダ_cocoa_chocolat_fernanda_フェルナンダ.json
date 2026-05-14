@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Cocoa Chocolat Fernanda | フェルナンダ",
+  "brand": "Fernanda | フェルナンダ",
+  "description": "Cocoa Chocolat by Fernanda | フェルナンダ is a Aromatic fragrance for women. Cocoa Chocolat was launched in 2023. Top notes are Dark Chocolate and Walnut; middle note is Cinnamon Leaf; base notes are Cacao and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84136.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Dark Chocolate",
+      "Walnut"
+    ],
+    "heartNotes": [
+      "Cinnamon Leaf"
+    ],
+    "baseNotes": [
+      "Cacao",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Yves Saint Laurent L'Homme"
+    },
+    {
+      "name": "Miu Miu Miutine"
+    },
+    {
+      "name": "Rasasi Hawas Kobra"
+    },
+    {
+      "name": "Britney Spears Hidden Fantasy"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Nayaat Qahwa"
+    },
+    {
+      "name": "Khadlaj Perfumes Infini Absolute"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Dreams"
+    },
+    {
+      "name": "Soleil de Grâce Monarchy"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "French Avenue NECTARE Extradose"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ginger Biscuit Cologne (2023)",
+      "brand": "Jo Malone London"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,241 @@
+{
+  "perfumeName": "Berry Fresh Skylar",
+  "brand": "Skylar",
+  "description": "Berry Fresh by Skylar is a fragrance for women and men. Berry Fresh was launched in 2021. Top notes are Raspberry, Strawberry and Plum; middle notes are Jasmine, Pink Peony and Violet Leaves; base notes are Musk, Sugar Cane, Amber and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67326.jpg",
+  "rating": 3.68,
+  "ratingCount": 25,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Strawberry",
+      "Plum"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Pink Peony",
+      "Violet Leaves"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sugar Cane",
+      "Amber",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Reef Perfumes Titan"
+    },
+    {
+      "name": "Louis Vuitton Moon Tale"
+    },
+    {
+      "name": "Ralph Lauren Romance"
+    },
+    {
+      "name": "EIGHT & BOB Le Pari d'Honfleur"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Guerlain Épices Exquises"
+    },
+    {
+      "name": "Alkemia Perfumes Chocolat Noir"
+    },
+    {
+      "name": "Roja Dove Burlington 1819"
+    },
+    {
+      "name": "Penhaligon's The Favourite"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Oud Satin Mood Extrait de Parfum"
+    },
+    {
+      "name": "Guerlain Cuir Intense"
+    },
+    {
+      "name": "Lush Let The Good Times Roll"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Burberry Her",
+      "brand": "Burberry"
+    },
+    {
+      "name": "I Don't Need A Prince By My Side To Be A Princess",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Boardwalk Delight",
+      "brand": "Skylar"
+    },
+    {
+      "name": "Vanilla Woods",
+      "brand": "The 7 Virtues"
+    },
+    {
+      "name": "Salt Air",
+      "brand": "Skylar"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Daisy",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Sweet",
+      "brand": "Ellis Brooklyn"
+    },
+    {
+      "name": "Rouge Smoking",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Bee",
+      "brand": "Ellis Brooklyn"
+    },
+    {
+      "name": "Pink Canyon",
+      "brand": "Skylar"
+    },
+    {
+      "name": "Salt",
+      "brand": "Ellis Brooklyn"
+    },
+    {
+      "name": "Vanilla Sky",
+      "brand": "Skylar"
+    },
+    {
+      "name": "Wild Vanilla Orchid",
+      "brand": "Floral Street"
+    },
+    {
+      "name": "Coffee Break",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Radiant Nectar",
+      "brand": "Clean"
+    },
+    {
+      "name": "Dream Moon",
+      "brand": "Pacifica"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Burberry Her",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Baccarat Rouge 540 Extrait de Parfum",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Duchessa",
+      "brand": "Gritti"
+    },
+    {
+      "name": "Cheirosa 68",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "In The Stars",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Dark Cherry Amber",
+      "brand": "Banana Republic"
+    },
+    {
+      "name": "Dream Moon",
+      "brand": "Pacifica"
+    },
+    {
+      "name": "Rosewood Amor",
+      "brand": "Banana Republic"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 5,
+    "moderate": 4,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 8,
+    "moreFemale": 3,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 8,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 44.4444,
+    "spring": 88.8889,
+    "summer": 77.7778,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 22.2222,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Didn’t like this one. Kind of migraine inducing for me. The berry wasn’t very fresh or tart but kind of a cloying warm pie smell. Definitely gave fall/winter vibes.",
+    "Very very sweet. Smells like fresh and juicy berries. Does not last very long so this would be a good fragrance to wear on a warm day when you have to only be out for an hour or so.",
+    "BR540 vibe. Less dental office and gauze smell and more juicy berry smell. No ambergris. Not a dupe by any means. Closer to Burberry Her and In the Stars by BBW. Not bad if you are into those scents. Very sweet. I like it.",
+    "BR540 vibe. Less dental office and gauze smell and more juicy berry smell. No ambergris. Not a dupe by any means. Closer to Burberry Her and In the Stars by BBW. Not bad if you are into those scents. Very sweet. I like it.",
+    "Very very sweet. Smells like fresh and juicy berries. Does not last very long so this would be a good fragrance to wear on a warm day when you have to only be out for an hour or so.",
+    "Didn’t like this one. Kind of migraine inducing for me. The berry wasn’t very fresh or tart but kind of a cloying warm pie smell. Definitely gave fall/winter vibes."
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Creation8 Jillian Switzerland",
+  "brand": "Jillian Switzerland",
+  "description": "Creation8 by Jillian Switzerland is a fragrance for women and men. Creation8 was launched in 2024. Top notes are Red Mandarin, Grapefruit, Cinnamon and Clove; middle notes are Cinnamon, Rose, Nutmeg, Anise and Mint; base notes are Sandalwood, Cedarwood, Leather, Tobacco and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98328.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Red Mandarin",
+      "Grapefruit",
+      "Cinnamon",
+      "Clove"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Rose",
+      "Nutmeg",
+      "Anise",
+      "Mint"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cedarwood",
+      "Leather",
+      "Tobacco",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Yara Candy"
+    },
+    {
+      "name": "Guerlain L'Instant de Guerlain pour Homme EDP"
+    },
+    {
+      "name": "Maison Alhambra Sugar Me Dulce de Leche"
+    },
+    {
+      "name": "Tiziana Terenzi Orion"
+    },
+    {
+      "name": "Bohoboco Magic Mushrooms"
+    },
+    {
+      "name": "Lush Rose Jam Body Spray"
+    },
+    {
+      "name": "Antonio Alessandria Fleurs et Flammes"
+    },
+    {
+      "name": "DedCool Milk"
+    },
+    {
+      "name": "Versace Versace Pour Femme Dylan Purple"
+    },
+    {
+      "name": "Ariana Grande Thank U, Next"
+    },
+    {
+      "name": "DedCool Madonna (Lilly)"
+    },
+    {
+      "name": "Juliette Has A Gun Miami Shake"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "A more rosy take on 1Million. Not the best performance. Overpriced."
+  ]
+}

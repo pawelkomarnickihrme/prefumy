@@ -1,0 +1,197 @@
+{
+  "perfumeName": "My Version Modern 203 Dzintars",
+  "brand": "Dzintars",
+  "description": "My Version Modern 203 by Dzintars is a Aromatic Fougere fragrance for men. My Version Modern 203 was launched in 2014. Top notes are Lime, Orange, Neroli and Bergamot; middle notes are Sea water, Violet, Freesia, Rosemary and Hyacinth; base notes are Cedar, Oakmoss, Patchouli and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34984.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Orange",
+      "Neroli",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Sea water",
+      "Violet",
+      "Freesia",
+      "Rosemary",
+      "Hyacinth"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Oakmoss",
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Juliette Has A Gun Vanilla Vibes"
+    },
+    {
+      "name": "Marc-Antoine Barrois Ganymede"
+    },
+    {
+      "name": "Guerlain Champs Elysees Eau de Toilette"
+    },
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Dior Fahrenheit 32"
+    },
+    {
+      "name": "Orto Parisi Boccanera"
+    },
+    {
+      "name": "Heretic Parfum Poltergeist"
+    },
+    {
+      "name": "PARIS CORNER December Vanilla"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Marshmallow"
+    },
+    {
+      "name": "John Varvatos John Varvatos XX Elixir"
+    },
+    {
+      "name": "Parfums de Marly Carios"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fahrenheit Le Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Aramis",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Brut",
+      "brand": "Brut Parfums Prestige"
+    },
+    {
+      "name": "Joop! Homme",
+      "brand": "Joop!"
+    },
+    {
+      "name": "Midnight in Paris",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "S.T. Dupont pour Homme",
+      "brand": "S.T. Dupont"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Rock",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Iceberg Man",
+      "brand": "Iceberg"
+    },
+    {
+      "name": "White Musk",
+      "brand": "Jovan"
+    },
+    {
+      "name": "4711 Original Eau de Cologne",
+      "brand": "4711"
+    },
+    {
+      "name": "Pour Un Homme de Caron",
+      "brand": "Caron"
+    },
+    {
+      "name": "Essential",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Versace L'Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Hugo",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Baldessarini Hugo Boss",
+      "brand": "Baldessarini"
+    },
+    {
+      "name": "Dune Pour Homme",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Tokyo Bloom",
+      "brand": "The Different Company"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 80.0,
+    "summer": 100.0,
+    "fall": 80.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

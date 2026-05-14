@@ -1,0 +1,149 @@
+{
+  "perfumeName": "L'Amour de Magnolia Kiotis",
+  "brand": "Kiotis",
+  "description": "L'Amour de Magnolia by Kiotis is a Floral fragrance for women. Top notes are Bergamot and Orange; middle notes are Magnolia and Gardenia; base notes are Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24316.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Magnolia",
+      "Gardenia"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Arabiyat Prestige Nayel Her Majesty"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods"
+    },
+    {
+      "name": "Elizabeth Arden Green Tea"
+    },
+    {
+      "name": "Welton London Keemun Eau de Parfum"
+    },
+    {
+      "name": "Lush No Way To Say Goodbye"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "La Perla Possibilities"
+    },
+    {
+      "name": "Xerjoff Ceylon"
+    },
+    {
+      "name": "Cerchi Nell’Acqua Gingerbread"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Voile d'Ambre",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Ode a la Joie",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Ode au Reve",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Tendre Jasmin",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Ode a la Vie",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Vanille Noire",
+      "brand": "Yves Rocher"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Amour Sans Detour",
+      "brand": "Valentino"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

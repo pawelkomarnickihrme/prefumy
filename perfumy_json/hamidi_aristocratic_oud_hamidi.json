@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Aristocratic Oud Hamidi",
+  "brand": "Hamidi",
+  "description": "Aristocratic Oud by Hamidi is a fragrance for women and men. Aristocratic Oud was launched in 2023. Top notes are Saffron and Rose; middle notes are Resin and Tonka; base notes are Patchouli, Cedar, Woody Notes, Vanilla and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88248.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Rose"
+    ],
+    "heartNotes": [
+      "Resin",
+      "Tonka"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Cedar",
+      "Woody Notes",
+      "Vanilla",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Roberto Cavalli Serpentine 2025"
+    },
+    {
+      "name": "Mystery, Modern Mark Sweet Botswana"
+    },
+    {
+      "name": "Xerjoff Muse"
+    },
+    {
+      "name": "Rasasi Hawas Verde"
+    },
+    {
+      "name": "Aesop Above Us, Steorra"
+    },
+    {
+      "name": "M. Micallef DesirToxic"
+    },
+    {
+      "name": "Calvin Klein Euphoria Men Intense"
+    },
+    {
+      "name": "Xyrena Sneakerhead"
+    },
+    {
+      "name": "Chris Collins Savant Manhattan Cherry"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum Rouge"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Creed Viking"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Flower Talk Avon",
+  "brand": "Avon",
+  "description": "Flower Talk by Avon is a Floral fragrance for women. Flower Talk was launched in 1972. Top note is Floral Notes; middle note is Talc; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56335.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Floral Notes"
+    ],
+    "heartNotes": [
+      "Talc"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Mataha Escapade Gourmande"
+    },
+    {
+      "name": "Serge Lutens Sa Majeste la Rose"
+    },
+    {
+      "name": "Roja Dove Elysium Noir"
+    },
+    {
+      "name": "Nasomatto Blamage"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Avon Today Tomorrow Always Radiance"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Floraïku One Umbrella for Two"
+    },
+    {
+      "name": "Geparlys Parfums Bleu Royal"
+    },
+    {
+      "name": "Rabanne Million Gold For Her"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    },
+    {
+      "name": "Ralph Lauren Polo"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Jean Nate",
+      "brand": "Revlon"
+    },
+    {
+      "name": "Nirvana Black",
+      "brand": "Elizabeth and James"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Rose 31",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Colette",
+      "brand": "Tocca"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Talc doll to cherish."
+  ]
+}

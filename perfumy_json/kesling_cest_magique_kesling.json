@@ -1,0 +1,143 @@
+{
+  "perfumeName": "C'est Magique Kesling",
+  "brand": "Kesling",
+  "description": "C'est Magique by Kesling is a Floral Fruity fragrance for women. C'est Magique was launched in 1997. Top notes are Lemon, Green Notes, Plum, Mandarin Orange, Bergamot, Pineapple and Fruity Notes; middle notes are Ylang-Ylang, Gardenia, Jasmine, Rose, Violet, Freesia and Lily-of-the-Valley; base notes are Palisander Rosewood, Precious Woods and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28597.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Green Notes",
+      "Plum",
+      "Mandarin Orange",
+      "Bergamot",
+      "Pineapple",
+      "Fruity Notes"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Gardenia",
+      "Jasmine",
+      "Rose",
+      "Violet",
+      "Freesia",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Palisander Rosewood",
+      "Precious Woods",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Santa Maria Novella Acqua di Sicilia"
+    },
+    {
+      "name": "Alfred Ritchy Nassau"
+    },
+    {
+      "name": "Fragrance World Soir"
+    },
+    {
+      "name": "Santa Maria Novella Acqua Della Regina"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Roja Dove Qatar"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Oud Candy"
+    },
+    {
+      "name": "Victoria's Secret Pure Seduction"
+    },
+    {
+      "name": "Tom Ford Oud Wood Parfum"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '62"
+    },
+    {
+      "name": "Givenchy Noctambule"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Fleur de Portofino Acqua",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Miss Soprani",
+      "brand": "Luciano Soprani"
+    },
+    {
+      "name": "Rue St Honore",
+      "brand": "OUAI"
+    },
+    {
+      "name": "Twice",
+      "brand": "Iceberg"
+    },
+    {
+      "name": "Gardenia Antigua",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Gucci Bloom Profumo Di Fiori",
+      "brand": "Gucci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

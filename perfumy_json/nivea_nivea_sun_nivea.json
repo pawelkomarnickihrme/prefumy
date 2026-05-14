@@ -1,0 +1,321 @@
+{
+  "perfumeName": "Nivea Sun Nivea",
+  "brand": "Nivea",
+  "description": "Nivea Sun by Nivea is a fragrance for women and men. Nivea Sun was launched in 2019. Top note is Green Notes; middle notes are Solar Notes and Flowers; base note is Powdery Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.53859.jpg",
+  "rating": 4.15,
+  "ratingCount": 348,
+  "notes": {
+    "topNotes": [
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Solar Notes",
+      "Flowers"
+    ],
+    "baseNotes": [
+      "Powdery Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "House of Brandt Guava Sorbet"
+    },
+    {
+      "name": "Lattafa Perfumes Yara"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Dreams"
+    },
+    {
+      "name": "Bon Parfumeur 502 Iris Cartagena"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Ahmed Al Maghribi Kaaf"
+    },
+    {
+      "name": "Francesca Bianchi Sticky Fingers"
+    },
+    {
+      "name": "Khadlaj Perfumes Azure Velvet"
+    },
+    {
+      "name": "House of Brandt London Fog"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Original Penguin Ice Blue"
+    },
+    {
+      "name": "Régime des Fleurs Chloë Sevigny Little Flower"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Nivea Eau de Toilette",
+      "brand": "Nivea"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Narciso Poudree",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "This is Her",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Sun",
+      "brand": "Jil Sander"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Solare",
+      "brand": "La Rive"
+    },
+    {
+      "name": "H M Sunray Golden warmth",
+      "brand": "H M"
+    },
+    {
+      "name": "Embrace Marigold and Gardenia",
+      "brand": "Vera Wang"
+    },
+    {
+      "name": "Soleil Vibrant",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Dioriviera",
+      "brand": "Dior"
+    },
+    {
+      "name": "Sunshine",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "ERL Sunscreen",
+      "brand": "Comme des Garcons"
+    },
+    {
+      "name": "Sun Eau de Soleil",
+      "brand": "Jil Sander"
+    },
+    {
+      "name": "Cheirosa Tan Lines",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Island Water Woman",
+      "brand": "Scotch Soda"
+    },
+    {
+      "name": "Glow",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Lancaster Le Parfum Solaire",
+      "brand": "Lancaster"
+    },
+    {
+      "name": "Fox in the Flowerbed",
+      "brand": "Imaginary Authors"
+    },
+    {
+      "name": "Soleil The",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Blu Indaco",
+      "brand": "Giardini Di Toscana"
+    },
+    {
+      "name": "Eden Roc",
+      "brand": "Dior"
+    },
+    {
+      "name": "Sun Phoria",
+      "brand": "Fine ry"
+    },
+    {
+      "name": "Soleil Blanc",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Holidays",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Reflection Man",
+      "brand": "Amouage"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 42,
+    "weak": 74,
+    "moderate": 72,
+    "longLasting": 6,
+    "eternal": 12,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 56,
+    "moreFemale": 51,
+    "unisex": 79,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 8,
+    "overpriced": 20,
+    "fair": 47,
+    "goodQuality": 73,
+    "excellentQuality": 28,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 10.0457,
+    "spring": 39.726,
+    "summer": 100.0,
+    "fall": 20.0913,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 84.0183,
+    "night": 13.242,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 93,
+    "moderate": 97,
+    "strong": 20,
+    "enormous": 37,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Okay, let's be honest. This was disgusting.. I imagined a sunscreen scent, the typical NIVEA sunscreen scent but NO. This smells like an old lady's bodylotion.. It's not for me, not for the younger age.. I'm sorry guys, but if you wanna smell like an old lady at the nursing home. Use this :') 0/10....",
+    "In terms of fragrances that capture the vibe of summer, that laid back, relaxed feeling that one gets when enjoying beautiful warm weather, they exist on a spectrum. To me, the best do this by creating the distinct impression of summer, the vibe so to speak. The best at this, in my opinion are Bronze Goddess and Coccobello. At the other end of the spectrum are very literal, one-note, photorealistic fragrances like Demeter's Suntan Lotion. In the middle are fragrances that are more direct, such as Beach by Bobbi Brow or Sun by Jil Sander, but they still create an overall image or impression rather than replicate a singular scent. Nivea Sun is right in the middle of that spectrum. It reminds one of suntan lotion without smelling exactly like suntan lotion. It does this with fresh green top notes, middle notes that are very vague, creating the impression of sun and flowers, on a creamy, powdery base. Unfortunately its not widely available in the US, you have to get it a specialty pharmacies that import European products. This hikes up the price considerably for what should be a cheap and cheerful fragrance (I paid $68 for 30ml that and that pre all the tariff nonsense). So while I would repurchase if I was on holiday somewhere, as long as I'm living in the US I would instead replenish other easier to purchase fragrance favourites in my summer wardrobe.",
+    "Childhood, sunsets at the beach, endless boat days and happy memories. This is a gorgeous scent. I have their sunscreen here and it’s honestly identical. If you love Nivea’s spf 50+ sunscreen-smell (blue bottle) this one is for you! Further in the drydown I’m aaaalmost getting something a little «toasty» as well. Like a hint of something woody. Not a lot, but that’s the only difference I can recognize here. And this is a scent that I grew up with. I’m so glad I grabbed a bottle. It’s definitely gonna help me hold on to summer just a little bit longer into the fall this year, and I imagine a spritz of this on a sunny day in spring, or even wintertime, is gonna be like a sprayable anti-depressant haha. Well over 12 hours wearying and projection. Which is honestly amazing for an eau de toilette. Recommend highly. Especially to anyone that grew up with this scent it’s gonna be nostalgic.",
+    "This is glorious ! Yes this is the scent of a floral sunscreen. Not the coconutty one. It's difficult to explain but this is the closest to a sunscreen scent I've smelled in a fragrance so far. Love it. Refreshing and happy, perfect for this hot Summer. For Americans, Smallflower pharmacy (online for those out of Chicago) sells this one on their website. Directly imported from Germany.",
+    "A bottle full of summer happiness! Love it. The mix of green and powdery notes is very well balanced.",
+    "I really love the smell but its not well quality for me .. the first 15-30 minutes are sooo good but after that it becomes powdery and synthetic. But i still love it because it reminds me of my summer childhood",
+    "My go-to summer morning scent. Now sold in the US at Merz Apothecary/smallflower.com",
+    "Smells exactly like the sunscreen. Smells heavenly to me i love it. Stayed 12 hours on my shirt which is really good.",
+    "I wish there was shipping to Canada for a reasonable price I’m dying to smell this cause I love the smell of the lotion. I can only imagine how good this smells …😔",
+    "It does smell like Nivea Sun SPF, but it's not my absolute favourite as a perfume. It's stronger than the SPF in the intensity of the scent, though it is exactly the same as notes. I don't think that I will reach for this, but I might keep it until summer and see how I feel about it then.",
+    "A good, affordable summer scent or one that will remind you of summer all year long. If you’ve ever used Nivea Sun SPF, you already know what this is. Fair longevity and sillage, stays in the air for 2-3 hours, then it fades. Good for layering!",
+    "This fragrance is great for the warmest days of the year. Often times I meet people who wear fragrances that are ill suited for hot weather and end up choking out everyone around them. Not with Nivea Sun! One thing to note is that it's an Eau de Toilette. Now, I know not everyone will fancy this but the softness and lightness is actually one of it's biggest strengths and the factor that makes it perfect for hot days. It doesn't matter if it gets humid or is a dry heat, Nivea Sun works. It doesn't overpower, its sillage is quite intimate which I think is very important in hot weather. It doesn't have the best staying power, yet if I get close and sniff my skin I can still smell it 8 hours later. No one else will be able to smell after about 3 or 4 hours of wearing though. The scent itself does smell like the sun lotion upon spraying. Over time it develops into a little more powdery, yet still sunny scent. No babywipes here! It's a perfect blend of notes as nothing really stands out or takes over the other notes. On top of that, this is the most perfect scent to put on top of sun cream! Sometimes fragrances would turn sour on me when I layered them over suncream, yet this one doesn't. Pricewise it's not the cheapest fragrance out of the collection in stores, yet it performs well for it's pricepoint. Definitely consider getting Nivea Sun if you're looking for a fragrance fit for those extremely hot days, it that will keep you smelling fresh and goes great with sun cream.",
+    "To me, this is more 'perfume' than sunscreen, although it clearly and defiantly shares the same DNA, so that is no criticism. It is more 'new family member'. Honestly, I swear by Nivea sun products, and I also really do love this scent! The opening is a full on, very loud, face full of 'this is AMAZING!!', and my only wish would be for it not to quieten down quite so much because if you don't also fabric spray it pretty much vanishes without trace. All Nivea fans, and actually anyone just looking for a sunny, feel good summer scent, could do worse than giving this one a try!",
+    "One of the Best Summer Fragrance ever.",
+    "YES this is smells like their sunscreen! now i need an EDP version of this and 100ml Bottle of it! because its not stays that long on my skin ..its like the longevity is only 1 hour :(",
+    "Exactly like the Nivea sunscreen. It is my favourite scent of all times, so as soon as I found this one I bought and used it throughout the summer!",
+    "This is summer in a bottle without coconut. Nostalgic scent, smells exactly like Nivea sunscreen the first 30 minutes. Dries down to a powdery floral, but still summery. After 3 hours it's stays close to the skin and smells musky. It's only an EDT so another application is necessary after 4-5 hours.",
+    "Oh, why? I wanted summer memories and sunscreen, but I got instead a sweet, fruity bubblegum.",
+    "Amazing! Brings back memories of childhood summers - thanks, Nivea! This is not really a complex perfume it is just a linear but very unique and recognizable smell to all who know their sunscreen products. Very fleeting but lovely nonetheless.",
+    "Exactly the mineral refreshing sunscreen smell, powdery, the cold lavender little touch and the ultra clean musky base. It doesn’t last on me, but it’s so good, I reapply 2 or 3 times and swoon.",
+    "Liquid summer... hot sand, sunscreen, swimming, sunshine. Beautiful and lasts all day.",
+    "I think this is just a beautiful juice. And it is such a different approach in the creation of a fragrance in the traditional way. I'm a man btw; and im gonna rock this one.. it is definetly more \"feminine\" than it would be \"masculine\", but idc it smells like summer, thats it for me. Maybe im gonna layer it, if it turns out to be too powdery-floral. I am gonna give this one a ?/10 because it's super God-Tier, but i don't compare this with other Fragrances. this feels like a category of it's own.. the composition is not like something to philosophize about. but it's just a perfect blend of things that make it a Wonderful and Nostalgic Stuff.",
+    "Extremely pleasant to wear it, unique experience.",
+    "Smells exactly like sunscreen. I can only wear it in the summer because it makes me sad in other seasons when it's cold... I really like the smell, but sadly it doesn't last at all.",
+    "Unique summer scent. Love it! Wish it was more lasting though..It smells just like Nivea's sunscreen products. Only available in some EU countries..Need this in America too.",
+    "Smells exactly like thier sunscreen 🤍 I'm so happy!!! Longevity isn't great at all. But I just use this to remind myself of summer!",
+    "I loveee the scent, but the longevity is weak.",
+    "Love love love! Clean, soft, powdery, fresh. It's a fascinating and nostalgic smell. I've shown it to family and friends, and everyone gets a bit....confused...and happy..? You can almost see how pictures of their childhood summers flashes before their eyes for a split second. The longevity is quite weak on me, but it's perfect for a fresh pick-me-up during the day. Kind of like putting Carmex on dry lips - it switches, softens and calms your mood. Even a guy I dated last year bought it. He's going to layer it with and tone down his signature scent, for a more summer/day/going-for-a-walk scent.",
+    "Got this in a two for the price of one with the original Nivea fragrance. Wasn't expecting great things, but it's really rather lovely. Smells like summer rather than the beach - not obviously aquatic or coconutty, but a beautiful blend of notes that come together in a lovely soft, powdery whole. Longevity also impressive.",
+    "you either get the vibe or u dont",
+    "Holy wow, this smells EXACTLY like the sun cream, and it hit me with a huge spritz of nostalgia! I am instantly transported to a sunny day on holiday, on a beach, lazing on a sun lounger - I can even hear the waves. Amazing. If you love the scent of the sun cream, you will be smitten with this. I didn't think I'd be so obsessed, but I guess years of holiday deprivation due to a worldwide pandemic really heightens the nostalgia factor here. It seems to last ages as well!",
+    "Very powdery, a bit fresh and sunny. Not my cup of tea, but fans of the brand won’t be disappointed. It’s relaxing and soft. Good for a lazy summer or fall day.",
+    "Lucky i didnt blind buy it, I love nivea sunscreen but this one just doesnt seem to work on me. I only get the chemical flowery smell nothing that reminds me of a beautiful summer day on the beach.",
+    "Amazing fragrance! Well done Nivea! This is definitely a feminine scent - not unisex. It smells same as Nivea's sunscreen line. I wear it and think I'm at the beach! I love that it does not smell boring, common coconut-this has no coconut and that's the wonderful thing about it. Truly unique scent! and no coconut!",
+    "This one has just been stocked for the first time in the UK. Oh my god. This smells like a little bottle of nostalgia. Every time I get a whiff it puts a smile onto my face and I don’t realise I’m doing it. Opens up with an almost sweet sunscreen coconut smell, then after about 30 mins starts to smell more powdery and refined. Personally like the initial blast more than the dry down but still smells amazing. Unisex. Solid 2 hours of projection. 5 hour longevity which isn’t too bad for a toilette. Sunny summers days sort of fragrance. I’d personally only wear this on a nice summers day so that the nostalgic allure remains in the long run. Simply amazing well done Nivea",
+    "We tested this one in Nivea shop in Berlin, it reminded us of the Nivea suntan lotion. Pretty scent, safe for blind buy.",
+    "The night in the Playa del sol. Too strong.",
+    "Similar to \"Shine Azzaro\".",
+    "I sooo badly want to try this!, does anyone know where I can find this in Australia or a site that ships this to Australia? I would be so grateful if anyone knows!",
+    "Just loved your review Tamago37, I'm that middleaged European (not yet grandma) on the beach!! Orderd inmidiately a bottle on the internet, it's true, smells exactly like the original sun lotion. Has not so great longevity, but hey, I can reapply it and I'm back on the beach!!",
+    "@Matheya, there is no 100ml flacon for this edition at the market as I know. It is a limited edition launched on German market and available as a 30ml EDT.",
+    "This smells like Nivea hand cream and a bit soapy.....but wait for it....after 30 minutes the solar notes and white floral cones out. The dry down is nice. It is a clean scent. I just took a shower feeling. Good scent for days after the gym, doing errands, house or yard work, daytime casual clean fragrance.",
+    "This was a bit too strong for me though I can see the nostalgic allure for people who grew up with the sunscreen. Smells like a European grandmother, in a one-piece, wearing a big hat, reading a saucy book on a beach chair...",
+    "Absolutely besotted with this. It really does smell exactly like the sun cream - or at least it does in the opening and for the first 20-30 minutes. After that it becomes more of a generic solar floral scent, though still very lovely. If you’ve been searching for that perfect sun cream scent, look no further!",
+    "Solar notes? What smell does the Sun has?",
+    "Holy wow, this smells EXACTLY like the sun cream, and it hit me with a huge spritz of nostalgia! I am instantly transported to a sunny day on holiday, on a beach, lazing on a sun lounger - I can even hear the waves. Amazing. If you love the scent of the sun cream, you will be smitten with this. I didn't think I'd be so obsessed, but I guess years of holiday deprivation due to a worldwide pandemic really heightens the nostalgia factor here. It seems to last ages as well!",
+    "Amazing fragrance! Well done Nivea! This is definitely a feminine scent - not unisex. It smells same as Nivea's sunscreen line. I wear it and think I'm at the beach! I love that it does not smell boring, common coconut-this has no coconut and that's the wonderful thing about it. Truly unique scent! and no coconut!",
+    "This is summer in a bottle without coconut. Nostalgic scent, smells exactly like Nivea sunscreen the first 30 minutes. Dries down to a powdery floral, but still summery. After 3 hours it's stays close to the skin and smells musky. It's only an EDT so another application is necessary after 4-5 hours.",
+    "Got this in a two for the price of one with the original Nivea fragrance. Wasn't expecting great things, but it's really rather lovely. Smells like summer rather than the beach - not obviously aquatic or coconutty, but a beautiful blend of notes that come together in a lovely soft, powdery whole. Longevity also impressive.",
+    "Liquid summer... hot sand, sunscreen, swimming, sunshine. Beautiful and lasts all day.",
+    "One of the Best Summer Fragrance ever.",
+    "Okay, let's be honest. This was disgusting.. I imagined a sunscreen scent, the typical NIVEA sunscreen scent but NO. This smells like an old lady's bodylotion.. It's not for me, not for the younger age.. I'm sorry guys, but if you wanna smell like an old lady at the nursing home. Use this :') 0/10...."
+  ]
+}

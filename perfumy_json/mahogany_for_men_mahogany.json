@@ -1,0 +1,206 @@
+{
+  "perfumeName": "For Men Mahogany",
+  "brand": "Mahogany",
+  "description": "For Men by Mahogany is a Chypre fragrance for men. For Men was launched in 2019. Top notes are Aldehydes, Bergamot, Lemon and Cumin; middle notes are Jasmine, Pineapple, Orange Blossom and Rose; base notes are Musk, Patchouli, Vetiver, Sandalowood, Amber and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.57057.jpg",
+  "rating": 4.2,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Aldehydes",
+      "Bergamot",
+      "Lemon",
+      "Cumin"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Pineapple",
+      "Orange Blossom",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli",
+      "Vetiver",
+      "Sandalowood",
+      "Amber",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Argos Sacred Flame"
+    },
+    {
+      "name": "Mugler A*Men Fantasm"
+    },
+    {
+      "name": "Zadig & Voltaire This is Her"
+    },
+    {
+      "name": "Imaginary Authors In Love With Everything"
+    },
+    {
+      "name": "Scentsation Luscious"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Marc-Antoine Barrois Tilia"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Seduction"
+    },
+    {
+      "name": "Imaginary Authors Untamable"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    },
+    {
+      "name": "Jessica Simpson Fancy Nights"
+    },
+    {
+      "name": "Dame Perfumery Pineapple Musk"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Limão Siciliano",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Botica 214 Dark Mint",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Malbec Pure Gold",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Asad Bourbon",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Liquid Brun",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Le Beau Paradise Garden",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "MYSLF Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Le Male Elixir",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Scandal Pour Homme Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Capim Limão e Hortelã",
+      "brand": "Natura"
+    },
+    {
+      "name": "Invictus Platinum",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Le Beau Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Haltane",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Qaed Al Fursan",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Urban Tobacco & Amber",
+      "brand": "AXE"
+    },
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Egeo Spicy Vibe",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "K Max",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kaiak Ultra Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Cor.Agio",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Mahogany for Men",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 60.0,
+    "summer": 60.0,
+    "fall": 80.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 4,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

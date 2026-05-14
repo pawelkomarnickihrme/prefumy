@@ -1,0 +1,124 @@
+{
+  "perfumeName": "One Love Bi-es",
+  "brand": "Bi-es",
+  "description": "One Love by Bi-es is a Floral Fruity fragrance for women. Top notes are Bergamot and Mandarin Orange; middle notes are Peach and Orange Blossom; base notes are Patchouli and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30413.jpg",
+  "rating": 3.0,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Peach",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "PARIS CORNER North Stag Expressions IV QUATRE"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Phlur Beach Skin"
+    },
+    {
+      "name": "Poesie Amaterasu"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Zoologist Perfumes Bat Edition 2020"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Mugler A*Men Pure Tonka"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Extraordinary",
+      "brand": "Avon"
+    },
+    {
+      "name": "Summer White",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Lady Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "L eau The One",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

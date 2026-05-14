@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Acqua di Muschio Bianco Fitocose",
+  "brand": "Fitocose",
+  "description": "Acqua di Muschio Bianco by Fitocose is a fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95102.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Armaf Club De Nuit Intense Man Extrait"
+    },
+    {
+      "name": "Diptyque Rose Roche"
+    },
+    {
+      "name": "Lattafa Perfumes Sakeena"
+    },
+    {
+      "name": "Valentino Notte d'Oro"
+    },
+    {
+      "name": "Chanel Coco Eau de Parfum"
+    },
+    {
+      "name": "BORNTOSTANDOUT® No Labels"
+    },
+    {
+      "name": "Mugler Angel Fantasm"
+    },
+    {
+      "name": "Bath & Body Works Snowflakes & Cashmere"
+    },
+    {
+      "name": "Bath & Body Works Beach Nights"
+    },
+    {
+      "name": "Billie Eilish Your Turn II"
+    },
+    {
+      "name": "Prada Prada Paradoxe Intense"
+    },
+    {
+      "name": "Pacifica Beach Day"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Petali di Sambuco Polvere d'Ambra",
+      "brand": "L'Amande"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

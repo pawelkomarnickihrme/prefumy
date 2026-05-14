@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Parfum de Vie Guinot",
+  "brand": "Guinot",
+  "description": "Parfum de Vie by Guinot is a Floral Woody Musk fragrance for women and men. Parfum de Vie was launched in 2012. Top notes are Bergamot and Lemon; middle notes are Jasmine, Rose and Violet; base notes are Guaiac Wood, Sandalwood, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49382.jpg",
+  "rating": 4.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Rose",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Guaiac Wood",
+      "Sandalwood",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "BDK Parfums Tubereuse Imperiale"
+    },
+    {
+      "name": "Philosophy Snow Angel"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    },
+    {
+      "name": "Van Cleef & Arpels Orchidée Vanille"
+    },
+    {
+      "name": "Aquolina Pink Sugar Red Velvet"
+    },
+    {
+      "name": "Ledda 20 Bourbon Brûlée"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    },
+    {
+      "name": "Givenchy Irresistible Givenchy"
+    },
+    {
+      "name": "Michael Malul London Zest+Vetiver"
+    },
+    {
+      "name": "Rare Beauty Rare"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Fresh musky lemon burst with aquatic vibes.Remember me petit guerlain.Unfortunatly, poor lasting power (less than 2h) and sillage.Skin scent."
+  ]
+}

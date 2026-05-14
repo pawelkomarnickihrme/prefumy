@@ -1,0 +1,197 @@
+{
+  "perfumeName": "Daisy Yardley",
+  "brand": "Yardley",
+  "description": "Daisy by Yardley is a Floral Green fragrance for women. Daisy was launched in 2014. Top notes are Apple and Green Leaves; middle notes are Hyacinth and White Rose; base notes are Sandalowood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.23894.jpg",
+  "rating": 3.97,
+  "ratingCount": 29,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Green Leaves"
+    ],
+    "heartNotes": [
+      "Hyacinth",
+      "White Rose"
+    ],
+    "baseNotes": [
+      "Sandalowood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Louis Vuitton Sur la Route"
+    },
+    {
+      "name": "Dior Sauvage Eau Forte"
+    },
+    {
+      "name": "Al-Rehab Spanish Vanilla Concentrated Perfume Oil"
+    },
+    {
+      "name": "SpongeBob Squarepants SpongeBob"
+    },
+    {
+      "name": "Victoria's Secret Glazed Vanilla & Dreamy"
+    },
+    {
+      "name": "Arabiyat Prestige Marwa"
+    },
+    {
+      "name": "Estée Lauder Youth-Dew"
+    },
+    {
+      "name": "Akro Crush"
+    },
+    {
+      "name": "Vilhelm Parfumerie Poets of Berlin"
+    },
+    {
+      "name": "Kayali Fragrances Oudgasm Chocolate Oud | 11"
+    },
+    {
+      "name": "Boy Smells Woodphoria (2025)"
+    },
+    {
+      "name": "Chloé Jasminum Sambac"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Anais Anais",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Hidden Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Tommy Girl",
+      "brand": "Tommy Hilfiger"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Paris",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Eau de Gaga",
+      "brand": "Lady Gaga"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Covet",
+      "brand": "Sarah Jessica Parker"
+    },
+    {
+      "name": "Purr",
+      "brand": "Katy Perry"
+    },
+    {
+      "name": "Ralph",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Honey",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Decadence",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Baby Doll",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Dot",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Oriens",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "DKNY Be Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "L'eau d'Issey",
+      "brand": "Issey Miyake"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Marina Blue",
+      "brand": "Princesse Marina De Bourbon"
+    },
+    {
+      "name": "Daisy",
+      "brand": "Marc Jacobs"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 7,
+    "weak": 4,
+    "moderate": 5,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 31.5789,
+    "fall": 15.7895,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 9,
+    "moderate": 8,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Sunset Jacques Battini",
+  "brand": "Jacques Battini",
+  "description": "Sunset by Jacques Battini is a Floral Woody Musk fragrance for women. Sunset was launched in 2015. Top notes are Pear, Black Currant, Lemon, Peach and Apple; middle notes are Jasmine, Rose, Patchouli and Violet; base notes are Vanilla, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.32300.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Black Currant",
+      "Lemon",
+      "Peach",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Rose",
+      "Patchouli",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zimaya Zahir Gold"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Afnan 9am pour Femme"
+    },
+    {
+      "name": "Lush Lord of Misrule Body Spray"
+    },
+    {
+      "name": "Clive Christian Matsukita"
+    },
+    {
+      "name": "Victoria's Secret Body by Victoria 2002"
+    },
+    {
+      "name": "Omnia Profumi Platino"
+    },
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    },
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

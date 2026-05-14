@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Just Amber Ghalati",
+  "brand": "Ghalati",
+  "description": "Just Amber by Ghalati is a Oriental Woody fragrance for women and men. Just Amber was launched in 2022. The nose behind this fragrance is Chris Maurice. Top notes are Lemon and Saffron; middle notes are Nutmeg and Patchouli; base notes are Vanilla, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79188.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Labo Gaiac 10 Tokyo"
+    },
+    {
+      "name": "Guerlain Mon Guerlain"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Sugar Kisses"
+    },
+    {
+      "name": "Maison Martin Margiela Jazz Club"
+    },
+    {
+      "name": "PARIS CORNER Molten Caramel"
+    },
+    {
+      "name": "Maison Martin Margiela Autumn Vibes"
+    },
+    {
+      "name": "Lattafa Perfumes Ana Abiyedh Leather"
+    },
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Banoffi"
+    },
+    {
+      "name": "Azzaro Chrome Legend"
+    },
+    {
+      "name": "Maison Martin Margiela Under The Lemon Tree"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 3,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 66.6667,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

@@ -1,0 +1,113 @@
+{
+  "perfumeName": "BSX BSX",
+  "brand": "BSX",
+  "description": "BSX by BSX is a fragrance for women and men. BSX was launched in 2018.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49549.jpg",
+  "rating": 3.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "MuglerAlien Man Fusion"
+    },
+    {
+      "name": "Find more recommendations"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '76"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Alien Man Fusion",
+      "brand": "Mugler"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Molecule 01",
+      "brand": "Escentric Molecules"
+    },
+    {
+      "name": "Molecule 02",
+      "brand": "Escentric Molecules"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

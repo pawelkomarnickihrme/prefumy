@@ -1,0 +1,127 @@
+{
+  "perfumeName": "Fleur d'Oranger Les Essentiels",
+  "brand": "Les Essentiels",
+  "description": "Fleur d'Oranger by Les Essentiels is a Citrus fragrance for women. Fleur d'Oranger was launched in 2019. Top notes are Citron and Bergamot; middle note is Orange Blossom; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68763.jpg",
+  "rating": 3.6,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Citron",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Alkemia Perfumes Lilacs Along the Winding Drive"
+    },
+    {
+      "name": "Zara 800 Black"
+    },
+    {
+      "name": "Billie Eilish Your Turn"
+    },
+    {
+      "name": "Soko Parfums Plum on Fire"
+    },
+    {
+      "name": "Rayhaan Pacific Aura"
+    },
+    {
+      "name": "Juliette Has A Gun Sunny Side Up"
+    },
+    {
+      "name": "Ormaie Le Passant"
+    },
+    {
+      "name": "Fragrance Du Bois Sahraa"
+    },
+    {
+      "name": "Maison Violet Un Air d’Apogée"
+    },
+    {
+      "name": "Byredo Mojave Ghost"
+    },
+    {
+      "name": "Coach Coach Gold"
+    },
+    {
+      "name": "Maison Violet Rivage"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Neroli Portofino",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Orange Blossom",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Eau des Sens Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Amalfi Sunray",
+      "brand": "Zara"
+    },
+    {
+      "name": "Fleur d Oranger",
+      "brand": "Zara"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 2,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

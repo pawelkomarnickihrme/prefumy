@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Dagger for Her Dina Cosmetics",
+  "brand": "Dina Cosmetics",
+  "description": "Dagger for Her by Dina Cosmetics is a Floral Fruity fragrance for women. Top notes are Ivy and Mandarin Orange; middle notes are Orchid, Champaca, Lily, White Rose, Jasmine and Violet; base notes are Plum and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20662.jpg",
+  "rating": 4.0,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Ivy",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Orchid",
+      "Champaca",
+      "Lily",
+      "White Rose",
+      "Jasmine",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Plum",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Valentino Voce Viva Intensa"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Fornasetti Giardino Segreto"
+    },
+    {
+      "name": "Versace Yellow Diamond"
+    },
+    {
+      "name": "Hiram Green Ultra"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Parfums de Marly Perseus"
+    },
+    {
+      "name": "PARIS CORNER Farah"
+    },
+    {
+      "name": "Hermès Hermessence Vanille Galante"
+    },
+    {
+      "name": "Victoria's Secret Midnight Magic"
+    },
+    {
+      "name": "Prada Prada L'Homme Intense"
+    },
+    {
+      "name": "Areej Le Doré Royal Barn"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Boucheron Quatre",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Aqva Divina",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Anais Anais Premier Delice",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "My Name",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Coco Noir",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Valentina",
+      "brand": "Valentino"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "J adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Passion Extreme",
+      "brand": "Franck Olivier"
+    },
+    {
+      "name": "Pure Version",
+      "brand": "Horseball"
+    },
+    {
+      "name": "Trini Girl",
+      "brand": "Nicki Minaj"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 100.0,
+    "summer": 80.0,
+    "fall": 80.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 80.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

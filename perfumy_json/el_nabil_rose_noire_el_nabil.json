@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Rose Noire El Nabil",
+  "brand": "El Nabil",
+  "description": "Rose Noire by El Nabil is a Oriental Floral fragrance for women and men. Top notes are Spicy Notes and Saffron; middle notes are Rose and Patchouli; base notes are Amber and dark woodsy notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64892.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Spicy Notes",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Amber",
+      "dark woodsy notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male On Board"
+    },
+    {
+      "name": "Serge Lutens Nuit de Cellophane"
+    },
+    {
+      "name": "Comptoir Sud Pacifique Vanille Abricot"
+    },
+    {
+      "name": "PARIS CORNER Taskeen"
+    },
+    {
+      "name": "DS&Durga I Don’t Know What"
+    },
+    {
+      "name": "Xerjoff Alexandria II"
+    },
+    {
+      "name": "Sorce Stuck on You"
+    },
+    {
+      "name": "Argos Sacred Flame"
+    },
+    {
+      "name": "By Kilian Apple Brandy on the Rocks"
+    },
+    {
+      "name": "Imaginary Authors The Language Of Glaciers"
+    },
+    {
+      "name": "Louis Vuitton Heures d'Absence"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Armani Prive Rose d Arabie",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

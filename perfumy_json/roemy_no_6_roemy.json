@@ -1,0 +1,123 @@
+{
+  "perfumeName": "No. 6 ROEMY",
+  "brand": "ROEMY",
+  "description": "No. 6 by ROEMY is a Woody Aromatic fragrance for women and men. No. 6 was launched in 2021. Top notes are Grapefruit and Bergamot; middle notes are Rhubarb and Orange Blossom; base notes are Vetiver, Musk, Cedar and Australian Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73068.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Rhubarb",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Musk",
+      "Cedar",
+      "Australian Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rayhaan Lion"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Chanel Bleu de Chanel L'Exclusif"
+    },
+    {
+      "name": "Ortigia Sicilia Aragona"
+    },
+    {
+      "name": "GUY FOX Jefe"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Guerlain Néroli Outrenoir"
+    },
+    {
+      "name": "Imaginary Authors Cape Heartache"
+    },
+    {
+      "name": "Rabanne Olympea Legend"
+    },
+    {
+      "name": "Prada Luna Rossa Sport"
+    },
+    {
+      "name": "Ard Al Zaafaran Bint Hooran"
+    },
+    {
+      "name": "Banana Republic Midnight Hour"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Terre d Hermes",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Moss",
+      "brand": "Commodity"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

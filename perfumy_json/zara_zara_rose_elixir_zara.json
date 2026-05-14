@@ -1,0 +1,230 @@
+{
+  "perfumeName": "Zara Rose Elixir Zara",
+  "brand": "Zara",
+  "description": "Zara Rose Elixir by Zara is a Oriental Floral fragrance for women. Zara Rose Elixir was launched in 2014. Top notes are Rose, Saffron, Labdanum and Bergamot; middle notes are Patchouli, Cedar, Apple and Caviar; base notes are Labdanum, Vanilla, Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45773.jpg",
+  "rating": 4.59,
+  "ratingCount": 17,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Saffron",
+      "Labdanum",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Cedar",
+      "Apple",
+      "Caviar"
+    ],
+    "baseNotes": [
+      "Labdanum",
+      "Vanilla",
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Bleu de Chanel"
+    },
+    {
+      "name": "Le Labo Gaiac 10 Tokyo"
+    },
+    {
+      "name": "Afnan Supremacy Not Only Intense"
+    },
+    {
+      "name": "Prada Prada Paradoxe Virtual Flower"
+    },
+    {
+      "name": "Lattafa Perfumes Liam"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Rasasi La Yuqawam Jasmine Wisp"
+    },
+    {
+      "name": "Régime des Fleurs Rock River Melody"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Xerjoff Richwood"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Midnight Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Gaultier 2",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Modern Muse Le Rouge Gloss",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Narciso Rouge",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Velvet Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Gucci Guilty Absolute Pour Femme",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Gucci Oud",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Noir Pour Femme",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Coco Noir",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Good Girl Gone Bad",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Bottega Veneta",
+      "brand": "Bottega Veneta"
+    },
+    {
+      "name": "Narciso Poudree",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Vanilla Vibration",
+      "brand": "Zara"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Velvet Rose Oud",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Armani Prive Rose d Arabie",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Arabian Legend Women",
+      "brand": "Arabian Oud"
+    },
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Perfume Calligraphy Rose",
+      "brand": "Aramis"
+    },
+    {
+      "name": "More Than Words",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Black Musk Night Bloom",
+      "brand": "The Body Shop"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 71.4286,
+    "spring": 14.2857,
+    "summer": 28.5714,
+    "fall": 85.7143,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 28.5714,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 4,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "I am looking for Zara perfume Rose Elixir , can someone help me why Zara stopped it? Or any other Zara’s perfume same Rose Elixir.",
+    "I wish I could find this in the UK, I purchased it in 2019 in the UAE and fell in love..returned last year to be told it was discontinued. The rose and patchouli notes give this perfume almost like an oud rose scent.",
+    "I keep falling under the spell of this old bottle. It is amazing that it is still intact in my cupboard.",
+    "I wish I could find this in the UK, I purchased it in 2019 in the UAE and fell in love..returned last year to be told it was discontinued. The rose and patchouli notes give this perfume almost like an oud rose scent.",
+    "I am looking for Zara perfume Rose Elixir , can someone help me why Zara stopped it? Or any other Zara’s perfume same Rose Elixir."
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Eu by Sophia Abrahão Jequiti",
+  "brand": "Jequiti",
+  "description": "Eu by Sophia Abrahão by Jequiti is a Floral fragrance for women. Eu by Sophia Abrahão was launched in 2016. Top notes are Red Fruits, Red Apple and Bergamot; middle notes are Iris, Jasmine, Rose and Orchid; base notes are Vanilla, Tonka Bean and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37914.jpg",
+  "rating": 3.14,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Red Fruits",
+      "Red Apple",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Jasmine",
+      "Rose",
+      "Orchid"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "JequitiTurma da Mônica Cebolinha"
+    },
+    {
+      "name": "JequitiPatricia Abravanel Essence"
+    },
+    {
+      "name": "JequitiHello Kitty Estilosa"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Insensatez",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Egeo Provoque",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "My Burberry",
+      "brand": "Burberry"
+    },
+    {
+      "name": "La Panthere",
+      "brand": "Cartier"
+    },
+    {
+      "name": "CK IN2U for Her",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Egeo Dolce",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Le Parfum",
+      "brand": "Elie Saab"
+    },
+    {
+      "name": "Flower by Kenzo L'Elixir",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Mira",
+      "brand": "Korres"
+    },
+    {
+      "name": "Avra",
+      "brand": "Korres"
+    },
+    {
+      "name": "Thaty",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Silver Scent",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Uomini Black",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Capricho Love",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Alpha",
+      "brand": "Avon"
+    },
+    {
+      "name": "Instinct For Her",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Viva la Juicy",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "La Vie Est Belle L Eau de Toilette",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Heat Denim",
+  "brand": "Denim",
+  "description": "Heat by Denim is a Woody Aromatic fragrance for men. Top notes are Bergamot and Patchouli; middle notes are Vanilla and Lavender; base notes are Moss and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25637.jpg",
+  "rating": 2.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Patchouli"
+    ],
+    "heartNotes": [
+      "Vanilla",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Moss",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Van Cleef & Arpels Orchidée Vanille"
+    },
+    {
+      "name": "Aquolina Pink Sugar Red Velvet"
+    },
+    {
+      "name": "Ledda 20 Bourbon Brûlée"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    },
+    {
+      "name": "Givenchy Irresistible Givenchy"
+    },
+    {
+      "name": "Michael Malul London Zest+Vetiver"
+    },
+    {
+      "name": "Rare Beauty Rare"
+    },
+    {
+      "name": "Le Chameau Arabia Al Oud"
+    },
+    {
+      "name": "Jaguar Jaguar For Men Oud"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Faux Semblant",
+      "brand": "Givenchy"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Nice cheapie"
+  ]
+}

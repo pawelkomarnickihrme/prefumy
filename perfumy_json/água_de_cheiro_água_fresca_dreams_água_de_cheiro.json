@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Água Fresca Dreams Água de Cheiro",
+  "brand": "Água de Cheiro",
+  "description": "Água Fresca Dreams by Água de Cheiro is a Floral Green fragrance for women. Top note is Lavender; middle note is Freesia; base note is Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42063.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods"
+    },
+    {
+      "name": "Elizabeth Arden Green Tea"
+    },
+    {
+      "name": "Welton London Keemun Eau de Parfum"
+    },
+    {
+      "name": "Lush No Way To Say Goodbye"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "La Perla Possibilities"
+    },
+    {
+      "name": "Xerjoff Ceylon"
+    },
+    {
+      "name": "Cerchi Nell’Acqua Gingerbread"
+    },
+    {
+      "name": "Jean Paul Gaultier La Belle Paradise Garden"
+    },
+    {
+      "name": "Guerlain Eau de Guerlain"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "CK One Summer",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Thaty",
+      "brand": "O Boticario"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

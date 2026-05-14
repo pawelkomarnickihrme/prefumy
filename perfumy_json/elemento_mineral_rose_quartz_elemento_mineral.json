@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Rose Quartz Elemento Mineral",
+  "brand": "Elemento Mineral",
+  "description": "Rose Quartz by Elemento Mineral is a Floral fragrance for women. Rose Quartz was launched in 2019. Top notes are Mandarin Orange and Frangipani; middle notes are Rose, Mimosa and White Lily; base notes are Orange Oil, Lavender and White Cedar Extract.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71843.jpg",
+  "rating": 3.83,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Frangipani"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Mimosa",
+      "White Lily"
+    ],
+    "baseNotes": [
+      "Orange Oil",
+      "Lavender",
+      "White Cedar Extract"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jacques Bogart Riviera Nights"
+    },
+    {
+      "name": "Gulf Orchid Cookie Bite"
+    },
+    {
+      "name": "Penhaligon's The Bewitching Yasmine"
+    },
+    {
+      "name": "Xerjoff Tony Iommi Monkey Special"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Cobalt Elixir"
+    },
+    {
+      "name": "Nishane Hacivat X"
+    },
+    {
+      "name": "Chanel 1957 Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Atheeri"
+    },
+    {
+      "name": "Rayhaan Corium"
+    },
+    {
+      "name": "Lattafa Perfumes Mallow Maddnes"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Xêro Figo",
+      "brand": "Lola Cosmetics"
+    },
+    {
+      "name": "Kaiak Aventura",
+      "brand": "Natura"
+    },
+    {
+      "name": "Ryo Chuva",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 3,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

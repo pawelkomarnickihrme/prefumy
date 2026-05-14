@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Grand Prix Extreme Deborah",
+  "brand": "Deborah",
+  "description": "Grand Prix Extreme by Deborah is a Oriental Fougere fragrance for men. Grand Prix Extreme was launched in 1994. Top notes are Bergamot, Lemon and Mandarin Orange; middle notes are Coriander, Lavender and Juniper; base notes are Oakmoss, Sandalwood, Amber and Tobacco.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.38750.jpg",
+  "rating": 2.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Coriander",
+      "Lavender",
+      "Juniper"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Sandalwood",
+      "Amber",
+      "Tobacco"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Initio Parfums Prives Side Effect"
+    },
+    {
+      "name": "Dior Miss Dior Essence"
+    },
+    {
+      "name": "Givenchy Foudroyant"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Joop! Joop! Jump"
+    },
+    {
+      "name": "Zaharoff Seamless Soul"
+    },
+    {
+      "name": "Sergio Tacchini I Love Italy Man"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    },
+    {
+      "name": "Maison Martin Margiela Autumn Vibes"
+    },
+    {
+      "name": "Dr. Vranjes Firenze Intrigo"
+    },
+    {
+      "name": "Zaharoff Sun-Kissed Island"
+    },
+    {
+      "name": "Prissana Haxan"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Eau de Mandarine Ambree",
+      "brand": "Hermes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

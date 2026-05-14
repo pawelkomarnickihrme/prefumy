@@ -1,0 +1,237 @@
+{
+  "perfumeName": "Avon Homem Up Avon",
+  "brand": "Avon",
+  "description": "Avon Homem Up by Avon is a Aromatic fragrance for men. Avon Homem Up was launched in 2013. Top notes are Apple, Bergamot and Black Pepper; middle notes are Lily-of-the-Valley, Lavender and Cedar; base notes are Sandalowood, Musk and Cashmeran.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37687.jpg",
+  "rating": 3.5,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Bergamot",
+      "Black Pepper"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Lavender",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Sandalowood",
+      "Musk",
+      "Cashmeran"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zimaya Sharaf Divine"
+    },
+    {
+      "name": "Mugler Womanity"
+    },
+    {
+      "name": "Filippo Sorcinelli But Not Today"
+    },
+    {
+      "name": "Penhaligon's The Favourite"
+    },
+    {
+      "name": "French Avenue Veneno Scarlet"
+    },
+    {
+      "name": "Lattafa Perfumes Petra"
+    },
+    {
+      "name": "Penhaligon's Luna"
+    },
+    {
+      "name": "Yves Saint Laurent Y Eau de Parfum"
+    },
+    {
+      "name": "Penhaligon's Empressa"
+    },
+    {
+      "name": "Dior Sauvage Eau Forte"
+    },
+    {
+      "name": "Clive Christian Amberwood"
+    },
+    {
+      "name": "Dior Hypnotic Poison"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Arbo",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Humor 6 Paz e Humor",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Musk Marine",
+      "brand": "Avon"
+    },
+    {
+      "name": "Kaiak Pulso",
+      "brand": "Natura"
+    },
+    {
+      "name": "Avon Homem Active",
+      "brand": "Avon"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Homem",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kaiak Urbe",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Essence",
+      "brand": "Natura"
+    },
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Animale for Men",
+      "brand": "Animale"
+    },
+    {
+      "name": "Kaiak",
+      "brand": "Natura"
+    },
+    {
+      "name": "015",
+      "brand": "Avon"
+    },
+    {
+      "name": "Kaiak Aventura",
+      "brand": "Natura"
+    },
+    {
+      "name": "#Urbano",
+      "brand": "Natura"
+    },
+    {
+      "name": "Mito",
+      "brand": "Avon"
+    },
+    {
+      "name": "Humor 2",
+      "brand": "Natura"
+    },
+    {
+      "name": "Humor 1",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kaiak Expedição",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dark Opulence",
+      "brand": "Scentologia"
+    },
+    {
+      "name": "Adidas Ice Dive",
+      "brand": "Adidas"
+    },
+    {
+      "name": "A Men Pure Shot",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Encode Blue",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "41",
+      "brand": "Abercrombie Fitch"
+    },
+    {
+      "name": "Amorous Intense",
+      "brand": "Navitus Parfums"
+    },
+    {
+      "name": "Bottled Absolu",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Eau d Ombre Leather",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Centaurus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Iconic Masculine",
+      "brand": "Clive Christian"
+    },
+    {
+      "name": "212 Heroes MTV",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 22.2222,
+    "spring": 44.4444,
+    "summer": 88.8889,
+    "fall": 22.2222,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 22.2222,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

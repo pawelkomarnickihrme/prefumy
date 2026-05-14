@@ -1,0 +1,209 @@
+{
+  "perfumeName": "Spectre Noir Rallet",
+  "brand": "Rallet",
+  "description": "Spectre Noir by Rallet is a Leather fragrance for women. Spectre Noir was launched in 2013. The nose behind this fragrance is Benoist Lapouza. Top notes are Bergamot, Red Berries, Mandarin Orange, Lemon and Grapefruit; middle notes are Sage, Tarragon, Elemi resin and Cloves; base notes are Cedar, Leather, Oakmoss, Patchouli, Benzoin and Vetiver. The fragrance named Spectre Noir opens with a burst of spicy and citrus notes: a stimulating combination of Lemon Zest, Bergamot, Mandarin and Grapefruit for an explosive modernity. The magic occurs with the aromatic heart, so intense and indefinable: a blend of tarragon, sage and clove. Both dark and solar, the base unveils woody, resinous notes of vetiver and benzoin, warmed with patchouli. A powerful connection is established with leather and oak moss, and it plunges us into the enigmatic spirit of the dark specter.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18006.jpg",
+  "rating": 4.0,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Red Berries",
+      "Mandarin Orange",
+      "Lemon",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Sage",
+      "Tarragon",
+      "Elemi resin",
+      "Cloves"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Leather",
+      "Oakmoss",
+      "Patchouli",
+      "Benzoin",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nina Ricci Rose Extase"
+    },
+    {
+      "name": "Avon Mesmerize"
+    },
+    {
+      "name": "Maison Alhambra Tobacco Touch"
+    },
+    {
+      "name": "Juliette Has A Gun Lili Fantasy"
+    },
+    {
+      "name": "Comme des Garcons Black Eau de Toilette"
+    },
+    {
+      "name": "Amouage Overture Man"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "Wales Perfumery Iverni"
+    },
+    {
+      "name": "Essential Parfums The Musc"
+    },
+    {
+      "name": "Oakcha Sinful"
+    },
+    {
+      "name": "Lush Flower's Barrow"
+    },
+    {
+      "name": "LuNiche Aziza Fig Yourself X Daniel René"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Voyage d'Hermes",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Un Jardin Apres la Mousson",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Un Jardin en Méditerranée",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Orange Sanguine",
+      "brand": "Atelier Cologne"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Daim Blond",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Arabie",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Mure et Musc",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Fougere Bengale",
+      "brand": "Parfum d'Empire"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Cuir de Lancôme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Lyric Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "New York",
+      "brand": "Nicolai Parfumeur Createur"
+    },
+    {
+      "name": "Ambre Russe",
+      "brand": "Parfum d'Empire"
+    },
+    {
+      "name": "Aziyade",
+      "brand": "Parfum d'Empire"
+    },
+    {
+      "name": "Harmatan Noir 11",
+      "brand": "Pierre Guillaume Paris"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Fahrenheit Absolute",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "The Excelsior Bouquet",
+      "brand": "Atkinsons"
+    },
+    {
+      "name": "Silences",
+      "brand": "Jacomo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 60.0,
+    "summer": 60.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": [
+    "یکی از بهترین مشابه های کرید اونتوس رالت سپکتر نویر هست من تعجب می‌کنم که این کارو زنونه قید کردن در صورتی که گفتم شباهت زیادی به اونتوس داره و بنظر من اصلا زنونه که نیست هیچ خیلی هم مردونه هست کیفیت روایح هم خیلی خوبه به نسبت قیمتی که داره ارزش خرید بسیار بالایی داره حیف که این برند تو ایران خیلی کم هست و اونجور که باید ازش تعریف بشه کسی حتی نمیشناسه کارای این برندو بجای کارای آرماف کاش این برند بهش پرداخته میشد"
+  ]
+}

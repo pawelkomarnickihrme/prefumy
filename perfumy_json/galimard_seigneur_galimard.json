@@ -1,0 +1,196 @@
+{
+  "perfumeName": "Seigneur Galimard",
+  "brand": "Galimard",
+  "description": "Seigneur by Galimard is a Chypre fragrance for men. Top notes are Green Notes, Tangerine and Violet Leaf; middle notes are Nutmeg, Violet, Jasmine, Caraway and Clove; base notes are Leather, Patchouli, Vanille, Musk and Cedar. Seigneur opens with aromatic green notes and tangerine, followed by jasmine, nutmeg, cumin, clove and violet and the base of patchouli, vanilla, musk and leather. Available as EDT and EDP.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.10711.jpg",
+  "rating": 3.79,
+  "ratingCount": 19,
+  "notes": {
+    "topNotes": [
+      "Green Notes",
+      "Tangerine",
+      "Violet Leaf"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Violet",
+      "Jasmine",
+      "Caraway",
+      "Clove"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Patchouli",
+      "Vanille",
+      "Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bath & Body Works Sea Island Shore"
+    },
+    {
+      "name": "Parfums de Marly Herod"
+    },
+    {
+      "name": "Creed Viking"
+    },
+    {
+      "name": "Nishane Wulóng Chá"
+    },
+    {
+      "name": "Mancera Instant Crush"
+    },
+    {
+      "name": "Mugler Mugler Cologne"
+    },
+    {
+      "name": "Mancera Choco Violette"
+    },
+    {
+      "name": "Narciso Rodriguez Musc Noir Rose For Her"
+    },
+    {
+      "name": "Nakuna Helsinki Ralli"
+    },
+    {
+      "name": "Sospiro Perfumes Il Padrino"
+    },
+    {
+      "name": "Zernell Gillie R&B"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vetiver",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Bel Canto",
+      "brand": "Galimard"
+    },
+    {
+      "name": "M7",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Heritage Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Bel Ami",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Quorum",
+      "brand": "Antonio Puig"
+    },
+    {
+      "name": "L'Instant de Guerlain pour Homme",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Rocabar",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Le 3e Homme de Caron",
+      "brand": "Caron"
+    },
+    {
+      "name": "Yatagan",
+      "brand": "Caron"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Idole",
+      "brand": "Lubin"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Equipage",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Flibustier",
+      "brand": "Galimard"
+    },
+    {
+      "name": "Caleche Eau Delicate",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Pour Un Homme de Caron",
+      "brand": "Caron"
+    },
+    {
+      "name": "Grey Flannel",
+      "brand": "Geoffrey Beene"
+    },
+    {
+      "name": "Jubilation XXV Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 25.0,
+    "summer": 25.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 3,
+    "strong": 4,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Granité d'Été Docteur Renaud",
+  "brand": "Docteur Renaud",
+  "description": "Granité d'Été by Docteur Renaud is a Citrus Aromatic fragrance for women and men. Granité d'Été was launched in 2019. Top notes are Bergamot, Basil, Lemon and Mandarin Orange; middle notes are Orange Blossom, Orange, Grapefruit and Green Notes; base notes are Cassis, Musk, Sandalwood and Spices.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55722.jpg",
+  "rating": 3.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Basil",
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Orange",
+      "Grapefruit",
+      "Green Notes"
+    ],
+    "baseNotes": [
+      "Cassis",
+      "Musk",
+      "Sandalwood",
+      "Spices"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "Docteur RenaudBrassée de Roses"
+    },
+    {
+      "name": "Docteur RenaudBouquet Fruité"
+    },
+    {
+      "name": "Docteur RenaudBrin de Poésie"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

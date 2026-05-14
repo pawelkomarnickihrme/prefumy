@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Pikake LEAHLANI Skincare",
+  "brand": "LEAHLANI Skincare",
+  "description": "Pikake by LEAHLANI Skincare is a Floral fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50501.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Liis Floating"
+    },
+    {
+      "name": "Valentino Valentino Uomo Born in Roma Ivory"
+    },
+    {
+      "name": "Yves Saint Laurent Y Le Parfum 2025"
+    },
+    {
+      "name": "Saponificio Varesino 80th Anniversary"
+    },
+    {
+      "name": "City Rhythm Austin"
+    },
+    {
+      "name": "Zoologist Perfumes Penguin"
+    },
+    {
+      "name": "Amouage Opus XIV – Royal Tobacco"
+    },
+    {
+      "name": "Filippo Sorcinelli Notre Dame Notte di Natale"
+    },
+    {
+      "name": "L'Artisan Parfumeur Mure et Musc"
+    },
+    {
+      "name": "Goldfield & Banks Australia Ingenious Ginger"
+    },
+    {
+      "name": "Calvin Klein Eternity For Men"
+    },
+    {
+      "name": "Matiere Premiere Vanilla Powder"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

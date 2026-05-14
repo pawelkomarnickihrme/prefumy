@@ -1,0 +1,231 @@
+{
+  "perfumeName": "Dublin Urban Mahogany",
+  "brand": "Mahogany",
+  "description": "Dublin Urban by Mahogany is a Aromatic Fougere fragrance for men. Dublin Urban was launched in 2022. Top notes are Herbal Notes, Thyme, Lavender, Mint, Artemisia, Lemon, Bergamot and Graperfuit; middle notes are Patchouli, Sage, Palisander Rosewood, Clove, Cedar Leaves, Velvet and Woodsy Notes; base notes are Moss, Patchouli, Vetiver, Tonka Bean, Musk, Cedar and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77434.jpg",
+  "rating": 4.38,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Herbal Notes",
+      "Thyme",
+      "Lavender",
+      "Mint",
+      "Artemisia",
+      "Lemon",
+      "Bergamot",
+      "Graperfuit"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Sage",
+      "Palisander Rosewood",
+      "Clove",
+      "Cedar Leaves",
+      "Velvet",
+      "Woodsy Notes"
+    ],
+    "baseNotes": [
+      "Moss",
+      "Patchouli",
+      "Vetiver",
+      "Tonka Bean",
+      "Musk",
+      "Cedar",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nishane Deziro"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Extreme"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2011"
+    },
+    {
+      "name": "Lattafa Perfumes Velvet Oud"
+    },
+    {
+      "name": "Rihanna RiRi"
+    },
+    {
+      "name": "Pomellato 67 Artemisia"
+    },
+    {
+      "name": "Gucci Fiori di Neroli"
+    },
+    {
+      "name": "DIME Beauty No. 1 Cologne"
+    },
+    {
+      "name": "Nishane Nefs"
+    },
+    {
+      "name": "Initio Parfums Prives Power Self"
+    },
+    {
+      "name": "Armaf Odyssey Artisto"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Homem Especiarias",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Mirra",
+      "brand": "Natura"
+    },
+    {
+      "name": "Club 6",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Lapidus Pour Homme",
+      "brand": "Ted Lapidus"
+    },
+    {
+      "name": "Homem Verum",
+      "brand": "Natura"
+    },
+    {
+      "name": "Club 6 Voyage",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Club 6 Exclusive",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Essencial Sentir",
+      "brand": "Natura"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Homem",
+      "brand": "Natura"
+    },
+    {
+      "name": "Sr. N",
+      "brand": "Natura"
+    },
+    {
+      "name": "Beijo de Humor",
+      "brand": "Natura"
+    },
+    {
+      "name": "Vodka Wild",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Biografia Assinatura",
+      "brand": "Natura"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Mediterráneo",
+      "brand": "Antonio Banderas"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Polo Cologne Intense Eau de Parfum",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Mohawk",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Mogno Amazonia",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Agua Fresca Vetiver",
+      "brand": "Adolfo Dominguez"
+    },
+    {
+      "name": "Russe Leather",
+      "brand": "Maison Alhambra"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 5,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 7,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 4,
+    "excellentQuality": 4,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 85.7143,
+    "spring": 85.7143,
+    "summer": 42.8571,
+    "fall": 85.7143,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 7,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Similar to Polo Cologne Intense, and was replaced/renamed to Mogno Amazonia.",
+    "To my nose, it opens with a lot of ambroxan, strongly reminiscent of Sauvage EDP. It's a bit sweeter and has a very light vintage base of moss with musk that also brings to mind the modernized version of Polo Green, and much more aromatic than Cologne Intense. The opening is very pleasant and well-crafted with lavender, citrus, ambroxan, and light spices, and the resemblance to Sauvage at this moment is undeniable, almost like a (good) dupe. After 10-15 minutes, it loses some of the ambroxan, and the moss becomes more prominent, truly reminding more of Polo Cologne Intense, but in a more subdued way with the greater presence of fresh, light lavender and a somewhat misplaced sweet tonka note that doesn't blend with the others. Quite aromatic and pleasant, a little gem for the cost and concept.",
+    "Similar to Polo Cologne Intense, and was replaced/renamed to Mogno Amazonia.",
+    "To my nose, it opens with a lot of ambroxan, strongly reminiscent of Sauvage EDP. It's a bit sweeter and has a very light vintage base of moss with musk that also brings to mind the modernized version of Polo Green, and much more aromatic than Cologne Intense. The opening is very pleasant and well-crafted with lavender, citrus, ambroxan, and light spices, and the resemblance to Sauvage at this moment is undeniable, almost like a (good) dupe. After 10-15 minutes, it loses some of the ambroxan, and the moss becomes more prominent, truly reminding more of Polo Cologne Intense, but in a more subdued way with the greater presence of fresh, light lavender and a somewhat misplaced sweet tonka note that doesn't blend with the others. Quite aromatic and pleasant, a little gem for the cost and concept."
+  ]
+}

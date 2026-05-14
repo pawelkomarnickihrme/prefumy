@@ -1,0 +1,265 @@
+{
+  "perfumeName": "Musk Halima El Nabil",
+  "brand": "El Nabil",
+  "description": "Musk Halima by El Nabil is a Floral Fruity Gourmand fragrance for women and men. Top notes are Vanilla and Chocolate; middle note is White Flowers; base notes are Musk and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64859.jpg",
+  "rating": 4.27,
+  "ratingCount": 74,
+  "notes": {
+    "topNotes": [
+      "Vanilla",
+      "Chocolate"
+    ],
+    "heartNotes": [
+      "White Flowers"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "Prada Luna Rossa Ocean Le Parfum"
+    },
+    {
+      "name": "Capsule Parfums Legion"
+    },
+    {
+      "name": "Bond No 9 New York Amber"
+    },
+    {
+      "name": "Initio Parfums Prives Atomic Rose"
+    },
+    {
+      "name": "Frederic Malle Promise"
+    },
+    {
+      "name": "Chanel Bleu de Chanel L'Exclusif"
+    },
+    {
+      "name": "Burberry Burberry Women"
+    },
+    {
+      "name": "Lattafa Perfumes Maharjan Gold"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Le Parfum"
+    },
+    {
+      "name": "Roja Dove Roja Neiman Marcus"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Choco Musk",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Nebras",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Vanilla | 28",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Soft",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "La Belle Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Cheirosa '40",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Yum Pistachio Gelato | 33",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Cheirosa '59",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bianco Latte",
+      "brand": "Giardini Di Toscana"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Cheirosa '62",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Qaed Al Fursan Unlimited",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Ansaam Gold",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Soft",
+      "brand": "Al Rehab"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Bake",
+      "brand": "Akro"
+    },
+    {
+      "name": "Khurafi",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Shams Al Emarat",
+      "brand": "Ard Al Zaafaran"
+    },
+    {
+      "name": "Pink Sugar Sensual",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Caldo Gourmand",
+      "brand": "Officina delle Essenze"
+    },
+    {
+      "name": "L Eau Lita",
+      "brand": "Blancheide"
+    },
+    {
+      "name": "Symphonium",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Victoria",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Fantasy Intimate Edition",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Labdanum 18",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Resala",
+      "brand": "Arabian Oud"
+    },
+    {
+      "name": "Sweet Carousel",
+      "brand": "Farmacia SS Annunziata"
+    },
+    {
+      "name": "Vanille De La Reunion",
+      "brand": "Les Senteurs Gourmandes"
+    },
+    {
+      "name": "Devotion",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Irissime Noir",
+      "brand": "Jacques Fath"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 24,
+    "longLasting": 19,
+    "eternal": 4,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 34,
+    "moreFemale": 9,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 18,
+    "excellentQuality": 29,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 82.8571,
+    "spring": 68.5714,
+    "summer": 48.5714,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 91.4286,
+    "night": 80.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 28,
+    "strong": 13,
+    "enormous": 7,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

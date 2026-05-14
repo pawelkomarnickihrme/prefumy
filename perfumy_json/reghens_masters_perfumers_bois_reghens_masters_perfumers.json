@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Bois Reghen's Masters Perfumers",
+  "brand": "Reghen's Masters Perfumers",
+  "description": "Bois by Reghen's Masters Perfumers is a fragrance for women and men. Top notes are Cypress, Tuscan Iris and Juniper Berries; middle notes are Myrrh, Patchouli, Woody Notes and Resins; base notes are Musk, Leather, Ambergris, Honey and Vanilla. \"It is an elegant and refined perfume, built on a precious ingredient, the Florentina iris. A timeless, unique and unrepeatable icon.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63165.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Cypress",
+      "Tuscan Iris",
+      "Juniper Berries"
+    ],
+    "heartNotes": [
+      "Myrrh",
+      "Patchouli",
+      "Woody Notes",
+      "Resins"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Leather",
+      "Ambergris",
+      "Honey",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Marc-Antoine Barrois Tilia"
+    },
+    {
+      "name": "Jean Paul Gaultier La Belle"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Jessica Simpson Fancy"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Chupa Chups Coconut Crush Body Mist"
+    },
+    {
+      "name": "Chanel Chanel No 19 Eau de Parfum"
+    },
+    {
+      "name": "Khadlaj Perfumes La Fede Brown Choco"
+    },
+    {
+      "name": "Lattafa Perfumes Pure Crystal"
+    },
+    {
+      "name": "MOR Marshmallow"
+    },
+    {
+      "name": "Parfums de Marly Haltane"
+    },
+    {
+      "name": "Rayhaan Terra"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

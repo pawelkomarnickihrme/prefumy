@@ -1,0 +1,146 @@
+{
+  "perfumeName": "Black Tiger Franck Olivier",
+  "brand": "Franck Olivier",
+  "description": "Black Tiger by Franck Olivier is a Woody fragrance for women and men. Black Tiger was launched in 2023. Top notes are Bergamot, Lemon, Clary Sage and Fruity Notes; middle notes are Patchouli, Pink Pepper and Vetiver; base notes are Musk, Ambroxan and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87334.jpg",
+  "rating": 3.56,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Clary Sage",
+      "Fruity Notes"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Pink Pepper",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Ambroxan",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Gris Montaigne"
+    },
+    {
+      "name": "Le Persona LP04 Golden Gem"
+    },
+    {
+      "name": "Brunello Cucinelli Brunello Cucinelli Pour Homme"
+    },
+    {
+      "name": "Jil Sander Earth"
+    },
+    {
+      "name": "Naomi Goodsir Bois d'Ascese"
+    },
+    {
+      "name": "Byredo Bal d'Afrique Absolu"
+    },
+    {
+      "name": "Casati Purple"
+    },
+    {
+      "name": "Nishane Shem"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud Azraq"
+    },
+    {
+      "name": "Xerjoff Goetheplatz (Frankfurt Exclusive)"
+    },
+    {
+      "name": "Jo Malone London Yuzu Zest Cologne"
+    },
+    {
+      "name": "Zara Fashionably London"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Apple Brandy on the Rocks",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Miami Shake",
+      "brand": "Juliette Has A Gun"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Inexcusable Evil",
+      "brand": "Toskovat"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "L Aventure",
+      "brand": "Al Haramain Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 3,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 80.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

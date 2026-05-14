@@ -1,0 +1,144 @@
+{
+  "perfumeName": "Cool White Pour Homme C&A",
+  "brand": "C&A",
+  "description": "Cool White Pour Homme by C&A is a Leather fragrance for men. Top notes are Bergamot and Violet; middle notes are Jasmine and Tobacco; base notes are Leather, Patchouli, Amber and Incense.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.47915.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Violet"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Tobacco"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Patchouli",
+      "Amber",
+      "Incense"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Flirt"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Atralia Absolute Chill"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Risala Elite Aroosat Al Arab"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "BDK Parfums Tubereuse Imperiale"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Green Irish Tweed",
+      "brand": "Creed"
+    },
+    {
+      "name": "Nautica Voyage",
+      "brand": "Nautica"
+    },
+    {
+      "name": "Valentino Uomo",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Wanted",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Vibrant Leather Oud",
+      "brand": "Zara"
+    },
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "F by Ferragamo Black",
+      "brand": "Salvatore Ferragamo"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Lovely Cat KPK Parfum",
+  "brand": "KPK Parfum",
+  "description": "Lovely Cat by KPK Parfum is a Floral Fruity fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34724.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Philosophy Fresh Cream Warm Cashmere"
+    },
+    {
+      "name": "Narcotica Dulce Diablo"
+    },
+    {
+      "name": "Imaginary Authors Sundrunk"
+    },
+    {
+      "name": "President Trump Fight Fight Fight Cologne for Men"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes-Benz Select Night"
+    },
+    {
+      "name": "Le Labo Another 13"
+    },
+    {
+      "name": "Gulf Orchid Cookie Bite"
+    },
+    {
+      "name": "Maison Alhambra Floral Profumo"
+    },
+    {
+      "name": "Victoria's Secret Tease Candy Noir"
+    },
+    {
+      "name": "Lattafa Perfumes Masa"
+    },
+    {
+      "name": "Davidoff Zino Davidoff"
+    },
+    {
+      "name": "Ard Al Zaafaran Mousuf Wardi"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Escada Island Kiss 2011",
+      "brand": "Escada"
+    },
+    {
+      "name": "Hypnose",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

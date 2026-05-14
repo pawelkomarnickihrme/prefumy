@@ -1,0 +1,124 @@
+{
+  "perfumeName": "Perle Jacques Battini",
+  "brand": "Jacques Battini",
+  "description": "Perle by Jacques Battini is a fragrance for women. Perle was launched in 2018. Top notes are Black Currant, Green Apple, Bergamot and Peach; middle notes are Rose, Violet and Jasmine; base notes are Vanila and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49721.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Black Currant",
+      "Green Apple",
+      "Bergamot",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Violet",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanila",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mugler A*Men Pure Tonka"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    },
+    {
+      "name": "Mancera Velvet Vanilla"
+    },
+    {
+      "name": "Juicy Couture Couture La La"
+    },
+    {
+      "name": "Fine'ry. Not Another Cherry"
+    },
+    {
+      "name": "Guess Guess Dare"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Givenchy Hot Couture"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Issey Miyake L'eau d'Issey"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Masaki Art",
+      "brand": "Masaki Matsushima"
+    },
+    {
+      "name": "Moschino Funny",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Pink Bouquet",
+      "brand": "Moschino"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Le Maremme Wally",
+  "brand": "Wally",
+  "description": "Le Maremme by Wally is a Woody Floral Musk fragrance for women and men. Top notes are Calabrian bergamot, Parsley, Basil and Italian Tangerine; middle notes are Sea water, Egyptian Jasmine and Turkish Rose; base notes are Atlas Cedar, Indonesian Patchouli Leaf and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.44990.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Calabrian bergamot",
+      "Parsley",
+      "Basil",
+      "Italian Tangerine"
+    ],
+    "heartNotes": [
+      "Sea water",
+      "Egyptian Jasmine",
+      "Turkish Rose"
+    ],
+    "baseNotes": [
+      "Atlas Cedar",
+      "Indonesian Patchouli Leaf",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    },
+    {
+      "name": "Givenchy Irresistible Givenchy"
+    },
+    {
+      "name": "Michael Malul London Zest+Vetiver"
+    },
+    {
+      "name": "Rare Beauty Rare"
+    },
+    {
+      "name": "Le Chameau Arabia Al Oud"
+    },
+    {
+      "name": "Jaguar Jaguar For Men Oud"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba"
+    },
+    {
+      "name": "Scents of Wood Mycelium in Chestnut"
+    },
+    {
+      "name": "Bond No 9 Saks Fifth Avenue for Her"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Allure Homme Sport",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Allure Homme Sport Cologne",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 60.0,
+    "summer": 60.0,
+    "fall": 20.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

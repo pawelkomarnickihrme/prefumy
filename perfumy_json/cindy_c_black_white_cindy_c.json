@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Black & White Cindy C.",
+  "brand": "Cindy C.",
+  "description": "Black & White by Cindy C. is a Aromatic Fougere fragrance for men. Top notes are Lemon, Orange, Cardamom, Pepper and Juniper; middle notes are Violet, Cyclamen, Freesia and Watermelon; base notes are Patchouli, Moss, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28666.jpg",
+  "rating": 2.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Orange",
+      "Cardamom",
+      "Pepper",
+      "Juniper"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Cyclamen",
+      "Freesia",
+      "Watermelon"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Moss",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Francis Kurkdjian APOM Pour Femme"
+    },
+    {
+      "name": "Sorce Ephemera"
+    },
+    {
+      "name": "Lush Super Fairy"
+    },
+    {
+      "name": "DedCool Milk"
+    },
+    {
+      "name": "Nishane Nefs"
+    },
+    {
+      "name": "Santa Maria Novella Acqua di Sicilia"
+    },
+    {
+      "name": "Alfred Ritchy Nassau"
+    },
+    {
+      "name": "Fragrance World Soir"
+    },
+    {
+      "name": "Santa Maria Novella Acqua Della Regina"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Roja Dove Qatar"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

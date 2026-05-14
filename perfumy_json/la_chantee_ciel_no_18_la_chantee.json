@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Ciel No. 18 LA CHANTEE",
+  "brand": "LA CHANTEE",
+  "description": "Ciel No. 18 by LA CHANTEE is a fragrance for men. Ciel No. 18 was launched in 2017. Top notes are Lemon, Orange and Green Grass; middle notes are Lavender, Iris, Rose and Cypress; base notes are Patchouli, Cedar, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49177.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Orange",
+      "Green Grass"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Iris",
+      "Rose",
+      "Cypress"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Cedar",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Poesie Amaterasu"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Zoologist Perfumes Bat Edition 2020"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Mugler A*Men Pure Tonka"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    },
+    {
+      "name": "Mancera Velvet Vanilla"
+    },
+    {
+      "name": "Juicy Couture Couture La La"
+    },
+    {
+      "name": "Fine'ry. Not Another Cherry"
+    },
+    {
+      "name": "Guess Guess Dare"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Givenchy Hot Couture"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

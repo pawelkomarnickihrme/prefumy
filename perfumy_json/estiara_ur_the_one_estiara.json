@@ -1,0 +1,201 @@
+{
+  "perfumeName": "UR the one Estiara",
+  "brand": "Estiara",
+  "description": "UR the one by Estiara is a Aromatic Spicy fragrance for women and men. Top notes are Bergamot, Cardamom, Pineapple and Papaya; middle notes are Green Notes, Jasmine, Nutmeg, Rose, Violet and Lavender; base notes are Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27763.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Cardamom",
+      "Pineapple",
+      "Papaya"
+    ],
+    "heartNotes": [
+      "Green Notes",
+      "Jasmine",
+      "Nutmeg",
+      "Rose",
+      "Violet",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "BDK Parfums Vanille Caviar"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Dirty Rice"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Jorum Studio Healing Berry"
+    },
+    {
+      "name": "Pierre Guillaume Paris L'Eau Guerriere 20"
+    },
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez for Him Bleu Noir"
+    },
+    {
+      "name": "Nest Balinese Coconut Perfume Oil"
+    },
+    {
+      "name": "Rouge Bunny Rouge Embers"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "A-Star for Men",
+      "brand": "Estiara"
+    },
+    {
+      "name": "Angel Muse",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Mauboussin Elixir Pour Elle",
+      "brand": "Mauboussin"
+    },
+    {
+      "name": "Premiere Luxe Oud",
+      "brand": "Avon"
+    },
+    {
+      "name": "Red Vanilla",
+      "brand": "Zara"
+    },
+    {
+      "name": "Noir",
+      "brand": "Adnan B."
+    },
+    {
+      "name": "Al Hajes",
+      "brand": "Nabeel"
+    },
+    {
+      "name": "Azzaro Pour Elle Extreme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "A*Men Pure Tonka",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Shaghaf",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Senora",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Armani Code Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "9.0 Zara",
+      "brand": "Zara"
+    },
+    {
+      "name": "Oud Touch",
+      "brand": "Franck Olivier"
+    },
+    {
+      "name": "Shalimar Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Bvlgari Man Extrême All Black Editions",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Legend Spirit",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Ab Spirit Millionaire Black Rose",
+      "brand": "Lomani"
+    },
+    {
+      "name": "Ab Spirit Millionaire Oud Gourmand",
+      "brand": "Lomani"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "An attempt of cloning CK ONE",
+    "An attempt of cloning CK ONE"
+  ]
+}

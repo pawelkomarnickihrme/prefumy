@@ -1,0 +1,98 @@
+{
+  "perfumeName": "Mysterious Suhad Perfumes",
+  "brand": "Suhad Perfumes",
+  "description": "Mysterious by Suhad Perfumes is a Oriental Vanilla fragrance for women and men. Mysterious was created by Suhad Al-Qenaei and Christian Carbonnel.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18322.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Clue Perfumery Dandelion Butter"
+    },
+    {
+      "name": "Parfums de Marly Sedley"
+    },
+    {
+      "name": "Elizabeth Taylor White Diamonds Eau de Parfum"
+    },
+    {
+      "name": "PARIS CORNER Dulzura"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Mandarine Basilic"
+    },
+    {
+      "name": "Olympic Orchids Artisan Perfumes Golden Cattleya"
+    },
+    {
+      "name": "BeauFort London Sirenide"
+    },
+    {
+      "name": "Carolina Herrera Herrera Tuberose"
+    },
+    {
+      "name": "Chanel Chanel No 5 Eau de Parfum"
+    },
+    {
+      "name": "Mabelle O'Rama Lunar Dust"
+    },
+    {
+      "name": "Riiffs Perfumes Momento"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

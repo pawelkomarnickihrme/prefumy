@@ -1,0 +1,103 @@
+{
+  "perfumeName": "Paris Parfum Marie",
+  "brand": "Parfum Marie",
+  "description": "Paris by Parfum Marie is a Floral Fruity fragrance for women. Paris was launched in 2018. Top notes are Cassis, Black Currant and Pear; middle notes are Iris, Jasmine and Orange Blossom; base notes are Patchouli, Tonka Bean, Vanilla and Praline.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65816.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Cassis",
+      "Black Currant",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Jasmine",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Tonka Bean",
+      "Vanilla",
+      "Praline"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Givenchy L'Enfant Terrible"
+    },
+    {
+      "name": "Amouage Beloved Woman"
+    },
+    {
+      "name": "Tory Burch Electric Sky"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Essential Parfums Divine Vanille"
+    },
+    {
+      "name": "Bvlgari Sahare"
+    },
+    {
+      "name": "Versace Baby Rose Jeans"
+    },
+    {
+      "name": "Jessica McClintock Jessica McClintock"
+    },
+    {
+      "name": "Sorce 2 AM in Lafayette"
+    },
+    {
+      "name": "Lattafa Perfumes Liam Blue Shine"
+    },
+    {
+      "name": "Salvatore Ferragamo Incanto Shine"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

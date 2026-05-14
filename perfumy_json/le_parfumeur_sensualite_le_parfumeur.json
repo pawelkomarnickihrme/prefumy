@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Sensualite Le Parfumeur",
+  "brand": "Le Parfumeur",
+  "description": "Sensualite by Le Parfumeur is a Floral Fruity fragrance for women. Sensualite was launched in 2013. The nose behind this fragrance is Robert Romanille. Top notes are Pink Pepper, Flowers, Sicilian Lemon and Bergamot; middle notes are Palisander Rosewood, Honeysuckle, Hyacinth and Bulgarian Rose; base notes are White Musk, Amber, Sandalwood and Raspberry.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.17757.jpg",
+  "rating": 3.64,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Flowers",
+      "Sicilian Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Palisander Rosewood",
+      "Honeysuckle",
+      "Hyacinth",
+      "Bulgarian Rose"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Amber",
+      "Sandalwood",
+      "Raspberry"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Future Society Floating Forest"
+    },
+    {
+      "name": "Initio Parfums Prives Oud for Greatness"
+    },
+    {
+      "name": "Tokyo Milk Parfumerie Curiosite Dead Sexy"
+    },
+    {
+      "name": "Celine Parade"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "The Body Shop You, Me & Bubble Tea"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Hanae Mori Hanae by Hanae Mori"
+    },
+    {
+      "name": "Kerosene Followed"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Portals Parfums Cry Baby"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Escentric 02",
+      "brand": "Escentric Molecules"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Meliora",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Rosewood",
+      "brand": "Banana Republic"
+    },
+    {
+      "name": "Le Monde Est Beau",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Royal Muska",
+      "brand": "M. Micallef"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Cruel Intentions",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Le Parfum",
+      "brand": "Max Mara"
+    },
+    {
+      "name": "Cheap & Chic I Love Love",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Escentric 01",
+      "brand": "Escentric Molecules"
+    },
+    {
+      "name": "Chanel No 19 Poudre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Cristalle Eau Verte",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Jour d'Hermes",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Yohji",
+      "brand": "Yohji Yamamoto"
+    },
+    {
+      "name": "It’s the Berries",
+      "brand": "Perfume Cult"
+    },
+    {
+      "name": "Lua",
+      "brand": "Xerjoff"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "L Eau Jolie",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Not A Perfume",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "Moscow Mule",
+      "brand": "Juliette Has A Gun"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 25.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

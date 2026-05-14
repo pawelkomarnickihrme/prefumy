@@ -1,0 +1,199 @@
+{
+  "perfumeName": "Insaaf Nabeel",
+  "brand": "Nabeel",
+  "description": "Insaaf by Nabeel is a fragrance for women and men. Top notes are Lime, Pineapple and Pear; middle notes are Cedar, Sandalwood, Amber and Musk; base notes are Violet, Lily, Orchid and Lily-of-the-Valley.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.40535.jpg",
+  "rating": 4.67,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Pineapple",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "Sandalwood",
+      "Amber",
+      "Musk"
+    ],
+    "baseNotes": [
+      "Violet",
+      "Lily",
+      "Orchid",
+      "Lily-of-the-Valley"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Crivelli Safran Secret"
+    },
+    {
+      "name": "Oriflame So Fever Together For Her"
+    },
+    {
+      "name": "Yves Saint Laurent Kouros"
+    },
+    {
+      "name": "Aaron Terence Hughes Red Fever"
+    },
+    {
+      "name": "Caron Santal Précieux (2021)"
+    },
+    {
+      "name": "Goutal Ambre Fétiche"
+    },
+    {
+      "name": "Armaf Odyssey Go Mango"
+    },
+    {
+      "name": "Nobile 1942 Café Chantant"
+    },
+    {
+      "name": "Goutal Encens Flamboyant"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Eau de Toilette"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Renaissance"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Mukhallath Seufi",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Gucci Guilty Absolute",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Basala",
+      "brand": "Shiseido"
+    },
+    {
+      "name": "He Wood Rocky Mountain Wood",
+      "brand": "DSQUARED²"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Kenzo Amour",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Hypnôse Homme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Tuscan Leather",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Speakeasy",
+      "brand": "Frapin"
+    },
+    {
+      "name": "Bel Ami",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Summer by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Mitsouko Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Daim Blond",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Antaeus",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chanel N°5 Eau Premiere",
+      "brand": "Chanel"
+    },
+    {
+      "name": "DKNY Delicious Night",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Alahine",
+      "brand": "Teo Cabanel"
+    },
+    {
+      "name": "Nuit de Noel",
+      "brand": "Caron"
+    },
+    {
+      "name": "Ubar",
+      "brand": "Amouage"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Montri",
+      "brand": "Parfums Dusita"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 4,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

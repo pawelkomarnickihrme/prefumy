@@ -1,0 +1,260 @@
+{
+  "perfumeName": "Sync Woman Puma",
+  "brand": "Puma",
+  "description": "Sync Woman by Puma is a Floral Fruity fragrance for women. Sync Woman was launched in 2013. Top notes are Papaya, Wild Berries and Mandarin Orange; middle notes are Lotus and Chestnut; base notes are Peach, Sandalwood and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18186.jpg",
+  "rating": 3.77,
+  "ratingCount": 205,
+  "notes": {
+    "topNotes": [
+      "Papaya",
+      "Wild Berries",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Lotus",
+      "Chestnut"
+    ],
+    "baseNotes": [
+      "Peach",
+      "Sandalwood",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "M. Micallef Ylang in Gold"
+    },
+    {
+      "name": "Giorgio Armani Iris Bleu"
+    },
+    {
+      "name": "IM : SOLE The Mermaid"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Lolita Lempicka Lolita Lempicka Le Parfum 2023"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Nectar Olfactif Secret du Nil"
+    },
+    {
+      "name": "Tom Ford Ombré Leather (2018)"
+    },
+    {
+      "name": "Pineward Perfumes Glühwein"
+    },
+    {
+      "name": "Lush Scooby Snacks"
+    },
+    {
+      "name": "Acqua di Parma Gelsomino a Freddo Ambrosia"
+    },
+    {
+      "name": "Initio Parfums Prives Magnetic Blend 7"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Nina",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Cheap & Chic I Love Love",
+      "brand": "Moschino"
+    },
+    {
+      "name": "DKNY Be Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Trésor Midnight Rose",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Acqua di Gioia",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Escada Rockin Rio 2011",
+      "brand": "Escada"
+    },
+    {
+      "name": "Linked She",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Tropical Passion",
+      "brand": "Adidas"
+    },
+    {
+      "name": "Viva la Vita",
+      "brand": "Avon"
+    },
+    {
+      "name": "Ralph",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Amore",
+      "brand": "Vince Camuto"
+    },
+    {
+      "name": "Pitanga Festeira",
+      "brand": "Avon"
+    },
+    {
+      "name": "DKNY Be Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Magali",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Love Generation Do Brasil",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "Flowerparty Limited Edition 2011",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Be Romantic",
+      "brand": "Avon"
+    },
+    {
+      "name": "I Am Not Perfect But I Am Limited Edition",
+      "brand": "Message in a Bottle"
+    },
+    {
+      "name": "Manga Rosa e Agua de Coco",
+      "brand": "Natura"
+    },
+    {
+      "name": "Bonheur",
+      "brand": "Louis Feraud"
+    },
+    {
+      "name": "Bem Me Quer com Docura",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Viva la Juicy",
+      "brand": "Juicy Couture"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 6,
+    "weak": 25,
+    "moderate": 27,
+    "longLasting": 5,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 17,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 5,
+    "goodQuality": 6,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 6.93069,
+    "spring": 46.5347,
+    "summer": 100.0,
+    "fall": 14.8515,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 91.0891,
+    "night": 8.91089,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 33,
+    "moderate": 27,
+    "strong": 6,
+    "enormous": 3,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

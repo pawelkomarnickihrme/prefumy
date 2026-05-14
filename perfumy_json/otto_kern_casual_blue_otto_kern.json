@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Casual Blue Otto Kern",
+  "brand": "Otto Kern",
+  "description": "Casual Blue by Otto Kern is a Aromatic fragrance for men. Casual Blue was launched in 2020. Top notes are Grapefruit and Pink Pepper; middle notes are Ambroxan and Lavender; base notes are Tonka Bean and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63069.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Ambroxan",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Chupa Chups Coconut Crush Body Mist"
+    },
+    {
+      "name": "Chanel Chanel No 19 Eau de Parfum"
+    },
+    {
+      "name": "Khadlaj Perfumes La Fede Brown Choco"
+    },
+    {
+      "name": "Lattafa Perfumes Pure Crystal"
+    },
+    {
+      "name": "MOR Marshmallow"
+    },
+    {
+      "name": "Parfums de Marly Haltane"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "MOR Lychee Flower"
+    },
+    {
+      "name": "Ariana Grande Sweet Like Candy Body Mist"
+    },
+    {
+      "name": "Diptyque Lilyphéa"
+    },
+    {
+      "name": "Versace Crystal Emerald"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Mexx Whenever Wherever For Him",
+      "brand": "Mexx"
+    },
+    {
+      "name": "Sauvage Eau de Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Azzaro Sport Eau de Toilette",
+      "brand": "Azzaro"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

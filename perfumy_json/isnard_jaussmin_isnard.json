@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Jaussmin Isnard",
+  "brand": "Isnard",
+  "description": "Jaussmin by Isnard is a Floral fragrance for women. Top note is Jasmine; middle notes are Orange Blossom and Tuberose; base note is White Musk. \"Jaussmin is an exceptional fragrance made from natural jasmine flowers produced and grown in Grasse. It is reminiscent of the fields of jasmine grass that spread an intense scent during the summer.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52274.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Jasmine"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Tuberose"
+    ],
+    "baseNotes": [
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Cuir Béluga"
+    },
+    {
+      "name": "Essenzialmente Laura Ebano"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Bath & Body Works Blush Cardigan"
+    },
+    {
+      "name": "Cum Cura Ignis"
+    },
+    {
+      "name": "Yves Saint Laurent Mon Paris"
+    },
+    {
+      "name": "Heretic Parfum Midnight Toker 2025"
+    },
+    {
+      "name": "Bath & Body Works Vanilla Bean Noel"
+    },
+    {
+      "name": "President Trump Victory 45-47"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Yves Saint Laurent Y Eau de Parfum"
+    },
+    {
+      "name": "Tom Ford Black Orchid Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Pur Desir de Fleur d Oranger",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Miu Miu Fleur D Argent",
+      "brand": "Miu Miu"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

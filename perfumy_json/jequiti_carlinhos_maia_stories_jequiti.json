@@ -1,0 +1,225 @@
+{
+  "perfumeName": "Carlinhos Maia Stories Jequiti",
+  "brand": "Jequiti",
+  "description": "Carlinhos Maia Stories by Jequiti is a Floral fragrance for women. Carlinhos Maia Stories was launched in 2022. The nose behind this fragrance is Julien Plos. Top notes are Raspberry, Neroli and Sour Cherry; middle notes are Rose Oil, Black Orchid and Jasmine; base notes are Musk, Sandalwood and Bourbon Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77627.jpg",
+  "rating": 3.7,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Neroli",
+      "Sour Cherry"
+    ],
+    "heartNotes": [
+      "Rose Oil",
+      "Black Orchid",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Bourbon Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Criminal Elements Sylphide"
+    },
+    {
+      "name": "Zimaya Zukhruf Pink"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Coach Coach Love Eau de Parfum"
+    },
+    {
+      "name": "Argos Fall of Phaeton"
+    },
+    {
+      "name": "Papillon Artisan Perfumes Anubis"
+    },
+    {
+      "name": "Tauer Perfumes 05 Incense Extreme"
+    },
+    {
+      "name": "Mugler Alien Goddess"
+    },
+    {
+      "name": "BDK Parfums Pas Сe Soir"
+    },
+    {
+      "name": "Aedes de Venustas Copal Azur"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Indecent Cherry"
+    },
+    {
+      "name": "Lush Scooby Snacks"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Free Hugs",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Ilía Completa",
+      "brand": "Natura"
+    },
+    {
+      "name": "Capim Limão e Hortelã",
+      "brand": "Natura"
+    },
+    {
+      "name": "Una Blush",
+      "brand": "Natura"
+    },
+    {
+      "name": "Limão Siciliano e Flor de Gardênia",
+      "brand": "Natura"
+    },
+    {
+      "name": "Egeo Choc Berry",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Crazy Feelings",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Infusion d'Iris",
+      "brand": "Prada"
+    },
+    {
+      "name": "Chá de Camomila e Lavanda",
+      "brand": "Natura"
+    },
+    {
+      "name": "Rhea",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Acerola e Hibisco",
+      "brand": "Natura"
+    },
+    {
+      "name": "Egeo Choc",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Pur Blanca Serenity",
+      "brand": "Avon"
+    },
+    {
+      "name": "Intense Gloss!",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Luna Valentia",
+      "brand": "Natura"
+    },
+    {
+      "name": "Florasense",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "214 Golden Gardênia",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Pur Blanca Charm",
+      "brand": "Avon"
+    },
+    {
+      "name": "Coffee Duo Woman",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Algodão",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Idole",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Irresistible Givenchy Eau de Toilette",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Exotic Passionfruit",
+      "brand": "Mary Kay"
+    },
+    {
+      "name": "Holy Shit",
+      "brand": "Pekji"
+    },
+    {
+      "name": "La Vie est Belle en Rose",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Alchemists Rose",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Lady Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Fame",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 83.3333,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 83.3333,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Eau LaLa Ynepsie",
+  "brand": "Ynepsie",
+  "description": "Eau LaLa by Ynepsie is a Floral Fruity fragrance for women. Eau LaLa was launched in 2022. The nose behind this fragrance is Irene Farmachidi. Top notes are Iced Lemon, Bergamot, Ginger, Watery Notes and Basil; middle notes are Rhubarb, Red Currant, Rose and Eucalyptus; base notes are Blueberry, White Cedar Extract, Musk and Sea Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77261.jpg",
+  "rating": 3.5,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Iced Lemon",
+      "Bergamot",
+      "Ginger",
+      "Watery Notes",
+      "Basil"
+    ],
+    "heartNotes": [
+      "Rhubarb",
+      "Red Currant",
+      "Rose",
+      "Eucalyptus"
+    ],
+    "baseNotes": [
+      "Blueberry",
+      "White Cedar Extract",
+      "Musk",
+      "Sea Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Khadlaj Perfumes Azure Velvet"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Al Haramain Perfumes Amber Oud Aqua Dubai"
+    },
+    {
+      "name": "Hot Topic The Twilight Saga Edward & Bella"
+    },
+    {
+      "name": "Cartier La Panthere"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Armaf Club de Nuit Bling"
+    },
+    {
+      "name": "Azzaro Chrome Legend"
+    },
+    {
+      "name": "Bath & Body Works Fairytale"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Que Chimba!"
+    },
+    {
+      "name": "Delta Goodrem Night"
+    },
+    {
+      "name": "Byredo Oud Immortel"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Pulp",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Lait et Chocolat",
+      "brand": "Chabaud Maison de Parfum"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Magus",
+      "brand": "Les Contes"
+    },
+    {
+      "name": "Lilac Path",
+      "brand": "Aerin"
+    },
+    {
+      "name": "Vicious Cacao",
+      "brand": "Maison Tahité – Officine Creative Profumi"
+    },
+    {
+      "name": "Hapyang 15.1",
+      "brand": "Pierre Guillaume Paris"
+    },
+    {
+      "name": "Douglas Hannant",
+      "brand": "Robert Piguet"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "OneMore",
+      "brand": "Francesca dell'Oro"
+    },
+    {
+      "name": "Violette Eau de Parfum",
+      "brand": "Molinard"
+    },
+    {
+      "name": "Tubereuse Noir",
+      "brand": "Zara"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Manifesto l'Elixir",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Aura Mugler",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Blackberry & Bay",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Musc Noir For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Frangipani",
+      "brand": "Maison Label"
+    },
+    {
+      "name": "Cardamom Coffee",
+      "brand": "Lush"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Rhubay",
+      "brand": "Darling"
+    },
+    {
+      "name": "Chance Eau Splendide",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 83.3333,
+    "night": 16.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

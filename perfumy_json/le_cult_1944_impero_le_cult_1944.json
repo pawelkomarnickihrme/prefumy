@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Impero Le Cult 1944",
+  "brand": "Le Cult 1944",
+  "description": "Impero by Le Cult 1944 is a Floral fragrance for women and men. Top note is Rose; middle notes are Heliotrope, Violet, Ylang-Ylang and Lily-of-the-Valley; base notes are Vanilla and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51025.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Rose"
+    ],
+    "heartNotes": [
+      "Heliotrope",
+      "Violet",
+      "Ylang-Ylang",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    },
+    {
+      "name": "Le Labo Rose 31"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "Fragrance World Mocha Wood"
+    },
+    {
+      "name": "Arabiyat Prestige Aariz Intense"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum Rouge Ultime"
+    },
+    {
+      "name": "Shay & Blue London Rain Shower Leaf"
+    },
+    {
+      "name": "Diptyque Lilyphéa"
+    },
+    {
+      "name": "Vilhelm Parfumerie Chimilka"
+    },
+    {
+      "name": "Hermès Un Jardin Sur Le Nil"
+    },
+    {
+      "name": "Mugler Angel Nova"
+    },
+    {
+      "name": "John Varvatos John Varvatos XX"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Teint de Neige",
+      "brand": "Lorenzo Villoresi"
+    },
+    {
+      "name": "Aqua Incanta",
+      "brand": "Gritti"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

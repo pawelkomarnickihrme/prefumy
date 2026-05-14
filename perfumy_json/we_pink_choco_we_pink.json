@@ -1,0 +1,221 @@
+{
+  "perfumeName": "Choco We Pink",
+  "brand": "We Pink",
+  "description": "Choco by We Pink is a Aromatic fragrance for women. Choco was launched in 2023. Top notes are Milk, Peony and Magnolia; middle notes are Cocoa, Violet and Lily of the Valley; base notes are Madagascar Vanilla, Sandalwood and Musk. Choco is a fragrance that combines creamy and floral notes with a rich, chocolatey heart. Released in 2023, this perfume offers a unique blend of milk, magnolia, and peony in the top notes, followed by Belgian cocoa, violet, and muguet in the middle notes. The base notes feature Caledonian sandalwood, Madagascar vanilla, and musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93842.jpg",
+  "rating": 2.74,
+  "ratingCount": 47,
+  "notes": {
+    "topNotes": [
+      "Milk",
+      "Peony",
+      "Magnolia"
+    ],
+    "heartNotes": [
+      "Cocoa",
+      "Violet",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Madagascar Vanilla",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Etat Libre d'Orange Story of Your Life"
+    },
+    {
+      "name": "Tommy Bahama Set Sail St. Barts for Women"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Bath & Body Works Pretty As a Peach"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Elizabeth Arden Green Tea Nectarine Blossom"
+    },
+    {
+      "name": "Thameen Chords"
+    },
+    {
+      "name": "Guerlain L'Homme Idéal Parfum"
+    },
+    {
+      "name": "Chanel Paris – Paris"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '59"
+    },
+    {
+      "name": "Amouage Opus XV – King Blue"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Cookies",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Egeo Choc",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Cuide-se Bem Deleite Delight",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Sorvetin",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Marshmallow",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Cherry",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Pirulito Pop",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Viagem Encantada",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Egeo Vanilla Vibe",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Waffle",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Obsessed",
+      "brand": "We Pink"
+    },
+    {
+      "name": "One Touch Warm",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Ilía Completa",
+      "brand": "Natura"
+    },
+    {
+      "name": "Infinity",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Egeo Dolce",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Vanilla Hug",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Una Blush",
+      "brand": "Natura"
+    },
+    {
+      "name": "Red Mirage",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Vanilla Soft",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Hello Hello by Nah Cardoso",
+      "brand": "Ciclo Cosméticos"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Chocolovers",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Gelato Espresso",
+      "brand": "The Dua Brand"
+    },
+    {
+      "name": "Chocolate Milk",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "Rebelle",
+      "brand": "Rihanna"
+    },
+    {
+      "name": "Ladro",
+      "brand": "L acqua Di Fiori"
+    },
+    {
+      "name": "Holy Shit",
+      "brand": "Pekji"
+    },
+    {
+      "name": "A Drug For a Good Girl",
+      "brand": "OsmoGenes Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 5,
+    "moderate": 10,
+    "longLasting": 7,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 7,
+    "moreFemale": 5,
+    "unisex": 9,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 1,
+    "fair": 3,
+    "goodQuality": 9,
+    "excellentQuality": 8,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 45.4545,
+    "summer": 13.6364,
+    "fall": 77.2727,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 36.3636,
+    "night": 81.8182,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 13,
+    "strong": 5,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

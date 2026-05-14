@@ -1,0 +1,207 @@
+{
+  "perfumeName": "Zefiro I Profumi di Firenze",
+  "brand": "I Profumi di Firenze",
+  "description": "Zefiro by I Profumi di Firenze is a Citrus Aromatic fragrance for women and men. Top notes are Honeysuckle, Lemon, Bergamot, Mandarin Orange, Sage and Rosemary; middle notes are Nutmeg and Coriander; base notes are Sandalwood, White Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30664.jpg",
+  "rating": 4.42,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Honeysuckle",
+      "Lemon",
+      "Bergamot",
+      "Mandarin Orange",
+      "Sage",
+      "Rosemary"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Coriander"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "White Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "d'Annam Monsoon Tea"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Nettare di Sole"
+    },
+    {
+      "name": "Courrèges Slogan"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Parfums de Marly Valaya"
+    },
+    {
+      "name": "Afnan Rare Reef"
+    },
+    {
+      "name": "Areej Le Doré Oud Luwak II"
+    },
+    {
+      "name": "Juliette Has A Gun Juliette"
+    },
+    {
+      "name": "Le Labo Aldehyde 44 Dallas"
+    },
+    {
+      "name": "Jo Malone London Blackberry & Bay"
+    },
+    {
+      "name": "Maison Martin Margiela By the Fireplace"
+    },
+    {
+      "name": "Pierre Guillaume Paris Le Musc & La Peau 4.1"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "L'Heure Bleue Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "L’Ambre des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "L'Instant de Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Habanita",
+      "brand": "Molinard"
+    },
+    {
+      "name": "Ambra del Nepal",
+      "brand": "I Profumi di Firenze"
+    },
+    {
+      "name": "Fève Délicieuse",
+      "brand": "Dior"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Meharées",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Yvresse (Champagne)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Lord of Misrule",
+      "brand": "Lush"
+    },
+    {
+      "name": "Opoponax",
+      "brand": "Les Nereides"
+    },
+    {
+      "name": "Ô de Lancôme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Fendi",
+      "brand": "Fendi"
+    },
+    {
+      "name": "Ormonde Woman",
+      "brand": "Ormonde Jayne"
+    },
+    {
+      "name": "Bandit",
+      "brand": "Robert Piguet"
+    },
+    {
+      "name": "Twilly d’Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Hundred Silent Ways",
+      "brand": "Nishane"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Caprifoglio Honeysuckle",
+      "brand": "Santa Maria Novella"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "XJ 1861 Zefiro",
+      "brand": "Xerjoff"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 3,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 22.2222,
+    "spring": 100.0,
+    "summer": 88.8889,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 22.2222,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 5,
+    "strong": 1,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

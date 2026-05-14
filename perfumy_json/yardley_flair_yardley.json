@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Flair Yardley",
+  "brand": "Yardley",
+  "description": "Flair by Yardley is a Floral fragrance for women. Flair was launched in 1952. Top notes are Lily and Bergamot; middle notes are Rose, Gardenia and Jasmine; base notes are Oakmoss and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64094.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Lily",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Gardenia",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff Via Cavour I"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Victoria Beckham Beauty Portofino'97"
+    },
+    {
+      "name": "Eden Classic Mandate"
+    },
+    {
+      "name": "Origen Amalfi Love Bloom"
+    },
+    {
+      "name": "Ramon Monegal Faïsa"
+    },
+    {
+      "name": "Diptyque Do Son Eau de Parfum"
+    },
+    {
+      "name": "Bath & Body Works Touch of Gold"
+    },
+    {
+      "name": "Hugo Boss Hugo Energise"
+    },
+    {
+      "name": "Goldfield & Banks Australia Ingenious Ginger"
+    },
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Adi Ale Van Hai Hui Flower Power Extrait"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

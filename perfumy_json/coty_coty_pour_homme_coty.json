@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Coty Pour Homme Coty",
+  "brand": "Coty",
+  "description": "Coty Pour Homme by Coty is a fragrance for men. Coty Pour Homme was launched during the 1990's.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.58657.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ahmed Al Maghribi Kaaf"
+    },
+    {
+      "name": "Bvlgari Petits et Mamans"
+    },
+    {
+      "name": "Kayali Fragrances The Wedding Velvet Santal | 35"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Tubbees Cookies & Cream"
+    },
+    {
+      "name": "Khadlaj Perfumes Titan"
+    },
+    {
+      "name": "Baruti Mono No Aware"
+    },
+    {
+      "name": "Lancôme La Vie est Belle L'Elixir"
+    },
+    {
+      "name": "Kyse Perfumes Frangipane al Pistacchio"
+    },
+    {
+      "name": "Calvin Klein Obsession for Men"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Gulf Orchid Mango Ice"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

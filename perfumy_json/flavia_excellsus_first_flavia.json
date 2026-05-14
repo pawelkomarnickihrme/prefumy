@@ -1,0 +1,211 @@
+{
+  "perfumeName": "Excellsus First Flavia",
+  "brand": "Flavia",
+  "description": "Excellsus First by Flavia is a fragrance for men. Excellsus First was launched in 2023. Top notes are Pineapple, Black Pepper, Pink Pepper, Bergamot, Lemon and Plum; middle notes are Saffron, Jasmine, Freesia and Marigold; base notes are Cedarwood, Leather, Patchouli, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.85190.jpg",
+  "rating": 4.0,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Pineapple",
+      "Black Pepper",
+      "Pink Pepper",
+      "Bergamot",
+      "Lemon",
+      "Plum"
+    ],
+    "heartNotes": [
+      "Saffron",
+      "Jasmine",
+      "Freesia",
+      "Marigold"
+    ],
+    "baseNotes": [
+      "Cedarwood",
+      "Leather",
+      "Patchouli",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Kylie Cosmetics Caramel Cloud"
+    },
+    {
+      "name": "Fragrance World Creme of Clouds"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Aqua Media Cologne Forte"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "French Avenue Fierte"
+    },
+    {
+      "name": "Dior Poison Girl"
+    },
+    {
+      "name": "Demeter Fragrance Fuzzy Sweater"
+    },
+    {
+      "name": "PARIS CORNER Marshmallow Blush"
+    },
+    {
+      "name": "Memo Paris Marfa"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "By Corel Perfumes Dialma"
+    },
+    {
+      "name": "Banana Republic Tuberose Overdose"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Uomo?",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Island",
+      "brand": "Khadlaj Perfumes"
+    },
+    {
+      "name": "Odyssey Limoni Fresh",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Tiramisu Coco",
+      "brand": "Zimaya"
+    },
+    {
+      "name": "Aura Fresh",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Bade'e Al Oud Honor & Glory",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Odyssey Mandarin Sky",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Turathi Blue",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Halloween Man X",
+      "brand": "Halloween"
+    },
+    {
+      "name": "Legesi Homme",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Uomo Salvatore Ferragamo",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "Tres Nuit",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Instinct",
+      "brand": "David Beckham"
+    },
+    {
+      "name": "Quorum",
+      "brand": "Antonio Puig"
+    },
+    {
+      "name": "One Man Show",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Escape for Men",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Brut",
+      "brand": "Faberge"
+    },
+    {
+      "name": "Nautica Voyage",
+      "brand": "Nautica"
+    },
+    {
+      "name": "Victorioso Legend",
+      "brand": "Maison Alhambra"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Saffron",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Black Saffron",
+      "brand": "Byredo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 3,
+    "male": 3,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

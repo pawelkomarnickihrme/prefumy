@@ -1,0 +1,107 @@
+{
+  "perfumeName": "77-03 Yohji Yamamoto",
+  "brand": "Yohji Yamamoto",
+  "description": "77-03 by Yohji Yamamoto is a fragrance for women and men. 77-03 was launched in 2022. Top note is Gin; middle notes are White Wine and Olive; base notes are Cinnamon and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101731.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Gin"
+    ],
+    "heartNotes": [
+      "White Wine",
+      "Olive"
+    ],
+    "baseNotes": [
+      "Cinnamon",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Montale Infinity"
+    },
+    {
+      "name": "Lush Shade"
+    },
+    {
+      "name": "Barbie Barbie Sirena"
+    },
+    {
+      "name": "ZARKOPERFUME MOLéCULE 234.38"
+    },
+    {
+      "name": "Yves Rocher Pur Desir de Rose"
+    },
+    {
+      "name": "Room 1015 Wavechild"
+    },
+    {
+      "name": "Yves Rocher Pivoine"
+    },
+    {
+      "name": "Patek Maison Luminous Ghost"
+    },
+    {
+      "name": "Essential Parfums The Musc"
+    },
+    {
+      "name": "Zara Pistachio Butter"
+    },
+    {
+      "name": "L'Occitane en Provence Eau de Miel"
+    },
+    {
+      "name": "Aroma Concepts Ginger Babe"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

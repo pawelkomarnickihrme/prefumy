@@ -1,0 +1,207 @@
+{
+  "perfumeName": "Mermaid Bouquet SODA",
+  "brand": "SODA",
+  "description": "Mermaid Bouquet by SODA is a fragrance for women. Mermaid Bouquet was launched in 2021. Top notes are Guava, Mandarin Orange and Pineapple; middle notes are Violet Leaf, Pepper and Benzoin; base notes are Patchouli, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72623.jpg",
+  "rating": 4.0,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Guava",
+      "Mandarin Orange",
+      "Pineapple"
+    ],
+    "heartNotes": [
+      "Violet Leaf",
+      "Pepper",
+      "Benzoin"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Tubbees Cookies & Cream"
+    },
+    {
+      "name": "Khadlaj Perfumes Titan"
+    },
+    {
+      "name": "Baruti Mono No Aware"
+    },
+    {
+      "name": "Lancôme La Vie est Belle L'Elixir"
+    },
+    {
+      "name": "Kyse Perfumes Frangipane al Pistacchio"
+    },
+    {
+      "name": "Calvin Klein Obsession for Men"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Gulf Orchid Mango Ice"
+    },
+    {
+      "name": "MAISON ASRAR Rosé Absolute"
+    },
+    {
+      "name": "Fantôme Astaroth"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Forte Rosa Rossa"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Perles De Lalique",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "I'm Not Going to Disturb You Femme",
+      "brand": "Yohji Yamamoto"
+    },
+    {
+      "name": "Ange ou Demon",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Aqua Allegoria Mandarine Basilic",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Feminité du Bois",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Youth-Dew",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Eau du Soir",
+      "brand": "Sisley"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Patchouli d'Or",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Byzance (2019)",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Fantomas",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Anais Anais L’Original Eau de Toilette",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "L'Instant de Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "White Linen",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Extraordinary",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Un Jardin en Mediterranee",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Mystere",
+      "brand": "Nouvelle Etoile Novaa Zara"
+    },
+    {
+      "name": "Myrrhe Mystere",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "what a unique odd little bottle. I like it!"
+  ]
+}

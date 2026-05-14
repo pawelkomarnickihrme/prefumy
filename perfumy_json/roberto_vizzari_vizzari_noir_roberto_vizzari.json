@@ -1,0 +1,135 @@
+{
+  "perfumeName": "Vizzari Noir Roberto Vizzari",
+  "brand": "Roberto Vizzari",
+  "description": "Vizzari Noir by Roberto Vizzari is a Aromatic Spicy fragrance for men. Vizzari Noir was launched in 2013. Top notes are Pink Pepper, Lavender, Lemon and Mandarin Orange; middle notes are Orange Blossom and Neroli; base notes are Patchouli, Ambergris and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30253.jpg",
+  "rating": 4.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Lavender",
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Neroli"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Ambergris",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Massimo Dutti Black Evening"
+    },
+    {
+      "name": "Lush Salty"
+    },
+    {
+      "name": "Reef Perfumes REEF 36"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Divine Spirituelle"
+    },
+    {
+      "name": "Ariana Grande R.E.M. Cherry Eclipse"
+    },
+    {
+      "name": "Grandeur Iconic Nuit Pour Homme"
+    },
+    {
+      "name": "Goldfield & Banks Australia Mystic Bliss"
+    },
+    {
+      "name": "Zara Immortal Vanilla"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Pour Homme Summer Vibes"
+    },
+    {
+      "name": "French Avenue Grecia Rosa Extrait"
+    },
+    {
+      "name": "Atkinsons Born for Eternity"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vizzari Extreme",
+      "brand": "Roberto Vizzari"
+    },
+    {
+      "name": "Vizzari",
+      "brand": "Roberto Vizzari"
+    },
+    {
+      "name": "Vizzari Belle",
+      "brand": "Roberto Vizzari"
+    },
+    {
+      "name": "Vizzari Homme",
+      "brand": "Roberto Vizzari"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bois de Vetiver",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Club 75 VIP",
+      "brand": "Jacques Bogart"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

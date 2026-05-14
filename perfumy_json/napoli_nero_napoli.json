@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Nero Napoli",
+  "brand": "Napoli",
+  "description": "Nero by Napoli is a Floral fragrance for women and men. While you get enjoying with unique vanilla scent , it like a magic stick hit your heart by dominant scent.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96380.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Viktor&Rolf Flowerbomb Extreme 2025"
+    },
+    {
+      "name": "PARIS CORNER Voux Zingy"
+    },
+    {
+      "name": "Oriza L. Legrand Vinaigre de Toilette"
+    },
+    {
+      "name": "Montale Oud Tobacco"
+    },
+    {
+      "name": "Britney Spears Fantasy Intimate Edition"
+    },
+    {
+      "name": "Anatole Lebreton Duende"
+    },
+    {
+      "name": "House of Dastan Five Senses"
+    },
+    {
+      "name": "Alberto Allegretti Universo Privato"
+    },
+    {
+      "name": "Glossier You"
+    },
+    {
+      "name": "Juliette Has A Gun Madeleine Impériale"
+    },
+    {
+      "name": "Byredo Vanille Antique"
+    },
+    {
+      "name": "Louis Vuitton Spell On You"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Agate",
+      "brand": "Napoli"
+    },
+    {
+      "name": "Amethyst",
+      "brand": "Napoli"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 33.3333,
+    "summer": 66.6667,
+    "fall": 33.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

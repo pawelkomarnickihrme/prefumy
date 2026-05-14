@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Mysterious Elixir The Dua Brand",
+  "brand": "The Dua Brand",
+  "description": "Mysterious Elixir by The Dua Brand is a Oriental Spicy fragrance for women and men. Mysterious Elixir was launched in 2020.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68783.jpg",
+  "rating": 4.0,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Vivamor Parfums Dubai Chocolate Perfume"
+    },
+    {
+      "name": "d'Annam Strawberry Mochi"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Versace Bright Crystal"
+    },
+    {
+      "name": "Al Haramain Perfumes Belle Rouge"
+    },
+    {
+      "name": "Loewe Loewe 7 Cobalt"
+    },
+    {
+      "name": "Al-Rehab French Coffee"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Extreme 2025"
+    },
+    {
+      "name": "Al Haramain Perfumes Belle"
+    },
+    {
+      "name": "Squishmallows Pink Possibilities"
+    },
+    {
+      "name": "By Kilian Apple Brandy on the Rocks"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Ghaliyah Reflection",
+      "brand": "Dixit Zak"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

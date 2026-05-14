@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Coco Vanille Place des Lices",
+  "brand": "Place des Lices",
+  "description": "Coco Vanille by Place des Lices is a Oriental Vanilla fragrance for women and men. Coco Vanille was launched in 2017. Top notes are Orange and Red Fruits; middle note is Coconut; base notes are Vanilla and Whipped Cream.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46747.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Red Fruits"
+    ],
+    "heartNotes": [
+      "Coconut"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Whipped Cream"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "d'Annam Pomelo Oolong"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Kayali Fragrances Fleur Majesty Rose Royale | 31"
+    },
+    {
+      "name": "Parfum d'Empire Un Bel Amour D’été"
+    },
+    {
+      "name": "Bath & Body Works Milk Bar Birthday Cake"
+    },
+    {
+      "name": "PARIS CORNER Khair Pistachio"
+    },
+    {
+      "name": "Hiram Green Slowdive"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "ÄRIÂZ Rizz"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Aqua Celestia Cologne Forte"
+    },
+    {
+      "name": "Elizabeth Arden White Tea Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Ylang in Gold",
+      "brand": "M Micallef"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 25.0,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

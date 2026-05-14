@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Vibes For Men Louis Varel",
+  "brand": "Louis Varel",
+  "description": "Vibes For Men by Louis Varel is a Woody Aromatic fragrance for men. Top notes are Bergamot, Lemon, Apple, Raspberry, Melon and Mandarin Orange; middle notes are Lavender, Vetiver, Geranium and Patchouli; base notes are Moss and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51151.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Apple",
+      "Raspberry",
+      "Melon",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Vetiver",
+      "Geranium",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Moss",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Armaf Club de Nuit Bling"
+    },
+    {
+      "name": "Parfums de Marly Delina Exclusif"
+    },
+    {
+      "name": "Natura Ilía Completa"
+    },
+    {
+      "name": "Avatim Sublime Lume"
+    },
+    {
+      "name": "VÛRV Royce Black"
+    },
+    {
+      "name": "Lattafa Perfumes Art Of Nature II"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Infinite Beauty Little Black Dress"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Flirt"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Atralia Absolute Chill"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Club De Nuit Urban Elixir",
+      "brand": "Armaf"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

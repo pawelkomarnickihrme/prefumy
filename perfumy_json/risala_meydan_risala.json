@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Meydan Risala",
+  "brand": "Risala",
+  "description": "Meydan by Risala is a fragrance for women and men. This is a new fragrance. Meydan was launched in 2024. Top notes are Apple and Peach; middle note is Pineapple; base notes are Wild Rose, Patchouli and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98750.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Pineapple"
+    ],
+    "baseNotes": [
+      "Wild Rose",
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Ajayeb Dubai Portrait"
+    },
+    {
+      "name": "Imaginary Authors In Love With Everything"
+    },
+    {
+      "name": "Nusuk Safa"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Dior Sauvage Eau de Parfum"
+    },
+    {
+      "name": "Aurora Scents Atmosphere"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Dior Sauvage Parfum Into The Wild"
+    },
+    {
+      "name": "ŌURTE CRISPY PORN"
+    },
+    {
+      "name": "Estée Lauder Beautiful Belle"
+    },
+    {
+      "name": "Bon Parfumeur 403 Myrrh Shadow"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Madawi",
+      "brand": "Arabian Oud"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

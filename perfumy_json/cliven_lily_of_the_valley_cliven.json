@@ -1,0 +1,95 @@
+{
+  "perfumeName": "Lily of the Valley Cliven",
+  "brand": "Cliven",
+  "description": "Lily of the Valley by Cliven is a Floral fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.32879.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Elixir"
+    },
+    {
+      "name": "Versace The Dreamer"
+    },
+    {
+      "name": "Khadlaj Perfumes Azure Velvet"
+    },
+    {
+      "name": "Phlur Apricot Privee"
+    },
+    {
+      "name": "Tom Ford White Suede"
+    },
+    {
+      "name": "Creed Bois du Portugal"
+    },
+    {
+      "name": "PARIS CORNER Cherry Cola"
+    },
+    {
+      "name": "Versace Eros Parfum"
+    },
+    {
+      "name": "Ralph Lauren Polo Red Parfum"
+    },
+    {
+      "name": "Jimmy Choo Jimmy Choo Man Intense"
+    },
+    {
+      "name": "Maison Alhambra Hercules"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

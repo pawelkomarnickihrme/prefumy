@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Aqualuronic Judith Williams",
+  "brand": "Judith Williams",
+  "description": "Aqualuronic by Judith Williams is a fragrance for women and men. Top notes are Kumquat, Apple and Pear; middle notes are Magnolia, Hyacinth, Freesia and Peony; base notes are Heliotrope and Cedarwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99096.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Kumquat",
+      "Apple",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Magnolia",
+      "Hyacinth",
+      "Freesia",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Heliotrope",
+      "Cedarwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Geoffrey Beene Grey Flannel"
+    },
+    {
+      "name": "Prada Luna Rossa Black"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Armaf Blue Sky"
+    },
+    {
+      "name": "Memo Paris Sintra"
+    },
+    {
+      "name": "Hind Al Oud Emarati Musk"
+    },
+    {
+      "name": "Amouage Love Tuberose"
+    },
+    {
+      "name": "Boadicea the Victorious Blue Sapphire"
+    },
+    {
+      "name": "Maison Crivelli Tubéreuse Astrale"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 Black Gemstone"
+    },
+    {
+      "name": "Parfums de Marly Galloway"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

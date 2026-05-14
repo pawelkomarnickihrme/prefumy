@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Le Parfum Viktor&Rolf",
+  "brand": "Viktor&Rolf",
+  "description": "Le Parfum by Viktor&Rolf is a fragrance for women and men. Le Parfum was launched in 1996. \"Le Parfum\", a fictional fragrance, was a part of the exhibition in Torch Gallery, Amsterdam, The Netherlands. This perfume was sealed and couldn' t be opened.\"The perfume can neither evaporate nor give off its scent, and will forever be a potential: pure promise.\" Viktor&Rolf",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62493.jpg",
+  "rating": 2.71,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Memo Paris Marfa"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "By Corel Perfumes Dialma"
+    },
+    {
+      "name": "Banana Republic Tuberose Overdose"
+    },
+    {
+      "name": "Arabiyat Sugar Chocolate Ganache"
+    },
+    {
+      "name": "Lalique Lalique Le Parfum"
+    },
+    {
+      "name": "Zara Sunrise on the Red Sand Dunes Intense"
+    },
+    {
+      "name": "Kayali Fragrances Vanilla Candy Rock Sugar | 42"
+    },
+    {
+      "name": "By Kilian Love Don't Be Shy"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Paris Hilton Just Me"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Pussy",
+      "brand": "Rammstein"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

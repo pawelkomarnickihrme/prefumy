@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Queen Rose Laverne",
+  "brand": "Laverne",
+  "description": "Queen Rose by Laverne is a Floral Fruity fragrance for women and men. This is a new fragrance. Queen Rose was launched in 2024. Queen Rose was created by Dominique Ropion and Jean-Louis Sieuzac. Top notes are Pomegranate and Blackberry; middle note is Peony; base notes are Sandalwood, Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96066.jpg",
+  "rating": 4.53,
+  "ratingCount": 17,
+  "notes": {
+    "topNotes": [
+      "Pomegranate",
+      "Blackberry"
+    ],
+    "heartNotes": [
+      "Peony"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Prada Luna Rossa Black"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Armaf Blue Sky"
+    },
+    {
+      "name": "Memo Paris Sintra"
+    },
+    {
+      "name": "Hind Al Oud Emarati Musk"
+    },
+    {
+      "name": "Amouage Love Tuberose"
+    },
+    {
+      "name": "Boadicea the Victorious Blue Sapphire"
+    },
+    {
+      "name": "Maison Crivelli Tubéreuse Astrale"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 Black Gemstone"
+    },
+    {
+      "name": "Parfums de Marly Galloway"
+    },
+    {
+      "name": "Al Ambra Dubai Musk"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Libre Intense",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Youth-Dew",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Ani",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Narciso Rodriguez Fleur Musc for Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Teriaq Intense",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Chanel No 5 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Teriaq",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Black Opium Over Red",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Iris Dragées",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Les Absolus d'Orient Santal Royal",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Idylle",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Les Sables Roses",
+      "brand": "Louis Vuitton"
+    },
+    {
+      "name": "Nebras",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Raghba",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Eternal Oud",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Roberto Cavalli Eau de Parfum",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum Rouge",
+      "brand": "Givenchy"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Valentina Rosa Assoluto",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Rose Amira",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Miss Dior Absolutely Blooming",
+      "brand": "Dior"
+    },
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 8,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 8,
+    "moreFemale": 2,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 6,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 69.2308,
+    "summer": 23.0769,
+    "fall": 84.6154,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 61.5385,
+    "night": 92.3077,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 6,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

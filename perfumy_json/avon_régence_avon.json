@@ -1,0 +1,233 @@
+{
+  "perfumeName": "Régence Avon",
+  "brand": "Avon",
+  "description": "Régence by Avon is a fragrance for women. Régence was launched in 1966.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.40172.jpg",
+  "rating": 4.07,
+  "ratingCount": 28,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dolce&Gabbana Light Blue Pour Homme Summer Vibes"
+    },
+    {
+      "name": "French Avenue Grecia Rosa Extrait"
+    },
+    {
+      "name": "Atkinsons Born for Eternity"
+    },
+    {
+      "name": "French Avenue Vulcan Sable"
+    },
+    {
+      "name": "PARIS CORNER Minya"
+    },
+    {
+      "name": "Rayhaan Tropical Vibe"
+    },
+    {
+      "name": "Jo Malone London Green Almond & Redcurrant Cologne (2023)"
+    },
+    {
+      "name": "Giorgio Armani Sì Parfum"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Elixir"
+    },
+    {
+      "name": "Creed Tabarome"
+    },
+    {
+      "name": "Tiziana Terenzi Borea"
+    },
+    {
+      "name": "James Heeley Bubblegum Chic"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Charisma",
+      "brand": "Avon"
+    },
+    {
+      "name": "Moonwind",
+      "brand": "Avon"
+    },
+    {
+      "name": "Topaze",
+      "brand": "Avon"
+    },
+    {
+      "name": "Emeraude",
+      "brand": "Coty"
+    },
+    {
+      "name": "Sweet Honesty",
+      "brand": "Avon"
+    },
+    {
+      "name": "Youth-Dew",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Beautiful",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Passion",
+      "brand": "Elizabeth Taylor"
+    },
+    {
+      "name": "Ysatis",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Timeless",
+      "brand": "Avon"
+    },
+    {
+      "name": "Charlie",
+      "brand": "Revlon"
+    },
+    {
+      "name": "Bird of Paradise",
+      "brand": "Avon"
+    },
+    {
+      "name": "Intimate",
+      "brand": "Revlon"
+    },
+    {
+      "name": "Mitsouko Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "L'Air du Temps",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Unforgettable",
+      "brand": "Avon"
+    },
+    {
+      "name": "Occur!",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Arpege",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Nearness",
+      "brand": "Avon"
+    },
+    {
+      "name": "To a Wild Rose",
+      "brand": "Avon"
+    },
+    {
+      "name": "Climat Vintage",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Chanel No 5 Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Capricci",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "L Aimant",
+      "brand": "Coty"
+    },
+    {
+      "name": "Brocade",
+      "brand": "Avon"
+    },
+    {
+      "name": "Fath de Fath 1953",
+      "brand": "Jacques Fath"
+    },
+    {
+      "name": "Friendship Garden",
+      "brand": "Shulton Company"
+    },
+    {
+      "name": "Rive Gauche",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Joy",
+      "brand": "Jean Patou"
+    },
+    {
+      "name": "Exit The King",
+      "brand": "Etat Libre d Orange"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 5,
+    "longLasting": 7,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 7,
+    "moreFemale": 2,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 3,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 87.5,
+    "spring": 62.5,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 87.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 14,
+    "strong": 6,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

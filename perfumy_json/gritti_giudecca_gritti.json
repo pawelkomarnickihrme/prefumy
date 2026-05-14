@@ -1,0 +1,189 @@
+{
+  "perfumeName": "Giudecca Gritti",
+  "brand": "Gritti",
+  "description": "Giudecca by Gritti is a Chypre Floral fragrance for women and men. Top notes are Cardamom, Neroli and Cypress; middle notes are Violet, Ylang-Ylang, Tuberose, Jasmine and Rose; base notes are Musk, Vanilla and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65108.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Neroli",
+      "Cypress"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Ylang-Ylang",
+      "Tuberose",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Narciso Rodriguez Musc Noir For Her"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Ruby Orchid"
+    },
+    {
+      "name": "Diptyque Oyedo Eau de Toilette"
+    },
+    {
+      "name": "Snif Tart Deco"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel"
+    },
+    {
+      "name": "DedCool Sunlit Blooms"
+    },
+    {
+      "name": "Matteo Parfums Lovers' Dew"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Intense"
+    },
+    {
+      "name": "Montale Soleil de Capri"
+    },
+    {
+      "name": "Comptoir Sud Pacifique Vanille Abricot"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fleurs d'Oranger",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Bitter Peach",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Mechant Loup",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Clair de Musc",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Nuit de Cellophane",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Santal Majuscule",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "La Chasse aux Papillons",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Datura Noir",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Magnifica Lux",
+      "brand": "Gritti"
+    },
+    {
+      "name": "La Religieuse",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Écrin de Fumée",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Vetiver Oriental",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "La Dompteuse Encagée",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Five O'Clock Au Gingembre",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "China White",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Bracken Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Baraonda",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Baptême du Feu",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Caleche Parfum",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Futur",
+      "brand": "Robert Piguet"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Krasnaa Moskva Red Moscow",
+      "brand": "Novaa Zara The New Dawn"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

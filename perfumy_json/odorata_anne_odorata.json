@@ -1,0 +1,133 @@
+{
+  "perfumeName": "Anne Odorata",
+  "brand": "Odorata",
+  "description": "Anne by Odorata is a Floral Fruity fragrance for women. Anne was launched in 2022. The nose behind this fragrance is Philippe Roques. Top notes are Bergamot and Apple; middle note is Flowers; base notes are Musk and Woodsy Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74054.jpg",
+  "rating": 4.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Flowers"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Woodsy Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ahmed Al Maghribi Ighra'a"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighraa"
+    },
+    {
+      "name": "Kayali Fragrances Vanilla Candy Rock Sugar | 42"
+    },
+    {
+      "name": "Arabian Oud Majestic Woody Intense"
+    },
+    {
+      "name": "Ahmed Al Maghribi Summer Oud"
+    },
+    {
+      "name": "Toskovat' Born Screaming"
+    },
+    {
+      "name": "Guerlain Rose Barbare"
+    },
+    {
+      "name": "Lattafa Perfumes Oudain"
+    },
+    {
+      "name": "Bortnikoff Spanish Honey"
+    },
+    {
+      "name": "Montblanc Femme Individuelle"
+    },
+    {
+      "name": "Sol de Janeiro Summer é Amor"
+    },
+    {
+      "name": "Nest Wild Poppy"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Pedras Preciosas Diamante",
+      "brand": "Água de Cheiro"
+    },
+    {
+      "name": "Chá de Camomila e Lavanda",
+      "brand": "Natura"
+    },
+    {
+      "name": "Far Away Beyond",
+      "brand": "Avon"
+    },
+    {
+      "name": "Aquavibe Jabuticaba",
+      "brand": "Avon"
+    },
+    {
+      "name": "Aquavibe Tangerina e Magnólia",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

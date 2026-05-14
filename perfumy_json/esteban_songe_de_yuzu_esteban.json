@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Songe de Yuzu Esteban",
+  "brand": "Esteban",
+  "description": "Songe de Yuzu by Esteban is a Citrus Aromatic fragrance for women and men. Songe de Yuzu was launched in 2018. Top notes are Yuzu, Cardamom and Bergamot; middle notes are Green Tea, Jasmine and Rhubarb; base notes are Musk, Cedar and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49302.jpg",
+  "rating": 4.05,
+  "ratingCount": 22,
+  "notes": {
+    "topNotes": [
+      "Yuzu",
+      "Cardamom",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Green Tea",
+      "Jasmine",
+      "Rhubarb"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedar",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Martin Margiela When the Rain Stops"
+    },
+    {
+      "name": "Hermès H24"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Amouage Figment Man"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    },
+    {
+      "name": "Zadig & Voltaire This is Her"
+    },
+    {
+      "name": "Maison Martin Margiela Ideal One"
+    },
+    {
+      "name": "Phlur Not Your Baby"
+    },
+    {
+      "name": "Blomb 27 Tranquil"
+    },
+    {
+      "name": "Bortnikoff L'Heure Exquise"
+    },
+    {
+      "name": "Rasasi Hawas Tropical"
+    },
+    {
+      "name": "Lattafa Perfumes Petra"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Aziyade",
+      "brand": "Parfum d'Empire"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Mon Nom est Rouge",
+      "brand": "Majda Bekkali"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Spicebomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "L’Homme Idéal Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Dolce Amalfi",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Idole Eau de Parfum",
+      "brand": "Lubin"
+    },
+    {
+      "name": "Terre d'Hermes Parfum",
+      "brand": "Hermès"
+    },
+    {
+      "name": "XJ 1861 Zefiro",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "A*Men Ultra Zest",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Moth",
+      "brand": "Zoologist Perfumes"
+    },
+    {
+      "name": "Les Absolus d'Orient Santal Royal",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Eros Eau de Parfum",
+      "brand": "Versace"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Dior Homme Cologne 2013",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "4711 Acqua Colonia Green Tea Bergamot",
+      "brand": "4711"
+    },
+    {
+      "name": "Aroma Allegoria Aromaparfum Vitalising",
+      "brand": "Guerlain"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 4,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 4,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 14.2857,
+    "spring": 85.7143,
+    "summer": 85.7143,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 5,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

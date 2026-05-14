@@ -1,0 +1,232 @@
+{
+  "perfumeName": "Eve Alluring Avon",
+  "brand": "Avon",
+  "description": "Eve Alluring by Avon is a Floral Fruity fragrance for women. Eve Alluring was launched in 2018. Top notes are Plum, Violet and Freesia; middle notes are Iris Flower and Neroli; base notes are Amber, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48642.jpg",
+  "rating": 3.74,
+  "ratingCount": 312,
+  "notes": {
+    "topNotes": [
+      "Plum",
+      "Violet",
+      "Freesia"
+    ],
+    "heartNotes": [
+      "Iris Flower",
+      "Neroli"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Commodity Milk +"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Revlon Charlie Red"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Sisley Eau du Soir"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "PARIS CORNER North Stag Expressions IV QUATRE"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Phlur Beach Skin"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Tomorrow",
+      "brand": "Avon"
+    },
+    {
+      "name": "Today",
+      "brand": "Avon"
+    },
+    {
+      "name": "Eve Confidence",
+      "brand": "Avon"
+    },
+    {
+      "name": "Far Away Rebel",
+      "brand": "Avon"
+    },
+    {
+      "name": "Attraction",
+      "brand": "Avon"
+    },
+    {
+      "name": "Avon Luck for Her",
+      "brand": "Avon"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Treselle",
+      "brand": "Avon"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Little Black Dress",
+      "brand": "Avon"
+    },
+    {
+      "name": "Incandessence",
+      "brand": "Avon"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Incandessence Lotus",
+      "brand": "Avon"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Love Potion",
+      "brand": "Oriflame"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Femme Exclusive",
+      "brand": "Avon"
+    },
+    {
+      "name": "1 Pulse for Her",
+      "brand": "Avon"
+    },
+    {
+      "name": "Daisy Dream Twinkle",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Eve Confidence",
+      "brand": "Avon"
+    },
+    {
+      "name": "Eternal Magic",
+      "brand": "Avon"
+    },
+    {
+      "name": "Rare Amethyst",
+      "brand": "Avon"
+    },
+    {
+      "name": "Encanto Intense Plum Hazelnut",
+      "brand": "Avon"
+    },
+    {
+      "name": "O Feerique Sensuelle",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Beauty Cafe",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Far Away Rebel",
+      "brand": "Avon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 20,
+    "weak": 56,
+    "moderate": 64,
+    "longLasting": 21,
+    "eternal": 5,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 83,
+    "moreFemale": 9,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 5,
+    "fair": 24,
+    "goodQuality": 37,
+    "excellentQuality": 20,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 56.1151,
+    "spring": 82.7338,
+    "summer": 47.482,
+    "fall": 79.8561,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.3597,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 60,
+    "moderate": 82,
+    "strong": 44,
+    "enormous": 22,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

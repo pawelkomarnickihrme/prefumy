@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Urban Breeze Dear. Grace The SAEM",
+  "brand": "The SAEM",
+  "description": "Urban Breeze Dear. Grace by The SAEM is a Floral fragrance for women and men. Urban Breeze Dear. Grace was launched in 2017. Top notes are Neroli and Bergamot; middle notes are Tuberose, Rose and Jasmine; base notes are Musk, Woodsy Notes and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69204.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Neroli",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Woodsy Notes",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Crivelli Patchouli Magnetik"
+    },
+    {
+      "name": "Henry Jacques Roi Sans Equipage"
+    },
+    {
+      "name": "BDK Parfums 312 Saint-Honoré"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Gisada Titanium"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Le Parfum"
+    },
+    {
+      "name": "Maison Crivelli Oud Maracujá"
+    },
+    {
+      "name": "L'Atelier Parfum Dose of Rose"
+    },
+    {
+      "name": "d'Annam Pho Breakfast"
+    },
+    {
+      "name": "Byredo Animalique"
+    },
+    {
+      "name": "Stora Skuggan Monkeyflower"
+    },
+    {
+      "name": "Etat Libre d'Orange Exit The King"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Glow",
+      "brand": "Jennifer Lopez"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

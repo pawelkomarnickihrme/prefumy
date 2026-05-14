@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Hide & Seek Bath House",
+  "brand": "Bath House",
+  "description": "Hide & Seek by Bath House is a Oriental Floral fragrance for women and men. Hide & Seek was launched in 2021. Top note is Plum; middle notes are Tuberose, Jasmine and Ylang-Ylang; base notes are Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78078.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Plum"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Jasmine",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Navitus Parfums Ambrosia Imperiale"
+    },
+    {
+      "name": "SpongeBob Squarepants Squidward"
+    },
+    {
+      "name": "Saltair Salt Water Vanilla"
+    },
+    {
+      "name": "Adopt Parfums Cubana"
+    },
+    {
+      "name": "Dior Dioriviera"
+    },
+    {
+      "name": "Kayali Fragrances Musk 12"
+    },
+    {
+      "name": "Chris Collins African Rooibos Intens"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Jean Patou 1000"
+    },
+    {
+      "name": "Maison Alhambra Jean Lowe Vibe"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Layton",
+      "brand": "Parfums de Marly"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "California Reverie",
+      "brand": "Van Cleef Arpels"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

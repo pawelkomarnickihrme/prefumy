@@ -1,0 +1,213 @@
+{
+  "perfumeName": "Cafe J-Scent",
+  "brand": "J-Scent",
+  "description": "Cafe by J-Scent is a fragrance for women and men. Cafe was launched in 2022. Top notes are Coffee, Orange and Lemon; middle notes are Orange Blossom, Lily-of-the-Valley and Violet; base notes are Musk, Vanilla and Cedar. A scent of bitter coffee and sweet orange flowers.From the fragrant aroma of coffee with a hint of citrus, the hot sweetness of orange flowers and violet spreads, and under the glitter of the contrast between bitter and sweet, the warmth of the last vanilla and musk is the day of the day. A romantic scent reminiscent of romance.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74899.jpg",
+  "rating": 3.58,
+  "ratingCount": 102,
+  "notes": {
+    "topNotes": [
+      "Coffee",
+      "Orange",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Lily-of-the-Valley",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "By Kilian Angel's Share On The Rocks"
+    },
+    {
+      "name": "Portals Parfums The Contortionist"
+    },
+    {
+      "name": "Maison Alhambra Lovely Chèrie"
+    },
+    {
+      "name": "Xerjoff Torino25"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Reef Perfumes Titan"
+    },
+    {
+      "name": "Louis Vuitton Moon Tale"
+    },
+    {
+      "name": "Ralph Lauren Romance"
+    },
+    {
+      "name": "EIGHT & BOB Le Pari d'Honfleur"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Guerlain Épices Exquises"
+    },
+    {
+      "name": "Alkemia Perfumes Chocolat Noir"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Roasted Green Tea",
+      "brand": "J-Scent"
+    },
+    {
+      "name": "Hanamizake",
+      "brand": "J-Scent"
+    },
+    {
+      "name": "Sumo Wrestler",
+      "brand": "J-Scent"
+    },
+    {
+      "name": "On A Cloud",
+      "brand": "J-Scent"
+    },
+    {
+      "name": "Ani",
+      "brand": "Nishane"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Tender Peach",
+      "brand": "J-Scent"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Jazz Club",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Timbuktu",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Spiritueuse Double Vanille",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Coffee Break",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Cruz del Sur II",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Devotion Pour Homme Parfum",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Varens For Men Cafe Vanille",
+      "brand": "Ulric de Varens"
+    },
+    {
+      "name": "Nightwalk",
+      "brand": "Hackett London"
+    },
+    {
+      "name": "My Queen",
+      "brand": "Alexander McQueen"
+    },
+    {
+      "name": "Divin Enfant",
+      "brand": "Etat Libre d Orange"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 5,
+    "moderate": 26,
+    "longLasting": 7,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 7,
+    "moreFemale": 6,
+    "unisex": 32,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 4,
+    "fair": 10,
+    "goodQuality": 19,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 73.5294,
+    "spring": 64.7059,
+    "summer": 23.5294,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 94.1176,
+    "night": 55.8824,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 10,
+    "moderate": 29,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

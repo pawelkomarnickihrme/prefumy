@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Cannes Pavilion Oud",
+  "brand": "Pavilion Oud",
+  "description": "Cannes by Pavilion Oud is a Floral Woody Musk fragrance for women and men. This is a new fragrance. Cannes was launched in 2024. The nose behind this fragrance is Shadi Samra. Top notes are Grapefruit, Raspberry, Bergamot and Saffron; middle notes are Cinnamon, Jasmine, Rose and Lily; base notes are Sandalwood, Tonka Bean, Patchouli, Vanilla, Leather, Caramel, Cedar, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101145.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Raspberry",
+      "Bergamot",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Jasmine",
+      "Rose",
+      "Lily"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Tonka Bean",
+      "Patchouli",
+      "Vanilla",
+      "Leather",
+      "Caramel",
+      "Cedar",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Azzaro The Most Wanted Intense"
+    },
+    {
+      "name": "Parfums de Marly Pegasus"
+    },
+    {
+      "name": "Tommy Hilfiger Tommy Girl"
+    },
+    {
+      "name": "Mancera Aoud Lemon Mint"
+    },
+    {
+      "name": "Acqua di Parma Colonia Futura"
+    },
+    {
+      "name": "Chanel Allure Homme Sport Eau Extreme"
+    },
+    {
+      "name": "Louis Vuitton L’Immensité"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Granado Amazônico"
+    },
+    {
+      "name": "Xerjoff Lira"
+    },
+    {
+      "name": "Creed Green Irish Tweed"
+    },
+    {
+      "name": "By Kilian Back to Black"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

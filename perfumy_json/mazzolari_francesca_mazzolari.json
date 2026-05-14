@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Francesca Mazzolari",
+  "brand": "Mazzolari",
+  "description": "Francesca by Mazzolari is a fragrance for women and men. Top notes are Bergamot, Lemon, Grapefruit, Cardamom and Sea Notes; middle notes are Heliotrope, Geranium, Sandalwood, Patchouli and Vetiver; base notes are Vanilla, Tonka Bean, Amber, Powdery Notes and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79000.jpg",
+  "rating": 5.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Grapefruit",
+      "Cardamom",
+      "Sea Notes"
+    ],
+    "heartNotes": [
+      "Heliotrope",
+      "Geranium",
+      "Sandalwood",
+      "Patchouli",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Amber",
+      "Powdery Notes",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Narciso Rodriguez Musc Noir For Her"
+    },
+    {
+      "name": "PARIS CORNER Minya Caramel Dulce"
+    },
+    {
+      "name": "The Saltworks Company Oud Bazaar"
+    },
+    {
+      "name": "Les Indemodables Musc Des Sables"
+    },
+    {
+      "name": "Khadlaj Perfumes Cream Velvet"
+    },
+    {
+      "name": "The Saltworks Company Ko Meme"
+    },
+    {
+      "name": "Hermès Hermessence Agar Ebene"
+    },
+    {
+      "name": "Chanel Bleu de Chanel"
+    },
+    {
+      "name": "Ahmed Al Maghribi Leather"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighra'a"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighraa"
+    },
+    {
+      "name": "Kayali Fragrances Vanilla Candy Rock Sugar | 42"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bizzarria",
+      "brand": "Santa Maria Novella"
+    },
+    {
+      "name": "Vaniglia 07",
+      "brand": "Il Profumiere"
+    },
+    {
+      "name": "Sleeping on the Roof",
+      "brand": "Floraïku"
+    },
+    {
+      "name": "Vaniglia",
+      "brand": "Mazzolari"
+    },
+    {
+      "name": "La Danza delle Libellule",
+      "brand": "Nobile 1942"
+    },
+    {
+      "name": "Ormonde Woman",
+      "brand": "Ormonde Jayne"
+    },
+    {
+      "name": "Brunello Cucinelli Pour Femme",
+      "brand": "Brunello Cucinelli"
+    },
+    {
+      "name": "Neroli",
+      "brand": "Laurent Mazzone Parfums"
+    },
+    {
+      "name": "Vaniglia del Madagascar",
+      "brand": "I Profumi di Firenze"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Honoré Delights",
+      "brand": "Ex Nihilo"
+    },
+    {
+      "name": "Carnal Flower",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Lune Feline",
+      "brand": "Atelier des Ors"
+    },
+    {
+      "name": "Hiris",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Sine Die",
+      "brand": "Laurent Mazzone Parfums"
+    },
+    {
+      "name": "Splendiris",
+      "brand": "Parfums Dusita"
+    },
+    {
+      "name": "One Umbrella for Two",
+      "brand": "Floraïku"
+    },
+    {
+      "name": "Néroli Amara",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Oriana",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Room Service",
+      "brand": "Vilhelm Parfumerie"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "A frivolous fragrance for a walk on the boulevard on a sunny day. Sweet powdery vanilla with bright citrus, bergamot, salt. Both fresh and warm spicy."
+  ]
+}

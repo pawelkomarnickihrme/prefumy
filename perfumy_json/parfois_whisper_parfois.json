@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Whisper Parfois",
+  "brand": "Parfois",
+  "description": "Whisper by Parfois is a Chypre Fruity fragrance for women. This is a new fragrance. Whisper was launched in 2024. Top notes are Cardamom and Fig; middle notes are Sandalwood and Violet Leaf; base notes are Patchouli and Dry Wood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101439.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Fig"
+    ],
+    "heartNotes": [
+      "Sandalwood",
+      "Violet Leaf"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Dry Wood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Ariana Grande Cloud"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Le Monde Gourmand Rose Chocolat"
+    },
+    {
+      "name": "Commodity Whiskey"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Caramel Dream"
+    },
+    {
+      "name": "Imaginary Authors The Abandoned Mansion"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Khadlaj Perfumes Azure Velvet"
+    },
+    {
+      "name": "Nike Nike Graphite"
+    },
+    {
+      "name": "Zaharoff Signature Leather Tabac"
+    },
+    {
+      "name": "Dior Dior Addict"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "True Amore (Into The Floral)",
+      "brand": "Zara"
+    },
+    {
+      "name": "Chloé L'Eau de Parfum Lumineuse",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Prada Paradoxe Virtual Flower",
+      "brand": "Prada"
+    },
+    {
+      "name": "Barénia",
+      "brand": "Hermès"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum Rouge",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Libre Eau de Toilette",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Valentino Donna",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Chance Eau Splendide",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Idôle Power",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Apple Juice Crush",
+      "brand": "Zara"
+    },
+    {
+      "name": "Chloé L'Eau de Parfum Intense (2024)",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Iris Cashmere",
+      "brand": "Mango"
+    },
+    {
+      "name": "Flora Gorgeous Orchid",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Daisy Wild",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Prada Paradoxe Radical Essence",
+      "brand": "Prada"
+    },
+    {
+      "name": "Iris Veil",
+      "brand": "Zara"
+    },
+    {
+      "name": "La Vie Est Belle Rose Extraordinaire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Nomade Nuit d’Egypte",
+      "brand": "Chloé"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Whispers of Abundance",
+      "brand": "House Of Sillage"
+    },
+    {
+      "name": "Santal 33",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Energetically New York",
+      "brand": "Zara"
+    },
+    {
+      "name": "Beso Dorado",
+      "brand": "Beso Beach Perfumes"
+    },
+    {
+      "name": "Majestic Silver",
+      "brand": "Zara"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

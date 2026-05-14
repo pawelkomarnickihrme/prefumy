@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Chypre de Sauzé Sauzé",
+  "brand": "Sauzé",
+  "description": "Chypre de Sauzé by Sauzé is a Chypre fragrance for women and men. Chypre de Sauzé was launched in 1910. Top notes are Bergamot, Lemon and Verbena; middle notes are Jasmine, Rose and Orris; base notes are Oakmoss, Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74225.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Verbena"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Rose",
+      "Orris"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfums de Marly Greenley"
+    },
+    {
+      "name": "ZARKOPERFUME MOLéCULE 234.38"
+    },
+    {
+      "name": "Toskovat' Desert Sermons"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Thera Cosméticos Virgo"
+    },
+    {
+      "name": "Jimmy Choo Jimmy Choo Fever"
+    },
+    {
+      "name": "Atralia Amora Lumiere"
+    },
+    {
+      "name": "Chanel Les Exclusifs de Chanel 1932"
+    },
+    {
+      "name": "Armaf Club de Nuit Sillage"
+    },
+    {
+      "name": "By Kilian Old Fashioned"
+    },
+    {
+      "name": "Trussardi My Name"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

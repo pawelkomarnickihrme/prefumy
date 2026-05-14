@@ -1,0 +1,209 @@
+{
+  "perfumeName": "Yuzu J-Scent",
+  "brand": "J-Scent",
+  "description": "Yuzu by J-Scent is a Citrus Aromatic fragrance for women and men. Top notes are Lemon, Orange and Bergamot; middle notes are Yuzu, Lime, Grapefruit and Thyme; base notes are Mandarin Orange and Rose.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56089.jpg",
+  "rating": 3.82,
+  "ratingCount": 118,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Yuzu",
+      "Lime",
+      "Grapefruit",
+      "Thyme"
+    ],
+    "baseNotes": [
+      "Mandarin Orange",
+      "Rose"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "By Kilian Angel's Share On The Rocks"
+    },
+    {
+      "name": "Portals Parfums The Contortionist"
+    },
+    {
+      "name": "Maison Alhambra Lovely Chèrie"
+    },
+    {
+      "name": "Xerjoff Torino25"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Reef Perfumes Titan"
+    },
+    {
+      "name": "Louis Vuitton Moon Tale"
+    },
+    {
+      "name": "Ralph Lauren Romance"
+    },
+    {
+      "name": "EIGHT & BOB Le Pari d'Honfleur"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Guerlain Épices Exquises"
+    },
+    {
+      "name": "Alkemia Perfumes Chocolat Noir"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Roasted Green Tea",
+      "brand": "J-Scent"
+    },
+    {
+      "name": "Wulóng Chá",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "You Or Someone Like You",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "The Noir 29",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Hanamizake",
+      "brand": "J-Scent"
+    },
+    {
+      "name": "Jazz Club",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Ani",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Bee",
+      "brand": "Zoologist Perfumes"
+    },
+    {
+      "name": "Moonlight in Heaven",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Yuzuyakuza",
+      "brand": "Spiritica"
+    },
+    {
+      "name": "Oyedo Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Nice Bergamote",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 16,
+    "moderate": 23,
+    "longLasting": 8,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 49,
+    "moreMale": 5,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 8,
+    "fair": 17,
+    "goodQuality": 16,
+    "excellentQuality": 7,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 13.5593,
+    "spring": 86.4407,
+    "summer": 100.0,
+    "fall": 25.4237,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 94.9153,
+    "night": 8.47458,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 15,
+    "moderate": 34,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Italian Legend Jequiti",
+  "brand": "Jequiti",
+  "description": "Italian Legend by Jequiti is a Woody fragrance for men. Italian Legend was launched in 2019. The nose behind this fragrance is Leonardo Lucheze. Top notes are Grapefruit, Mandarin Orange, Citron and Lavender; middle notes are Cinnamon, Nutmeg, Black Pepper and Ginger; base notes are Amber, Patchouli, Vetiver and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64706.jpg",
+  "rating": 2.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Mandarin Orange",
+      "Citron",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Nutmeg",
+      "Black Pepper",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli",
+      "Vetiver",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Universal Flowering Holy Hell"
+    },
+    {
+      "name": "Tauer Perfumes L'Air Des Alpes Suisses"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Idle Cut-Continuum"
+    },
+    {
+      "name": "Coach Coach Gold"
+    },
+    {
+      "name": "Natura Vôvó"
+    },
+    {
+      "name": "Armaf Club De Nuit Urban Elixir"
+    },
+    {
+      "name": "Burberry Hero Eau de Parfum"
+    },
+    {
+      "name": "Narciso Rodriguez Pure Musc For Her"
+    },
+    {
+      "name": "Lost Tribe Pan’s Labyrinth"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "House of Brandt London Fog"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Wanted",
+      "brand": "Azzaro"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Tru Hero Tru Western",
+  "brand": "Tru Western",
+  "description": "Tru Hero by Tru Western is a Woody Spicy fragrance for men. Top notes are Bergamot and Cypress; middle notes are Nutmeg and Juniper Berries; base notes are Cedar, Patchouli and Tobacco.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21101.jpg",
+  "rating": 1.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Cypress"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Juniper Berries"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli",
+      "Tobacco"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hugo Boss Boss Bottled Beyond"
+    },
+    {
+      "name": "Diptyque Opsis"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Me Espresso"
+    },
+    {
+      "name": "Zara Incense Sunset"
+    },
+    {
+      "name": "Guerlain Rose Nacree du Desert"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "Jacomo Jacomo de Jacomo"
+    },
+    {
+      "name": "Adam Levine Adam Levine for Women"
+    },
+    {
+      "name": "Oud Factory Katana"
+    },
+    {
+      "name": "Initio Parfums Prives Musk Therapy"
+    },
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    },
+    {
+      "name": "Maison Crivelli Patchouli Magnetik"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

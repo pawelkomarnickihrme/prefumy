@@ -1,0 +1,100 @@
+{
+  "perfumeName": "Silverado White Max Deville",
+  "brand": "Max Deville",
+  "description": "Silverado White by Max Deville is a Oriental Fougere fragrance for men. Top notes are Orange and Mint; middle notes are Lavender, Cinnamon and Orange Blossom; base notes are Musk, Tonka Bean and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28700.jpg",
+  "rating": 2.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Cinnamon",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Tonka Bean",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Fine'ry. Not Another Cherry"
+    },
+    {
+      "name": "Guess Guess Dare"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Givenchy Hot Couture"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Issey Miyake L'eau d'Issey"
+    },
+    {
+      "name": "Henry Rose Boys of Summer"
+    },
+    {
+      "name": "Nemat International Amber Fragrance Oil"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Unlimited"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

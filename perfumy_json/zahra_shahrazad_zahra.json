@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Shahrazad Zahra",
+  "brand": "Zahra",
+  "description": "Shahrazad by Zahra is a Floral fragrance for women. Top notes are Mandarin Orange, Blue Hyacinth and Red Cyclamen; middle notes are Rose Hip and Iris; base notes are Sandalwood, Musk and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34313.jpg",
+  "rating": 3.75,
+  "ratingCount": 16,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Blue Hyacinth",
+      "Red Cyclamen"
+    ],
+    "heartNotes": [
+      "Rose Hip",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giardini Di Toscana Borabora"
+    },
+    {
+      "name": "Amouage Reflection 45 Man"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "French Avenue Grecia Rosa Extrait"
+    },
+    {
+      "name": "Coach Coach Blue"
+    },
+    {
+      "name": "Ramon Monegal Next To Me"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "d'Annam Pomelo Oolong"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Kayali Fragrances Fleur Majesty Rose Royale | 31"
+    },
+    {
+      "name": "Parfum d'Empire Un Bel Amour D’été"
+    },
+    {
+      "name": "Bath & Body Works Milk Bar Birthday Cake"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Weekend for Women",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Scarlett",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Trussardi Delicate Rose",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Secret d'Essences Neroli",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Черная смородина и мята - Black currant and Mint",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Feerie",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Rose Oud",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Trussardi Donna (2011)",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Patchouli d'Or",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Clean Skin",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "Good Girl Gone Bad",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Jour d'Hermes",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Omnia Crystalline",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Weekend for Women",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Honour Woman",
+      "brand": "Amouage"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 40.0,
+    "spring": 60.0,
+    "summer": 60.0,
+    "fall": 60.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 2,
+    "strong": 3,
+    "enormous": 3,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

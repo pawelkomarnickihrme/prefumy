@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Il Bordeaux ILMIN Parfums",
+  "brand": "ILMIN Parfums",
+  "description": "Il Bordeaux by ILMIN Parfums is a Floral Fruity fragrance for women and men. Il Bordeaux was launched in 2021. Top notes are Coconut and Peach; middle notes are Rose and Lily-of-the-Valley; base notes are Musk, Sugar, Amber, Vanilla and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67881.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Coconut",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sugar",
+      "Amber",
+      "Vanilla",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sol de Janeiro Cheirosa '59"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Bouquet | 27 Eau de Parfum"
+    },
+    {
+      "name": "Eris Parfums Green Spell"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle"
+    },
+    {
+      "name": "Sol de Janeiro Rio Radiance"
+    },
+    {
+      "name": "Calvin Klein Euphoria"
+    },
+    {
+      "name": "Who is Elijah Rebel Rose"
+    },
+    {
+      "name": "Cirque du Soleil L'eau de Parfum"
+    },
+    {
+      "name": "Bvlgari Jasmin Noir"
+    },
+    {
+      "name": "Yves Rocher Voile d'Ocre"
+    },
+    {
+      "name": "Dries Van Noten Rock the Myrrh"
+    },
+    {
+      "name": "Dries Van Noten Soie Malaquais"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Blue Moon Ginger Dash",
+      "brand": "By Kilian"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 5,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

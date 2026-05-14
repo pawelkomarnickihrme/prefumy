@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Wanted ATUM",
+  "brand": "ATUM",
+  "description": "Wanted by ATUM is a Aromatic fragrance for women and men. Wanted was launched in 2021. The nose behind this fragrance is Kristin Scott.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70822.jpg",
+  "rating": 3.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Ansaam Gold"
+    },
+    {
+      "name": "Profumum Roma Vanitas"
+    },
+    {
+      "name": "Victoria's Secret Coconut Passion"
+    },
+    {
+      "name": "PARIS CORNER Khair Felicity"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Commodity Milk Orchid"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "Thomas Kosmala Après l’Amour"
+    },
+    {
+      "name": "Lattafa Perfumes Dynasty"
+    },
+    {
+      "name": "Sarah Baker Perfumes Peach's Revenge"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Absolutely"
+    },
+    {
+      "name": "Yves Saint Laurent La Nuit de L'Homme Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "French Riviera",
+      "brand": "Mancera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 25.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,99 @@
+{
+  "perfumeName": "10 The Fragrance Kitchen",
+  "brand": "The Fragrance Kitchen",
+  "description": "10 by The Fragrance Kitchen is a Aromatic Fougere fragrance for women and men. Top notes are Bergamot, Orange and Mint; middle notes are Jasmine, Violet and Cloves; base notes are Amber, Patchouli, Vetiver and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16770.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Orange",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Violet",
+      "Cloves"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli",
+      "Vetiver",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Oud Ispahan"
+    },
+    {
+      "name": "Mugler A*Men"
+    },
+    {
+      "name": "Ralph Lauren Polo Blue"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum Reserve Privée"
+    },
+    {
+      "name": "Lacoste Fragrances Eau de Lacoste L.12.12 Yellow (Jaune)"
+    },
+    {
+      "name": "Yves Saint Laurent Lavalliere"
+    },
+    {
+      "name": "Montblanc Emblem Absolu"
+    },
+    {
+      "name": "Maison Alhambra Decadent Wonder"
+    },
+    {
+      "name": "Phlur Vanilla Skin"
+    },
+    {
+      "name": "Giorgio Armani Iris Bleu"
+    },
+    {
+      "name": "Kenzo Kenzo Jungle L'Elephant"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

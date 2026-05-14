@@ -1,0 +1,125 @@
+{
+  "perfumeName": "Colt Evaflor",
+  "brand": "Evaflor",
+  "description": "Colt by Evaflor is a Woody Floral Musk fragrance for men. Top notes are Orange, Lemon, Bergamot and Lavender; middle notes are Violet, Lily-of-the-Valley, Jasmine and Rose; base notes are Musk, Sandalwood and Tobacco.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27131.jpg",
+  "rating": 3.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Lemon",
+      "Bergamot",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Lily-of-the-Valley",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Tobacco"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Kayali Fragrances Fleur Majesty Rose Royale | 31"
+    },
+    {
+      "name": "Parfum d'Empire Un Bel Amour D’été"
+    },
+    {
+      "name": "Bath & Body Works Milk Bar Birthday Cake"
+    },
+    {
+      "name": "PARIS CORNER Khair Pistachio"
+    },
+    {
+      "name": "Hiram Green Slowdive"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "ÄRIÂZ Rizz"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Aqua Celestia Cologne Forte"
+    },
+    {
+      "name": "Elizabeth Arden White Tea Eau de Parfum"
+    },
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    },
+    {
+      "name": "Zara N°01 White Flower Posy"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Allure Homme Sport",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Federal",
+      "brand": "Evaflor"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "Very synthetic smelling...if you like the smell of burnt plastic mixed with Mr.Clean....then you'll like this.",
+    "Very synthetic smelling...if you like the smell of burnt plastic mixed with Mr.Clean....then you'll like this."
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "perfumeName": "Bosphorus Eyüp Sabri Tuncer",
+  "brand": "Eyüp Sabri Tuncer",
+  "description": "Bosphorus by Eyüp Sabri Tuncer is a Citrus fragrance for women and men. Bosphorus was launched in 2015. Top notes are Sea Notes, Grapefruit, Bergamot and Mandarin Orange; middle notes are Rosemary, Black Pepper, Ginger and Sea Salt; base notes are Sandalwood, Musk, Algae, Amber, Patchouli and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63603.jpg",
+  "rating": 3.25,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Sea Notes",
+      "Grapefruit",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Rosemary",
+      "Black Pepper",
+      "Ginger",
+      "Sea Salt"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Algae",
+      "Amber",
+      "Patchouli",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Noir Extreme Parfum"
+    },
+    {
+      "name": "Kayali Fragrances Utopia Vanilla Coco 21"
+    },
+    {
+      "name": "Oakcha That Girl | Viral Vanilla"
+    },
+    {
+      "name": "Vilhelm Parfumerie 125th & Bloom"
+    },
+    {
+      "name": "Snif Extra Whip"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Bath & Body Works Inner Angel"
+    },
+    {
+      "name": "Carthusia Tuberosa"
+    },
+    {
+      "name": "Federico Cantelli Exclusive Collection Gourmand Power"
+    },
+    {
+      "name": "Vivamor Parfums Ultimate Aphrodisiac"
+    },
+    {
+      "name": "Third Eye Fragrance Co. Red Rum"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hagia Sophia",
+      "brand": "Eyüp Sabri Tuncer"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Gucci Rush",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chance Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Laguna",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Fuel for Life Homme",
+      "brand": "Diesel"
+    },
+    {
+      "name": "Sea & Sun in Cadaques",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "4711 Original Eau de Cologne",
+      "brand": "4711"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Light Blue pour Homme",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Play For Her",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Acqua di Gioia",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Emerald Dream",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Sun",
+      "brand": "Jil Sander"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Light Blue",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Light Blue pour Homme",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Wood Sage Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Light Blue Eau Intense Pour Homme",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

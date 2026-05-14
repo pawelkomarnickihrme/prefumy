@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Blazer Nautilus",
+  "brand": "Nautilus",
+  "description": "Blazer by Nautilus is a Floral fragrance for men. Blazer was launched in 2005. Top notes are Apple, Tangerine, Tamarind and Yuzu; middle notes are Magnolia, Lavender, Hay, Jasmine and Artemisia; base notes are Tonka Bean, Sugar and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33293.jpg",
+  "rating": 3.21,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Tangerine",
+      "Tamarind",
+      "Yuzu"
+    ],
+    "heartNotes": [
+      "Magnolia",
+      "Lavender",
+      "Hay",
+      "Jasmine",
+      "Artemisia"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Sugar",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Boy Smells Woodphoria (2025)"
+    },
+    {
+      "name": "Chloé Jasminum Sambac"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Calvin Klein CK One Shock For Her"
+    },
+    {
+      "name": "Ariana Grande Thank U Next 2.0"
+    },
+    {
+      "name": "Zimaya Zahir Gold"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Afnan 9am pour Femme"
+    },
+    {
+      "name": "Lush Lord of Misrule Body Spray"
+    },
+    {
+      "name": "Clive Christian Matsukita"
+    },
+    {
+      "name": "Victoria's Secret Body by Victoria 2002"
+    },
+    {
+      "name": "Omnia Profumi Platino"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "A*Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Seduction in Black",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Bvlgari Man In Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "1881",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "Kenzo pour Homme",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "L'Eau par Kenzo pour Homme",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Splendor",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Halston Z14",
+      "brand": "Halston"
+    },
+    {
+      "name": "Anais Anais",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Pleasures",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Opium Pour Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Egoiste",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Rumeur 2 Rose",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Cheap & Chic Light Clouds",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Le Parfum",
+      "brand": "Elie Saab"
+    },
+    {
+      "name": "CK One Shock For Him",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Gold",
+      "brand": "Tous"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "B Clean Relax",
+      "brand": "Benetton"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 40.0,
+    "spring": 80.0,
+    "summer": 40.0,
+    "fall": 80.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 10,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

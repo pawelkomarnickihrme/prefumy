@@ -1,0 +1,180 @@
+{
+  "perfumeName": "Entice C&A",
+  "brand": "C&A",
+  "description": "Entice by C&A is a Aromatic Fougere fragrance for women. Top notes are Rhubarb, Bergamot, Lemon, Mint and Orange; middle notes are Carnation, Jasmine, Green Tea and Rumex; base notes are White Amber, Musk and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.47909.jpg",
+  "rating": 3.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Rhubarb",
+      "Bergamot",
+      "Lemon",
+      "Mint",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Carnation",
+      "Jasmine",
+      "Green Tea",
+      "Rumex"
+    ],
+    "baseNotes": [
+      "White Amber",
+      "Musk",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent L'Homme Le Parfum"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium Neon"
+    },
+    {
+      "name": "Le Labo Fleur d'Oranger 27"
+    },
+    {
+      "name": "Afnan Tribute Blue"
+    },
+    {
+      "name": "Pineward Perfumes Bindebole"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Arquiste Indigo Smoke"
+    },
+    {
+      "name": "Gallagher Fragrances Wicked Good"
+    },
+    {
+      "name": "Lattafa Perfumes Natural Oud"
+    },
+    {
+      "name": "Lush Sticky Dates"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Diptyque L'Eau Papier"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eternity",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Paris – Deauville",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Rose The One",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Chloé Roses de Chloé",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Decadence",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Coco Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chanel No 5 L'Eau",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Izia",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Omnia Pink Sapphire",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "1957 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "The One for Men",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Trésor Midnight Rose",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Eau Rose",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Versace Pour Femme Dylan Blue",
+      "brand": "Versace"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

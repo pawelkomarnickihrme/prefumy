@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Electric Lemonade Dunlop",
+  "brand": "Dunlop",
+  "description": "Electric Lemonade by Dunlop is a Citrus Gourmand fragrance for women. Electric Lemonade was launched in 2014. Top notes are Clementine, Lemon, Mandarin Orange and Pink Pepper; middle notes are Nectarine, Freesia and Jasmine; base notes are Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.32544.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Clementine",
+      "Lemon",
+      "Mandarin Orange",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Nectarine",
+      "Freesia",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfums de Marly Valaya"
+    },
+    {
+      "name": "Afnan Rare Reef"
+    },
+    {
+      "name": "Areej Le Doré Oud Luwak II"
+    },
+    {
+      "name": "Juliette Has A Gun Juliette"
+    },
+    {
+      "name": "Le Labo Aldehyde 44 Dallas"
+    },
+    {
+      "name": "Jo Malone London Blackberry & Bay"
+    },
+    {
+      "name": "Maison Martin Margiela By the Fireplace"
+    },
+    {
+      "name": "Pierre Guillaume Paris Le Musc & La Peau 4.1"
+    },
+    {
+      "name": "Parfums de Marly Delina"
+    },
+    {
+      "name": "Guerlain Cherry Oud"
+    },
+    {
+      "name": "Guerlain Cuir Béluga"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Paradiso Inferno Pink",
+      "brand": "Benetton"
+    },
+    {
+      "name": "Hit Orange",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Versace Pour Femme Dylan Turquoise",
+      "brand": "Versace"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 33.3333,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

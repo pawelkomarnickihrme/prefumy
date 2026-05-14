@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Jin Abe Jin Abe Parfums",
+  "brand": "Jin Abe Parfums",
+  "description": "Jin Abe by Jin Abe Parfums is a Floral Fruity Gourmand fragrance for women. Jin Abe was launched in 1998. Top notes are Mango, Pineapple, Apple and Watermelon; middle notes are Anise, Jasmine, Violet Root and Rose; base notes are Praline, Tonka Bean, Vanilla, Patchouli and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33308.jpg",
+  "rating": 4.05,
+  "ratingCount": 20,
+  "notes": {
+    "topNotes": [
+      "Mango",
+      "Pineapple",
+      "Apple",
+      "Watermelon"
+    ],
+    "heartNotes": [
+      "Anise",
+      "Jasmine",
+      "Violet Root",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Praline",
+      "Tonka Bean",
+      "Vanilla",
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "By Kilian Angel's Share On The Rocks"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud Tonka"
+    },
+    {
+      "name": "Swiss Arabian Tobacco 01"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Eau Intense Pour Homme"
+    },
+    {
+      "name": "Montblanc Signature Elixir"
+    },
+    {
+      "name": "Swiss Arabian Musk 74 Poudre"
+    },
+    {
+      "name": "Tom Ford Ombré Leather (2018)"
+    },
+    {
+      "name": "Sarah Baker Perfumes Flame & Fortune (2023)"
+    },
+    {
+      "name": "Imaginary Authors Memoirs Of A Trespasser"
+    },
+    {
+      "name": "Afnan Supremacy In Heaven"
+    },
+    {
+      "name": "Le Persona LP04 Golden Gem"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Extravagance d'Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Eden",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Coriandre",
+      "brand": "Jean Couturier"
+    },
+    {
+      "name": "Ma Dame",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "La Tulipe",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Gucci Eau de Parfum",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Sensuous",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Pleasures",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Organza First Light",
+      "brand": "Givenchy"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 4,
+    "eternal": 3,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 88.8889,
+    "summer": 88.8889,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 9,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

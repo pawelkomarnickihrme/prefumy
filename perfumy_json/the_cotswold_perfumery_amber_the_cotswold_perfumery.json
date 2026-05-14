@@ -1,0 +1,180 @@
+{
+  "perfumeName": "Amber The Cotswold Perfumery",
+  "brand": "The Cotswold Perfumery",
+  "description": "Amber by The Cotswold Perfumery is a Chypre fragrance for men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16322.jpg",
+  "rating": 4.25,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lancôme La Vie Est Belle Iris Absolu"
+    },
+    {
+      "name": "Louis Vuitton Rain Tea"
+    },
+    {
+      "name": "FZOTIC Corpse Reviver"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Parfums de Marly Oriana"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Extreme"
+    },
+    {
+      "name": "Sorce Moon Magic"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Demeter Fragrance Sawdust"
+    },
+    {
+      "name": "Amouage Purpose 50 Royal Drop"
+    },
+    {
+      "name": "Penhaligon's The Favourite"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "L'Instant de Guerlain pour Homme",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Fenty",
+      "brand": "Fenty"
+    },
+    {
+      "name": "Vi Et Armis",
+      "brand": "BeauFort London"
+    },
+    {
+      "name": "Armani Privé Oud Royal",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Orange Sanguine",
+      "brand": "Atelier Cologne"
+    },
+    {
+      "name": "Les Exclusifs de Chanel Coromandel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Karma",
+      "brand": "Lush"
+    },
+    {
+      "name": "Eau des Baux",
+      "brand": "L'Occitane en Provence"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Gucci pour Homme (2003)",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Body Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Radiant Nectar",
+      "brand": "Clean"
+    },
+    {
+      "name": "Le Male Popeye Eau Fraiche",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Skin",
+      "brand": "Clean"
+    },
+    {
+      "name": "Monsieur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Viva la Juicy Gold Couture",
+      "brand": "Juicy Couture"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 4,
+    "enormous": 3,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

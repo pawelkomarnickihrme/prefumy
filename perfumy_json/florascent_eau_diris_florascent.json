@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Eau d'Iris Florascent",
+  "brand": "Florascent",
+  "description": "Eau d'Iris by Florascent is a Floral Green fragrance for women. Eau d'Iris was launched in 2016. Top notes are Neroli, Bergamot and Citron; middle notes are Cabreuva, Violet and Jasmine; base notes are Iris, Cedar and Boronia.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42552.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Neroli",
+      "Bergamot",
+      "Citron"
+    ],
+    "heartNotes": [
+      "Cabreuva",
+      "Violet",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Iris",
+      "Cedar",
+      "Boronia"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dkhoon Emirates ALHILAL 37"
+    },
+    {
+      "name": "Ormonde Jayne Levant"
+    },
+    {
+      "name": "Bath & Body Works Into the Wild"
+    },
+    {
+      "name": "Gucci Gucci Rush"
+    },
+    {
+      "name": "Ormonde Jayne Ormonde Woman"
+    },
+    {
+      "name": "Mancera Aoud Lemon Mint"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "North Stag Neuf IX77"
+    },
+    {
+      "name": "Jusbox London Hall"
+    },
+    {
+      "name": "Swiss Arabian Rose and Patchouli"
+    },
+    {
+      "name": "Room 1015 Love-O-Matic"
+    },
+    {
+      "name": "Massimo Dutti Black Evening"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

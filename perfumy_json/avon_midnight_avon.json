@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Midnight Avon",
+  "brand": "Avon",
+  "description": "Midnight by Avon is a Oriental Vanilla fragrance for women. Midnight was launched in 2007. The nose behind this fragrance is Honorine Blanc. Top notes are Ginger, Guava and Mandarin Orange; middle notes are Jasmine, Orchid and Lily; base notes are Woody Notes, Vanilla, Patchouli and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33445.jpg",
+  "rating": 4.29,
+  "ratingCount": 38,
+  "notes": {
+    "topNotes": [
+      "Ginger",
+      "Guava",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Orchid",
+      "Lily"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Vanilla",
+      "Patchouli",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Initio Parfums Prives Can't Get Enough"
+    },
+    {
+      "name": "Roja Dove Diaghilev"
+    },
+    {
+      "name": "Calvin Klein My Euphoria"
+    },
+    {
+      "name": "Commodity Milk +"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Revlon Charlie Red"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Sisley Eau du Soir"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Far Away Infinity",
+      "brand": "Avon"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Surreal Garden",
+      "brand": "Avon"
+    },
+    {
+      "name": "Today",
+      "brand": "Avon"
+    },
+    {
+      "name": "Humor 1",
+      "brand": "Natura"
+    },
+    {
+      "name": "Acqua Fresca",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Floratta in Blue",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Luz dos Olhos Teus",
+      "brand": "Avon"
+    },
+    {
+      "name": "Luna",
+      "brand": "Natura"
+    },
+    {
+      "name": "Morena Flor",
+      "brand": "Avon"
+    },
+    {
+      "name": "Insensatez",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Ma Chérie",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Bond Girl 007",
+      "brand": "Avon"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Ange ou Demon",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Elysée",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Luiza Brunet",
+      "brand": "Avon"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Linda Fashion",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Deep Red",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 7,
+    "longLasting": 14,
+    "eternal": 6,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 10,
+    "moreFemale": 3,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 6,
+    "excellentQuality": 5,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 69.2308,
+    "spring": 26.9231,
+    "summer": 11.5385,
+    "fall": 57.6923,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 19.2308,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 13,
+    "strong": 15,
+    "enormous": 4,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

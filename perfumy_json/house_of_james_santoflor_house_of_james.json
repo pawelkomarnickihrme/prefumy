@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Santoflor House Of James",
+  "brand": "House Of James",
+  "description": "Santoflor by House Of James is a fragrance for women. This is a new fragrance. Santoflor was launched in 2024. The nose behind this fragrance is Justin James.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89073.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Pride Edition"
+    },
+    {
+      "name": "Moth and Rabbit Perfumes Melancholia"
+    },
+    {
+      "name": "Oakcha Night Whispers"
+    },
+    {
+      "name": "Elyon Dubai Aria"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods Elixir"
+    },
+    {
+      "name": "Dior New Look 2024"
+    },
+    {
+      "name": "Nishane Hundred Silent Ways"
+    },
+    {
+      "name": "Essential Parfums The Musc"
+    },
+    {
+      "name": "Goldfield & Banks Australia Tales of Amber"
+    },
+    {
+      "name": "D’ORSAY Tonka Hysteria"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

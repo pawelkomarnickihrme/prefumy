@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Coeur de Rose Maison Incens",
+  "brand": "Maison Incens",
+  "description": "Coeur de Rose by Maison Incens is a Floral fragrance for women and men. Coeur de Rose was launched in 2016. Top notes are Citruses and Neroli; middle notes are Spicy Notes, Rose, Orris Root and Ylang-Ylang; base notes are Cedar, Hay, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37412.jpg",
+  "rating": 4.5,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Citruses",
+      "Neroli"
+    ],
+    "heartNotes": [
+      "Spicy Notes",
+      "Rose",
+      "Orris Root",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Hay",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Filippo Sorcinelli Reliqvia"
+    },
+    {
+      "name": "Kenneth Cole Kenneth Cole Vintage Black"
+    },
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Xerjoff Torino21"
+    },
+    {
+      "name": "Filippo Sorcinelli Lavs"
+    },
+    {
+      "name": "Lush Alina"
+    },
+    {
+      "name": "Dolce&Gabbana K by Dolce & Gabbana"
+    },
+    {
+      "name": "Ex Nihilo Blue Talisman Extrait de Parfum"
+    },
+    {
+      "name": "Armaf Club de Nuit Man"
+    },
+    {
+      "name": "Lush Shade"
+    },
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Reef Perfumes Reef 10"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Coeur de Musc",
+      "brand": "Maison Incens"
+    },
+    {
+      "name": "Voleur de Roses",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Lost In Heaven",
+      "brand": "Francesca Bianchi"
+    },
+    {
+      "name": "Sex and the Sea",
+      "brand": "Francesca Bianchi"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Jubilation XXV Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Oeilleres L'Objet Parfumant",
+      "brand": "Roberto Greco"
+    },
+    {
+      "name": "Epic Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Adjatay",
+      "brand": "The Different Company"
+    },
+    {
+      "name": "Fars",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Salome",
+      "brand": "Papillon Artisan Perfumes"
+    },
+    {
+      "name": "The Library Collection Opus VII",
+      "brand": "Amouage"
+    },
+    {
+      "name": "The Library Collection Opus IX",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Opus 1144",
+      "brand": "Filippo Sorcinelli"
+    },
+    {
+      "name": "Fathom V",
+      "brand": "BeauFort London"
+    },
+    {
+      "name": "Myths Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Moth",
+      "brand": "Zoologist Perfumes"
+    },
+    {
+      "name": "Contre Bombarde 32",
+      "brand": "Filippo Sorcinelli"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Chamade Extract",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Smoke Flower",
+      "brand": "Tobali"
+    },
+    {
+      "name": "Lava Rose",
+      "brand": "Strangers Parfumerie"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 4,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 42.8571,
+    "summer": 57.1429,
+    "fall": 85.7143,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 42.8571,
+    "night": 71.4286,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

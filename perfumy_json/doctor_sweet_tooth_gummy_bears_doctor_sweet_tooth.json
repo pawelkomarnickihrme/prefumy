@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Gummy Bears Doctor Sweet Tooth",
+  "brand": "Doctor Sweet Tooth",
+  "description": "Gummy Bears by Doctor Sweet Tooth is a Oriental fragrance for women and men. Gummy Bears was launched in 2007.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.60948.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Monde Gourmand Lait de Coco"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Byredo Animalique"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "Comme des Garcons Serpentine"
+    },
+    {
+      "name": "Simone Andreoli Malibu - Party in the Bay"
+    },
+    {
+      "name": "Ralph Lauren Ralph"
+    },
+    {
+      "name": "Tom Ford Black Orchid"
+    },
+    {
+      "name": "Toskovat' Empty Wishes Well"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Lalique Soleil"
+    },
+    {
+      "name": "Caron Aimez - Moi"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Sugar Rush",
+      "brand": "Oakcha"
+    },
+    {
+      "name": "Gomitas",
+      "brand": "Gula"
+    },
+    {
+      "name": "Pearberry",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Hareem Al Sultan Gold",
+      "brand": "Khadlaj Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

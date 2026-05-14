@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Musk Firdaws El Nabil",
+  "brand": "El Nabil",
+  "description": "Musk Firdaws by El Nabil is a Floral Fruity Gourmand fragrance for women. Top notes are Lime, Lemon and Caipirinha; middle notes are Candy apple, Peony and Praline; base notes are White Musk, Apple Tree and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64975.jpg",
+  "rating": 3.62,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Lemon",
+      "Caipirinha"
+    ],
+    "heartNotes": [
+      "Candy apple",
+      "Peony",
+      "Praline"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Apple Tree",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dark Tales Yaga"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Bath & Body Works Covered In Roses"
+    },
+    {
+      "name": "Amouage Jubilation 40 Man"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Armaf Legesi Homme"
+    },
+    {
+      "name": "Mugler Angel"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Creed Viking"
+    },
+    {
+      "name": "Giorgio Armani Stronger With You Sandalwood"
+    },
+    {
+      "name": "Dark Tales Aurora Borealis"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Fire At Will",
+      "brand": "Jovoy Paris"
+    },
+    {
+      "name": "Hibiscus Mahajád",
+      "brand": "Maison Crivelli"
+    },
+    {
+      "name": "Coffee Addict",
+      "brand": "Theodoros Kalotinis"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Royal Gold",
+      "brand": "El Nabil"
+    },
+    {
+      "name": "Althaïr",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Ristretto Intense Café",
+      "brand": "Montale"
+    },
+    {
+      "name": "Rouge Smoking",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Malibu - Party in the Bay",
+      "brand": "Simone Andreoli"
+    },
+    {
+      "name": "Secret of Success",
+      "brand": "State of Mind"
+    },
+    {
+      "name": "Smoking Hot",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Layton",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Noir Pour Femme",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Oajan",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Intense Cafe",
+      "brand": "Montale"
+    },
+    {
+      "name": "Back to Black",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Roses Vanille",
+      "brand": "Mancera"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Allure Homme Edition Blanche",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Les Belles de Ricci",
+      "brand": "Nina Ricci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 100.0,
+    "summer": 80.0,
+    "fall": 60.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

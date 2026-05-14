@@ -1,0 +1,231 @@
+{
+  "perfumeName": "Twinkle Rasasi",
+  "brand": "Rasasi",
+  "description": "Twinkle by Rasasi is a Floral Fruity fragrance for women. Top notes are Bergamot, Peach, Mandarin Orange and Black Currant; middle notes are Peony, Orris, Jasmine Sambac and Rose; base notes are Cedar, Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26407.jpg",
+  "rating": 3.81,
+  "ratingCount": 42,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Peach",
+      "Mandarin Orange",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Peony",
+      "Orris",
+      "Jasmine Sambac",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Raghba Wood Intense"
+    },
+    {
+      "name": "Memo Paris Abu Dhabi"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Maison Alhambra Sceptre Malachite"
+    },
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Kayali Fragrances Eden Sparkling Lychee | 39 Eau de Parfum"
+    },
+    {
+      "name": "Maison Alhambra Delilah"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Mancera Red Tobacco"
+    },
+    {
+      "name": "Tom Ford Tobacco Oud"
+    },
+    {
+      "name": "By Kilian Moonlight in Heaven"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Catherine",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Femme Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Allure Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Eau de Shalimar",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Aurum",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Patchouli Magique",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Red Aoud",
+      "brand": "Montale"
+    },
+    {
+      "name": "Laguna",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Agent Provocateur Maitresse",
+      "brand": "Agent Provocateur"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Ispahan",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Coriandre",
+      "brand": "Jean Couturier"
+    },
+    {
+      "name": "Oud Al Mubakhar",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Miss Dior Blooming Bouquet",
+      "brand": "Dior"
+    },
+    {
+      "name": "Arba Wardat",
+      "brand": "Rasasi"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Eclat d Arpege",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Ming Shu",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Touch for Women",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Giorgio Beverly Hills Blue",
+      "brand": "Giorgio Beverly Hills"
+    },
+    {
+      "name": "Burberry Brit Sheer 2015",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Mexx Woman",
+      "brand": "Mexx"
+    },
+    {
+      "name": "Trussardi Delicate Rose",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Rose de Courreges",
+      "brand": "Courreges"
+    },
+    {
+      "name": "Calyx",
+      "brand": "Clinique"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 5,
+    "moderate": 16,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 9,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 5,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 14.2857,
+    "spring": 85.7143,
+    "summer": 100.0,
+    "fall": 14.2857,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 19.0476,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 17,
+    "strong": 3,
+    "enormous": 9,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

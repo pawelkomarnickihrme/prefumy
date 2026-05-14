@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Bits Água de Cheiro",
+  "brand": "Água de Cheiro",
+  "description": "Bits by Água de Cheiro is a Citrus Aromatic fragrance for men. Bits was launched in 2013. Top notes are Palestinian Sweet Lime and Orange; middle notes are Rosemary, Cardamom and Lavender; base notes are Musk, Patchouli, Sandalwood and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76426.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Palestinian Sweet Lime",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Rosemary",
+      "Cardamom",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli",
+      "Sandalwood",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Diptyque Orphéon Eau de Parfum"
+    },
+    {
+      "name": "Cave Sunset Caramel"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '59"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Bouquet | 27 Eau de Parfum"
+    },
+    {
+      "name": "Eris Parfums Green Spell"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle"
+    },
+    {
+      "name": "Sol de Janeiro Rio Radiance"
+    },
+    {
+      "name": "Calvin Klein Euphoria"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 33.3333,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

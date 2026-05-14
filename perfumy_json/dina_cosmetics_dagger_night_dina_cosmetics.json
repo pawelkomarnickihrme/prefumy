@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Dagger Night Dina Cosmetics",
+  "brand": "Dina Cosmetics",
+  "description": "Dagger Night by Dina Cosmetics is a Aromatic fragrance for men. Top notes are Lavender and Watermelon; middle notes are Floral Notes and Green Notes; base notes are Amber, Woody Notes and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20654.jpg",
+  "rating": 3.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Watermelon"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Green Notes"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Woody Notes",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Valentino Voce Viva Intensa"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Fornasetti Giardino Segreto"
+    },
+    {
+      "name": "Versace Yellow Diamond"
+    },
+    {
+      "name": "Hiram Green Ultra"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Parfums de Marly Perseus"
+    },
+    {
+      "name": "PARIS CORNER Farah"
+    },
+    {
+      "name": "Hermès Hermessence Vanille Galante"
+    },
+    {
+      "name": "Victoria's Secret Midnight Magic"
+    },
+    {
+      "name": "Prada Prada L'Homme Intense"
+    },
+    {
+      "name": "Areej Le Doré Royal Barn"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Pour Un Homme de Caron",
+      "brand": "Caron"
+    },
+    {
+      "name": "Dagger",
+      "brand": "Dina Cosmetics"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

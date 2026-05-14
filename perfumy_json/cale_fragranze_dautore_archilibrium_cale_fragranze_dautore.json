@@ -1,0 +1,218 @@
+{
+  "perfumeName": "Archilibrium Cale Fragranze d’Autore",
+  "brand": "Cale Fragranze d’Autore",
+  "description": "Archilibrium by Cale Fragranze d’Autore is a Woody fragrance for women and men. Archilibrium was launched in 2022. The nose behind this fragrance is Maurizio Cerizza. Top notes are Sichuan Pepper, Juniper, Coffee, Galbanum, Ginger, Lemon and Saffron; middle notes are Mineral notes, Labdanum, Iris, elemi, Magnolia and Mastic or Lentisque; base notes are Coal, Ambrette (Musk Mallow), Musk, Benzoin and Amyris.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74663.jpg",
+  "rating": 3.55,
+  "ratingCount": 33,
+  "notes": {
+    "topNotes": [
+      "Sichuan Pepper",
+      "Juniper",
+      "Coffee",
+      "Galbanum",
+      "Ginger",
+      "Lemon",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Mineral notes",
+      "Labdanum",
+      "Iris",
+      "elemi",
+      "Magnolia",
+      "Mastic or Lentisque"
+    ],
+    "baseNotes": [
+      "Coal",
+      "Ambrette (Musk Mallow)",
+      "Musk",
+      "Benzoin",
+      "Amyris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Versace Crystal Noir Eau de Toilette"
+    },
+    {
+      "name": "House of Brandt Everveil"
+    },
+    {
+      "name": "Etat Libre d'Orange Frustration"
+    },
+    {
+      "name": "Juicy Couture Just Moi"
+    },
+    {
+      "name": "Khadlaj Perfumes Island"
+    },
+    {
+      "name": "Victorinox Swiss Army Swiss Army"
+    },
+    {
+      "name": "Aromatix X French Avenue Magnetiq"
+    },
+    {
+      "name": "Lattafa Perfumes Khaltaat Al Arabia Royal Blends"
+    },
+    {
+      "name": "Le Monde Gourmand Chai Épicé"
+    },
+    {
+      "name": "Maison Alhambra Baroque Rouge 540"
+    },
+    {
+      "name": "Xerjoff P.33"
+    },
+    {
+      "name": "Nishane Fan Your Flames"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "La Fille de Berlin",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Feminité du Bois",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Heliotrope",
+      "brand": "Etro"
+    },
+    {
+      "name": "Tonka Cola",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Fille en Aiguilles",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Perles De Lalique",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Attaquer le Soleil Marquis de Sade",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Dolce Amalfi",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Baccarat Rouge 540 Extrait de Parfum",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Fleurs d'Oranger",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Velvet Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Musc Noir For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Hidden Corner of Fontana dei Baci",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Passage d'Enfer",
+      "brand": "L'Artisan Parfumeur"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Maitre Ceramiste",
+      "brand": "Extrait D Atelier"
+    },
+    {
+      "name": "Infinite Definitive",
+      "brand": "Laurent Mazzone Parfums"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 7,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 11,
+    "moreMale": 3,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 2,
+    "fair": 8,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 30.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 30.0,
+    "night": 40.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 10,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Archilibrium by Cale is a striking, complex fragrance that blends natural greens, fresh spices, earthy minerals, and a touch of sweetness. The composition keeps you intrigued, constantly guessing the notes as they unfold. However, this fragrance isn’t for everyone—it can be a bit overpowering and might be offensive to some, so it’s definitely not an everyday wear. Best suited for open spaces, it does lack a bit of projection, which can make it feel less impactful than expected. The opening is versatile and inviting, but it settles quickly into its deeper, more distinctive character. Overall, another impressive offering from Cale, though its unique nature makes it a fragrance for those who truly appreciate bold, unconventional scents. Rating: 4/5",
+    "The composition of this is insane, too long and very... unnecessary, in my opinion. Maybe like 85-90% of the notes just get lost in the first moments of the initial spraying and don't appear as it dries down or just don't exist to begin with. It is very aromatic, punchy and turns into a musky-animalic scent; something in the lines of Initio's 'Absolute Aphrodisiac', but not as sweet. It's an interesting scent, but there are many more out on the market that do smell similar to this. Do I like it? Sure. Will I wear it? Mhm... probably. Price point is not the worse. Rating: 7/10; Edit 7/10/2024: This has become a staple of mine during summer night outs. After long testing and getting acquainted to the scent I can say that this is one of those \"you have to smell it for yourself and describe it in your own way\" fragrances. Maturing it ever further allowed it to transform into this earthy, very fresh and aromatic with underlying citruses musky bomb. It is definitely worth it; I've been getting 10-12 hours of longevity and the sillage doubtlessly shines through on colder days. Rating: 8.5/10;",
+    "To me, it sounds like oranges soaked in machine oil. Citrus plus oxidized metal. It reminds me a bit of a trick in Search by Amouage, where citruses were crossed with juniper tar, and something similar comes out in the base, combustible and lubricating after citruses. But in Search at least these phases are separated, first there are gorgeous live citruses, and then \"Hello, Garage\" comes out. Here everything sounds simultaneously. I understand, they wanted to create something conceptual, in the style of H24 Hermès about concrete jungle, but in fact it's another \"niche\" unpleasant medley of strange notes.",
+    "At first she was like, \"Ew, inaudible metal. And then I was like, \"I'm gonna stand it up. And it's a very pleasant scent. It's 100% natural on me, not a bit of urbanity. Ginger with zest, juicy green stems. The juniper is short lived, replaced by woody notes, resinousness. And that's all along with the ginger. I crave it so much in the heat, to smell that sparkling fresh scent in the stuffiness. The novelty has succeeded. The fourth fragrance of this brand I have on the shelf of my summer closet.",
+    "Archilibrium balances between architectural environments and growing greenery. Exactly growing: the bright and somewhat acrid lemon start and the green and mineral notes that emerge are reminiscent of the sap of a young plant that has made its way between concrete slabs. The image emerged from the author of the review, I admit, but it is very convincing. Among the first associations there is even a night airport in the height of summer, a small one, where the flow from the airplane engine bends a patient bush. Then the musk manifests itself, could have been smaller. The starting citrus-ginger subsides, but stays for a long time. The fragrance sits down with a less bright, stable green-mineral background. By evening, the green background becomes woody and sweet aromatic resins come through. For me, the fragrance is situational - summer or early fall mornings when it is still warm. This year I still managed to feel its straightforwardly piercing relevance, but at the end of October it doesn't really work for me anymore. Archilibrium is conceived on the motif of organic architecture, balance and boundaries with the natural surroundings. It turns out to be a good addition to a simpler life. Morning is also a boundary: the plants, which rustled their leaves all night among the sleeping concrete objects, give way to the noise of the city. Upd: still disconcerting in the flavor is the middle, when the greenness thickens and darkens. The young sprout has grown a sturdy stem and roots, established itself in life. At the summer labor practice it was necessary to pull out plants between the slabs in the schoolyard with bare hands, and then wash the palms for a long time. Boundaries and balance, my ass.",
+    "The composition of this is insane, too long and very... unnecessary, in my opinion. Maybe like 85-90% of the notes just get lost in the first moments of the initial spraying and don't appear as it dries down or just don't exist to begin with. It is very aromatic, punchy and turns into a musky-animalic scent; something in the lines of Initio's 'Absolute Aphrodisiac', but not as sweet. It's an interesting scent, but there are many more out on the market that do smell similar to this. Do I like it? Sure. Will I wear it? Mhm... probably. Price point is not the worse. Rating: 7/10; Edit 7/10/2024: This has become a staple of mine during summer night outs. After long testing and getting acquainted to the scent I can say that this is one of those \"you have to smell it for yourself and describe it in your own way\" fragrances. Maturing it ever further allowed it to transform into this earthy, very fresh and aromatic with underlying citruses musky bomb. It is definitely worth it; I've been getting 10-12 hours of longevity and the sillage doubtlessly shines through on colder days. Rating: 8.5/10;",
+    "Archilibrium by Cale is a striking, complex fragrance that blends natural greens, fresh spices, earthy minerals, and a touch of sweetness. The composition keeps you intrigued, constantly guessing the notes as they unfold. However, this fragrance isn’t for everyone—it can be a bit overpowering and might be offensive to some, so it’s definitely not an everyday wear. Best suited for open spaces, it does lack a bit of projection, which can make it feel less impactful than expected. The opening is versatile and inviting, but it settles quickly into its deeper, more distinctive character. Overall, another impressive offering from Cale, though its unique nature makes it a fragrance for those who truly appreciate bold, unconventional scents. Rating: 4/5"
+  ]
+}

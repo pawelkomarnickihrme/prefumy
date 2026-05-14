@@ -1,0 +1,120 @@
+{
+  "perfumeName": "CHERIE LANSY",
+  "brand": "LANSY",
+  "description": "CHERIE by LANSY is a Oriental Floral fragrance for women. CHERIE was launched in 2020. Top notes are Bergamot, Lemon and Orange; middle notes are Rose, Jasmine and Apricot; base notes are Vanilla, Tonka Bean, Amber, Patchouli and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73926.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Apricot"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Amber",
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Oud Minérale (2023)"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Memo Paris African Leather"
+    },
+    {
+      "name": "Haeckels 51° 19’ 9”N / 1° 21’ 30”E"
+    },
+    {
+      "name": "Etat Libre d'Orange You Or Someone Like You"
+    },
+    {
+      "name": "French Avenue NECTARE Extradose"
+    },
+    {
+      "name": "Etat Libre d'Orange Divin'Enfant"
+    },
+    {
+      "name": "Xerjoff Fatal Charme"
+    },
+    {
+      "name": "Burberry My Burberry Black"
+    },
+    {
+      "name": "Lush Fresh As"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Airy and light citrusy scent, very good for professional settings for women. Reminds me of the smell of sakura somehow. Lovely."
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "perfumeName": "Child Pisello Parfum",
+  "brand": "Pisello Parfum",
+  "description": "Child by Pisello Parfum is a Chypre Fruity fragrance for men. This is a new fragrance. Child was launched in 2024. The nose behind this fragrance is Manuel Alejandro Bojorquez Segovia. Top notes are Pineapple, Bergamot, Fruits, Black Currant, Lemon, Apple, Orange, Lime and Grapefruit; middle notes are Birch, Rose, Woody Notes, Leather, Patchouli, Jasmine and Moroccan Jasmine; base notes are Musk, Woody Notes, Oakmoss, Ambergris, Vanilla, Cedar and Incense.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80005.jpg",
+  "rating": 3.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Pineapple",
+      "Bergamot",
+      "Fruits",
+      "Black Currant",
+      "Lemon",
+      "Apple",
+      "Orange",
+      "Lime",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Birch",
+      "Rose",
+      "Woody Notes",
+      "Leather",
+      "Patchouli",
+      "Jasmine",
+      "Moroccan Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Woody Notes",
+      "Oakmoss",
+      "Ambergris",
+      "Vanilla",
+      "Cedar",
+      "Incense"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Montale Powder Flowers"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "Chanel Bleu de Chanel L'Exclusif"
+    },
+    {
+      "name": "Rasasi Hawas Verde"
+    },
+    {
+      "name": "Rosendo Mateu Olfactive Expressions Rosendo Mateu Nº 5 Floral, Amber, Sensual Musk"
+    },
+    {
+      "name": "Bath & Body Works Iced Lemon Pound Cake"
+    },
+    {
+      "name": "Burberry Hero Parfum Intense"
+    },
+    {
+      "name": "Armaf Hunter Intense"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez for Him Bleu Noir Eau de Parfum"
+    },
+    {
+      "name": "Amouage Lyric Man"
+    },
+    {
+      "name": "Jean Paul Gaultier Gaultier Divine"
+    },
+    {
+      "name": "Ajmal Soul Of Amir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Sonic Flower",
+      "brand": "Room 1015"
+    },
+    {
+      "name": "XJ 1861 Renaissance",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Bugs Bunny",
+      "brand": "House Of Sillage"
+    },
+    {
+      "name": "Carthusia Uomo",
+      "brand": "Carthusia"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

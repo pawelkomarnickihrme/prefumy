@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Vetiver di Giava I Profumi di Firenze",
+  "brand": "I Profumi di Firenze",
+  "description": "Vetiver di Giava by I Profumi di Firenze is a Oriental Fougere fragrance for women and men. Top notes are Pine, Bergamot, Lemon and Cumin; middle notes are Geranium, Thyme, Lavender, Spices and White Flowers; base notes are Vetiver, Elemi resin, Sandalwood and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30682.jpg",
+  "rating": 4.12,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Pine",
+      "Bergamot",
+      "Lemon",
+      "Cumin"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Thyme",
+      "Lavender",
+      "Spices",
+      "White Flowers"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Elemi resin",
+      "Sandalwood",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Floraïku One Umbrella for Two"
+    },
+    {
+      "name": "Geparlys Parfums Bleu Royal"
+    },
+    {
+      "name": "Rabanne Million Gold For Her"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    },
+    {
+      "name": "Ralph Lauren Polo"
+    },
+    {
+      "name": "Nos Republic Moon Child"
+    },
+    {
+      "name": "Estée Lauder Bronze Goddess Nuit"
+    },
+    {
+      "name": "Khadlaj Perfumes Nuha Vanilla Pearl"
+    },
+    {
+      "name": "Régime des Fleurs Blood Spider Orchids 2025"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Yves Saint Laurent Y Eau de Parfum Intense"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Daim Blond",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Ambra del Nepal",
+      "brand": "I Profumi di Firenze"
+    },
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Rumba",
+      "brand": "Balenciaga"
+    },
+    {
+      "name": "Silver Mountain Water",
+      "brand": "Creed"
+    },
+    {
+      "name": "Green Irish Tweed",
+      "brand": "Creed"
+    },
+    {
+      "name": "Reflection Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Comme des Garcons Series 3 Incense: Avignon",
+      "brand": "Comme des Garcons"
+    },
+    {
+      "name": "Eau des Baux",
+      "brand": "L'Occitane en Provence"
+    },
+    {
+      "name": "Hermessence Ambre Narguile",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Spiritueuse Double Vanille",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Meharées",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Bendelirious",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Back to Black",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Acqua Viva",
+      "brand": "Profumum Roma"
+    },
+    {
+      "name": "Sublime Vanille",
+      "brand": "Creed"
+    },
+    {
+      "name": "Talco Delicato",
+      "brand": "I Profumi di Firenze"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Bombay Bling!",
+      "brand": "Neela Vermeire Creations"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Aeon 001",
+      "brand": "Aeon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 4,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

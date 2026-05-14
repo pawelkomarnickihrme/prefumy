@@ -1,0 +1,191 @@
+{
+  "perfumeName": "Violette Eudora",
+  "brand": "Eudora",
+  "description": "Violette by Eudora is a Floral fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24976.jpg",
+  "rating": 4.23,
+  "ratingCount": 22,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Phlur Beach Skin"
+    },
+    {
+      "name": "Poesie Amaterasu"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Zoologist Perfumes Bat Edition 2020"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Mugler A*Men Pure Tonka"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    },
+    {
+      "name": "Mancera Velvet Vanilla"
+    },
+    {
+      "name": "Juicy Couture Couture La La"
+    },
+    {
+      "name": "Fine'ry. Not Another Cherry"
+    },
+    {
+      "name": "Guess Guess Dare"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Althea",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Prelude S.",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Aflorá",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chic",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Far Away Infinity",
+      "brand": "Avon"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Eudora Eau de Parfum",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Luiza Brunet Poderosa",
+      "brand": "Avon"
+    },
+    {
+      "name": "Thaty",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Coffee Woman Seduction",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Frescor de Maracujá",
+      "brand": "Natura"
+    },
+    {
+      "name": "Rhea",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Club 6",
+      "brand": "Eudora"
+    },
+    {
+      "name": "CH",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Ops! Fashion",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Aurien Nigra",
+      "brand": "Eudora"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Elle",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Gigi",
+      "brand": "Avatim"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 70.0,
+    "spring": 30.0,
+    "summer": 0.0,
+    "fall": 70.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 40.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 4,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Delicioso floral canforado e base amadeirada."
+  ]
+}

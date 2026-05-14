@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Couro Âmbar CR Beauty",
+  "brand": "CR Beauty",
+  "description": "Couro Âmbar by CR Beauty is a Woody Aromatic fragrance for women and men. Couro Âmbar was launched in 2020. Couro Âmbar was created by Robertet and FAV 105. Top notes are Bergamot and Vetiver; middle notes are Lavender and Cacao; base note is Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69777.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Vetiver"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Cacao"
+    ],
+    "baseNotes": [
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Forbidden Sugar"
+    },
+    {
+      "name": "History Parfums Swiss Praline"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "The Nue Co. Otherwhere"
+    },
+    {
+      "name": "Kajal Lamar Noir"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Tom Ford Black Lacquer"
+    },
+    {
+      "name": "Prissana Ma Nishtana"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Sapil Legend"
+    },
+    {
+      "name": "Elie Saab Le Parfum Lumière"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Explorer",
+      "brand": "Montblanc"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

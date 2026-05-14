@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Serene Maryaj",
+  "brand": "Maryaj",
+  "description": "Serene by Maryaj is a Floral Woody Musk fragrance for women. Top notes are Bergamot and Mandarin Orange; middle notes are Jasmine and Orange; base notes are Sandalwood, Musk and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26492.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Orange"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Ebony Wood"
+    },
+    {
+      "name": "Parfums de Marly Greenley"
+    },
+    {
+      "name": "BDK Parfums Wood Jasmin"
+    },
+    {
+      "name": "Commodity Milk"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Dark Leather"
+    },
+    {
+      "name": "Le Falconé Perfumes Symphony Melody"
+    },
+    {
+      "name": "Natura Essencial Atrai"
+    },
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Armaf Odyssey Mandarin Sky"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 God of Fire"
+    },
+    {
+      "name": "Amouage Opus V – Woods Symphony"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,163 @@
+{
+  "perfumeName": "Miss Butterfly Efva Attling",
+  "brand": "Efva Attling",
+  "description": "Miss Butterfly by Efva Attling is a Floral Fruity fragrance for women. Top notes are Lemon, Freesia and Blood Orange; middle notes are Rose, Jasmine and Green Tea; base notes are Sea Notes, Amber and White Wood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50491.jpg",
+  "rating": 2.5,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Freesia",
+      "Blood Orange"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Green Tea"
+    ],
+    "baseNotes": [
+      "Sea Notes",
+      "Amber",
+      "White Wood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Camara Perfumes Velvet Candy"
+    },
+    {
+      "name": "The Merchant of Venice Venetian Jade"
+    },
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Arabiyat Prestige Nayel Her Majesty"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods"
+    },
+    {
+      "name": "Elizabeth Arden Green Tea"
+    },
+    {
+      "name": "Welton London Keemun Eau de Parfum"
+    },
+    {
+      "name": "Lush No Way To Say Goodbye"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "La Perla Possibilities"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Jasmin Noir",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Secret d'Essences Neroli",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Ivoire",
+      "brand": "Pierre Balmain"
+    },
+    {
+      "name": "Place Vendôme",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Amor Vincit Omnia No 1",
+      "brand": "Efva Attling"
+    },
+    {
+      "name": "L'Eau par Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Untold Eau Fraiche",
+      "brand": "Elizabeth Arden"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Missoni Eau de Toilette",
+      "brand": "Missoni"
+    },
+    {
+      "name": "Forever and Ever Dior",
+      "brand": "Dior"
+    },
+    {
+      "name": "Les Creations de Monsieur Dior Forever and Ever",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,125 @@
+{
+  "perfumeName": "Kick Rasasi",
+  "brand": "Rasasi",
+  "description": "Kick by Rasasi is a Oriental Fougere fragrance for men. Kick was launched in 2023. Top notes are Watermelon, Cucumber, Grapefruit, Rhubarb, Saffron, Nagarmotha and Lemon; middle notes are Lavender, Gardenia, Clary Sage, Orange Blossom, Sandalwood, Jasmine and Cedar; base notes are Tonka, Amber, Musk and Moss. Kick by Rasasi is a fragrance for men launched in 2023. It features a fruity-citrus burst with a floral heart and an earthy base, creating a dynamic and refreshing scent.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101003.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Watermelon",
+      "Cucumber",
+      "Grapefruit",
+      "Rhubarb",
+      "Saffron",
+      "Nagarmotha",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Gardenia",
+      "Clary Sage",
+      "Orange Blossom",
+      "Sandalwood",
+      "Jasmine",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Tonka",
+      "Amber",
+      "Musk",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "John Varvatos Artisan Pure"
+    },
+    {
+      "name": "Billie Eilish Eilish"
+    },
+    {
+      "name": "BDK Parfums Vanille Leather"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum Reserve Privée"
+    },
+    {
+      "name": "Calvin Klein CK One Shock For Him"
+    },
+    {
+      "name": "Dior Dior Homme Parfum 2025"
+    },
+    {
+      "name": "Maison Crivelli Iris Malikhân"
+    },
+    {
+      "name": "Theodoros Kalotinis Pistachio Latte"
+    },
+    {
+      "name": "Bentley Bentley for Men"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    },
+    {
+      "name": "Ralph Lauren Polo Blue"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Fierce",
+      "brand": "Abercrombie Fitch"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

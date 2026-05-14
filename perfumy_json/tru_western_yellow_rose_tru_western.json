@@ -1,0 +1,107 @@
+{
+  "perfumeName": "Yellow Rose Tru Western",
+  "brand": "Tru Western",
+  "description": "Yellow Rose by Tru Western is a Floral Woody Musk fragrance for women. Top notes are Bergamot and Lemon; middle notes are Rose, Magnolia and Violet; base notes are Sandalwood, Amber, Caramel, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21099.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Magnolia",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Amber",
+      "Caramel",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jeanne Arthes JS Magnetic Power"
+    },
+    {
+      "name": "Amouage Beach Hut Man"
+    },
+    {
+      "name": "Issey Miyake L’Eau Super Majeure d’Issey"
+    },
+    {
+      "name": "Moresque Amber Arabesque"
+    },
+    {
+      "name": "Montblanc Individuel"
+    },
+    {
+      "name": "Dior Gris Dior"
+    },
+    {
+      "name": "Creed Eladaria"
+    },
+    {
+      "name": "Snif Berry Styles"
+    },
+    {
+      "name": "Lattafa Perfumes Velvet Oud"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle Iris Absolu"
+    },
+    {
+      "name": "Britney Spears Blissful Fantasy"
+    },
+    {
+      "name": "Akro Glow"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

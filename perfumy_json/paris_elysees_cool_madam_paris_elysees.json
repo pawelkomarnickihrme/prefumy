@@ -1,0 +1,254 @@
+{
+  "perfumeName": "Cool Madam Paris Elysees",
+  "brand": "Paris Elysees",
+  "description": "Cool Madam by Paris Elysees is a Chypre fragrance for women. Cool Madam was launched in 2016. Top notes are Orange and Tangerine; middle notes are Turkey Red Rose, Jasmine, Mimosa and Ylang-Ylang; base notes are Patchouli, Vetiver, White Musk and Vanille.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56404.jpg",
+  "rating": 3.98,
+  "ratingCount": 51,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Turkey Red Rose",
+      "Jasmine",
+      "Mimosa",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vetiver",
+      "White Musk",
+      "Vanille"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lush Time of the Season"
+    },
+    {
+      "name": "Rasasi Hawas Elixir"
+    },
+    {
+      "name": "Jovoy Paris Remember Me"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Lattafa Perfumes Ramz Lattafa Silver"
+    },
+    {
+      "name": "Lush Chelsea Morning"
+    },
+    {
+      "name": "Anfar London Date Nights"
+    },
+    {
+      "name": "Amouage Overture Man"
+    },
+    {
+      "name": "Evody Parfums Cuir Blanc"
+    },
+    {
+      "name": "Lush The Bee's Knees"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Infinite"
+    },
+    {
+      "name": "Anfar 1950 Artisan Blu"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ilía Secreto",
+      "brand": "Natura"
+    },
+    {
+      "name": "Luna",
+      "brand": "Natura"
+    },
+    {
+      "name": "Cecita",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Crazy Feelings",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Elysée",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Cuté",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Billion Woman Love",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Animale",
+      "brand": "Animale"
+    },
+    {
+      "name": "Petit Bisou",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Far Away Infinity",
+      "brand": "Avon"
+    },
+    {
+      "name": "Glamour",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Cabotine",
+      "brand": "Grès"
+    },
+    {
+      "name": "Eternity",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Far Away Gold",
+      "brand": "Avon"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Essencial Feminino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Floratta Fleur d' Éclipse",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Madame Isabelle",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Rhea",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Coco Mademoiselle Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Effie",
+      "brand": "Thera Cosmeticos"
+    },
+    {
+      "name": "Eudora Eau de Parfum",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Make B Barroco Tropical",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "La Petite Fleur Romantique",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Miss Dior 2012",
+      "brand": "Dior"
+    },
+    {
+      "name": "Madeiras do Brasil",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Imensi",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Night Love",
+      "brand": "Kiss New York"
+    },
+    {
+      "name": "La Petite Fleur Blanche",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "VF Choices",
+      "brand": "We Pink"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 7,
+    "moderate": 18,
+    "longLasting": 3,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 17,
+    "moreFemale": 6,
+    "unisex": 6,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 9,
+    "excellentQuality": 17,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 52.0,
+    "spring": 100.0,
+    "summer": 52.0,
+    "fall": 68.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 84.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 7,
+    "moderate": 20,
+    "strong": 3,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "So good. Very similar to Coco Mademoiselle!",
+    "I must have received one with a batch problem. The first whiff is of ordinary 70% alcohol. 2 minutes later, I start to smell a floral fragrance. Despite everything, it's very good, fresh, non-invasive and with a light tart background, but it's very intimate, only those close to you will feel it and it lasts for 4 hours... it's a weaker EDT, but you can abuse sprays without fear to prolong the sensation of perfuming. I think I received a bottle with batch problems, but the performance is within the range of an EDT or a weaker cologne (almost a bodysplash). It smells really nice, and my wife and daughter use it every day. As it's cheap... it's worth it.",
+    "I don't know the inspiration to compare similarities (Coco Mademoiselle - Chanel), but I think I'd prefer \"Nº5\", which is saltier, because I thought the patchouli note bothered me a bit. I found it drying, probably because I tried it in the heat. But as it develops on my skin, this note settles down and I feel more comfortable, but it's a pity it doesn't last long."
+  ]
+}

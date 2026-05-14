@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Dark Oud Prince War",
+  "brand": "Prince War",
+  "description": "Dark Oud by Prince War is a Woody Floral Musk fragrance for women and men. Top notes are Rose and Musk; middle notes are Agarwood (Oud), Patchouli and Orange; base notes are Agarwood (Oud), Rose and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65655.jpg",
+  "rating": 2.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Musk"
+    ],
+    "heartNotes": [
+      "Agarwood (Oud)",
+      "Patchouli",
+      "Orange"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Rose",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Anna Sui Anna Sui"
+    },
+    {
+      "name": "Afnan 9am Dive"
+    },
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Tom Ford Noir Extreme Parfum"
+    },
+    {
+      "name": "Kayali Fragrances Utopia Vanilla Coco 21"
+    },
+    {
+      "name": "Oakcha That Girl | Viral Vanilla"
+    },
+    {
+      "name": "Vilhelm Parfumerie 125th & Bloom"
+    },
+    {
+      "name": "Snif Extra Whip"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Bath & Body Works Inner Angel"
+    },
+    {
+      "name": "Carthusia Tuberosa"
+    },
+    {
+      "name": "Federico Cantelli Exclusive Collection Gourmand Power"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,217 @@
+{
+  "perfumeName": "L'Executif George Kordahi",
+  "brand": "George Kordahi",
+  "description": "L'Executif by George Kordahi is a Woody Aromatic fragrance for men. Top notes are Cardamom, Bergamot and Pink Pepper; middle notes are Cedar, Patchouli and Amber; base notes are Tonka Bean, Oakmoss and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.31665.jpg",
+  "rating": 4.46,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Bergamot",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "Patchouli",
+      "Amber"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Oakmoss",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nasomatto Sadonaso"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Mondo Mondo Doll"
+    },
+    {
+      "name": "Zoologist Perfumes Civet"
+    },
+    {
+      "name": "Chanel Bleu de Chanel"
+    },
+    {
+      "name": "Le Labo Gaiac 10 Tokyo"
+    },
+    {
+      "name": "Afnan Supremacy Not Only Intense"
+    },
+    {
+      "name": "Prada Prada Paradoxe Virtual Flower"
+    },
+    {
+      "name": "Lattafa Perfumes Liam"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Opium Pour Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Egoiste",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Jubilation XXV Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Pi",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "L'Instant de Guerlain pour Homme",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "L'Instant de Guerlain pour Homme Eau Extreme",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "CH Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "L’Homme Idéal Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Versace Man",
+      "brand": "Versace"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Gucci pour Homme (2003)",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Jaipur Homme",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Body Kouros",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Eclat Sport",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Eclat Homme Sport",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Baheej",
+      "brand": "Asgharali"
+    },
+    {
+      "name": "Temperament",
+      "brand": "Franck Olivier"
+    },
+    {
+      "name": "Fatih Sultan Mehmed",
+      "brand": "Fort Manle"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 4,
+    "eternal": 4,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 100.0,
+    "summer": 25.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 75.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 6,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

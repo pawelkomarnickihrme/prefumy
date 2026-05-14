@@ -1,0 +1,124 @@
+{
+  "perfumeName": "Notti Del Golfo Officine del Profumo",
+  "brand": "Officine del Profumo",
+  "description": "Notti Del Golfo by Officine del Profumo is a Leather fragrance for women. Top notes are Saffron, Artemisia and Lemon; middle notes are Iris and Jasmine; base notes are Patchouli, Sandalwood, Leather and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34466.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Artemisia",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Sandalwood",
+      "Leather",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Brown Girl Jane Chalet"
+    },
+    {
+      "name": "By Kilian Rolling in Love"
+    },
+    {
+      "name": "Hanae Mori HiM"
+    },
+    {
+      "name": "Maison Martin Margiela Sailing Day"
+    },
+    {
+      "name": "Maison Martin Margiela Jazz Club"
+    },
+    {
+      "name": "Aromatix X French Avenue X Xandal"
+    },
+    {
+      "name": "Tom Ford Black Orchid Reserve"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    },
+    {
+      "name": "Louis Vuitton L’Immensité"
+    },
+    {
+      "name": "Maison Martin Margiela Coffee Break"
+    },
+    {
+      "name": "Arabiyat Prestige Mahd Al Dhahab"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "A Corps Cuivre",
+      "brand": "Molinard"
+    },
+    {
+      "name": "Gozo",
+      "brand": "Jeroboam"
+    },
+    {
+      "name": "Private Label",
+      "brand": "Jovoy Paris"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

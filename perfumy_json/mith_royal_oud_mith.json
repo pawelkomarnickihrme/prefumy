@@ -1,0 +1,218 @@
+{
+  "perfumeName": "Royal Oud Mith",
+  "brand": "Mith",
+  "description": "Royal Oud by Mith is a Woody fragrance for women and men. Royal Oud was launched in 2022. Top notes are Green Tea, Cardamom, Bergamot and Lemon; middle notes are Suede, Patchouli, Orris and Papyrus; base notes are Agarwood (Oud), Palisander Rosewood, Sandalwood, Oakmoss, Incense and Tobacco.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80021.jpg",
+  "rating": 4.5,
+  "ratingCount": 18,
+  "notes": {
+    "topNotes": [
+      "Green Tea",
+      "Cardamom",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Suede",
+      "Patchouli",
+      "Orris",
+      "Papyrus"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Palisander Rosewood",
+      "Sandalwood",
+      "Oakmoss",
+      "Incense",
+      "Tobacco"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Rasasi Hawas Kobra"
+    },
+    {
+      "name": "Cum Cura Ignis"
+    },
+    {
+      "name": "Hekayat Attar GENZEE MARSHMALLOW"
+    },
+    {
+      "name": "Byredo Blanche"
+    },
+    {
+      "name": "Jo Milano Paris Game of Spades Full House"
+    },
+    {
+      "name": "Rasasi Shuhrah Pour Homme"
+    },
+    {
+      "name": "Estée Lauder SpellBound"
+    },
+    {
+      "name": "Elie Saab Le Parfum Bridal"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Hermès Elixir des Merveilles"
+    },
+    {
+      "name": "Parfums de Marly Castley"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Cherry Syrup",
+      "brand": "Proad"
+    },
+    {
+      "name": "Blue Wood",
+      "brand": "Mith"
+    },
+    {
+      "name": "Oud & Black Tea",
+      "brand": "Mith"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Reflection Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Mystery For Him",
+      "brand": "Mith"
+    },
+    {
+      "name": "Althaïr",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Crystal Flower",
+      "brand": "Mith"
+    },
+    {
+      "name": "Green Sandalwood",
+      "brand": "Mith"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Golden Oud",
+      "brand": "Mith"
+    },
+    {
+      "name": "One Fine Day",
+      "brand": "Mith"
+    },
+    {
+      "name": "Side Effect",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Jazz Club",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Wulóng Chá",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Winter Palace",
+      "brand": "Memo Paris"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Oud Save The King",
+      "brand": "Atkinsons"
+    },
+    {
+      "name": "Opium Pour Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Kalemat",
+      "brand": "Arabian Oud"
+    },
+    {
+      "name": "Oud Wood Parfum",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Wirtaner",
+      "brand": "Tiziana Terenzi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 10,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 7,
+    "moreMale": 5,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 7,
+    "excellentQuality": 6,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 84.6154,
+    "summer": 30.7692,
+    "fall": 84.6154,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 92.3077,
+    "night": 92.3077,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 5,
+    "strong": 8,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

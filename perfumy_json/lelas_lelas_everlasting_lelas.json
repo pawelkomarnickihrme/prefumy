@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Lelas Everlasting LELAS",
+  "brand": "LELAS",
+  "description": "Lelas Everlasting by LELAS is a Aromatic fragrance for men. Lelas Everlasting was launched in 2019. Top notes are Bergamot, Lemon, Lavender and Basil; middle notes are Geranium, Cloves, Apple and Cinnamon; base notes are Cedar, Patchouli, Oakmoss, Labdanum, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62114.jpg",
+  "rating": 4.83,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Lavender",
+      "Basil"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Cloves",
+      "Apple",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli",
+      "Oakmoss",
+      "Labdanum",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Aquolina Pink Sugar"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Parfum"
+    },
+    {
+      "name": "Gulf Orchid Exotic Oud"
+    },
+    {
+      "name": "Bon Parfumeur 502 Iris Cartagena"
+    },
+    {
+      "name": "Dossier Woody Chestnut"
+    },
+    {
+      "name": "Louis Vuitton Fantasmagory"
+    },
+    {
+      "name": "Floris White Rose"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Juicy Couture Viva la Juicy Gold Couture"
+    },
+    {
+      "name": "Lattafa Perfumes Nebras"
+    },
+    {
+      "name": "Phenom Crème de Santal"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Lelas Eclat de Lelas",
+      "brand": "LELAS"
+    },
+    {
+      "name": "Sedley",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Eau Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Layton",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Prada L'Homme",
+      "brand": "Prada"
+    },
+    {
+      "name": "L’Homme Idéal Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Armani Code Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Paradigme",
+      "brand": "Prada"
+    },
+    {
+      "name": "Crazy For Oud",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Moustache Eau de Parfum",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Gucci Guilty Absolute",
+      "brand": "Gucci"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Opulent Shaik Classic No 77",
+      "brand": "Shaik"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 4,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 40.0,
+    "spring": 100.0,
+    "summer": 40.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

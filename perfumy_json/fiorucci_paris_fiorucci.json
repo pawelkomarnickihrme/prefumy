@@ -1,0 +1,232 @@
+{
+  "perfumeName": "Paris Fiorucci",
+  "brand": "Fiorucci",
+  "description": "Paris by Fiorucci is a Oriental Floral fragrance for women. Paris was launched in 2015. Top notes are Rose, Osmanthus and Bergamot; middle notes are Ylang-Ylang, Orange Blossom and Jasmine; base notes are Vanilla, Amber, Benzoin, Pink Pepper and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34256.jpg",
+  "rating": 3.47,
+  "ratingCount": 109,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Osmanthus",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Orange Blossom",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Benzoin",
+      "Pink Pepper",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Louis Vuitton L’Immensité"
+    },
+    {
+      "name": "Maison Martin Margiela Coffee Break"
+    },
+    {
+      "name": "Arabiyat Prestige Mahd Al Dhahab"
+    },
+    {
+      "name": "Britney Spears Electric Fantasy"
+    },
+    {
+      "name": "Atkinsons Mint & Tonic"
+    },
+    {
+      "name": "Masaki Matsushima Masaki Shiro"
+    },
+    {
+      "name": "Orto Parisi Boccanera"
+    },
+    {
+      "name": "Dolce&Gabbana My Devotion Eau de Parfum Intense"
+    },
+    {
+      "name": "Maison Alhambra Jean Lowe Azure"
+    },
+    {
+      "name": "Jouissance En Plein Air"
+    },
+    {
+      "name": "Orto Parisi Bergamask"
+    },
+    {
+      "name": "Guerlain Herbes Troublantes"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Egeo Dolce",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Far Away Infinity",
+      "brand": "Avon"
+    },
+    {
+      "name": "Floratta in Blue",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Coffee Woman Seduction",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Nuit Rose",
+      "brand": "Fiorucci"
+    },
+    {
+      "name": "Cecita",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Egeo Choc",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Billion Woman Love",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Floratta in Rose",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Humor 1",
+      "brand": "Natura"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Majestic",
+      "brand": "Fiorucci"
+    },
+    {
+      "name": "Luna",
+      "brand": "Natura"
+    },
+    {
+      "name": "Glamour",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Linda",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Essencial Exclusivo",
+      "brand": "Natura"
+    },
+    {
+      "name": "Capricho Rock",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Thaty",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Bellflower Tangerine Pink Pepper",
+      "brand": "Korres"
+    },
+    {
+      "name": "Savana Style",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Rose in Paris Rica de Marre",
+      "brand": "Vult"
+    },
+    {
+      "name": "La Vida",
+      "brand": "Ciclo Cosmeticos"
+    },
+    {
+      "name": "Cupcake Me Napolitano Chic",
+      "brand": "L acqua Di Fiori"
+    },
+    {
+      "name": "Style Pleasures",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Paris for Her",
+      "brand": "Rammstein"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 11,
+    "moderate": 25,
+    "longLasting": 6,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 15,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 10,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 90.3226,
+    "spring": 48.3871,
+    "summer": 16.129,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 74.1935,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 7,
+    "moderate": 25,
+    "strong": 10,
+    "enormous": 6,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Sold only in Brazil. Median fixation. It seems the perfume La Vie Est Belle by Lancôme.",
+    "Don't be fooled by the price and the brand, this little heart has a wonderful scent! Sweet in just the right way, Paris is reminiscent of La Vie Est Belle, but the similarities are only in inspiration. It doesn't have that sweetly burning note of La Vie, and I find Paris much more wearable, since I'm not so keen on gourmand perfumes. It's my go-to perfume at home, the hold is great and although it doesn't project as much after a while, the warm scent stays with me all day. The evolution is very cozy. I abuse it mercilessly, it won me over!",
+    "It's a good perfume, but it's not as close to a la vie as many out there. The fixation is surprising for the price it's charged, it's very long-lasting and has a lot of projection. For those who want a more faithful countertype, there are better ones out there in terms of proximity to fragrance, but as for the perfume itself, you can bet you won't regret it!!!",
+    "very similar to la vie est belle, i was really surprised by this super well made counter type. the difference is that paris is spicy and hot, while la vie is fresher. those who can't afford la vie can buy paris without fear and they won't regret it, the cost benefit is good, the hold and protection are also great for one that costs 49.90. it lasted around 6 to 7 hrs on me."
+  ]
+}

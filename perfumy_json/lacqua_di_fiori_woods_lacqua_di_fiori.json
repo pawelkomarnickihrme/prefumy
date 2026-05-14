@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Woods L'acqua Di Fiori",
+  "brand": "L'acqua di Fiori",
+  "description": "Woods by L'acqua Di Fiori is a Woody fragrance for women. Woods was launched in 2011. Top notes are Bergamot, Cardamom and Carnation; middle notes are Rose and Violet; base notes are Sandalwood, Cedar and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25371.jpg",
+  "rating": 4.12,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Cardamom",
+      "Carnation"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cedar",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba"
+    },
+    {
+      "name": "Scents of Wood Mycelium in Chestnut"
+    },
+    {
+      "name": "Bond No 9 Saks Fifth Avenue for Her"
+    },
+    {
+      "name": "Pepe Jeans London Addictive Indulgence For Her"
+    },
+    {
+      "name": "Maison Alhambra Cerulean Blue"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2025"
+    },
+    {
+      "name": "Azzaro The Most Wanted"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Maison Alhambra Minérale"
+    },
+    {
+      "name": "Tauer Perfumes 05 Incense Extreme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Malbec",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Malbec Noir",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Exclusivo",
+      "brand": "Natura"
+    },
+    {
+      "name": "Alfazema Provençal",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Night Runner",
+      "brand": "L'acqua Di Fiori"
+    },
+    {
+      "name": "Humor 2",
+      "brand": "Natura"
+    },
+    {
+      "name": "Humor 6 Paz e Humor",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Floriental",
+      "brand": "L'acqua Di Fiori"
+    },
+    {
+      "name": "Luna",
+      "brand": "Natura"
+    },
+    {
+      "name": "Dimitri",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "310 For Men",
+      "brand": "L'acqua Di Fiori"
+    },
+    {
+      "name": "Limão Siciliano",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Kaiak Pulso",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kaiak Urbe",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Madeiras",
+      "brand": "Natura"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Acqua Fresca",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Vetiver Root Green Tea Cedarwood",
+      "brand": "Korres"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "S Deo Colonia",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Caminho das Aguas Sombra da Arvore Madeiras",
+      "brand": "Jequiti"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 83.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

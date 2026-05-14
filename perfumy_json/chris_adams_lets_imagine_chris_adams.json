@@ -1,0 +1,148 @@
+{
+  "perfumeName": "Let's Imagine Chris Adams",
+  "brand": "Chris Adams",
+  "description": "Let's Imagine by Chris Adams is a Aromatic fragrance for men. Top note is Cinnamon; middle note is Lavender; base notes are Tonka Bean, Vanilla, Sandalwood, Patchouli, Musk and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33085.jpg",
+  "rating": 3.83,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Cinnamon"
+    ],
+    "heartNotes": [
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vanilla",
+      "Sandalwood",
+      "Patchouli",
+      "Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Akro Ink"
+    },
+    {
+      "name": "Penhaligon's Daphne Bouquet"
+    },
+    {
+      "name": "Ariana Grande Moonlight Body Mist"
+    },
+    {
+      "name": "Demeter Fragrance Sweet Pea"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Voyage"
+    },
+    {
+      "name": "Maison Martin Margiela Lipstick On"
+    },
+    {
+      "name": "Marc-Antoine Barrois Ganymede"
+    },
+    {
+      "name": "Penhaligon's Juniper Sling"
+    },
+    {
+      "name": "Givenchy Gentleman Society Eau de Parfum Ambrée"
+    },
+    {
+      "name": "Nusuk Falak"
+    },
+    {
+      "name": "Floral Street Black Lotus"
+    },
+    {
+      "name": "Tom Ford Noir de Noir"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "9pm",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Le Male Elixir",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Nautica Voyage",
+      "brand": "Nautica"
+    },
+    {
+      "name": "Halloween Man X",
+      "brand": "Halloween"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Armand Basi Homme",
+      "brand": "Armand Basi"
+    },
+    {
+      "name": "212 Sexy Men",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 2,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

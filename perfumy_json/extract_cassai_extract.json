@@ -1,0 +1,124 @@
+{
+  "perfumeName": "Cassai Extract",
+  "brand": "Extract",
+  "description": "Cassai by Extract is a fragrance for women. Cassai was launched in 2022. Top notes are Freesia, Green Apple and Black Pepper; middle notes are Violet, Heliotrope and Jasmine; base notes are Sandalwood, Powdery Notes and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83302.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Freesia",
+      "Green Apple",
+      "Black Pepper"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Heliotrope",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Powdery Notes",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Babycat"
+    },
+    {
+      "name": "Mauboussin Mauboussin Homme"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Hellenist À l’Ombre d'Artémis"
+    },
+    {
+      "name": "Salle Privée Le Temps Perdu"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Maison Alhambra Jean Lowe Azure"
+    },
+    {
+      "name": "Van Cleef & Arpels Gardenia Petale"
+    },
+    {
+      "name": "French Connection UK 3 Him"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Sorce A Witch's Valentine"
+    },
+    {
+      "name": "Jimmy Choo I Want Choo"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Lacoste Pour Femme Legere",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "She Was An Anomaly",
+      "brand": "Etat Libre d Orange"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

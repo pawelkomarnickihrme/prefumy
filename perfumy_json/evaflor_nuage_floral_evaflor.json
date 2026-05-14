@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Nuage Floral Evaflor",
+  "brand": "Evaflor",
+  "description": "Nuage Floral by Evaflor is a Floral Green fragrance for women. Top notes are Lemon and Green Leaves; middle notes are Jasmine, Rose and Freesia; base notes are Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22261.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Green Leaves"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Rose",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Parfums de Marly Valero"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Tocca Stella"
+    },
+    {
+      "name": "Aaron Terence Hughes Supernova"
+    },
+    {
+      "name": "Massimo Dutti Black Evening"
+    },
+    {
+      "name": "BDK Parfums Oud Abramad"
+    },
+    {
+      "name": "Naomi Goodsir Iris Cendre"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium Over Red"
+    },
+    {
+      "name": "Liz Claiborne Mambo for Men"
+    },
+    {
+      "name": "d'Annam Strawberry Mochi"
+    },
+    {
+      "name": "Atralia Elixir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

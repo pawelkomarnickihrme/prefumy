@@ -1,0 +1,225 @@
+{
+  "perfumeName": "Flibustier Galimard",
+  "brand": "Galimard",
+  "description": "Flibustier by Galimard is a Aromatic Fougere fragrance for men. Top notes are Lavender, Bergamot and Amalfi Lemon; middle notes are Cinnamon, Patchouli and Nutmeg; base notes are Amber, Vanille, Vetiver and oak moss. Flibustier opens with notes of bergamot, lemon and lavender. The heart of the perfume is composed of cinnamon, nutmeg nuts and patchouli, while the base features amber, moss, vanilla and vetiver. Available as EDT and EDP.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.10708.jpg",
+  "rating": 4.1,
+  "ratingCount": 48,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Bergamot",
+      "Amalfi Lemon"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Patchouli",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanille",
+      "Vetiver",
+      "oak moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Coco Mademoiselle Intense"
+    },
+    {
+      "name": "BORNTOSTANDOUT® No Labels"
+    },
+    {
+      "name": "Miller Harris Oud Éclat"
+    },
+    {
+      "name": "Frederic Malle L'Eau d'Hiver"
+    },
+    {
+      "name": "Dior Miss Dior Parfum (2024)"
+    },
+    {
+      "name": "19-69 Miami Blue"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Shaikh Mohd Saeed Wadi Al Muluk Silver Elixir"
+    },
+    {
+      "name": "Dior Dior Homme Parfum 2025"
+    },
+    {
+      "name": "Régime des Fleurs Chloë Sevigny Little Flower"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Zoologist Perfumes Tyrannosaurus Rex"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Yatagan",
+      "brand": "Caron"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "M7",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Jubilation XXV Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "L'Instant de Guerlain pour Homme",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Le 3e Homme de Caron",
+      "brand": "Caron"
+    },
+    {
+      "name": "Bel Ami",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Vetiver",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Grey Flannel",
+      "brand": "Geoffrey Beene"
+    },
+    {
+      "name": "Declaration",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Egoiste",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Heritage Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Habit Rouge Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Antaeus",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Bel Canto",
+      "brand": "Galimard"
+    },
+    {
+      "name": "Armani Eau Pour Homme",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Envy for Men",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Opium Pour Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "LP No 9 for Men",
+      "brand": "Penhaligon s"
+    },
+    {
+      "name": "Activist",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "Cravache 2007",
+      "brand": "Robert Piguet"
+    },
+    {
+      "name": "Prada",
+      "brand": "Prada"
+    },
+    {
+      "name": "Alien Man",
+      "brand": "Mugler"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 4,
+    "longLasting": 11,
+    "eternal": 11,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 5,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 3,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 56.25,
+    "summer": 25.0,
+    "fall": 93.75,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 3,
+    "strong": 17,
+    "enormous": 11,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "EDP version: Imagine one of the secretly visited, hidden smoky bars in Cuba. Everyone who is a citizen knows that you can get and organize everything there. The stuff, the girl, the dirty job. You enter the door and you feel stuffy stillness in the air cut timidly by two, large dilapidated filthy fans. Music is quietly soaking and the matcho men with their faces asking for a decent razor sitting curtly in their large deep armchairs and tough chairs. And there among others, sits the Matcho. The boss among bosses. Smoking his large, best in class cigar. Drinking his rum. Not speaking a word. And wearing Flibustier, pirating his city.",
+    "Flibustier is very warm, smoky, and spicy. Galimard's amber accord features a very strong smoky element, and it's all over this one. The scent ends up smoky and sweet, with the spices and patchouli strong in the drydown - if you're a patchouli lover, you'll love this. So, sweet/smoky/spicy - a total win for me. The price is amazingly low and the quality is high, longevity is great and the sillage fills my apartment. Galimard makes some damned fine scents. P.S. The translation of \"Flibustier\" is \"Pirate.\" Has nothing to do with politics or speeches. Yaaaar!",
+    "Flibustier is hard to describe, even though it has a simple pyramid and distinctive notes. The combination of all the notes is wonderful, they complement each other, nothing stands out too much. Certain aspects remind me of Opium pour Homme EdT indeed, less light, and no fruity aspects. Think of Obsession for Men mixed with Opium pour Homme, with a smooth but not too sweet cinnamon note, balanced with earthy patchouli, and a nice amber/vanilla base. It has become one of my favourites, longevity and sillage are decent, and the price is unbeatable. If you can spend some more bucks, try the Eau de Parfum version.",
+    "Flibustier is hard to describe, even though it has a simple pyramid and distinctive notes. The combination of all the notes is wonderful, they complement each other, nothing stands out too much. Certain aspects remind me of Opium pour Homme EdT indeed, less light, and no fruity aspects. Think of Obsession for Men mixed with Opium pour Homme, with a smooth but not too sweet cinnamon note, balanced with earthy patchouli, and a nice amber/vanilla base. It has become one of my favourites, longevity and sillage are decent, and the price is unbeatable. If you can spend some more bucks, try the Eau de Parfum version.",
+    "Flibustier is very warm, smoky, and spicy. Galimard's amber accord features a very strong smoky element, and it's all over this one. The scent ends up smoky and sweet, with the spices and patchouli strong in the drydown - if you're a patchouli lover, you'll love this. So, sweet/smoky/spicy - a total win for me. The price is amazingly low and the quality is high, longevity is great and the sillage fills my apartment. Galimard makes some damned fine scents. P.S. The translation of \"Flibustier\" is \"Pirate.\" Has nothing to do with politics or speeches. Yaaaar!",
+    "EDP version: Imagine one of the secretly visited, hidden smoky bars in Cuba. Everyone who is a citizen knows that you can get and organize everything there. The stuff, the girl, the dirty job. You enter the door and you feel stuffy stillness in the air cut timidly by two, large dilapidated filthy fans. Music is quietly soaking and the matcho men with their faces asking for a decent razor sitting curtly in their large deep armchairs and tough chairs. And there among others, sits the Matcho. The boss among bosses. Smoking his large, best in class cigar. Drinking his rum. Not speaking a word. And wearing Flibustier, pirating his city."
+  ]
+}

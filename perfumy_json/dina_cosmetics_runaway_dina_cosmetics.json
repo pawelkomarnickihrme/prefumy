@@ -1,0 +1,107 @@
+{
+  "perfumeName": "Runaway Dina Cosmetics",
+  "brand": "Dina Cosmetics",
+  "description": "Runaway by Dina Cosmetics is a Woody Aromatic fragrance for men. Top notes are Green Notes and Spicy Notes; middle notes are Cedar and Patchouli; base note is Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20674.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Green Notes",
+      "Spicy Notes"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Mallow Maddnes"
+    },
+    {
+      "name": "Afnan Lynked Freedom"
+    },
+    {
+      "name": "Dossier Ambery Cherry"
+    },
+    {
+      "name": "Tonino Lamborghini Ginevra White Angel"
+    },
+    {
+      "name": "Le Labo Another 13"
+    },
+    {
+      "name": "Adidas Get Comfy"
+    },
+    {
+      "name": "Orientica Premium Amber Rouge"
+    },
+    {
+      "name": "Marissa Zappas Annabel's Birthday Cake"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Camille Leguay L'Arbre du Monde"
+    },
+    {
+      "name": "Giorgio Armani Armani Prive Vert Malachite"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

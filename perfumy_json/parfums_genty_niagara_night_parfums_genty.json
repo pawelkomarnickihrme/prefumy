@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Niagara Night Parfums Genty",
+  "brand": "Parfums Genty",
+  "description": "Niagara Night by Parfums Genty is a Oriental Floral fragrance for women. Top notes are Mandarin Orange, Lemon, Lime and Black Currant; middle notes are Carnation, Tuberose, Rose and Jasmine; base notes are Sandalwood, Amber, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51125.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Lemon",
+      "Lime",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Carnation",
+      "Tuberose",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Amber",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Bath & Body Works Cereal Milk Soft Serve"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Bath & Body Works Winter Candy Apple"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Vanilla Dunes"
+    },
+    {
+      "name": "Lush Milky Bath"
+    },
+    {
+      "name": "Ard Al Zaafaran Midnight Oud"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir Absolu"
+    },
+    {
+      "name": "Clive Christian Iconic Feminine"
+    },
+    {
+      "name": "The 7 Virtues Santal Vanille"
+    },
+    {
+      "name": "Vince Camuto Divina"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

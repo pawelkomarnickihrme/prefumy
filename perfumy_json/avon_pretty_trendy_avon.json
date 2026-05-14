@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Pretty Trendy Avon",
+  "brand": "Avon",
+  "description": "Pretty Trendy by Avon is a Floral fragrance for women. Pretty Trendy was launched in 2013. Top notes are Raspberry Leaf and Freesia; middle notes are Jasmine and Lily; base note is Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25495.jpg",
+  "rating": 3.7,
+  "ratingCount": 87,
+  "notes": {
+    "topNotes": [
+      "Raspberry Leaf",
+      "Freesia"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Lily"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    },
+    {
+      "name": "Givenchy Irresistible Givenchy"
+    },
+    {
+      "name": "Michael Malul London Zest+Vetiver"
+    },
+    {
+      "name": "Rare Beauty Rare"
+    },
+    {
+      "name": "Le Chameau Arabia Al Oud"
+    },
+    {
+      "name": "Jaguar Jaguar For Men Oud"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba"
+    },
+    {
+      "name": "Scents of Wood Mycelium in Chestnut"
+    },
+    {
+      "name": "Bond No 9 Saks Fifth Avenue for Her"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Pretty Fabulous",
+      "brand": "Avon"
+    },
+    {
+      "name": "Avon Luck for Her",
+      "brand": "Avon"
+    },
+    {
+      "name": "Pretty Rockin'",
+      "brand": "Avon"
+    },
+    {
+      "name": "Little Black Dress",
+      "brand": "Avon"
+    },
+    {
+      "name": "Parisian Chic",
+      "brand": "Avon"
+    },
+    {
+      "name": "Ultra Sexy",
+      "brand": "Avon"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Today",
+      "brand": "Avon"
+    },
+    {
+      "name": "Attraction",
+      "brand": "Avon"
+    },
+    {
+      "name": "Secret Fantasy",
+      "brand": "Avon"
+    },
+    {
+      "name": "Love Potion",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Incandessence",
+      "brand": "Avon"
+    },
+    {
+      "name": "City Rush for Her",
+      "brand": "Avon"
+    },
+    {
+      "name": "Avon Sensuelle",
+      "brand": "Avon"
+    },
+    {
+      "name": "Pretty Magical",
+      "brand": "Avon"
+    },
+    {
+      "name": "Premiere Luxe",
+      "brand": "Avon"
+    },
+    {
+      "name": "Tomorrow",
+      "brand": "Avon"
+    },
+    {
+      "name": "Femme",
+      "brand": "Avon"
+    },
+    {
+      "name": "Nina",
+      "brand": "Nina Ricci"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Silky Soft Musk",
+      "brand": "Avon"
+    },
+    {
+      "name": "Jardin d Antalya",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Bare Vanilla",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "Signorina Misteriosa",
+      "brand": "Salvatore Ferragamo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 12,
+    "moderate": 12,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 11,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 5,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 80.5556,
+    "summer": 55.5556,
+    "fall": 72.2222,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 16.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 12,
+    "moderate": 16,
+    "strong": 4,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

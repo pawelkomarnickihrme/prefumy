@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Voyage Ninel Perfume",
+  "brand": "Ninel Perfume",
+  "description": "Voyage by Ninel Perfume is a Floral fragrance for women. Voyage was launched in 2015. Top notes are Reseda, Sage and Mandarin Orange; middle notes are Peach Blossom, Nectarine, Wild Rose, Cyclamen and Hyacinth; base notes are White Cedar Extract, Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45900.jpg",
+  "rating": 3.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Reseda",
+      "Sage",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Peach Blossom",
+      "Nectarine",
+      "Wild Rose",
+      "Cyclamen",
+      "Hyacinth"
+    ],
+    "baseNotes": [
+      "White Cedar Extract",
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Infinite Beauty Little Black Dress"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Flirt"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Atralia Absolute Chill"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Risala Elite Aroosat Al Arab"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Ninel No 24",
+      "brand": "Ninel Perfume"
+    },
+    {
+      "name": "Weekend for Women",
+      "brand": "Burberry"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

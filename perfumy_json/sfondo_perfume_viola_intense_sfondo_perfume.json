@@ -1,0 +1,101 @@
+{
+  "perfumeName": "Viola Intense Sfondo Perfume",
+  "brand": "Sfondo Perfume",
+  "description": "Viola Intense by Sfondo Perfume is a Chypre Floral fragrance for women and men. Viola Intense was launched in 2018. Top notes are Mint, Green Apple and Lemon; middle notes are Tonka Bean and Geranium; base notes are Vanilla, Oakmoss, Cedar and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52836.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Mint",
+      "Green Apple",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Tonka Bean",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Oakmoss",
+      "Cedar",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Asad Zanzibar"
+    },
+    {
+      "name": "Ex Nihilo Blue Talisman Extrait de Parfum"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Toilette"
+    },
+    {
+      "name": "Parfums de Marly Delina"
+    },
+    {
+      "name": "Juliette Has A Gun Another Oud"
+    },
+    {
+      "name": "Reef Perfumes Reef 33"
+    },
+    {
+      "name": "Creed Absolu Aventus 2025"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Jasmine"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Portals Parfums Void"
+    },
+    {
+      "name": "By Kilian Princess"
+    },
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

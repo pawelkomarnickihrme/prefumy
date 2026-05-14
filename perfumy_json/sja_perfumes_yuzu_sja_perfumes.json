@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Yuzu SJA Perfumes",
+  "brand": "SJA Perfumes",
+  "description": "Yuzu by SJA Perfumes is a Citrus fragrance for women and men. Yuzu was launched in 2021. The nose behind this fragrance is Shatha Alzaabi. Top notes are Yuzu and Bergamot; middle notes are Clove and Turkish Rose; base notes are Sandalwood, Woody Notes, Olibanum and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72137.jpg",
+  "rating": 4.78,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Yuzu",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Clove",
+      "Turkish Rose"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Woody Notes",
+      "Olibanum",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Vilhelm Parfumerie Basilico & Fellini"
+    },
+    {
+      "name": "Gucci The Voice Of The Snake Eau de Parfum"
+    },
+    {
+      "name": "Chanel Gabrielle"
+    },
+    {
+      "name": "Cartier Must de Cartier Pour Homme"
+    },
+    {
+      "name": "Penhaligon's The Tragedy of Lord George"
+    },
+    {
+      "name": "Malbrum Parfums Godspeed"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Khadlaj Perfumes Shiyaaka Snow"
+    },
+    {
+      "name": "John Varvatos Artisan Blu"
+    },
+    {
+      "name": "Lattafa Perfumes Her Confession"
+    },
+    {
+      "name": "Tiziana Terenzi Tughra"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Spicebomb Extreme",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "The One for Men Eau de Parfum",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Prada L'Homme",
+      "brand": "Prada"
+    },
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Prada L'Homme Intense",
+      "brand": "Prada"
+    },
+    {
+      "name": "Layton Exclusif",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Ani",
+      "brand": "Nishane"
+    },
+    {
+      "name": "1 Million Parfum",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Greenley",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Pegasus",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Declaration",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Green Irish Tweed",
+      "brand": "Creed"
+    },
+    {
+      "name": "A*Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Virgin Island Water 2007",
+      "brand": "Creed"
+    },
+    {
+      "name": "Dia Woman",
+      "brand": "Amouage"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Eccelso",
+      "brand": "Profumum Roma"
+    },
+    {
+      "name": "Chance Eau Vive",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 4,
+    "eternal": 6,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 9,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 2,
+    "fair": 7,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 28.5714,
+    "spring": 100.0,
+    "summer": 85.7143,
+    "fall": 57.1429,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 57.1429,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 4,
+    "enormous": 4,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

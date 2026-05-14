@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Jolie Jequiti",
+  "brand": "Jequiti",
+  "description": "Jolie by Jequiti is a Floral Fruity fragrance for women. Jolie was launched in 2019. Top notes are Bergamot, Apple and Pear; middle notes are Vanilla, Peach and Rose; base notes are Amber, Caramel and Coumarin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66615.jpg",
+  "rating": 3.89,
+  "ratingCount": 38,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Apple",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Vanilla",
+      "Peach",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Caramel",
+      "Coumarin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dolce&Gabbana Light Blue Eau Intense Pour Homme"
+    },
+    {
+      "name": "Carolina Herrera Cedar Chic"
+    },
+    {
+      "name": "Clive Christian Jump Up And Kiss Me Hedonistic (2021)"
+    },
+    {
+      "name": "Issey Miyake Nuit d'Issey Polaris"
+    },
+    {
+      "name": "Xerjoff More Than Words"
+    },
+    {
+      "name": "Montale Honey Aoud"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Sonia Sieff Rendez-Vous!"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Donna"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "SweDoft Cambodian Oud"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Luna",
+      "brand": "Natura"
+    },
+    {
+      "name": "Her",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Cuté",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Floratta Flores Secretas",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Viagem Encantada",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Egeo Vanilla Vibe",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Ilía",
+      "brand": "Natura"
+    },
+    {
+      "name": "Egeo Dolce",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Ana Furtado",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Tâmara e Canela",
+      "brand": "Natura"
+    },
+    {
+      "name": "Accordes Harmonia",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Ameixa e Flor de Baunilha",
+      "brand": "Natura"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "212",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Una Infinito",
+      "brand": "Natura"
+    },
+    {
+      "name": "Coconut Passion",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Ma Chérie",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Ilía Secreto",
+      "brand": "Natura"
+    },
+    {
+      "name": "Pur Blanca My Essence",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Rebeca Abravanel",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Surreal Paradise",
+      "brand": "Avon"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 6,
+    "moderate": 13,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 21,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 5,
+    "goodQuality": 8,
+    "excellentQuality": 9,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 57.1429,
+    "spring": 76.1905,
+    "summer": 71.4286,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 10,
+    "moderate": 12,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Two Princess Green Luce Fragrance",
+  "brand": "Luce Fragrance",
+  "description": "Two Princess Green by Luce Fragrance is a Floral fragrance for women. Two Princess Green was launched in 2005. Top notes are Grapefruit, Lime, Lemon and Bergamot; middle notes are Jasmine, Lily-of-the-Valley, Lavender, Clary Sage, Rose and Cyclamen; base notes are Amber, Orris Root and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45391.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Lime",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Lily-of-the-Valley",
+      "Lavender",
+      "Clary Sage",
+      "Rose",
+      "Cyclamen"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Orris Root",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sorce Strings of Light in the Forest"
+    },
+    {
+      "name": "Aesop Above Us, Steorra"
+    },
+    {
+      "name": "Philosophy Amazing Grace Snow Globe"
+    },
+    {
+      "name": "Natalie Noor LAIL"
+    },
+    {
+      "name": "Initio Parfums Prives Power Self"
+    },
+    {
+      "name": "Phebo Bronze"
+    },
+    {
+      "name": "Natalie Noor NOOR"
+    },
+    {
+      "name": "Avatim Açucena"
+    },
+    {
+      "name": "Afnan Supremacy In Heaven"
+    },
+    {
+      "name": "Armaf Club de Nuit Bling"
+    },
+    {
+      "name": "Parfums de Marly Delina Exclusif"
+    },
+    {
+      "name": "Natura Ilía Completa"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

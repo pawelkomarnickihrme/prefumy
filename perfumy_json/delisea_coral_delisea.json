@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Coral Delisea",
+  "brand": "Delisea",
+  "description": "Coral by Delisea is a Citrus fragrance for women. Coral was launched in 2019. Top notes are Buchu or Agathosma, Lemon and Bergamot; middle notes are Lavender, Jasmine and Rose; base notes are Patchouli and Musk. Coral has its origin in the colorful Ricote Valley, located in the Mediterranean Region of Murcia.Getting lost in this idyllic garden is a privilege that takes you back to its Arab past. Our Coral perfume comes from the aroma that emerges when the irrigation ditches and watermills give their water to the citrus trees and other plants of the leafy orchard.The Coral perfume contains fresh citrus fruits like lemon that blend with the cheerful floral notes of rose, jasmine and lavender. Pachuli gives elegance to Coral, our freshest creation.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90644.jpg",
+  "rating": 3.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Buchu or Agathosma",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff XJ 1861 Zefiro"
+    },
+    {
+      "name": "Byredo Inflorescence"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Botanicae Meraki"
+    },
+    {
+      "name": "Le Labo Another 13"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    },
+    {
+      "name": "Imaginary Authors The Language Of Glaciers"
+    },
+    {
+      "name": "Zimaya Mazaaj Infused"
+    },
+    {
+      "name": "Al Haramain Perfumes Junoon"
+    },
+    {
+      "name": "Matiere Premiere Crystal Saffron"
+    },
+    {
+      "name": "By Kilian Vodka on the Rocks"
+    },
+    {
+      "name": "Creed Green Irish Tweed"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

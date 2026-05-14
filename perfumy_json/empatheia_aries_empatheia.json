@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Aries Empatheia",
+  "brand": "Empatheia",
+  "description": "Aries by Empatheia is a Aromatic Fruity fragrance for women and men. This is a new fragrance. Aries was launched in 2024. Aries was created by Andrée Pons and César Mijangos. Top notes are Red Fruits, Brandy and Lavender; middle notes are White Cedar Extract and Leather; base notes are Cacao and Incense.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97536.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Red Fruits",
+      "Brandy",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "White Cedar Extract",
+      "Leather"
+    ],
+    "baseNotes": [
+      "Cacao",
+      "Incense"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Memo Paris Ithaque"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Maison Martin Margiela When the Rain Stops"
+    },
+    {
+      "name": "Chopard Nuit des Rois"
+    },
+    {
+      "name": "Lush Lust"
+    },
+    {
+      "name": "Xerjoff Hayat"
+    },
+    {
+      "name": "Rasasi Shuhrah Pour Homme"
+    },
+    {
+      "name": "Ariana Grande Sweet Like Candy"
+    },
+    {
+      "name": "Clean H2Eau Waterfall"
+    },
+    {
+      "name": "Gucci Gucci Bloom Profumo Di Fiori"
+    },
+    {
+      "name": "Laboratorio Olfattivo Tonkade"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

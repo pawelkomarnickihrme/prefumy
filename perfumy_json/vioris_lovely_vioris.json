@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Lovely Vioris",
+  "brand": "Vioris",
+  "description": "Lovely by Vioris is a Aromatic Spicy fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99585.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Azzaro The Most Wanted"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "Benefit My place or yours Gina"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Montale Infinity"
+    },
+    {
+      "name": "Lush Shade"
+    },
+    {
+      "name": "Barbie Barbie Sirena"
+    },
+    {
+      "name": "ZARKOPERFUME MOLéCULE 234.38"
+    },
+    {
+      "name": "Yves Rocher Pur Desir de Rose"
+    },
+    {
+      "name": "Room 1015 Wavechild"
+    },
+    {
+      "name": "Yves Rocher Pivoine"
+    },
+    {
+      "name": "Patek Maison Luminous Ghost"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Light Blue Eau Intense",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Miu Miu",
+      "brand": "Miu Miu"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

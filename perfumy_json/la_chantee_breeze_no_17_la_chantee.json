@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Breeze No. 17 LA CHANTEE",
+  "brand": "LA CHANTEE",
+  "description": "Breeze No. 17 by LA CHANTEE is a fragrance for men. Breeze No. 17 was launched in 2017. Top notes are Lemon, Orange and Tangerine; middle notes are Orange Blossom, Sage, Eucalyptus and Geranium; base notes are Cedar, Patchouli, Sandalwood, Pine Tree and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49176.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Orange",
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Sage",
+      "Eucalyptus",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli",
+      "Sandalwood",
+      "Pine Tree",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Neroli Portofino"
+    },
+    {
+      "name": "Hermès Eau d'Orange Verte"
+    },
+    {
+      "name": "Parfum d'Empire Aziyade"
+    },
+    {
+      "name": "Mugler Mugler Cologne"
+    },
+    {
+      "name": "Guerlain L’Homme Idéal"
+    },
+    {
+      "name": "Al-Rehab Choco Musk"
+    },
+    {
+      "name": "Cartier Santos de Cartier"
+    },
+    {
+      "name": "Nasomatto Blamage"
+    },
+    {
+      "name": "Mugler Alien Musc Mysterieux"
+    },
+    {
+      "name": "Bath & Body Works Mrs. Claus' Cocktail"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Me Espresso"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Tangerine Vert",
+      "brand": "Miller Harris"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

@@ -1,0 +1,169 @@
+{
+  "perfumeName": "Premio Romano",
+  "brand": "Romano",
+  "description": "Premio by Romano is a Woody Spicy fragrance for men. Premio was launched in 2023. Top notes are Bergamot, Pineapple and Ozonic notes; middle notes are Violet, Clary Sage and Lily of the Valley; base notes are Cedar, Amber and Musk. ROMANO Eau de Parfum Premio is expertly crafted for the classy and mysterious man. It offers a warm and unique fragrance with citrus freshness and spices. The scent opens with invigorating top notes of Bergamot, Ozonic, and Pineapple, followed by elegant heart notes of Muguet, Violet, and Clary Sage, and culminates in a rich base of Cedarwood, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98098.jpg",
+  "rating": 4.14,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Pineapple",
+      "Ozonic notes"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Clary Sage",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Banana Republic Dark Cherry & Amber"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Chopard 1000 Miglia"
+    },
+    {
+      "name": "Dior Dior Homme Parfum 2025"
+    },
+    {
+      "name": "Masque Milano Montecristo"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "AXE Black"
+    },
+    {
+      "name": "Zara Hypnotic Vanilla"
+    },
+    {
+      "name": "Lattafa Perfumes Qaa'ed Intense"
+    },
+    {
+      "name": "Versace The Dreamer"
+    },
+    {
+      "name": "AXE Marine"
+    },
+    {
+      "name": "Diptyque L'Ombre dans l'Eau Solid Perfume"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Prada L'Homme",
+      "brand": "Prada"
+    },
+    {
+      "name": "Grandiose",
+      "brand": "Romano"
+    },
+    {
+      "name": "MYSLF Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Picco",
+      "brand": "Romano"
+    },
+    {
+      "name": "Acqua di Giò Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Qaed Al Fursan Unlimited",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Metro Pulse",
+      "brand": "Romano"
+    },
+    {
+      "name": "Unique",
+      "brand": "Romano"
+    },
+    {
+      "name": "Giovane",
+      "brand": "Romano"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Le Male Elixir",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 5,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 7,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 7,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 62.5,
+    "fall": 37.5,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

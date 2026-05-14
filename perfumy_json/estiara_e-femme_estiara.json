@@ -1,0 +1,228 @@
+{
+  "perfumeName": "E-Femme Estiara",
+  "brand": "Estiara",
+  "description": "E-Femme by Estiara is a Oriental Floral fragrance for women. Top notes are Grapefruit, Lemon, Bergamot, Orange, Melon and Cucumber; middle notes are Orange Blossom, Rose, Jasmine and Cinnamon; base notes are Praline, Patchouli, Amber, Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27735.jpg",
+  "rating": 4.11,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Lemon",
+      "Bergamot",
+      "Orange",
+      "Melon",
+      "Cucumber"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Rose",
+      "Jasmine",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Praline",
+      "Patchouli",
+      "Amber",
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "BDK Parfums Vanille Caviar"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Dirty Rice"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Jorum Studio Healing Berry"
+    },
+    {
+      "name": "Pierre Guillaume Paris L'Eau Guerriere 20"
+    },
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez for Him Bleu Noir"
+    },
+    {
+      "name": "Nest Balinese Coconut Perfume Oil"
+    },
+    {
+      "name": "Rouge Bunny Rouge Embers"
+    },
+    {
+      "name": "Atelier Cologne Cedrat Enivrant"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dirty English for Men",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Aramis",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Shades Wood",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Youth-Dew",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Leather Oudh",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "L'Aventure",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Dreamer The Original Edition",
+      "brand": "Versace"
+    },
+    {
+      "name": "Raghba",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Oud 24 Hours",
+      "brand": "Ard Al Zaafaran"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "CH Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Tres Nuit",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Versace Pour Homme Oud Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Silver",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Havana",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Tabu",
+      "brand": "Dana"
+    },
+    {
+      "name": "Cuba Red",
+      "brand": "Cuba Paris"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "CH",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "CH 2015",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor Rolf"
+    },
+    {
+      "name": "Delices de Cartier Eau Fruitee",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Eudora Deluxe Edition",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Hugo Woman Eau de Parfum",
+      "brand": "Hugo Boss"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 57.1429,
+    "spring": 85.7143,
+    "summer": 71.4286,
+    "fall": 85.7143,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 57.1429,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 2,
+    "strong": 5,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "I Was have it online recently, its for my wife, but suitable for man too, nice parfume, love it",
+    "This Estiara fragrance has a remarkable ressemblance with Carolina Herrera CH 2015. I bought it in India (through the net) and my wife has the real Carolina Herrera CH 2015 at home. Maybe the Estiara fragrance is just a little bit more fresh (a bit more citrusy and a bit lest leatherish) in the opening and middle notes. The base notes of Estiara seem a xerox copy of CH CH 2015. The projection and longevity is a bit better on the Estiara side (?yes?). All in all and forgetting this amazing ressemblance with CH CH 2015, the Estiara fragrance is an awesome EDT and represents an amazing value for money. I bought it for 12 Euros.",
+    "Never thought I'd be the first to write a review for something, but here goes When I first smelled this at a perfume booth in the mall, it reminded me of my love for male colognes. But loving them and wearing them were two totally diferent things, you could imagine my happiness when I found this hidden gem. I feel like everyone will have a different reaction to this perfume. Some might say its very feminine,or extremely manly. But I think it's half and half. The patchouli, musk, and praline give that woody, incensy feel, but the rose, and citrus notes make it feminine. This was my first eau de parfum, so it has a lot of sentimental value to me.",
+    "This Estiara fragrance has a remarkable ressemblance with Carolina Herrera CH 2015. I bought it in India (through the net) and my wife has the real Carolina Herrera CH 2015 at home. Maybe the Estiara fragrance is just a little bit more fresh (a bit more citrusy and a bit lest leatherish) in the opening and middle notes. The base notes of Estiara seem a xerox copy of CH CH 2015. The projection and longevity is a bit better on the Estiara side (?yes?). All in all and forgetting this amazing ressemblance with CH CH 2015, the Estiara fragrance is an awesome EDT and represents an amazing value for money. I bought it for 12 Euros."
+  ]
+}

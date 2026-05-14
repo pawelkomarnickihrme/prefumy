@@ -1,0 +1,207 @@
+{
+  "perfumeName": "Jabuticaba Mahogany",
+  "brand": "Mahogany",
+  "description": "Jabuticaba by Mahogany is a Floral Fruity fragrance for women. Top notes are Blackberry, Black Currant and Bergamot; middle notes are Raspberry, Orange Blossom and Freesia; base notes are Woody Notes, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24989.jpg",
+  "rating": 3.32,
+  "ratingCount": 22,
+  "notes": {
+    "topNotes": [
+      "Blackberry",
+      "Black Currant",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Raspberry",
+      "Orange Blossom",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Calvin Klein My Euphoria"
+    },
+    {
+      "name": "Commodity Milk +"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Revlon Charlie Red"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Sisley Eau du Soir"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "PARIS CORNER North Stag Expressions IV QUATRE"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "212",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Egeo Dolce",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "English Rose",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Amber Romance",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Luna",
+      "brand": "Natura"
+    },
+    {
+      "name": "Ilía",
+      "brand": "Natura"
+    },
+    {
+      "name": "Meow",
+      "brand": "Katy Perry"
+    },
+    {
+      "name": "Lady Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Kenzo Amour",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Floratta in Blue",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "CH",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "212 Sexy",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "212 VIP",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Thaty",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Aquavibe Jabuticaba",
+      "brand": "Avon"
+    },
+    {
+      "name": "Una Instinct",
+      "brand": "Natura"
+    },
+    {
+      "name": "Acucena Rouge",
+      "brand": "Avatim"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 4,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 41.6667,
+    "spring": 91.6667,
+    "summer": 66.6667,
+    "fall": 58.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 1,
+    "strong": 3,
+    "enormous": 3,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "Doce de dar dor de cabeça."
+  ]
+}

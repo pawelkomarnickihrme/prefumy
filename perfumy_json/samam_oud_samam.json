@@ -1,0 +1,220 @@
+{
+  "perfumeName": "Oud Samam",
+  "brand": "Samam",
+  "description": "Oud by Samam is a Leather fragrance for women and men. This is a new fragrance. Oud was launched in 2024. Top notes are Oud, Saffron and Passionfruit; middle notes are Agarwood and Patchouli; base notes are Amber, Leather and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100165.jpg",
+  "rating": 4.68,
+  "ratingCount": 28,
+  "notes": {
+    "topNotes": [
+      "Oud",
+      "Saffron",
+      "Passionfruit"
+    ],
+    "heartNotes": [
+      "Agarwood",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Leather",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff Louis XV 1722 Rosé"
+    },
+    {
+      "name": "Horace Vintage Vanilla"
+    },
+    {
+      "name": "Billie Eilish Your Turn"
+    },
+    {
+      "name": "Arabiyat Prestige Al Noor"
+    },
+    {
+      "name": "Dior Fahrenheit Le Parfum"
+    },
+    {
+      "name": "Pantheon Roma Anniversario"
+    },
+    {
+      "name": "Mugler Angel Fantasm"
+    },
+    {
+      "name": "Tom Ford Noir Extreme"
+    },
+    {
+      "name": "Jessica Simpson Fancy"
+    },
+    {
+      "name": "Zara Romance d'Iris"
+    },
+    {
+      "name": "Bath & Body Works Milk Bar Birthday Cake"
+    },
+    {
+      "name": "Nest Santa Barbara Strawberry"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Chaos",
+      "brand": "Samam"
+    },
+    {
+      "name": "Caramelore",
+      "brand": "Samam"
+    },
+    {
+      "name": "Leader",
+      "brand": "Samam"
+    },
+    {
+      "name": "Al Petra",
+      "brand": "Samam"
+    },
+    {
+      "name": "Cool Mist",
+      "brand": "Samam"
+    },
+    {
+      "name": "Art",
+      "brand": "Samam"
+    },
+    {
+      "name": "Madain Saleh",
+      "brand": "Samam"
+    },
+    {
+      "name": "Le Male Elixir",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Kiss & Sea Vanilla Vortex",
+      "brand": "Samam"
+    },
+    {
+      "name": "Hooked Pour Homme",
+      "brand": "Rue Broca"
+    },
+    {
+      "name": "Acqua di Giò Parfum",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Vulcan Feu",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Kiss & Sea Red Prive",
+      "brand": "Samam"
+    },
+    {
+      "name": "Queen Of Sheba",
+      "brand": "Samam"
+    },
+    {
+      "name": "Emporio Armani Stronger With You Intensely",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Akdeniz",
+      "brand": "Unique'e Luxury"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "Cnidaria X Limited Edition",
+      "brand": "Samam"
+    },
+    {
+      "name": "Al Nashama",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Supremacy Not Only Intense",
+      "brand": "Afnan"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Oud Maracuja",
+      "brand": "Maison Crivelli"
+    },
+    {
+      "name": "Lueur d Espoir Arena",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Azzure Oud",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Art Of Nature I",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Sapphire Rouge",
+      "brand": "Le Bonheur Perfumes"
+    },
+    {
+      "name": "Shaheen Oud",
+      "brand": "Al Rehab"
+    },
+    {
+      "name": "Alexandria II",
+      "brand": "Xerjoff"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 6,
+    "eternal": 22,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 8,
+    "moreMale": 5,
+    "male": 15,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 13,
+    "excellentQuality": 10,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 38.0952,
+    "summer": 9.52381,
+    "fall": 61.9048,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 23.8095,
+    "night": 71.4286,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 9,
+    "enormous": 16,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

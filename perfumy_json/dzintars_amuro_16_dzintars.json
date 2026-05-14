@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Amuro 16 Dzintars",
+  "brand": "Dzintars",
+  "description": "Amuro 16 by Dzintars is a Woody Floral Musk fragrance for women and men. Amuro 16 was launched in 2013. Top notes are Coriander and Jasmine; middle notes are Patchouli, Hyacinth and Jasmine; base notes are Vanilla, Cedar and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101186.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Coriander",
+      "Jasmine"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Hyacinth",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Cedar",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Miss Dior Essence"
+    },
+    {
+      "name": "Jimmy Choo Jimmy Choo"
+    },
+    {
+      "name": "Azzaro The Most Wanted Intense"
+    },
+    {
+      "name": "Parfums de Marly Pegasus"
+    },
+    {
+      "name": "Tommy Hilfiger Tommy Girl"
+    },
+    {
+      "name": "Mancera Aoud Lemon Mint"
+    },
+    {
+      "name": "Acqua di Parma Colonia Futura"
+    },
+    {
+      "name": "Chanel Allure Homme Sport Eau Extreme"
+    },
+    {
+      "name": "Louis Vuitton L’Immensité"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Granado Amazônico"
+    },
+    {
+      "name": "Xerjoff Lira"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

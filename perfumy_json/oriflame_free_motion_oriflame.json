@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Free Motion Oriflame",
+  "brand": "Oriflame",
+  "description": "Free Motion by Oriflame is a Aromatic Aquatic fragrance for men. Free Motion was launched in 2011. Top notes are Mint, elemi and Lemon; middle notes are Licorice, Geranium and Lavender; base notes are Musk, Sandalwood and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19220.jpg",
+  "rating": 3.68,
+  "ratingCount": 22,
+  "notes": {
+    "topNotes": [
+      "Mint",
+      "elemi",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Licorice",
+      "Geranium",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Prada Prada L'Homme Intense"
+    },
+    {
+      "name": "Dior Sauvage"
+    },
+    {
+      "name": "Mugler Angel"
+    },
+    {
+      "name": "Orebella Eternal Roots"
+    },
+    {
+      "name": "Fragrance du Bois Parisian"
+    },
+    {
+      "name": "Ahmed Al Maghribi Blu Oud"
+    },
+    {
+      "name": "French Avenue Essence de Blanc"
+    },
+    {
+      "name": "Creed Absolu Aventus 2025"
+    },
+    {
+      "name": "Etat Libre d'Orange The Ghost In The Shell"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Future Society Floating Forest"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Mirage",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "M by Marcel Marongiu",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Architect",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Signature",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Ascendant",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Amber Elixir",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Ange ou Demon",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Eclat Weekend",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Fire",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Voyager",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Felicity",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Muse",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "My Red by Demi Moore",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Love Potion",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Fuse",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Giordani Man Dolce Vita",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "I.D. Player",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Giordani Man",
+      "brand": "Oriflame"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Perfect Strength",
+      "brand": "Avon"
+    },
+    {
+      "name": "Full Speed Nitro",
+      "brand": "Avon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 5,
+    "moderate": 5,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 27.2727,
+    "spring": 45.4545,
+    "summer": 90.9091,
+    "fall": 45.4545,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 9.09091,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 8,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

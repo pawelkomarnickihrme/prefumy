@@ -1,0 +1,179 @@
+{
+  "perfumeName": "Ninel No. 15 Ninel Perfume",
+  "brand": "Ninel Perfume",
+  "description": "Ninel No. 15 by Ninel Perfume is a Floral fragrance for women. Ninel No. 15 was launched in 2014. Top notes are Neroli, Bergamot, Lemon and Pear; middle notes are Orange Blossom, Water Lily, Freesia and Mimosa; base notes are Musk, Guaiac Wood and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.44198.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Neroli",
+      "Bergamot",
+      "Lemon",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Water Lily",
+      "Freesia",
+      "Mimosa"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Guaiac Wood",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain La Petite Robe Noire"
+    },
+    {
+      "name": "English Laundry Oxford Bleu"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Absolutely"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "French Avenue Pinnace Noir"
+    },
+    {
+      "name": "Ariana Grande Wicked For Good – Elphaba Enchanted"
+    },
+    {
+      "name": "Toouch Creamy Tide"
+    },
+    {
+      "name": "Guerlain Shalimar Eau de Parfum"
+    },
+    {
+      "name": "Memo Paris African Leather"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Trussardi Primo"
+    },
+    {
+      "name": "Helan Fragranza Pandoro"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Love in Paris",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Incandessence",
+      "brand": "Avon"
+    },
+    {
+      "name": "Good Girl Gone Bad",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Madame in Love",
+      "brand": "La Rive"
+    },
+    {
+      "name": "212",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Molecule 01",
+      "brand": "Escentric Molecules"
+    },
+    {
+      "name": "Weekend for Women",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Ange Ou Demon Le Secret",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Velvet Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Yellow Diamond",
+      "brand": "Versace"
+    },
+    {
+      "name": "Yellow Diamond Intense",
+      "brand": "Versace"
+    },
+    {
+      "name": "Matin Blanc",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Omnia Coral",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "A Girl In Capri",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Ocean di Gioia",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

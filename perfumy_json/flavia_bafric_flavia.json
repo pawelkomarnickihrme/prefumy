@@ -1,0 +1,217 @@
+{
+  "perfumeName": "B'Afric Flavia",
+  "brand": "Flavia",
+  "description": "B'Afric by Flavia is a fragrance for women and men. B'Afric was launched in 2023. Top notes are Bergamot, Lemon and Black Currant; middle notes are Violet, Jasmine and Cyclamen; base notes are Musk, Vetiver and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.85201.jpg",
+  "rating": 3.83,
+  "ratingCount": 60,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Jasmine",
+      "Cyclamen"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vetiver",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Oakcha Choco Break"
+    },
+    {
+      "name": "Maison Crivelli Ambre Chromatique"
+    },
+    {
+      "name": "Lattafa Perfumes Queen Of Arabia"
+    },
+    {
+      "name": "Dolce&Gabbana D&G Anthology La Force 11"
+    },
+    {
+      "name": "Caudalie Fleur de Vigne"
+    },
+    {
+      "name": "Kenzo Kenzo Amour Le Parfum"
+    },
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    },
+    {
+      "name": "BellaVita Ocean Man"
+    },
+    {
+      "name": "By Kilian Rolling in Love"
+    },
+    {
+      "name": "PARIS CORNER Khair Fusion"
+    },
+    {
+      "name": "Fragrance World Varakh Gold"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Liam",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Acqua di Gioia",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Fakhar Rose",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Nomade",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Ameer Al Oudh Intense Oud",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Nebras",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Ajayeb Dubai",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Noir Extreme",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Barénia",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Burberry Brit",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Musk Therapy",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Paradiso",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Khamrah Qahwa",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "This is Her",
+      "brand": "Zadig & Voltaire"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bal d Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Hanuman",
+      "brand": "Boadicea the Victorious"
+    },
+    {
+      "name": "Vibrant Vetiver Delight",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "She Wood",
+      "brand": "DSQUARED2"
+    },
+    {
+      "name": "Paradox Vetivier",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "03 Nuit",
+      "brand": "Zara"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 11,
+    "moderate": 20,
+    "longLasting": 9,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 19,
+    "moreFemale": 11,
+    "unisex": 16,
+    "moreMale": 3,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 2,
+    "goodQuality": 17,
+    "excellentQuality": 19,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 30.303,
+    "spring": 100.0,
+    "summer": 81.8182,
+    "fall": 81.8182,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 87.8788,
+    "night": 24.2424,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 12,
+    "moderate": 26,
+    "strong": 6,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

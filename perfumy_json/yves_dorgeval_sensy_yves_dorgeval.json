@@ -1,0 +1,98 @@
+{
+  "perfumeName": "Sensy Yves d'Orgeval",
+  "brand": "Yves d'Orgeval",
+  "description": "Sensy by Yves d'Orgeval is a Floral Woody Musk fragrance for women. Top notes are Red Berries and Tangerine; middle notes are Rose and Orange Blossom; base notes are White Musk and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18692.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Red Berries",
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Swiss Arabian Shaghaf Oud"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    },
+    {
+      "name": "Marc Jacobs Daisy Love"
+    },
+    {
+      "name": "By Kilian Angel's Share On The Rocks"
+    },
+    {
+      "name": "Maison Alhambra Desirable Addiction"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "BORNTOSTANDOUT® No Labels"
+    },
+    {
+      "name": "Parfums de Marly Sedley"
+    },
+    {
+      "name": "Rammstein Kokain Gold"
+    },
+    {
+      "name": "Nest Indigo"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Memo Paris African Leather"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

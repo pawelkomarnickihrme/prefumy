@@ -1,0 +1,140 @@
+{
+  "perfumeName": "Harmony Extreme Parfums Marco Serussi",
+  "brand": "Parfums Marco Serussi",
+  "description": "Harmony Extreme by Parfums Marco Serussi is a Woody Spicy fragrance for men. Harmony Extreme was launched in 2022. The nose behind this fragrance is Dominique Preyssas. Top notes are Coriander, Rose, Nutmeg and Thyme; middle notes are Cinnamon, Saffron, Vanilla and Tonka Bean; base notes are Patchouli, Agarwood (Oud), Musk, Sandalwood, Cypriol Oil or Nagarmotha, Benzoin, Ambergris and Tobacco.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77385.jpg",
+  "rating": 3.33,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Coriander",
+      "Rose",
+      "Nutmeg",
+      "Thyme"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Saffron",
+      "Vanilla",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Agarwood (Oud)",
+      "Musk",
+      "Sandalwood",
+      "Cypriol Oil or Nagarmotha",
+      "Benzoin",
+      "Ambergris",
+      "Tobacco"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Azzaro Chrome Legend"
+    },
+    {
+      "name": "Maison Martin Margiela Under The Lemon Tree"
+    },
+    {
+      "name": "Argos Bacio Immortale"
+    },
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Maison Martin Margiela By the Fireplace"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Pistache"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Donna Karan DKNY Be Delicious Men"
+    },
+    {
+      "name": "Hiram Green Hyde"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Lumi Blancocò Chocolate"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Les Absolus d'Orient Encens Mythique",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "MS Black",
+      "brand": "Parfums Marco Serussi"
+    },
+    {
+      "name": "Blue Oud",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Black Origami",
+      "brand": "Maison Alhambra"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 5,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 60.0,
+    "summer": 60.0,
+    "fall": 60.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

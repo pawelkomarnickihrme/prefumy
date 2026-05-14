@@ -1,0 +1,197 @@
+{
+  "perfumeName": "Lumpur Honore Payan",
+  "brand": "Honore Payan",
+  "description": "Lumpur by Honore Payan is a fragrance for women and men. Top notes are Saffron, Bergamot and Davana; middle notes are Nutmeg, Sandalwood and Cloves; base notes are Amber, Patchouli and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82643.jpg",
+  "rating": 4.33,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Bergamot",
+      "Davana"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Sandalwood",
+      "Cloves"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Sora Dora Mallow"
+    },
+    {
+      "name": "Zaharoff Sun-Kissed Island"
+    },
+    {
+      "name": "Carven Carven Le Parfum"
+    },
+    {
+      "name": "Clinique Aromatics Elixir"
+    },
+    {
+      "name": "Escentric Molecules Molecule 01"
+    },
+    {
+      "name": "Le Couvent Maison de Parfum Heliaca"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue pour Homme"
+    },
+    {
+      "name": "Courrèges Rose de Courreges"
+    },
+    {
+      "name": "Rituals Maharaja d'Or"
+    },
+    {
+      "name": "Valentino Valentino Donna Born in Roma Green Stravaganza"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Infusion d'Iris",
+      "brand": "Prada"
+    },
+    {
+      "name": "Bal à Versailles",
+      "brand": "Jean Desprez"
+    },
+    {
+      "name": "Coriandre",
+      "brand": "Jean Couturier"
+    },
+    {
+      "name": "Eau du Sud",
+      "brand": "Goutal"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Calandre",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Mitsouko Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Lumière Noire Pour Femme",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Cardinal",
+      "brand": "James Heeley"
+    },
+    {
+      "name": "Chanel No 5 Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Infusion d'Oeillet",
+      "brand": "Prada"
+    },
+    {
+      "name": "Femme Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Note Vanillée",
+      "brand": "M. Micallef"
+    },
+    {
+      "name": "Norell",
+      "brand": "Norell"
+    },
+    {
+      "name": "1000",
+      "brand": "Jean Patou"
+    },
+    {
+      "name": "Fidji Eau de Toilette",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Hanae Mori",
+      "brand": "Hanae Mori"
+    },
+    {
+      "name": "Le Dix Perfume",
+      "brand": "Balenciaga"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Oriental Lumpur",
+      "brand": "Les Nereides"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,209 @@
+{
+  "perfumeName": "Quimera Mujer La Martina",
+  "brand": "La Martina",
+  "description": "Quimera Mujer by La Martina is a Floral Fruity fragrance for women. Quimera Mujer was launched in 2017. Top notes are Black Currant, Lemon and Tangerine; middle notes are Raspberry, Freesia and Lily-of-the-Valley; base notes are Patchouli, Benzoin and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.47122.jpg",
+  "rating": 4.0,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Black Currant",
+      "Lemon",
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Raspberry",
+      "Freesia",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Benzoin",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Pana Dora Orchestra"
+    },
+    {
+      "name": "Bond No 9 Central Park South"
+    },
+    {
+      "name": "Yves Saint Laurent Tuxedo"
+    },
+    {
+      "name": "Guerlain Liu"
+    },
+    {
+      "name": "Penhaligon's The Impudent Cousin Matthew"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club Elixir"
+    },
+    {
+      "name": "Histoires de Parfums 1725"
+    },
+    {
+      "name": "Ex Nihilo Blue Talisman"
+    },
+    {
+      "name": "Valentino Valentino Donna Born In Roma Intense"
+    },
+    {
+      "name": "Maison Alhambra Decadent Wonder"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Le Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Eternity",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Hot Couture",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Cerruti 1881 Rêve De Roses",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "I Don't Need A Prince By My Side To Be A Princess - Rose de Mai",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Organza Indécence",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Halle",
+      "brand": "Halle Berry"
+    },
+    {
+      "name": "Roma",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Aqua Allegoria Mandarine Basilic",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Amethyst",
+      "brand": "Lalique"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Le Monde Est Beau",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Femme",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Guess Seductive Noir Women",
+      "brand": "Guess"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Pacha Ibiza Diva",
+      "brand": "Pacha Ibiza"
+    },
+    {
+      "name": "Fresh Orient",
+      "brand": "Vertus"
+    },
+    {
+      "name": "Karl Paris 21 Rue Saint Guillaume",
+      "brand": "Karl Lagerfeld"
+    },
+    {
+      "name": "Guess for Women",
+      "brand": "Guess"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 22.2222,
+    "spring": 88.8889,
+    "summer": 66.6667,
+    "fall": 77.7778,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 22.2222,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

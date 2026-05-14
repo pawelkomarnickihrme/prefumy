@@ -1,0 +1,108 @@
+{
+  "perfumeName": "SPF Summer Emotions Man Springfield",
+  "brand": "Springfield",
+  "description": "SPF Summer Emotions Man by Springfield is a Citrus Aromatic fragrance for men. Top notes are Citruses and Herbal Notes; middle notes are Floral Notes, Woody Notes and Fruity Notes; base note is Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24498.jpg",
+  "rating": 3.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Citruses",
+      "Herbal Notes"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Woody Notes",
+      "Fruity Notes"
+    ],
+    "baseNotes": [
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Camara Perfumes Velvet Candy"
+    },
+    {
+      "name": "The Merchant of Venice Venetian Jade"
+    },
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Arabiyat Prestige Nayel Her Majesty"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods"
+    },
+    {
+      "name": "Elizabeth Arden Green Tea"
+    },
+    {
+      "name": "Welton London Keemun Eau de Parfum"
+    },
+    {
+      "name": "Lush No Way To Say Goodbye"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "La Perla Possibilities"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 60.0,
+    "summer": 60.0,
+    "fall": 20.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,114 @@
+{
+  "perfumeName": "No. 100 Sélection Excellence",
+  "brand": "Sélection Excellence",
+  "description": "No. 100 by Sélection Excellence is a Floral Fruity Gourmand fragrance for women and men. Top notes are Ylang-Ylang, Incense, Jasmine, Lemon and Black Currant; middle notes are Orchid, Lotus, Rose, Pink Pepper and Tuberose; base notes are Chocolate, Patchouli and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.41523.jpg",
+  "rating": 3.67,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Ylang-Ylang",
+      "Incense",
+      "Jasmine",
+      "Lemon",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Orchid",
+      "Lotus",
+      "Rose",
+      "Pink Pepper",
+      "Tuberose"
+    ],
+    "baseNotes": [
+      "Chocolate",
+      "Patchouli",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Aramis Intuition"
+    },
+    {
+      "name": "Bath & Body Works You're The One"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    },
+    {
+      "name": "Le Labo Rose 31"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "Fragrance World Mocha Wood"
+    },
+    {
+      "name": "Arabiyat Prestige Aariz Intense"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum Rouge Ultime"
+    },
+    {
+      "name": "Shay & Blue London Rain Shower Leaf"
+    },
+    {
+      "name": "Diptyque Lilyphéa"
+    },
+    {
+      "name": "Vilhelm Parfumerie Chimilka"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Maremma",
+      "brand": "Tiziana Terenzi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 6,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 7,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

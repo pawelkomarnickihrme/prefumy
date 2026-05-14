@@ -1,0 +1,198 @@
+{
+  "perfumeName": "Sparkle of Joy Spring",
+  "brand": "Spring",
+  "description": "Sparkle of Joy by Spring is a Floral fragrance for women. Sparkle of Joy was launched in 2019. The nose behind this fragrance is Raphael Haury. Top notes are Lilac and Peony; middle notes are Jasmine and Orange Blossom; base notes are Musk and Mimosa.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55973.jpg",
+  "rating": 3.12,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Lilac",
+      "Peony"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Mimosa"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Jousset Parfums Pink Saffron"
+    },
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Louis Vuitton Matière Noire"
+    },
+    {
+      "name": "Zara Ancestral Papyrus"
+    },
+    {
+      "name": "Etat Libre d'Orange Tilda Swinton Like This"
+    },
+    {
+      "name": "Arabiyat Prestige Mahd Al Dhahab"
+    },
+    {
+      "name": "Kenzo Flower by Kenzo"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Initio Parfums Prives Blessed Baraka"
+    },
+    {
+      "name": "Juliette Has A Gun Musc Invisible"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eilish",
+      "brand": "Billie Eilish"
+    },
+    {
+      "name": "Bare Vanilla",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Coconut Passion",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Jimmy Choo",
+      "brand": "Jimmy Choo"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Violet Blonde",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Musc Noir For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "The Only One Eau de Parfum Intense",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "La Nuit Trésor Musc Diamant",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Alien Goddess",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Aura Mugler",
+      "brand": "Mugler"
+    },
+    {
+      "name": "This is Her",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "Icon Vanilla Black",
+      "brand": "Ga-De"
+    },
+    {
+      "name": "Angel Muse",
+      "brand": "Mugler"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Hayati",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Rogue",
+      "brand": "Rihanna"
+    },
+    {
+      "name": "Black Opium Extreme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Joop! Femme",
+      "brand": "Joop!"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Libre Intense",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Burberry Her Elixir de Parfum",
+      "brand": "Burberry"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

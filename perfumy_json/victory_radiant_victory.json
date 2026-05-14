@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Radiant Victory",
+  "brand": "Victory",
+  "description": "Radiant by Victory is a fragrance for women and men. Radiant was launched in 2023. Top notes are Orange, Bergamot and Neroli; middle notes are Ginger, Black Tea and Cinnamon; base notes are Ambroxan, Guaiac Wood and Frankincense. Encapsulates a journey of light and warmth, blending classic elegance with a modern twist. The fragrance begins with an uplifting fusion of top notes: the bright, citrusy spark of bergamot, the sweet zest of orange, and the floral, honeyed aroma of neroli. This vibrant opening sets a tone of joyful luminosity. The heart delves into a more complex, spicy realm. The sharp, fresh zing of ginger mingles effortlessly with the deep, aromatic essence of black tea. Cinnamon adds a layer of warm, spicy sweetness, creating a heart that is both invigorating and comforting. As the scent evolves, it settles into a rich and sophisticated base. Ambroxan provides a smooth, amber-like foundation, while guaiac wood introduces a smoky, slightly rosy warmth. Olibanum, with its balsamic and incense-like qualities, adds a mystical depth, grounding the fragrance with an enduring, resinous trail. It's a scent for those who seek to bring a touch of brightness into every moment, embodying a radiant spirit that shines from within.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89339.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Bergamot",
+      "Neroli"
+    ],
+    "heartNotes": [
+      "Ginger",
+      "Black Tea",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Guaiac Wood",
+      "Frankincense"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Viktor&Rolf Flowerbomb Tiger Lily"
+    },
+    {
+      "name": "Rayhaan Lion"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Chanel Bleu de Chanel L'Exclusif"
+    },
+    {
+      "name": "Ortigia Sicilia Aragona"
+    },
+    {
+      "name": "GUY FOX Jefe"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Guerlain Néroli Outrenoir"
+    },
+    {
+      "name": "Imaginary Authors Cape Heartache"
+    },
+    {
+      "name": "Rabanne Olympea Legend"
+    },
+    {
+      "name": "Prada Luna Rossa Sport"
+    },
+    {
+      "name": "Ard Al Zaafaran Bint Hooran"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Imagination",
+      "brand": "Louis Vuitton"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

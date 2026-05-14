@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Omega Phillippe Renoir",
+  "brand": "Phillippe Renoir",
+  "description": "Omega by Phillippe Renoir is a fragrance for women and men. Top notes are White Pepper, Black Pepper and Bergamot; middle notes are Cedar and Sage; base notes are Tonka Bean, Amberwood and Cacao. Omega is a fragrance designed for the mysterious and contemporary man. This universally appealing and limitless scent features notes of cacao, amber wood, tonka bean, pepper, and cedarwood, creating a twisted and exquisite aroma.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94366.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "White Pepper",
+      "Black Pepper",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "Sage"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Amberwood",
+      "Cacao"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Jinx Smells Rayong Fleur"
+    },
+    {
+      "name": "Zaharoff IBÈRÈ"
+    },
+    {
+      "name": "Maison Alhambra Megara"
+    },
+    {
+      "name": "AXE Dark Temptation"
+    },
+    {
+      "name": "Zaharoff Seamless Soul"
+    },
+    {
+      "name": "Ellis Brooklyn Bee"
+    },
+    {
+      "name": "Guerlain Mon Guerlain Eau de Parfum Intense"
+    },
+    {
+      "name": "Banana Republic Dark Cherry & Amber"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Chopard 1000 Miglia"
+    },
+    {
+      "name": "Dior Dior Homme Parfum 2025"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

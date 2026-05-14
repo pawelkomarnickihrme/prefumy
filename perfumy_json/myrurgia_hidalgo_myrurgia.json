@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Hidalgo Myrurgia",
+  "brand": "Myrurgia",
+  "description": "Hidalgo by Myrurgia is a fragrance for men. Hidalgo was launched in 1971. Top notes are Bergamot, Lemon, Verbena, Petitgrain and Lemongrass; middle notes are Cyclamen, Basil, Geranium, Jasmine, Lavender, Cloves and Cinnamon; base notes are Oakmoss, Musk, Ambergris, Patchouli, Tonka Bean and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61607.jpg",
+  "rating": 5.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Verbena",
+      "Petitgrain",
+      "Lemongrass"
+    ],
+    "heartNotes": [
+      "Cyclamen",
+      "Basil",
+      "Geranium",
+      "Jasmine",
+      "Lavender",
+      "Cloves",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Musk",
+      "Ambergris",
+      "Patchouli",
+      "Tonka Bean",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tonino Lamborghini Sportivo"
+    },
+    {
+      "name": "Fragrance Du Bois New York 5th Avenue"
+    },
+    {
+      "name": "Initio Parfums Prives Side Effect"
+    },
+    {
+      "name": "Guess Guess Seductive Homme"
+    },
+    {
+      "name": "Toskovat' Last Birthday Cake"
+    },
+    {
+      "name": "Argos Birth of Venus"
+    },
+    {
+      "name": "Victoria's Secret Tease Crème Cloud"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "Bath & Body Works Pink Obsessed"
+    },
+    {
+      "name": "Bath & Body Works Milk Bar Birthday Cake"
+    },
+    {
+      "name": "Vivamor Parfums Main Character"
+    },
+    {
+      "name": "Histoires de Parfums 1969 Parfum de Revolte"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Jazz",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "K by Dolce & Gabbana Eau de Parfum",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Le Male In The Navy",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "L'Homme Idéal L'Intense",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Le Male Essence de Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "L’Homme Idéal Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Light Blue Pour Homme Beauty of Capri",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "CH Men Central Park",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "212 VIP Men Wild Party",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "L'Homme Ultime",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Carven L'Eau Intense",
+      "brand": "Carven"
+    },
+    {
+      "name": "Hugo Extreme",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Gucci Guilty Eau Pour Homme",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Pasha de Cartier Edition Noire Sport",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Pour Un Homme de Caron Sport",
+      "brand": "Caron"
+    },
+    {
+      "name": "CH Men Prive",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Ultimate",
+      "brand": "Baldessarini"
+    },
+    {
+      "name": "L’Homme Idéal Cologne",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "1 Million Cologne",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Acqua di Giò Profumo",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

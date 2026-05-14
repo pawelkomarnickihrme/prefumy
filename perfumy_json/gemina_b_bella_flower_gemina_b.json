@@ -1,0 +1,134 @@
+{
+  "perfumeName": "Bella Flower Gemina B.",
+  "brand": "Gemina B.",
+  "description": "Bella Flower by Gemina B. is a Floral fragrance for women. Bella Flower was launched in 2020. Top notes are Coffee, Litchi and Bergamot; middle notes are Plum, Jasmine Sambac and Orange Blossom; base notes are Tonka Bean, Cacao, Vanilla and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75981.jpg",
+  "rating": 4.3,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Coffee",
+      "Litchi",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Plum",
+      "Jasmine Sambac",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Cacao",
+      "Vanilla",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Phlur Cherry Stem"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Paradise Garden"
+    },
+    {
+      "name": "Demeter Fragrance Devils Food"
+    },
+    {
+      "name": "French Avenue Iris Patchouli"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighra'a"
+    },
+    {
+      "name": "The 7 Virtues Cherry Ambition"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Cookie Crave"
+    },
+    {
+      "name": "Swiss Arabian Musk 01"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Xerjoff Louis XV 1722"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "I Don't Need A Prince By My Side To Be A Princess",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Good Girl Velvet Fatale",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

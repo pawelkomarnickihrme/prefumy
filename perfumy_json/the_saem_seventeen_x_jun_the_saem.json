@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Seventeen X Jun The SAEM",
+  "brand": "The SAEM",
+  "description": "Seventeen X Jun by The SAEM is a Floral Aldehyde fragrance for men. Seventeen X Jun was launched in 2018. Top notes are Aldehydes and Fruits; middle notes are Flowers, Orange Blossom and Musk; base notes are Musk, Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70214.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Aldehydes",
+      "Fruits"
+    ],
+    "heartNotes": [
+      "Flowers",
+      "Orange Blossom",
+      "Musk"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Serge Lutens Écrin de Fumée"
+    },
+    {
+      "name": "Tiziana Terenzi Orion"
+    },
+    {
+      "name": "The Perfumist Ici ParisXL Summer siesta"
+    },
+    {
+      "name": "Demeter Fragrance Fuzzy Sweater"
+    },
+    {
+      "name": "PARIS CORNER Emir Frenetic Delicieuse"
+    },
+    {
+      "name": "Dior Hypnotic Poison"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Candy"
+    },
+    {
+      "name": "Patek Maison Prismé Vert"
+    },
+    {
+      "name": "Bill Blass Nude"
+    },
+    {
+      "name": "Dior J'adore"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Eau de Parfum"
+    },
+    {
+      "name": "Gallagher Fragrances Bergamust"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Elle s’habille d’or Lomani",
+  "brand": "Lomani",
+  "description": "Elle s’habille d’or by Lomani is a Floral Fruity Gourmand fragrance for women. Top notes are Orange Blossom, Lime, Orange and Apple; middle notes are Egyptian Jasmine, Raspberry, Rose and Musk; base notes are Patchouli, Amber, Honey and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24652.jpg",
+  "rating": 4.0,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Lime",
+      "Orange",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Egyptian Jasmine",
+      "Raspberry",
+      "Rose",
+      "Musk"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amber",
+      "Honey",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Phlur Beach Skin"
+    },
+    {
+      "name": "Poesie Amaterasu"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Zoologist Perfumes Bat Edition 2020"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Mugler A*Men Pure Tonka"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    },
+    {
+      "name": "Mancera Velvet Vanilla"
+    },
+    {
+      "name": "Juicy Couture Couture La La"
+    },
+    {
+      "name": "Fine'ry. Not Another Cherry"
+    },
+    {
+      "name": "Guess Guess Dare"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "La Nuit Tresor Edition Limitee",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Alchimie",
+      "brand": "Rochas"
+    },
+    {
+      "name": "J'ai Osé",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Paloma Picasso",
+      "brand": "Paloma Picasso"
+    },
+    {
+      "name": "Insolence",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Champs Elysees Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "La Nuit Trésor à la Folie",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Allure Sensuelle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Cheap & Chic",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Femme",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Tommy Girl",
+      "brand": "Tommy Hilfiger"
+    },
+    {
+      "name": "Rumba",
+      "brand": "Balenciaga"
+    },
+    {
+      "name": "La Nuit Tresor Caresse",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Le Parfum",
+      "brand": "Elie Saab"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": [
+    "Cute bottle and the notes sounds nice and sweet :)"
+  ]
+}

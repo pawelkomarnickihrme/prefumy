@@ -1,0 +1,128 @@
+{
+  "perfumeName": "Chairman White Yves de Sistelle",
+  "brand": "Yves de Sistelle",
+  "description": "Chairman White by Yves de Sistelle is a Woody Spicy fragrance for men. Top notes are Bergamot, Grapefruit and Pink Pepper; middle notes are Geranium, Guaiac Wood and Nutmeg; base notes are Vetiver, Patchouli and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19704.jpg",
+  "rating": 3.86,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Grapefruit",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Guaiac Wood",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Patchouli",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Prada Prada Candy Kiss"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Donna"
+    },
+    {
+      "name": "Max Volmer Jezebel"
+    },
+    {
+      "name": "Jo Malone London Pomegranate Noir"
+    },
+    {
+      "name": "Rabanne Invictus Victory Elixir"
+    },
+    {
+      "name": "Parfums de Marly Nisean"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Profumum Roma Acqua e Zucchero"
+    },
+    {
+      "name": "Louis Vuitton Fantasmagory"
+    },
+    {
+      "name": "Versace The Dreamer"
+    },
+    {
+      "name": "Zara (Leather Fever)"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Terre d Hermes",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Black Touch",
+      "brand": "Franck Olivier"
+    },
+    {
+      "name": "Malizia Uomo Skyline",
+      "brand": "Malizia"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 75.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Classic Thera Cosméticos",
+  "brand": "Thera Cosméticos",
+  "description": "Classic by Thera Cosméticos is a Citrus Aromatic fragrance for women and men. Classic was launched in 2023. The nose behind this fragrance is Mário Torri Neto. Top notes are Grapefruit, Lavender, Petitgrain, Galbanum, Lime, Pepper, Nutmeg, Pineapple, Tangerine, Bergamot, Rosemary and Peach; middle notes are Carnation, Sage, Cyclamen and Jasmine; base notes are Cedar, Musk, Frankincense, Patchouli, Labdanum and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91721.jpg",
+  "rating": 4.05,
+  "ratingCount": 19,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Lavender",
+      "Petitgrain",
+      "Galbanum",
+      "Lime",
+      "Pepper",
+      "Nutmeg",
+      "Pineapple",
+      "Tangerine",
+      "Bergamot",
+      "Rosemary",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Carnation",
+      "Sage",
+      "Cyclamen",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Musk",
+      "Frankincense",
+      "Patchouli",
+      "Labdanum",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Abercrombie & Fitch First Instinct Blue"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Maison Alhambra Tonic Ice"
+    },
+    {
+      "name": "Snif Gentle Reminder"
+    },
+    {
+      "name": "Al-Rehab Choco Musk"
+    },
+    {
+      "name": "Atelier des Ors Novae Vanilla"
+    },
+    {
+      "name": "Creed Centaurus"
+    },
+    {
+      "name": "Laboratorio Olfattivo Vanagloria"
+    },
+    {
+      "name": "Parfums de Marly Valero"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Parfum"
+    },
+    {
+      "name": "Fragrance World Irish Coffee"
+    },
+    {
+      "name": "Demeter Fragrance Green Tea"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Couro",
+      "brand": "Granado"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Homem",
+      "brand": "Natura"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Homem Essence",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kaiak Aero",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Sentir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Especiarias",
+      "brand": "Natura"
+    },
+    {
+      "name": "Drakkar Noir",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Zaad",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Sauvage Eau de Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Homem Verum",
+      "brand": "Natura"
+    },
+    {
+      "name": "K Max",
+      "brand": "Natura"
+    },
+    {
+      "name": "Lussac",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Volcano",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Aspen",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Far Away Royale",
+      "brand": "Avon"
+    },
+    {
+      "name": "Volcano Gold",
+      "brand": "Thera Cosméticos"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "1872 For Men",
+      "brand": "Clive Christian"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 0,
+    "moderate": 7,
+    "longLasting": 6,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 2,
+    "male": 10,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 6,
+    "excellentQuality": 8,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 68.75,
+    "spring": 100.0,
+    "summer": 87.5,
+    "fall": 87.5,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 4,
+    "strong": 9,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

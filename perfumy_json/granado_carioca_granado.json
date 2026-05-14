@@ -1,0 +1,292 @@
+{
+  "perfumeName": "Carioca Granado",
+  "brand": "Granado",
+  "description": "Carioca by Granado is a Citrus fragrance for women and men. Carioca was launched in 2015. Top notes are Bergamot and Freesia; middle notes are Violet, Lily-of-the-Valley and Jasmine; base notes are Musk, Sandalwood, Amber and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35719.jpg",
+  "rating": 4.2,
+  "ratingCount": 457,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Freesia"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Lily-of-the-Valley",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Amber",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zimaya Zahir Gold"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Afnan 9am pour Femme"
+    },
+    {
+      "name": "Lush Lord of Misrule Body Spray"
+    },
+    {
+      "name": "Clive Christian Matsukita"
+    },
+    {
+      "name": "Victoria's Secret Body by Victoria 2002"
+    },
+    {
+      "name": "Omnia Profumi Platino"
+    },
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    },
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bossa",
+      "brand": "Granado"
+    },
+    {
+      "name": "Limão Siciliano",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Isolda Cajueiro",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Imperial",
+      "brand": "Granado"
+    },
+    {
+      "name": "Fervo Intenso",
+      "brand": "Granado"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Insensatez",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Eau de Toilette Suzette",
+      "brand": "Granado"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Tonka",
+      "brand": "Granado"
+    },
+    {
+      "name": "Époque Tropical",
+      "brand": "Granado"
+    },
+    {
+      "name": "Nectarina da Andaluzia",
+      "brand": "Phebo"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Esplendor",
+      "brand": "Granado"
+    },
+    {
+      "name": "Menta & Alecrim",
+      "brand": "Granado"
+    },
+    {
+      "name": "Bronze",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Infusion d'Iris",
+      "brand": "Prada"
+    },
+    {
+      "name": "Cardamomo & Gengibre",
+      "brand": "Granado"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Verdenvy",
+      "brand": "INVERSO PROFUMI"
+    },
+    {
+      "name": "Sailing Day",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Blanche",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Neroli",
+      "brand": "Granado"
+    },
+    {
+      "name": "Kismet Moscow",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "CK One Essence",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Narciso Rodriguez for Him Bleu Noir",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Caminho das Aguas Citricos",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Imperial",
+      "brand": "Granado"
+    },
+    {
+      "name": "Agua de Loewe",
+      "brand": "Loewe"
+    },
+    {
+      "name": "Porto Neroli",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Royal Musk",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Bergamask",
+      "brand": "Orto Parisi"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "The Dreamer",
+      "brand": "Versace"
+    },
+    {
+      "name": "Fabulous",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Fiorucci Uomo",
+      "brand": "Fiorucci"
+    },
+    {
+      "name": "Lily Of The Valley Contemporary Edition",
+      "brand": "Yardley"
+    },
+    {
+      "name": "Scuderia Ferrari Red",
+      "brand": "Ferrari"
+    },
+    {
+      "name": "Agua do Mar Mareo",
+      "brand": "L Occitane Au Bresil"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 28,
+    "weak": 81,
+    "moderate": 141,
+    "longLasting": 14,
+    "eternal": 3,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 13,
+    "moreFemale": 28,
+    "unisex": 181,
+    "moreMale": 34,
+    "male": 5,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 12,
+    "fair": 81,
+    "goodQuality": 99,
+    "excellentQuality": 39,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 11.8705,
+    "spring": 79.4964,
+    "summer": 93.1655,
+    "fall": 30.9353,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 24.4604,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 110,
+    "moderate": 149,
+    "strong": 15,
+    "enormous": 9,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "O cheiro pode ser resumido ao seguinte: imagine você dentro de uma banheira cheia de rosas aromáticas.....pena que ele não fica na pele por horas, bem como sua projeção é fraca. Acredito que é levemente inclinado ao público feminino.",
+    "Clean and comfortable. Every time i use it, it brings me back to Rio de Janeiro. You had just spent the whole day at the beach, swimming, tanning and drinking passion fruit caipirinha. now u are back at the hotel, u took a shower and is going to go for a walk at the streets of Ipanema and close the day by having dinner at some pretty restaurant",
+    "Your usual unissex clean floral white musk. Love it for what it is and it's a good price particularly if you buy it in Brazil. Good layering fragrance as clean musks usually are.",
+    "It is an honest fragrance insofar as it is not difficult to dissect its notes - citrus, floral, white musks and ozonic notes. A description by analogies would result in a light version of Cool Water and CK One, without the marked marine notes of the former or the spices of the latter. It is a fragrance suitable for summer because it is light. This is largely the reason for its appeal.",
+    "😕 Fiquei decepcionada com a fixação, o cheiro evapora muito rápido.",
+    "kind of run of the mill soap / laundry / smell that is supposed to smell clean but smells powdery, thick, and gray.",
+    "It’s pleasant. It smells like a handmade fine soap. It’s clean and relaxing. More masculine than feminine, in my opinion. It’s well done and natural smelling.",
+    "When I smelled this, it instantly reminded me of Ck One. Well, after some wears, I can definitely say this is way more than just a CK One type fragrance. It is way more nuanced and complex. This is very good scent for the price! From the brazilian niche house of Granado, which is the most creative fragrance brand from Brazil. While other brazilian fragrance houses copies from international designer brands, Granado launches an amazing juices like this one for very cheap (100 BRL, about 20 USD). Bergamot is a key player here, and it is very present in the opening, in a very citric vibe. No sweetness here. I can also detect right from the start a powdery, but yet paradoxically creamy sandalwood. Smells dated, but not in a out of fashion way. This is vintage stuff. Imagine if Prada made CK One, this is what it would smell like. Very chic smelling, like an expansive perfume powder from the past used by rich women in the past. But this is not floral at all, like my powder association might sugest. This is very much a citrus scent, but with a powdery sandalwood base. I like how this one smells, but i do not love it. It feels a little lifeless, could use a bit of sweetness on this one. I think mandarine orange or rose would go nicely with this one. It is very inoffensive smelling, but not necessarily a mass pleaser. If CK One and Carioca were brother, Carioca would be living in a nicer house, with nicer clothes and nicer cars, but would be sad inside. If you have seen the movie Downsizing (2017), in which the main character is downsized and lives a luxurious life, but is sad inside, this it what it smells like. Watch it btw, it is a great movie. Ok longevity, about 6 hours, moderate projection. I used it when I shouldn't use fragrances, as it is very mild. Try it though, you might like it.",
+    "A nice modern (but not avant-gardistic) chypre that summarizes the aura of Rio de Janeiro. The soap and the body lotion smell quite similar to CK One. The eau de toilette itself has more incense and some oakmoss. A step out of the shower kind of fragrance. There is also a reminiscence of a palm-tree essence, somewhere. Which actually brings me images from the astonishingly beautiful Botanical Gardens of Rio. Definitely, good for an olfactive and visual souvenir of the (idealized) city.",
+    "Very powdery and comfortable. I would say this is unisex, why not? But very soft and fresh. Weak staying power, though.",
+    "Carioca is very powdery and flowery with a hint of musk and sandalwood. It is sold as a unissex fragrance, but there's nothing unissex in it. It's very feminine and it smells dated. It reminds me a lot of those ladies' face powder from the late 80s and early 90s. I'd say if you're a woman and you're over 30 you can safely wear it during spring and summer.",
+    "It’s pleasant. It smells like a handmade fine soap. It’s clean and relaxing. More masculine than feminine, in my opinion. It’s well done and natural smelling.",
+    "It is an honest fragrance insofar as it is not difficult to dissect its notes - citrus, floral, white musks and ozonic notes. A description by analogies would result in a light version of Cool Water and CK One, without the marked marine notes of the former or the spices of the latter. It is a fragrance suitable for summer because it is light. This is largely the reason for its appeal.",
+    "Very powdery and comfortable. I would say this is unisex, why not? But very soft and fresh. Weak staying power, though.",
+    "Clean and comfortable. Every time i use it, it brings me back to Rio de Janeiro. You had just spent the whole day at the beach, swimming, tanning and drinking passion fruit caipirinha. now u are back at the hotel, u took a shower and is going to go for a walk at the streets of Ipanema and close the day by having dinner at some pretty restaurant",
+    "Your usual unissex clean floral white musk. Love it for what it is and it's a good price particularly if you buy it in Brazil. Good layering fragrance as clean musks usually are.",
+    "Carioca is very powdery and flowery with a hint of musk and sandalwood. It is sold as a unissex fragrance, but there's nothing unissex in it. It's very feminine and it smells dated. It reminds me a lot of those ladies' face powder from the late 80s and early 90s. I'd say if you're a woman and you're over 30 you can safely wear it during spring and summer.",
+    "kind of run of the mill soap / laundry / smell that is supposed to smell clean but smells powdery, thick, and gray."
+  ]
+}

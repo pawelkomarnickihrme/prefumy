@@ -1,0 +1,231 @@
+{
+  "perfumeName": "Stylish Man Dzintars",
+  "brand": "Dzintars",
+  "description": "Stylish Man by Dzintars is a Chypre fragrance for men. Stylish Man was launched in 2010. Top notes are Mandarin Orange, Petitgrain, Green Leaves, Violet, Iris and Mint; middle notes are Wormwood, Thuja, Galbanum, Incense, White Pepper, Gardenia and Vetiver; base notes are Pomegranate, Amber, Musk and Brazilian Rosewood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.12369.jpg",
+  "rating": 3.78,
+  "ratingCount": 23,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Petitgrain",
+      "Green Leaves",
+      "Violet",
+      "Iris",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Wormwood",
+      "Thuja",
+      "Galbanum",
+      "Incense",
+      "White Pepper",
+      "Gardenia",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Pomegranate",
+      "Amber",
+      "Musk",
+      "Brazilian Rosewood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Akro Crush"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Azzaro Azzaro pour Homme"
+    },
+    {
+      "name": "Salvatore Ferragamo Ferragamo Bright Leather"
+    },
+    {
+      "name": "Davidoff Zino Davidoff"
+    },
+    {
+      "name": "The House of Oud Dates Delight"
+    },
+    {
+      "name": "Prada Luna Rossa Black"
+    },
+    {
+      "name": "Lattafa Perfumes Sehr"
+    },
+    {
+      "name": "Chanel Bleu de Chanel"
+    },
+    {
+      "name": "Buly 1803 Eau Triple Cèdre du Liban"
+    },
+    {
+      "name": "Initio Parfums Prives Oud for Greatness"
+    },
+    {
+      "name": "L'Artisan Parfumeur Noir Exquis"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Aramis",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Līgo (Ligo)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Strong Man",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Komandors 7",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Strictly Private",
+      "brand": "Baldessarini"
+    },
+    {
+      "name": "Tete-a-Tete Eau de Cologne",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Ekipāža (The Crew)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "A*Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Titāniks",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Lucky Number 10",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Dior Homme 2005",
+      "brand": "Dior"
+    },
+    {
+      "name": "Elegant Man",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Консул (Consul)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "АRТ Ideāls (ART Ideal)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Līgo Svētku (Ligo Holiday)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Komandors 5",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Quasar",
+      "brand": "Jesus Del Pozo"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Lucky Number 15",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Danger Wild",
+      "brand": "Christine Lavoisier Parfums"
+    },
+    {
+      "name": "Korts Kort",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc Antoine Barrois"
+    },
+    {
+      "name": "Romance Forever",
+      "brand": "Rasasi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 1,
+    "moderate": 7,
+    "longLasting": 4,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 40.0,
+    "spring": 70.0,
+    "summer": 70.0,
+    "fall": 60.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 7,
+    "strong": 4,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "I took a sample, applied it to my hair, all over my body. It is a light refreshing perfume with a unisex sound. It is a very elegant thing, it paints a southern seaside landscape. Everything is in green tart thickets, lots of stone, sun and fresh air. As if you are walking on cobblestones to an old fortress. True aromatherapy! If I come across a full bottle, I will definitely order it.",
+    "If you like Stylish try also its brother RASASI ROMANCE FOREVER for men which has the same structure with dominant and heavietr wormwood/bergamot combo and better longevity.",
+    "One of my favourits. Gentle but masculine, green and floral smell that I never get tired of. Very positive and joyful.",
+    "Stylish Man is a cheap fragrance and for this reason, as well as inspired by GRAF, I purchased the whole bottle. First try - applied a single spray on my wrist. I believe it is a fragrance for men who are comfortable with their feminine side. Could be also worn by a woman but not by a girl. Probably the most feminine fragrance in my current collection. Safe for office work. A solid LIKE from me. Switched to LOVE: fantastic dry down.",
+    "Stylish Man is an ideal cologne for summer, day and night. Fresh, greenish, aromatic-aquatic, floral, almost of the same philosophy of japanese fragrances (Masaki Matsushima, Yohji Yamamoto, Shiseido..). It is an eau de cologne scent with the performance of a moderate EDT in a very affordable price. It opens with a blend of vivid green notes, mild mint and vivid violet. After some minutes I can feel a bouquet of light bittersweet flowers, gardenia, galbanum, wormwood, iris, pomegranate, vivid petitgrain with a pinch of pepper. The vetiver with the musk and the amber are the platform where all the ingredients appears, embracing and uniting the whole blend. The mandarin orange is mild and the incense is hardly detectable. I think that the floral bouquet creates an aquatic freshness full with nice aroma. The longevity and the projection are both moderate. I highly reccomend it for summer and for heat wave. The dominant notes are greenish bitter, earthy and fresh almost aquatic notes, with an aromatic blend. The sweetness is so discreet almost invisible. It has a very natural feeling and fresh smelling. I wish it had an EDT or even an EDP version for better performance! It worth guys, I like it very much! The price in Russia is 1500 rubles, about 23 US dollars in 100ml bottles. This is a review for the Fregate which is not listed here in Fragrantica. Fregate is a fresh, spicy, aquatic, woody men's fragrance for summer. It is suitable for very hot weather. \" combines the freshness of the sea, oriental spices and woody accords \" Exactly as it says the description. It opens with a grapefruit blast almost immediately followed by sea notes and vivid cassia, a mild essence of light cinnamon, spicy and earthy. After some time appears a vivid carnation note mild cardamon and mild saffron. As time passes I can feel the birch which is mild, vivid bark resin, weak lavender and a warm but descreet musk. The longevity and the sillage are both moderate with 8-10 sprays. I recommend it for heat wave. They sell it in Russia 500 rubbles, about 8 US dollars the 100ml of scent. The notes according to Dzintars are: Top notes: sea freshness, cassia, grapefruit ”Heart” notes: carnation, cardamon, saffron Final notes: birch tree, bark resin, lavender, white musk",
+    "Stylish Man is an ideal cologne for summer, day and night. Fresh, greenish, aromatic-aquatic, floral, almost of the same philosophy of japanese fragrances (Masaki Matsushima, Yohji Yamamoto, Shiseido..). It is an eau de cologne scent with the performance of a moderate EDT in a very affordable price. It opens with a blend of vivid green notes, mild mint and vivid violet. After some minutes I can feel a bouquet of light bittersweet flowers, gardenia, galbanum, wormwood, iris, pomegranate, vivid petitgrain with a pinch of pepper. The vetiver with the musk and the amber are the platform where all the ingredients appears, embracing and uniting the whole blend. The mandarin orange is mild and the incense is hardly detectable. I think that the floral bouquet creates an aquatic freshness full with nice aroma. The longevity and the projection are both moderate. I highly reccomend it for summer and for heat wave. The dominant notes are greenish bitter, earthy and fresh almost aquatic notes, with an aromatic blend. The sweetness is so discreet almost invisible. It has a very natural feeling and fresh smelling. I wish it had an EDT or even an EDP version for better performance! It worth guys, I like it very much! The price in Russia is 1500 rubles, about 23 US dollars in 100ml bottles. This is a review for the Fregate which is not listed here in Fragrantica. Fregate is a fresh, spicy, aquatic, woody men's fragrance for summer. It is suitable for very hot weather. \" combines the freshness of the sea, oriental spices and woody accords \" Exactly as it says the description. It opens with a grapefruit blast almost immediately followed by sea notes and vivid cassia, a mild essence of light cinnamon, spicy and earthy. After some time appears a vivid carnation note mild cardamon and mild saffron. As time passes I can feel the birch which is mild, vivid bark resin, weak lavender and a warm but descreet musk. The longevity and the sillage are both moderate with 8-10 sprays. I recommend it for heat wave. They sell it in Russia 500 rubbles, about 8 US dollars the 100ml of scent. The notes according to Dzintars are: Top notes: sea freshness, cassia, grapefruit ”Heart” notes: carnation, cardamon, saffron Final notes: birch tree, bark resin, lavender, white musk",
+    "Stylish Man is a cheap fragrance and for this reason, as well as inspired by GRAF, I purchased the whole bottle. First try - applied a single spray on my wrist. I believe it is a fragrance for men who are comfortable with their feminine side. Could be also worn by a woman but not by a girl. Probably the most feminine fragrance in my current collection. Safe for office work. A solid LIKE from me. Switched to LOVE: fantastic dry down.",
+    "One of my favourits. Gentle but masculine, green and floral smell that I never get tired of. Very positive and joyful.",
+    "I took a sample, applied it to my hair, all over my body. It is a light refreshing perfume with a unisex sound. It is a very elegant thing, it paints a southern seaside landscape. Everything is in green tart thickets, lots of stone, sun and fresh air. As if you are walking on cobblestones to an old fortress. True aromatherapy! If I come across a full bottle, I will definitely order it."
+  ]
+}

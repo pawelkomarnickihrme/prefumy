@@ -1,0 +1,226 @@
+{
+  "perfumeName": "Essences 01 Nuancielo",
+  "brand": "Nuancielo",
+  "description": "Essences 01 by Nuancielo is a Floral Fruity fragrance for women. Essences 01 was launched in 2019. Top notes are Magnolia, Pear, Melon, Peach, Bergamot and Mandarin Orange; middle notes are Jasmine, Freesia, Tuberose, Rose, Lily-of-the-Valley, Orchid, Violet and Plum; base notes are Blackberry, Cedar, Vanille and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56716.jpg",
+  "rating": 3.75,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Magnolia",
+      "Pear",
+      "Melon",
+      "Peach",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Freesia",
+      "Tuberose",
+      "Rose",
+      "Lily-of-the-Valley",
+      "Orchid",
+      "Violet",
+      "Plum"
+    ],
+    "baseNotes": [
+      "Blackberry",
+      "Cedar",
+      "Vanille",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dame Perfumery Pineapple Musk"
+    },
+    {
+      "name": "Xerjoff Yacht Club de Monaco"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Clive Christian Town & Country"
+    },
+    {
+      "name": "Miller Harris La Feuille"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Nasomatto Duro"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Vetyver"
+    },
+    {
+      "name": "Xerjoff Torino25"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Myriad",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Scandal",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Billion Woman",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Far Away Infinity",
+      "brand": "Avon"
+    },
+    {
+      "name": "Poison Girl",
+      "brand": "Dior"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Luna Intenso",
+      "brand": "Natura"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Kaiak Aventura",
+      "brand": "Natura"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Luna Radiante",
+      "brand": "Natura"
+    },
+    {
+      "name": "Una Artisan",
+      "brand": "Natura"
+    },
+    {
+      "name": "Lily Essence",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Accordes Harmonia",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Cecita",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Prelude S.",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Coffee Duo Woman",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "J adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "J adore L Or 2023",
+      "brand": "Dior"
+    },
+    {
+      "name": "Elvira s Zombie",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "Drugs",
+      "brand": "Victorine"
+    },
+    {
+      "name": "I am Trash Les Fleurs du Dechet",
+      "brand": "Etat Libre d Orange"
+    },
+    {
+      "name": "Pussy",
+      "brand": "Rammstein"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 87.5,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 87.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 4,
+    "strong": 2,
+    "enormous": 5,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Nuit NUHI",
+  "brand": "NUHI",
+  "description": "Nuit by NUHI is a Woody Aromatic fragrance for men. Nuit was launched in 2019. Top notes are Anise, Bergamot and Lavender; middle notes are Nutmeg, Ebony, Cedar and Pepper; base notes are Musk, Vanilla and Ambergris.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68091.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Anise",
+      "Bergamot",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Ebony",
+      "Cedar",
+      "Pepper"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Ambergris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Armaf Hunter Men"
+    },
+    {
+      "name": "Versace Crystal Noir"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Diptyque Orphéon Eau de Parfum"
+    },
+    {
+      "name": "Cave Sunset Caramel"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '59"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Bouquet | 27 Eau de Parfum"
+    },
+    {
+      "name": "Eris Parfums Green Spell"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

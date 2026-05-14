@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Wild Thunder Rockford",
+  "brand": "Rockford",
+  "description": "Wild Thunder by Rockford is a Citrus Aromatic fragrance for men. Top notes are Juniper and Citruses; middle notes are Sage, Lavender and Geranium; base notes are Vetiver, Patchouli and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96893.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Juniper",
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Sage",
+      "Lavender",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Patchouli",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Une Nuit Nomade Love At First Sight"
+    },
+    {
+      "name": "Frederic Malle Promise"
+    },
+    {
+      "name": "Versace The Dreamer"
+    },
+    {
+      "name": "Etat Libre d'Orange Above the Waves"
+    },
+    {
+      "name": "Pepe Jeans London Pepe Jeans For Him Cocktail"
+    },
+    {
+      "name": "Lancôme Idôle Power"
+    },
+    {
+      "name": "Police To Be Rebel"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Police Original"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Ghost Purity"
+    },
+    {
+      "name": "Dior Le Nectar de J'Adore"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Penthouse Larvotto",
+      "brand": "Rue Broca"
+    },
+    {
+      "name": "Phantom",
+      "brand": "Rabanne"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 75.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

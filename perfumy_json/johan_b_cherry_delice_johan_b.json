@@ -1,0 +1,240 @@
+{
+  "perfumeName": "Cherry Delice Johan B",
+  "brand": "Johan B",
+  "description": "Cherry Delice by Johan B is a Floral Fruity fragrance for women. Cherry Delice was launched in 2020. Top notes are Pear, Strawberry and Bergamot; middle notes are Jasmine, Violet and Orange Blossom; base notes are Amber, Patchouli, Vanilla, Musk and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69285.jpg",
+  "rating": 4.15,
+  "ratingCount": 26,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Strawberry",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Violet",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli",
+      "Vanilla",
+      "Musk",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Aquolina Pink Sugar"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Parfum"
+    },
+    {
+      "name": "Gulf Orchid Exotic Oud"
+    },
+    {
+      "name": "Bon Parfumeur 502 Iris Cartagena"
+    },
+    {
+      "name": "Dossier Woody Chestnut"
+    },
+    {
+      "name": "Louis Vuitton Fantasmagory"
+    },
+    {
+      "name": "Floris White Rose"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Juicy Couture Viva la Juicy Gold Couture"
+    },
+    {
+      "name": "Lattafa Perfumes Nebras"
+    },
+    {
+      "name": "Phenom Crème de Santal"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Valentino Donna Born In Roma",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "The Only One Eau de Parfum Intense",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Vanilla | 28",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Golden Decade",
+      "brand": "Zara"
+    },
+    {
+      "name": "Eclaire",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Club de Nuit Woman",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Fatale Intense",
+      "brand": "Agent Provocateur"
+    },
+    {
+      "name": "Angham",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Delina Exclusif",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Signature",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Michael",
+      "brand": "Michael Kors"
+    },
+    {
+      "name": "La Belle",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Noble Blush",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Dazzle",
+      "brand": "Paris Hilton"
+    },
+    {
+      "name": "Choco Musk",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Valentina Pink",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Decadence",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Be Seduced Girl",
+      "brand": "Johan B"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Burberry Her",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Amber Oud Rouge",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Touche Pour Femme",
+      "brand": "Rue Broca"
+    },
+    {
+      "name": "Burberry Her Intense",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Dark Cherry Amber",
+      "brand": "Banana Republic"
+    },
+    {
+      "name": "Cloud Intense",
+      "brand": "Ariana Grande"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 13,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 20,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 2,
+    "fair": 3,
+    "goodQuality": 4,
+    "excellentQuality": 6,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 56.25,
+    "spring": 93.75,
+    "summer": 100.0,
+    "fall": 43.75,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 56.25,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 17,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "sweet, strawberry, candy scent! I love it when I am in the mood for something pretty/playful. I liked layering it with Yara Candy.",
+    "Kind of sad there's no cherry in it.",
+    "A little disappointed there is no cherry. I already have a Burberry Her dupe called Rave Now Women. I will still keep it though.",
+    "It reminds me so much of cotton candy 🫶 after comparing to Burberry Her - I see the resemblance. This is the more syrupy version.",
+    "This is a really pretty perfume. I love it. It does give me Burberry her vibes. But it has more strawberry 🍓 to it. It’s performance is spectacular it last 4-6 hours on my skin and forever on my clothes. If you like Burberry her. You will definitely like this. The price point on this is spectacular too. This is my second perfume I own from this designer. Noir Delice is the other one I own and that was is great too!",
+    "Why did they name this Cherry Delice when there is no cherries listed in the scent notes? Why not just name it Strawberry Delice?",
+    "This is a gorgeous feminine, (not teenage girly) sweet perfume! The projection and longevity is far better than Romance, and True Romance which pretend to be romantic but are bland. However Cherry Delice is subtler than my beloved Pink Flower, Elixir Pour Elle, Armaf Club Ne Nuit, and Can Can perfumes. I like sweet scents, and this one to me smells like an elegant and serious woman who is in a charming, light, and playful mood. I wouldn't wear this perfume to work, unless it's in an environment were people compete on who has the best scent. It's not cutting edge or night time party glamorous, but I feel great when I wear this sweet powdery scent as I step into my nice fantasy. It lasts long on clothes until washed, but in a subtle and sweet way. I recommend it!",
+    "Smells like strawberry air freshener. A huge No for me.",
+    "This is a gorgeous feminine, (not teenage girly) sweet perfume! The projection and longevity is far better than Romance, and True Romance which pretend to be romantic but are bland. However Cherry Delice is subtler than my beloved Pink Flower, Elixir Pour Elle, Armaf Club Ne Nuit, and Can Can perfumes. I like sweet scents, and this one to me smells like an elegant and serious woman who is in a charming, light, and playful mood. I wouldn't wear this perfume to work, unless it's in an environment were people compete on who has the best scent. It's not cutting edge or night time party glamorous, but I feel great when I wear this sweet powdery scent as I step into my nice fantasy. It lasts long on clothes until washed, but in a subtle and sweet way. I recommend it!",
+    "This is a really pretty perfume. I love it. It does give me Burberry her vibes. But it has more strawberry 🍓 to it. It’s performance is spectacular it last 4-6 hours on my skin and forever on my clothes. If you like Burberry her. You will definitely like this. The price point on this is spectacular too. This is my second perfume I own from this designer. Noir Delice is the other one I own and that was is great too!",
+    "sweet, strawberry, candy scent! I love it when I am in the mood for something pretty/playful. I liked layering it with Yara Candy.",
+    "Smells like strawberry air freshener. A huge No for me."
+  ]
+}

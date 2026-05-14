@@ -1,0 +1,130 @@
+{
+  "perfumeName": "Royal Gold El Nabil",
+  "brand": "El Nabil",
+  "description": "Royal Gold by El Nabil is a Oriental Floral fragrance for women and men. Top note is Jasmine; middle notes are Vanilla, Rose and Sweet Notes; base notes are Vanilla, Ambergris and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64897.jpg",
+  "rating": 4.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Jasmine"
+    ],
+    "heartNotes": [
+      "Vanilla",
+      "Rose",
+      "Sweet Notes"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Ambergris",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "John Varvatos John Varvatos XX Intense"
+    },
+    {
+      "name": "DedCool Mochi Milk"
+    },
+    {
+      "name": "Trussardi Trussardi Uomo"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Brown Girl Jane Chalet"
+    },
+    {
+      "name": "By Kilian Rolling in Love"
+    },
+    {
+      "name": "Hanae Mori HiM"
+    },
+    {
+      "name": "Maison Martin Margiela Sailing Day"
+    },
+    {
+      "name": "Maison Martin Margiela Jazz Club"
+    },
+    {
+      "name": "Aromatix X French Avenue X Xandal"
+    },
+    {
+      "name": "Tom Ford Black Orchid Reserve"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "This is Her",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "Arabians Tonka",
+      "brand": "Montale"
+    },
+    {
+      "name": "Signature",
+      "brand": "Montblanc"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Vanilla Woods",
+      "brand": "The 7 Virtues"
+    },
+    {
+      "name": "Royal Gold Intense",
+      "brand": "El Nabil"
+    },
+    {
+      "name": "Silky Woods",
+      "brand": "Goldfield Banks Australia"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

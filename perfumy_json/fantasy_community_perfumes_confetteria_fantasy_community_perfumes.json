@@ -1,0 +1,174 @@
+{
+  "perfumeName": "Confetteria Fantasy Community Perfumes",
+  "brand": "Fantasy Community Perfumes",
+  "description": "Confetteria by Fantasy Community Perfumes is a fragrance for women and men. Confetteria was launched in 2022. Top notes are Orange, Bergamot, Lemon and Green Notes; middle notes are Peach, Cedar, Magnolia, Jasmine and Patchouli; base notes are Vanilla, Tonka Bean, Musk, Heliotrope and Pear.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83833.jpg",
+  "rating": 4.33,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Bergamot",
+      "Lemon",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Peach",
+      "Cedar",
+      "Magnolia",
+      "Jasmine",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Musk",
+      "Heliotrope",
+      "Pear"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Zanzibar"
+    },
+    {
+      "name": "Dior Sauvage Eau Forte"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Maison Alhambra Victoria Flower Orchid"
+    },
+    {
+      "name": "Lattafa Perfumes Mayar Cherry Intense"
+    },
+    {
+      "name": "Michael Kors Pour Homme Absolu"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Banana Republic Tobacco & Tonka Bean"
+    },
+    {
+      "name": "Alfred Dunhill Icon"
+    },
+    {
+      "name": "Penhaligon's Eau de Audacity"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "El Diablo",
+      "brand": "Fantasy Community Perfumes"
+    },
+    {
+      "name": "Spicy Cherry Shike",
+      "brand": "Fantasy Community Perfumes"
+    },
+    {
+      "name": "Mango Milk Shake",
+      "brand": "Fantasy Community Perfumes"
+    },
+    {
+      "name": "Spicy Spices",
+      "brand": "Fantasy Community Perfumes"
+    },
+    {
+      "name": "Mad Jam",
+      "brand": "Fantasy Community Perfumes"
+    },
+    {
+      "name": "Eau Duelle Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Ange ou Demon",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Mystical Blue Pepper",
+      "brand": "Fantasy Community Perfumes"
+    },
+    {
+      "name": "This is Her",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "Toy 2",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Toy Boy",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Libre Intense",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Light Blue Summer Vibes",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 4,
+    "eternal": 4,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 62.5,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 12.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 4,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

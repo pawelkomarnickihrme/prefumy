@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Divine Elixir Yves d'Orgeval",
+  "brand": "Yves d'Orgeval",
+  "description": "Divine Elixir by Yves d'Orgeval is a Oriental Floral fragrance for women. Top notes are Black Currant, Bergamot and Tangerine; middle notes are Coconut, Peach, Jasmine and Rose; base notes are Sandalwood, White Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18688.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Black Currant",
+      "Bergamot",
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Coconut",
+      "Peach",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "White Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Essence de Blanc"
+    },
+    {
+      "name": "Creed Absolu Aventus 2025"
+    },
+    {
+      "name": "Etat Libre d'Orange The Ghost In The Shell"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Future Society Floating Forest"
+    },
+    {
+      "name": "Initio Parfums Prives Oud for Greatness"
+    },
+    {
+      "name": "Tokyo Milk Parfumerie Curiosite Dead Sexy"
+    },
+    {
+      "name": "Celine Parade"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "The Body Shop You, Me & Bubble Tea"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

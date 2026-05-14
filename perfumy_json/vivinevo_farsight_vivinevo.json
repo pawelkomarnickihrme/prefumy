@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Farsight Vivinevo",
+  "brand": "Vivinevo",
+  "description": "Farsight by Vivinevo is a Woody Aromatic fragrance for men. Farsight was launched in 2019. Top notes are Lemon, Juniper and Sage; middle notes are Black Pepper, Cardamom and Nutmeg; base notes are Oakmoss, Sandalwood and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.59529.jpg",
+  "rating": 4.5,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Juniper",
+      "Sage"
+    ],
+    "heartNotes": [
+      "Black Pepper",
+      "Cardamom",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Sandalwood",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Carolina Herrera Very Good Girl"
+    },
+    {
+      "name": "Alghabra Parfums Neva Winged Lions"
+    },
+    {
+      "name": "Zara Vanilla Collection 02: Unique, Hypnotic, Seductive"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Mancera Amore Caffè"
+    },
+    {
+      "name": "Zimaya Sharaf Divine"
+    },
+    {
+      "name": "Clue Perfumery Dandelion Butter"
+    },
+    {
+      "name": "Mango Linen Vanilla"
+    },
+    {
+      "name": "Body Fantasies Vanilla"
+    },
+    {
+      "name": "Mango Suede Cream"
+    },
+    {
+      "name": "Zara Supreme Vanilla"
+    },
+    {
+      "name": "Memo Paris Lalibela"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Homem Cor.Agio",
+      "brand": "Natura"
+    },
+    {
+      "name": "Club 6",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Homem Verum",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Mirra",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Segno",
+      "brand": "Avon"
+    },
+    {
+      "name": "Absolute by Exclusive",
+      "brand": "Avon"
+    },
+    {
+      "name": "Horus",
+      "brand": "Natura"
+    },
+    {
+      "name": "Malbec Ultra Bleu",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "The Blend Cardamom",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Special Oud",
+      "brand": "Al Wataniah"
+    },
+    {
+      "name": "Maahir",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Ra'ed Luxe",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Ameeri",
+      "brand": "Al Wataniah"
+    },
+    {
+      "name": "Essencial Único",
+      "brand": "Natura"
+    },
+    {
+      "name": "We Are Tribe",
+      "brand": "Benetton"
+    },
+    {
+      "name": "Club 6 Exclusive",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Homem Elo",
+      "brand": "Natura"
+    },
+    {
+      "name": "Maahir Legacy",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Ajayeb Dubai",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Sauvage Eau de Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Homme",
+      "brand": "David Beckham"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 8,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 3,
+    "male": 7,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 5,
+    "excellentQuality": 5,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 90.0,
+    "spring": 100.0,
+    "summer": 60.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 90.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 9,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

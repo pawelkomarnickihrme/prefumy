@@ -1,0 +1,97 @@
+{
+  "perfumeName": "Nike N150 Sweet Emotion Nike",
+  "brand": "Nike",
+  "description": "Nike N150 Sweet Emotion by Nike is a fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21445.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Courrèges L'Eau de Liesse"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Forte Nerolia Vetiver"
+    },
+    {
+      "name": "SweDoft Darin's Musk"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Dolly Parton Smoky Mountain Gold Parfum Limited Edition"
+    },
+    {
+      "name": "SweDoft 1000'1 Nights"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Bois Bélize Intense"
+    },
+    {
+      "name": "Armaf Club de Nuit Untold"
+    },
+    {
+      "name": "Armaf Club de Nuit Blue Iconic"
+    },
+    {
+      "name": "NEH The Opening"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

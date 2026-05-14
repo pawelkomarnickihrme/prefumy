@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Nuage № 1 CIEL Parfum",
+  "brand": "CIEL Parfum",
+  "description": "Nuage № 1 by CIEL Parfum is a Floral Aquatic fragrance for women. Top notes are Mint, Mandarin Orange and Lilac; middle notes are Jasmine and Peach; base notes are Musk, Cedar and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34133.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Mint",
+      "Mandarin Orange",
+      "Lilac"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Peach"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedar",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zimaya Sharaf Blend"
+    },
+    {
+      "name": "Killer Oud Midnight Ecstasy"
+    },
+    {
+      "name": "Floraïku Sand and Skin"
+    },
+    {
+      "name": "Lattafa Perfumes Ishq Al Shuyukh Silver"
+    },
+    {
+      "name": "Francesca Bianchi The Dark Side"
+    },
+    {
+      "name": "Rasasi Shuhrah Elixir"
+    },
+    {
+      "name": "Jorum Studio Gorseland"
+    },
+    {
+      "name": "Jousset Parfums Accident À La Vanille"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '39"
+    },
+    {
+      "name": "Mind Games Opera Mate"
+    },
+    {
+      "name": "MDCI Parfums Cio Cio San"
+    },
+    {
+      "name": "Montblanc Extreme Leather"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "L Eau par Kenzo",
+      "brand": "Kenzo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Spice Botanique",
+  "brand": "Botanique",
+  "description": "Spice by Botanique is a Woody Spicy fragrance for men. Spice was launched in 2011. The nose behind this fragrance is Armando Alonzo. Top note is Citruses; middle notes are Lavender, Nutmeg, Coriander and Pepper; base notes are Sandalwood, Oakmoss and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22376.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Nutmeg",
+      "Coriander",
+      "Pepper"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Oakmoss",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Vince Camuto Virtu"
+    },
+    {
+      "name": "French Avenue Aether"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Toskovat' Amaretto In The Melting Room"
+    },
+    {
+      "name": "Ibraheem AlQurashi French Tobacco"
+    },
+    {
+      "name": "Giorgio Beverly Hills Giorgio"
+    },
+    {
+      "name": "Room 1015 Love-O-Matic"
+    },
+    {
+      "name": "Chloé Chloé L'Eau de Parfum Intense (2024)"
+    },
+    {
+      "name": "Portals Parfums Cry Baby"
+    },
+    {
+      "name": "Davidoff Cool Water Intense"
+    },
+    {
+      "name": "Diptyque Philosykos Eau de Toilette"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "21 50 Reverie",
+      "brand": "Victoria Beckham Beauty"
+    },
+    {
+      "name": "Spices Bouquet",
+      "brand": "You First Pura Rinascita"
+    },
+    {
+      "name": "Marrakesh Nights",
+      "brand": "Gaia Parfums"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

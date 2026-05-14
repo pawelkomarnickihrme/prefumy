@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Ama Salvezza",
+  "brand": "Salvezza",
+  "description": "Ama by Salvezza is a Floral Fruity fragrance for women and men. Ama was launched in 2020. Top notes are Pineapple, Bergamot and Iris; middle notes are Pink Pepper and Jasmine; base notes are Patchouli, Vetiver, Musk and Amber. “Ama’’ means love in Spanish, reflecting the innocent love and wonder we experience during the tabula rasa stage As our mind awakens, our senses are fearless, fully open to connect, invigorated by the heart notes of jasmine and pink pepper.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68257.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Pineapple",
+      "Bergamot",
+      "Iris"
+    ],
+    "heartNotes": [
+      "Pink Pepper",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vetiver",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ahmed Al Maghribi Joud"
+    },
+    {
+      "name": "LR Femme Noblesse"
+    },
+    {
+      "name": "LR Beauty Queen"
+    },
+    {
+      "name": "Rosendo Mateu Olfactive Expressions 1970"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "LR LR Classics Hawaii"
+    },
+    {
+      "name": "Room 1015 Love-O-Matic"
+    },
+    {
+      "name": "Rabanne Pure XS Night"
+    },
+    {
+      "name": "Francesca Bianchi The Dark Side"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Nectar"
+    },
+    {
+      "name": "Al Haramain Perfumes Amber Oud Aqua Dubai"
+    },
+    {
+      "name": "BellaVita Goat Man"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

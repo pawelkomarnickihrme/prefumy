@@ -1,0 +1,230 @@
+{
+  "perfumeName": "Lavender & Sandalwood Bath & Body Works",
+  "brand": "Bath & Body Works",
+  "description": "Lavender & Sandalwood by Bath & Body Works is a Floral Woody Musk fragrance for women. Top notes are Lavender, Lemon and Acai Berry; middle notes are Pink Peony, White Magnolia and Iris Petals; base notes are Sandalwood, Musk, Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.44030.jpg",
+  "rating": 4.3,
+  "ratingCount": 63,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Lemon",
+      "Acai Berry"
+    ],
+    "heartNotes": [
+      "Pink Peony",
+      "White Magnolia",
+      "Iris Petals"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    },
+    {
+      "name": "Givenchy Irresistible Givenchy"
+    },
+    {
+      "name": "Michael Malul London Zest+Vetiver"
+    },
+    {
+      "name": "Rare Beauty Rare"
+    },
+    {
+      "name": "Le Chameau Arabia Al Oud"
+    },
+    {
+      "name": "Jaguar Jaguar For Men Oud"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba"
+    },
+    {
+      "name": "Scents of Wood Mycelium in Chestnut"
+    },
+    {
+      "name": "Bond No 9 Saks Fifth Avenue for Her"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Ari",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Dark Kiss",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Vanilla Bean Noel",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Forever Red",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "At the Beach",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "Viva la Juicy",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Twisted Peppermint",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Viva la Juicy Gold Couture",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Fancy",
+      "brand": "Jessica Simpson"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Champagne Toast",
+      "brand": "Bath & Body Works"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Lovely Dreamer",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "French Lavender Honey",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Dolce Gabbana pour Homme 1994",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Lavender Spring Apricot",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Wildy Me",
+      "brand": "Florence by Mills"
+    },
+    {
+      "name": "Reve Du Matin",
+      "brand": "Strangers Parfumerie"
+    },
+    {
+      "name": "Lavender Cloud",
+      "brand": "Being Frenshe"
+    },
+    {
+      "name": "The Dreamer",
+      "brand": "Versace"
+    },
+    {
+      "name": "Kitten Fur",
+      "brand": "Demeter Fragrance"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 9,
+    "moderate": 8,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 13,
+    "moreFemale": 2,
+    "unisex": 7,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 10,
+    "excellentQuality": 11,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 64.7059,
+    "spring": 88.2353,
+    "summer": 82.3529,
+    "fall": 52.9412,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 88.2353,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 10,
+    "moderate": 15,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

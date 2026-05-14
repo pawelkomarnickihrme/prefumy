@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Onyx Extract",
+  "brand": "Extract",
+  "description": "Onyx by Extract is a fragrance for men. Onyx was launched in 2022. Top notes are Pepper and Orange; middle notes are Pink Pepper, Grapefruit and Vetiver; base notes are Sandalwood, Patchouli and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84039.jpg",
+  "rating": 2.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Pepper",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Pink Pepper",
+      "Grapefruit",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "18.21 Man Made Sweet Tobacco Spirits"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Zanzibar"
+    },
+    {
+      "name": "Maison Alhambra Your Touch For Women"
+    },
+    {
+      "name": "Nishane Mana"
+    },
+    {
+      "name": "Moschino Gold Fresh Couture"
+    },
+    {
+      "name": "Hermès 24 Faubourg"
+    },
+    {
+      "name": "Tom Ford Ombré Leather (2018)"
+    },
+    {
+      "name": "Amouage Opus XIV – Royal Tobacco"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Dior Sauvage Eau Forte"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

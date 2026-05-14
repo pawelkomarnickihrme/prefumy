@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Swinging London Nayassia",
+  "brand": "Nayassia",
+  "description": "Swinging London by Nayassia is a Oriental fragrance for women and men. Swinging London was launched in 2019. Top notes are Gardenia, Orchid and Geranium; middle notes are Amber, Vanilla and Musk; base notes are Labdanum, Guaiac Wood, Ambroxan and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55114.jpg",
+  "rating": 3.75,
+  "ratingCount": 24,
+  "notes": {
+    "topNotes": [
+      "Gardenia",
+      "Orchid",
+      "Geranium"
+    ],
+    "heartNotes": [
+      "Amber",
+      "Vanilla",
+      "Musk"
+    ],
+    "baseNotes": [
+      "Labdanum",
+      "Guaiac Wood",
+      "Ambroxan",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ligne St. Barth Vanille West Indies"
+    },
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Diptyque Eau Rose Eau De Parfum"
+    },
+    {
+      "name": "Calvin Klein CK One Essence"
+    },
+    {
+      "name": "Yves Saint Laurent 6 place Saint Sulpice"
+    },
+    {
+      "name": "Jacques Bogart Furyo"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Heretic Parfum Poltergeist"
+    },
+    {
+      "name": "Diptyque Tam Dao Eau de Parfum"
+    },
+    {
+      "name": "Ard Al Zaafaran Oud 24 Hours"
+    },
+    {
+      "name": "Lattafa Perfumes Dynasty"
+    },
+    {
+      "name": "Etat Libre d'Orange Remarkable People"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Bevin House",
+      "brand": "Nayassia"
+    },
+    {
+      "name": "Café Chantant",
+      "brand": "Nobile 1942"
+    },
+    {
+      "name": "Rosendo Mateu Nº 5 Floral, Amber, Sensual Musk",
+      "brand": "Rosendo Mateu Olfactive Expressions"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Bee",
+      "brand": "Zoologist Perfumes"
+    },
+    {
+      "name": "Guidance",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Crimson Rocks",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Althaïr",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Winter Palace",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Boundless",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Overture Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Battito d'Ali",
+      "brand": "Profumum Roma"
+    },
+    {
+      "name": "Side Effect",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Dom Rosa",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Ambre D'Alexandrie",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Sunshine Woman",
+      "brand": "Amouage"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Farah",
+      "brand": "Brecourt"
+    },
+    {
+      "name": "Ani",
+      "brand": "Nishane"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 5,
+    "eternal": 5,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 5,
+    "unisex": 7,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 4,
+    "fair": 5,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 64.2857,
+    "summer": 21.4286,
+    "fall": 85.7143,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 42.8571,
+    "night": 64.2857,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 7,
+    "enormous": 3,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

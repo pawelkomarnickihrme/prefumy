@@ -1,0 +1,151 @@
+{
+  "perfumeName": "Venera Champagne",
+  "brand": "Champagne",
+  "description": "Venera by Champagne is a Floral Woody Musk fragrance for women. Venera was launched in 2023. Top notes are Freesia, Green Apple, Peony and Pear; middle notes are Kumquat, Orchid, Ammophila, Iris, White Lily, Mandarin Orange, Honey, Grapes and Lilac; base notes are Caramel, Amber and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90188.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Freesia",
+      "Green Apple",
+      "Peony",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Kumquat",
+      "Orchid",
+      "Ammophila",
+      "Iris",
+      "White Lily",
+      "Mandarin Orange",
+      "Honey",
+      "Grapes",
+      "Lilac"
+    ],
+    "baseNotes": [
+      "Caramel",
+      "Amber",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "19-69 INTER 19-08 BLACK"
+    },
+    {
+      "name": "Giorgio Armani Si Passione Red Musk"
+    },
+    {
+      "name": "Bvlgari Omnia Crystalline Eau de Parfum (2024)"
+    },
+    {
+      "name": "French Avenue Vulcan Feu"
+    },
+    {
+      "name": "Afnan Mystique Bouquet"
+    },
+    {
+      "name": "Le Labo Tonka 25"
+    },
+    {
+      "name": "Prada Infusion de Santal Chai"
+    },
+    {
+      "name": "Issey Miyake Le Sel d’Issey"
+    },
+    {
+      "name": "Khadlaj Perfumes Nafais Sharq"
+    },
+    {
+      "name": "Afnan Rare Carbon"
+    },
+    {
+      "name": "Marc Jacobs Daisy"
+    },
+    {
+      "name": "Armaf Club de Nuit White Imperiale"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Maleficent",
+      "brand": "Champagne"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Plombir",
+      "brand": "Champagne"
+    },
+    {
+      "name": "Honey addiction",
+      "brand": "Champagne"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Angélique Noire",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

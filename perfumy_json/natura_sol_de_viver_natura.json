@@ -1,0 +1,203 @@
+{
+  "perfumeName": "Sol de Viver Natura",
+  "brand": "Natura",
+  "description": "Sol de Viver by Natura is a Floral Fruity fragrance for women. Sol de Viver was launched in 2013. Sol de Viver was created by Philippe Roques and Isaac Sinclair. Top notes are Carambola (Star Fruit), Kiwi, Raspberry and Apricot; middle notes are Floral Notes, Peony and Rose; base notes are Musk, Amber, Sandalwood and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26101.jpg",
+  "rating": 3.97,
+  "ratingCount": 34,
+  "notes": {
+    "topNotes": [
+      "Carambola (Star Fruit)",
+      "Kiwi",
+      "Raspberry",
+      "Apricot"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Peony",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber",
+      "Sandalwood",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Armaf Club de Nuit Bling"
+    },
+    {
+      "name": "Parfums de Marly Delina Exclusif"
+    },
+    {
+      "name": "Natura Ilía Completa"
+    },
+    {
+      "name": "Avatim Sublime Lume"
+    },
+    {
+      "name": "VÛRV Royce Black"
+    },
+    {
+      "name": "Lattafa Perfumes Art Of Nature II"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Infinite Beauty Little Black Dress"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Flirt"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Atralia Absolute Chill"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Egeo Dolce",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Mamãe e Bebê",
+      "brand": "Natura"
+    },
+    {
+      "name": "Coffee Woman Seduction",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Sol",
+      "brand": "Natura"
+    },
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "Floratta in Blue",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Lua",
+      "brand": "Natura"
+    },
+    {
+      "name": "Frescor de Maracujá",
+      "brand": "Natura"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Egeo Choc",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Kenzo Amour",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Humor 5",
+      "brand": "Natura"
+    },
+    {
+      "name": "Accordes",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Humor 1",
+      "brand": "Natura"
+    },
+    {
+      "name": "Poison Girl",
+      "brand": "Dior"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Sussurro",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Flor de Maca",
+      "brand": "Natura"
+    },
+    {
+      "name": "Vanilla Bourbon",
+      "brand": "Nest"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 7,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 7.69231,
+    "spring": 76.9231,
+    "summer": 92.3077,
+    "fall": 46.1538,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 15.3846,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 9,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

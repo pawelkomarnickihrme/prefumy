@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Desert Blanc Ausmane Paris",
+  "brand": "Ausmane Paris",
+  "description": "Desert Blanc by Ausmane Paris is a fragrance for women and men. Desert Blanc was launched in 2021. Top notes are Coconut, Calabrian bergamot, Tuberose and Moroccan Rose; middle notes are Jasmine Sambac, Orange Blossom and Honey; base notes are Patchouli, White Musk, Amber, Madagascar Vanilla and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77171.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Coconut",
+      "Calabrian bergamot",
+      "Tuberose",
+      "Moroccan Rose"
+    ],
+    "heartNotes": [
+      "Jasmine Sambac",
+      "Orange Blossom",
+      "Honey"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "White Musk",
+      "Amber",
+      "Madagascar Vanilla",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chris Collins Lust Oud Delice"
+    },
+    {
+      "name": "Amouage Honour Man"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Intense"
+    },
+    {
+      "name": "Dior J'adore"
+    },
+    {
+      "name": "Mugler Alien Goddess"
+    },
+    {
+      "name": "Versace Versace Pour Homme Dylan Blue"
+    },
+    {
+      "name": "Estée Lauder Azurée"
+    },
+    {
+      "name": "Hugo Boss Hugo Dark Blue"
+    },
+    {
+      "name": "Zoologist Perfumes Nightingale"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Sora Dora Mallow"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Hibiscus Mahajád",
+      "brand": "Maison Crivelli"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

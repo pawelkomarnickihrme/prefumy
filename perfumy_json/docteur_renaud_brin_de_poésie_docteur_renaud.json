@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Brin de Poésie Docteur Renaud",
+  "brand": "Docteur Renaud",
+  "description": "Brin de Poésie by Docteur Renaud is a Floral fragrance for women. Brin de Poésie was launched in 2019. Top note is Honeysuckle; middle note is Mimosa; base notes are Powdery Notes and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55725.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Honeysuckle"
+    ],
+    "heartNotes": [
+      "Mimosa"
+    ],
+    "baseNotes": [
+      "Powdery Notes",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nasomatto Fantomas"
+    },
+    {
+      "name": "Jean Paul Gaultier Scandal Pour Homme Absolu"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Loewe Agua Drop"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Bourbon"
+    },
+    {
+      "name": "Armaf Odyssey Aqua Edition"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Superz. Flamingo Fizz"
+    },
+    {
+      "name": "Versace Eros Energy"
+    },
+    {
+      "name": "Dossier Lost Americana"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Amande Tonka",
+      "brand": "Parfums Berdoues"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

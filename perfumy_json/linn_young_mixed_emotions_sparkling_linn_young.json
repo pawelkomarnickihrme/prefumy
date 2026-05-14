@@ -1,0 +1,134 @@
+{
+  "perfumeName": "Mixed Emotions Sparkling Linn Young",
+  "brand": "Linn Young",
+  "description": "Mixed Emotions Sparkling by Linn Young is a Floral Fruity fragrance for women. Top note is Salt; middle notes are Jasmine, Ylang-Ylang, Tuberose and Neroli; base note is Peach.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65351.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Salt"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Ylang-Ylang",
+      "Tuberose",
+      "Neroli"
+    ],
+    "baseNotes": [
+      "Peach"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Maharjan Gold"
+    },
+    {
+      "name": "Nishane Nanshe"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Mauboussin Mauboussin Homme"
+    },
+    {
+      "name": "Victoria's Secret Bare"
+    },
+    {
+      "name": "Rasasi Shuhrah Pour Femme"
+    },
+    {
+      "name": "Lattafa Perfumes Queen Of Arabia"
+    },
+    {
+      "name": "Oriza L. Legrand Relique D'Amour"
+    },
+    {
+      "name": "Al-Rehab Golden Sand"
+    },
+    {
+      "name": "Maison Origine Paris O6è"
+    },
+    {
+      "name": "Lattafa Perfumes Peace & Love"
+    },
+    {
+      "name": "Amouage Guidance"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Idôle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum Rouge",
+      "brand": "Givenchy"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "J adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Olympea",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "J Adore Roller Pearl",
+      "brand": "Dior"
+    },
+    {
+      "name": "J Adore In Joy",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

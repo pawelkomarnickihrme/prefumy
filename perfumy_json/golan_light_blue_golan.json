@@ -1,0 +1,105 @@
+{
+  "perfumeName": "Light Blue Golan",
+  "brand": "Golan",
+  "description": "Light Blue by Golan is a Floral Woody Musk fragrance for women. Light Blue was launched in 2015. Top notes are Pear and Black Currant; middle notes are Jasmine and Orange Blossom; base notes are Coffee, Musk and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.44928.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Coffee",
+      "Musk",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff Erba Gold"
+    },
+    {
+      "name": "Memo Paris African Leather"
+    },
+    {
+      "name": "Gisada Ambassador Men"
+    },
+    {
+      "name": "Arquiste Vacation"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Contradictions in ILK Libertine"
+    },
+    {
+      "name": "Etro Palais Jamais"
+    },
+    {
+      "name": "Maison Crivelli Safran Secret"
+    },
+    {
+      "name": "Armaf Club de Nuit Bling"
+    },
+    {
+      "name": "Bentley Bentley For Men Absolute"
+    },
+    {
+      "name": "Kleio Sema"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

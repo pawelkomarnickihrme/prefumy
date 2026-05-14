@@ -1,0 +1,124 @@
+{
+  "perfumeName": "III Imperieux Fragrance 42",
+  "brand": "Fragrance 42",
+  "description": "III Imperieux by Fragrance 42 is a fragrance for men. Top notes are Mint and Mandarin Orange; middle notes are Cinnamon, Rose and Cardamom; base notes are Patchouli, Leather and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39341.jpg",
+  "rating": 3.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Mint",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Rose",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Leather",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Asad Elixir"
+    },
+    {
+      "name": "Flavia Kiss Me for Women"
+    },
+    {
+      "name": "Xerjoff Torino24"
+    },
+    {
+      "name": "Amouage Jubilation 40 Man"
+    },
+    {
+      "name": "Le Labo Rose 31"
+    },
+    {
+      "name": "Maison Mataha Escapade Gourmande"
+    },
+    {
+      "name": "Serge Lutens Sa Majeste la Rose"
+    },
+    {
+      "name": "Roja Dove Elysium Noir"
+    },
+    {
+      "name": "Nasomatto Blamage"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Avon Today Tomorrow Always Radiance"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Aqva Marina",
+      "brand": "Monotheme Venezia"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "1 Million Intense",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

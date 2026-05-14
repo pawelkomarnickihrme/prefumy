@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Rubino Paolo Gigli",
+  "brand": "Paolo Gigli",
+  "description": "Rubino by Paolo Gigli is a Floral Woody Musk fragrance for women. Top notes are Gardenia, Geranium, Ylang-Ylang, Rose, Orange, Bergamot, Lemon, Jasmine and Lilac; middle notes are Clove, Black Pepper, Raspberry, White Peach, Violet and Fennel; base notes are Vanilla Bean, Ebony Wood, Amber, Sandalwood, Patchouli, Cedar, Vetiver and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.15688.jpg",
+  "rating": 4.0,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Gardenia",
+      "Geranium",
+      "Ylang-Ylang",
+      "Rose",
+      "Orange",
+      "Bergamot",
+      "Lemon",
+      "Jasmine",
+      "Lilac"
+    ],
+    "heartNotes": [
+      "Clove",
+      "Black Pepper",
+      "Raspberry",
+      "White Peach",
+      "Violet",
+      "Fennel"
+    ],
+    "baseNotes": [
+      "Vanilla Bean",
+      "Ebony Wood",
+      "Amber",
+      "Sandalwood",
+      "Patchouli",
+      "Cedar",
+      "Vetiver",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Francesca Bianchi Luxe Calme Volupte"
+    },
+    {
+      "name": "Dior Sauvage"
+    },
+    {
+      "name": "Rasasi Hawas Viper"
+    },
+    {
+      "name": "MAISON ASRAR Coffee Blend"
+    },
+    {
+      "name": "Ariana Grande Cloud"
+    },
+    {
+      "name": "Parfums de Marly Layton Exclusif"
+    },
+    {
+      "name": "Athoor Al Alam Nazih Silver"
+    },
+    {
+      "name": "Andrea Maack Coven"
+    },
+    {
+      "name": "Zara 002: ASTRAL VEIL"
+    },
+    {
+      "name": "Lubin Upper Ten for Her"
+    },
+    {
+      "name": "Etat Libre d'Orange Secretions Magnifiques"
+    },
+    {
+      "name": "Jimmy Choo Radiant Tuberose"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "L'Instant de Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chocolate Greedy",
+      "brand": "Montale"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Lilac Love",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Back to Black",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Un Jardin en Méditerranée",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Insolence Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    },
+    {
+      "name": "Datura Noir",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 3,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Metals Carlen Parfums",
+  "brand": "Carlen Parfums",
+  "description": "Metals by Carlen Parfums is a Oriental Woody fragrance for women and men. Metals was launched in 2015.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36322.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hermès Terre d'Hermes Eau Tres Fraiche"
+    },
+    {
+      "name": "Parfums de Marly Delina Exclusif"
+    },
+    {
+      "name": "Avon Honey Bee"
+    },
+    {
+      "name": "Nusuk Al Mukhtalif Signature"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '76"
+    },
+    {
+      "name": "Le Labo Gaiac 10 Tokyo"
+    },
+    {
+      "name": "The Dua Brand Dua Boy"
+    },
+    {
+      "name": "Coty Emeraude"
+    },
+    {
+      "name": "Byredo Black Saffron"
+    },
+    {
+      "name": "Atyab Al Marshoud Marshoud 4 White"
+    },
+    {
+      "name": "Avon Christian Lacroix Rouge"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Butch Femme",
+      "brand": "Carlen Parfums"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

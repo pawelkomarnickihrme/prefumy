@@ -1,0 +1,183 @@
+{
+  "perfumeName": "Oasis Fantasy Community Perfumes",
+  "brand": "Fantasy Community Perfumes",
+  "description": "Oasis by Fantasy Community Perfumes is a fragrance for women and men. Oasis was launched in 2022. Top notes are Orange Blossom, Bergamot, Velvet and Lemon; middle notes are Cyclamen, Jasmine and Violet; base notes are Virginia Cedar, Vetiver, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83839.jpg",
+  "rating": 4.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Bergamot",
+      "Velvet",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Cyclamen",
+      "Jasmine",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Virginia Cedar",
+      "Vetiver",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Strangers Parfumerie SM Café"
+    },
+    {
+      "name": "Fragrance World Le Fleur Narcotique"
+    },
+    {
+      "name": "Lattafa Perfumes Ra'ed Oud"
+    },
+    {
+      "name": "CZAR Trend"
+    },
+    {
+      "name": "Hermès Un Jardin Sur La Lagune"
+    },
+    {
+      "name": "Bath & Body Works Denim Daises"
+    },
+    {
+      "name": "Louis Vuitton Afternoon Swim"
+    },
+    {
+      "name": "Starbucks România EAU de PSL"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2025"
+    },
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    },
+    {
+      "name": "Goldfield & Banks Australia Tales of Amber"
+    },
+    {
+      "name": "Tom Ford Oud Wood"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Spicy Cherry Shike",
+      "brand": "Fantasy Community Perfumes"
+    },
+    {
+      "name": "Mango Milk Shake",
+      "brand": "Fantasy Community Perfumes"
+    },
+    {
+      "name": "El Diablo",
+      "brand": "Fantasy Community Perfumes"
+    },
+    {
+      "name": "Spicy Spices",
+      "brand": "Fantasy Community Perfumes"
+    },
+    {
+      "name": "Laguna",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Putain des Palaces",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Tilda Swinton Like This",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Baiser Vole",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Remarkable People",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Hermann à mes Côtés me Paraissait une Ombre",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "You Or Someone Like You",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "La Panthere Eau de Toilette",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Experimentum Crucis",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Exit The King",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Mad Jam",
+      "brand": "Fantasy Community Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bal d Afrique",
+      "brand": "Byredo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 3,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 5,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 75.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

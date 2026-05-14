@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Magnolia & Iris Henri Bendel",
+  "brand": "Henri Bendel",
+  "description": "Magnolia & Iris by Henri Bendel is a Floral fragrance for women. Top notes are Violet and Rose; middle notes are Magnolia and Iris; base note is Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19972.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Violet",
+      "Rose"
+    ],
+    "heartNotes": [
+      "Magnolia",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff Tony Iommi Monkey Special"
+    },
+    {
+      "name": "Yves Saint Laurent Y Le Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Dynasty"
+    },
+    {
+      "name": "Armaf Odyssey Tyrant Special Edition"
+    },
+    {
+      "name": "Ariana Grande Wicked For Good – Glinda Bubbly Pink"
+    },
+    {
+      "name": "Armaf Club de Nuit Sillage"
+    },
+    {
+      "name": "Creed Queen of Silk"
+    },
+    {
+      "name": "PARIS CORNER Tiramisu Speculoos"
+    },
+    {
+      "name": "Maison Crivelli Oud Stallion"
+    },
+    {
+      "name": "Bvlgari Tygar"
+    },
+    {
+      "name": "Dolce&Gabbana Velvet Infusion"
+    },
+    {
+      "name": "Dior Dior Addict Eau de Parfum (2014)"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 33.3333,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

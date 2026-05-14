@@ -1,0 +1,198 @@
+{
+  "perfumeName": "Verbena Panier des Sens",
+  "brand": "Panier des Sens",
+  "description": "Verbena by Panier des Sens is a Citrus Aromatic fragrance for women and men. Top notes are Lemon and Eucalyptus; middle notes are Rosemary and Lily; base notes are Musk and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35123.jpg",
+  "rating": 4.11,
+  "ratingCount": 18,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Eucalyptus"
+    ],
+    "heartNotes": [
+      "Rosemary",
+      "Lily"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Ella K Parfums Reflet Sur L'Okavango"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "Bortnikoff Vesna Cologne"
+    },
+    {
+      "name": "Abercrombie & Fitch Away Weekend Woman"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 Pink Boa"
+    },
+    {
+      "name": "DedCool Fragrance 01 Taunt"
+    },
+    {
+      "name": "Chloé Chloé Le Parfum"
+    },
+    {
+      "name": "Initio Parfums Prives Oud for Greatness"
+    },
+    {
+      "name": "Miller et Bertaux Menta y Menta"
+    },
+    {
+      "name": "Dior Cruise Collection Escale Aux Marquises"
+    },
+    {
+      "name": "4711 4711 Acqua Colonia Intense Pure Breeze Of Himalaya"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fleur de Peau Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Bottega Veneta",
+      "brand": "Bottega Veneta"
+    },
+    {
+      "name": "Tilda Swinton Like This",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Aqua Allegoria Mandarine Basilic",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "4711 Original Eau de Cologne",
+      "brand": "4711"
+    },
+    {
+      "name": "Psychedelic Love",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Eau de Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Eau Duelle Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Do Son Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Nomade",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Tonka Imperiale",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Spiritueuse Double Vanille",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Eau Duelle Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Un Jardin en Méditerranée",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Mimosa & Cardamom",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Lune Feline",
+      "brand": "Atelier des Ors"
+    },
+    {
+      "name": "Noir Pour Femme",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Verveine Cedrat",
+      "brand": "Jeanne en Provence"
+    },
+    {
+      "name": "Verveine",
+      "brand": "L Occitane en Provence"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 6,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 5,
+    "unisex": 6,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 3,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 6.25,
+    "spring": 68.75,
+    "summer": 100.0,
+    "fall": 6.25,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 12.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 8,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,101 @@
+{
+  "perfumeName": "Eau de Parfum Fleur d'Oranger Durance en Provence",
+  "brand": "Durance en Provence",
+  "description": "Eau de Parfum Fleur d'Oranger by Durance en Provence is a fragrance for women and men. Top notes are Mandarin Orange, Bergamot and Orange; middle notes are Orange Blossom, Neroli and Cardamom; base notes are Vanilla, Sandalwood and Tuberose.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81456.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Bergamot",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Neroli",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood",
+      "Tuberose"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff Alexandria II"
+    },
+    {
+      "name": "Juliette Has A Gun Ex Vetiver"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Yves Saint Laurent Y Eau de Parfum"
+    },
+    {
+      "name": "Rogue Perfumery Chypre-Siam"
+    },
+    {
+      "name": "Jo Malone London Peony & Blush Suede"
+    },
+    {
+      "name": "Mind Games En Prise"
+    },
+    {
+      "name": "Pacifica Island Vanilla"
+    },
+    {
+      "name": "Maison Martin Margiela Sailing Day"
+    },
+    {
+      "name": "Narciso Rodriguez Musc Noir Rose For Her"
+    },
+    {
+      "name": "Hiram Green Hyde"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Capri In Love Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

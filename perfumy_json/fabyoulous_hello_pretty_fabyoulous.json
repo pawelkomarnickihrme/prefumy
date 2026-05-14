@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Hello Pretty Fabyoulous",
+  "brand": "Fabyoulous",
+  "description": "Hello Pretty by Fabyoulous is a Floral Fruity Gourmand fragrance for women. Hello Pretty was launched in 2019. Top notes are Mango, Black Currant and Mandarin Orange; middle notes are Rose, Cyclamen, Freesia and Peach; base notes are Vanilla, Patchouli and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.57486.jpg",
+  "rating": 3.94,
+  "ratingCount": 16,
+  "notes": {
+    "topNotes": [
+      "Mango",
+      "Black Currant",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Cyclamen",
+      "Freesia",
+      "Peach"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Patchouli",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hiram Green Slowdive"
+    },
+    {
+      "name": "PARIS CORNER Mawj Appletini"
+    },
+    {
+      "name": "EPC Experimental Perfume Club Bergamot Incense"
+    },
+    {
+      "name": "Maison Martin Margiela By the Fireplace"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Creed Delphinus"
+    },
+    {
+      "name": "Lanvin Éclat de Nuit"
+    },
+    {
+      "name": "Borsalino Black Iris"
+    },
+    {
+      "name": "Armaf Odyssey Marshmallow"
+    },
+    {
+      "name": "English Laundry Riviera"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud Tonka"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Onyx",
+      "brand": "MARIA CHER."
+    },
+    {
+      "name": "Halloween",
+      "brand": "Halloween"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Alien Goddess",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Biografia Assinatura",
+      "brand": "Natura"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Green Tea Fig",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Tea Time à Paris Macaron Amande",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "Eden",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Dieciocho",
+      "brand": "MARIA CHER."
+    },
+    {
+      "name": "Ilía",
+      "brand": "Natura"
+    },
+    {
+      "name": "Bambu Mujer",
+      "brand": "Adolfo Dominguez"
+    },
+    {
+      "name": "Police Potion Love For Her",
+      "brand": "Police"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "La Belle",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Pure XS For Her",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Girl of Now",
+      "brand": "Elie Saab"
+    },
+    {
+      "name": "Angel Nova",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Mon Guerlain Florale",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Cassandra Rose Rouge",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "Coach the Fragrance",
+      "brand": "Coach"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 1,
+    "moderate": 5,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 9,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 37.5,
+    "spring": 87.5,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

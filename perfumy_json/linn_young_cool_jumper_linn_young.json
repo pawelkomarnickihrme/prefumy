@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Cool Jumper Linn Young",
+  "brand": "Linn Young",
+  "description": "Cool Jumper by Linn Young is a Aromatic Aquatic fragrance for men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21245.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Filippo Sorcinelli Lavs"
+    },
+    {
+      "name": "Orto Parisi Risvelium"
+    },
+    {
+      "name": "Chopard Oud Malaki"
+    },
+    {
+      "name": "Victoria's Secret Bare Vanilla Brulee"
+    },
+    {
+      "name": "Victoria's Secret Victoria's Secret Pink Sweet & Flirty"
+    },
+    {
+      "name": "Gucci Gucci Guilty Elixir de Parfum pour Femme"
+    },
+    {
+      "name": "Charlotte Tilbury More Sex"
+    },
+    {
+      "name": "Bath & Body Works Inner Angel"
+    },
+    {
+      "name": "By / Rosie Jane Rosie"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Riiffs Perfumes Areebah"
+    },
+    {
+      "name": "Commodity Milk +"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

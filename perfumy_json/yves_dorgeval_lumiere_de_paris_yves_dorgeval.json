@@ -1,0 +1,138 @@
+{
+  "perfumeName": "Lumiere de Paris Yves d'Orgeval",
+  "brand": "Yves d'Orgeval",
+  "description": "Lumiere de Paris by Yves d'Orgeval is a Floral fragrance for women. Top notes are Tangerine and Peony; middle note is Rose; base notes are Amber and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18691.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Tangerine",
+      "Peony"
+    ],
+    "heartNotes": [
+      "Rose"
+    ],
+    "baseNotes": [
+      "Amber",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Essence de Blanc"
+    },
+    {
+      "name": "Creed Absolu Aventus 2025"
+    },
+    {
+      "name": "Etat Libre d'Orange The Ghost In The Shell"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Future Society Floating Forest"
+    },
+    {
+      "name": "Initio Parfums Prives Oud for Greatness"
+    },
+    {
+      "name": "Tokyo Milk Parfumerie Curiosite Dead Sexy"
+    },
+    {
+      "name": "Celine Parade"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "The Body Shop You, Me & Bubble Tea"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bottega Veneta",
+      "brand": "Bottega Veneta"
+    },
+    {
+      "name": "Love in Paris",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Givenchy Lights",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Valentino Donna",
+      "brand": "Valentino"
+    },
+    {
+      "name": "In Love Again",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Magnifique",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Agua de Loewe Ella",
+      "brand": "Loewe"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Chloe Rose Tangerine",
+      "brand": "Chloe"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

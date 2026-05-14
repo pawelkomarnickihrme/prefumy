@@ -1,0 +1,95 @@
+{
+  "perfumeName": "Grapefruit Lothantique",
+  "brand": "Lothantique",
+  "description": "Grapefruit by Lothantique is a Citrus Aromatic fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34821.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Heretic Parfum Poltergeist"
+    },
+    {
+      "name": "PARIS CORNER December Vanilla"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Marshmallow"
+    },
+    {
+      "name": "John Varvatos John Varvatos XX Elixir"
+    },
+    {
+      "name": "Parfums de Marly Carios"
+    },
+    {
+      "name": "Philosophy Fresh Cream Warm Cashmere"
+    },
+    {
+      "name": "Narcotica Dulce Diablo"
+    },
+    {
+      "name": "Imaginary Authors Sundrunk"
+    },
+    {
+      "name": "President Trump Fight Fight Fight Cologne for Men"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes-Benz Select Night"
+    },
+    {
+      "name": "Le Labo Another 13"
+    },
+    {
+      "name": "Gulf Orchid Cookie Bite"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 33.3333,
+    "summer": 100.0,
+    "fall": 33.3333,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

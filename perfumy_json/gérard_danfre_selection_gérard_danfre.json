@@ -1,0 +1,101 @@
+{
+  "perfumeName": "Selection Gérard Danfre",
+  "brand": "Gérard Danfre",
+  "description": "Selection by Gérard Danfre is a Citrus Aromatic fragrance for men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.47628.jpg",
+  "rating": 4.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Geparlys Parfums Bleu Royal"
+    },
+    {
+      "name": "Rabanne Million Gold For Her"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    },
+    {
+      "name": "Ralph Lauren Polo"
+    },
+    {
+      "name": "Nos Republic Moon Child"
+    },
+    {
+      "name": "Estée Lauder Bronze Goddess Nuit"
+    },
+    {
+      "name": "Khadlaj Perfumes Nuha Vanilla Pearl"
+    },
+    {
+      "name": "Régime des Fleurs Blood Spider Orchids 2025"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Yves Saint Laurent Y Eau de Parfum Intense"
+    },
+    {
+      "name": "Parfums de Marly Valaya"
+    },
+    {
+      "name": "Estée Lauder Bronze Goddess Aegea"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 3,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 60.0,
+    "summer": 20.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "My GF says that this has a piney scent, and what I get is a pleasant green and soapy scent that reminds me of vintage Halston 1-12...which is a good thing thing, in my book."
+  ]
+}

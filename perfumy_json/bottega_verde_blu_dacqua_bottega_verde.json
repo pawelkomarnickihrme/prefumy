@@ -1,0 +1,221 @@
+{
+  "perfumeName": "Blu D'Acqua Bottega Verde",
+  "brand": "Bottega Verde",
+  "description": "Blu D'Acqua by Bottega Verde is a Aromatic fragrance for men. Blu D'Acqua was launched in 2023. Top notes are Bergamot, Marine notes and Black currant leaf; middle notes are Rosemary and Lavender; base notes are Cedar, Musk, Moss and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90439.jpg",
+  "rating": 4.5,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Marine notes",
+      "Black currant leaf"
+    ],
+    "heartNotes": [
+      "Rosemary",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Musk",
+      "Moss",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Queen Of Arabia"
+    },
+    {
+      "name": "Dolce&Gabbana D&G Anthology La Force 11"
+    },
+    {
+      "name": "Caudalie Fleur de Vigne"
+    },
+    {
+      "name": "Kenzo Kenzo Amour Le Parfum"
+    },
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    },
+    {
+      "name": "BellaVita Ocean Man"
+    },
+    {
+      "name": "By Kilian Rolling in Love"
+    },
+    {
+      "name": "PARIS CORNER Khair Fusion"
+    },
+    {
+      "name": "Fragrance World Varakh Gold"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Honor & Glory"
+    },
+    {
+      "name": "Xerjoff Dama Bianca"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "4711 Original Eau de Cologne",
+      "brand": "4711"
+    },
+    {
+      "name": "Wanted",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Hero",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Vetiver Bourbon",
+      "brand": "Monotheme Venezia"
+    },
+    {
+      "name": "Pino Silvestre Original",
+      "brand": "Pino Silvestre"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Eros Energy",
+      "brand": "Versace"
+    },
+    {
+      "name": "Michael Kors Pour Homme",
+      "brand": "Michael Kors"
+    },
+    {
+      "name": "H24",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Megamare",
+      "brand": "Orto Parisi"
+    },
+    {
+      "name": "Original",
+      "brand": "Denim"
+    },
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Aqva Pour Homme",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Note di Sale",
+      "brand": "Gandini 1896"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Thalasso Therapy",
+      "brand": "Tesori d Oriente"
+    },
+    {
+      "name": "Explorer Ultra Blue",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Acqua di Gio Eau de Parfum",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Rem",
+      "brand": "Reminiscence"
+    },
+    {
+      "name": "Fiore dell Onda",
+      "brand": "L Erbolario"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 33.3333,
+    "summer": 100.0,
+    "fall": 11.1111,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 11.1111,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

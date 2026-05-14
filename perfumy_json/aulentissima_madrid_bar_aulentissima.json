@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Madrid Bar Aulentissima",
+  "brand": "Aulentissima",
+  "description": "Madrid Bar by Aulentissima is a Oriental Spicy fragrance for women and men. Madrid Bar was launched in 2020. The nose behind this fragrance is Giovanni Festa. Top note is Ginger; middle note is Galbanum; base notes are Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78673.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Ginger"
+    ],
+    "heartNotes": [
+      "Galbanum"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bortnikoff Triad"
+    },
+    {
+      "name": "Lattafa Perfumes Ansaam Gold"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Rabanne Pure XS"
+    },
+    {
+      "name": "Arabiyat Sugar Toffee Ganache"
+    },
+    {
+      "name": "Avon Wild Country For Her"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Elixir"
+    },
+    {
+      "name": "Osmanli Oud Dolma Garden"
+    },
+    {
+      "name": "Paris Hilton Dazzle"
+    },
+    {
+      "name": "Prada Infusion de Vanille"
+    },
+    {
+      "name": "Molinard Habanita Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "The Forward",
+      "brand": "Mind Games"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

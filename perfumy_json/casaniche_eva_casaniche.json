@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Eva Casaniche",
+  "brand": "Casaniche",
+  "description": "Eva by Casaniche is a Floral Fruity fragrance for women and men. This is a new fragrance. Eva was launched in 2024. The nose behind this fragrance is Maximiliano Cifuentes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92901.jpg",
+  "rating": 4.5,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "MAISON ASRAR Vanilla Voyage"
+    },
+    {
+      "name": "Lush Turmeric Latte Perfume"
+    },
+    {
+      "name": "Chloé Cedrus"
+    },
+    {
+      "name": "Parfums de Marly Delina"
+    },
+    {
+      "name": "Le Jardin Retrouve Sandalwood Sacré"
+    },
+    {
+      "name": "BDK Parfums Pas Ce Soir Extrait"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Dior Dior Addict"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    },
+    {
+      "name": "Emper Downtown Epic"
+    },
+    {
+      "name": "Yves Saint Laurent Mon Paris"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Greenley",
+      "brand": "Parfums de Marly"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 5,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 4,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 42.8571,
+    "spring": 85.7143,
+    "summer": 57.1429,
+    "fall": 42.8571,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 28.5714,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

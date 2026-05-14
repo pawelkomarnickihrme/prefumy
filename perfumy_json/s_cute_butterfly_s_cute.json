@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Butterfly S. Cute",
+  "brand": "S. Cute",
+  "description": "Butterfly by S. Cute is a Oriental Floral fragrance for women. Butterfly was launched in 2010. Top notes are Ivy, Fennel and Myrrh; middle notes are Iris, Violet and Licorice; base notes are Jasmine, Benzoin and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19181.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Ivy",
+      "Fennel",
+      "Myrrh"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Violet",
+      "Licorice"
+    ],
+    "baseNotes": [
+      "Jasmine",
+      "Benzoin",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Snif Berry Styles"
+    },
+    {
+      "name": "Lattafa Perfumes Velvet Oud"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle Iris Absolu"
+    },
+    {
+      "name": "Britney Spears Blissful Fantasy"
+    },
+    {
+      "name": "Akro Glow"
+    },
+    {
+      "name": "Lattafa Perfumes Nebras Elixir"
+    },
+    {
+      "name": "By Kilian Princess"
+    },
+    {
+      "name": "NOOR Minerva Pura 10"
+    },
+    {
+      "name": "By Kilian Love Don't Be Shy"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Oud for Glory"
+    },
+    {
+      "name": "Banana Republic Marshmallow & Lavender"
+    },
+    {
+      "name": "Louis Vuitton Les Sables Roses"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

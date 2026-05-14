@@ -1,0 +1,107 @@
+{
+  "perfumeName": "Memphis De Leon",
+  "brand": "De Leon",
+  "description": "Memphis by De Leon is a Floral Fruity fragrance for women. Memphis was launched in 2017. Top notes are Lilac, Lemon, Pear and Guao or Maiden Plum; middle notes are Peach Blossom, Wisteria, Peony, Green Tea and Tiare Flower; base notes are Musk, Amber and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46281.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Lilac",
+      "Lemon",
+      "Pear",
+      "Guao or Maiden Plum"
+    ],
+    "heartNotes": [
+      "Peach Blossom",
+      "Wisteria",
+      "Peony",
+      "Green Tea",
+      "Tiare Flower"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Mataha Escapade Gourmande"
+    },
+    {
+      "name": "Serge Lutens Sa Majeste la Rose"
+    },
+    {
+      "name": "Roja Dove Elysium Noir"
+    },
+    {
+      "name": "Nasomatto Blamage"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Avon Today Tomorrow Always Radiance"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Floraïku One Umbrella for Two"
+    },
+    {
+      "name": "Geparlys Parfums Bleu Royal"
+    },
+    {
+      "name": "Rabanne Million Gold For Her"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    },
+    {
+      "name": "Ralph Lauren Polo"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Daisy Dream Daze",
+      "brand": "Marc Jacobs"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

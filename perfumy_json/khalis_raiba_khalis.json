@@ -1,0 +1,146 @@
+{
+  "perfumeName": "Raiba Khalis",
+  "brand": "Khalis",
+  "description": "Raiba by Khalis is a Floral Fruity fragrance for women. Top notes are White Musk and Woody Notes; middle notes are Floral Notes and Blackberry; base notes are Blueberry and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34375.jpg",
+  "rating": 4.3,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "White Musk",
+      "Woody Notes"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Blackberry"
+    ],
+    "baseNotes": [
+      "Blueberry",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zadig & Voltaire This is Her"
+    },
+    {
+      "name": "Maison Martin Margiela Ideal One"
+    },
+    {
+      "name": "Phlur Not Your Baby"
+    },
+    {
+      "name": "Blomb 27 Tranquil"
+    },
+    {
+      "name": "Bortnikoff L'Heure Exquise"
+    },
+    {
+      "name": "Rasasi Hawas Tropical"
+    },
+    {
+      "name": "Lattafa Perfumes Petra"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Zielinski & Rozen Black Pepper & Amber, Neroli"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Amouage Purpose 50"
+    },
+    {
+      "name": "Le Monde Gourmand Lait de Coco"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Innamorata",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Jimmy Choo",
+      "brand": "Jimmy Choo"
+    },
+    {
+      "name": "Sun Moon Stars",
+      "brand": "Karl Lagerfeld"
+    },
+    {
+      "name": "Narcotic Venus",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "By Invitation",
+      "brand": "Michael Buble"
+    },
+    {
+      "name": "By Invitation Rose Gold",
+      "brand": "Michael Buble"
+    },
+    {
+      "name": "Naturelle",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Thaty",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Balkis",
+      "brand": "Al Rehab"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 40.0,
+    "spring": 100.0,
+    "summer": 80.0,
+    "fall": 60.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,213 @@
+{
+  "perfumeName": "Immortal Oud Mith",
+  "brand": "Mith",
+  "description": "Immortal Oud by Mith is a Woody fragrance for women and men. Immortal Oud was launched in 2023. Top notes are Pepper, Orange, Raspberry, Cardamom, Coconut and Peach; middle notes are Dried Fruits, Rose, Thyme and Patchouli; base notes are Agarwood (Oud), Tobacco, Vanilla, Cacao, Tonka Bean, Amber and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79910.jpg",
+  "rating": 4.33,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Pepper",
+      "Orange",
+      "Raspberry",
+      "Cardamom",
+      "Coconut",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Dried Fruits",
+      "Rose",
+      "Thyme",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Tobacco",
+      "Vanilla",
+      "Cacao",
+      "Tonka Bean",
+      "Amber",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ramon Monegal Flamenco Extrait de Parfum"
+    },
+    {
+      "name": "Attar Al Has Fleur De Tabac"
+    },
+    {
+      "name": "Chloé Cedrus"
+    },
+    {
+      "name": "Bath & Body Works Warm Vanilla Sugar"
+    },
+    {
+      "name": "Prada Prada Paradoxe Intense"
+    },
+    {
+      "name": "MCM - Mode Creation Munich Zen Elephant"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "Amouage Reasons"
+    },
+    {
+      "name": "Mith Blue Wood"
+    },
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "Lattafa Perfumes Ana Abiyedh Scarlet"
+    },
+    {
+      "name": "By Kilian Good Girl Gone Bad"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Blue Wood",
+      "brand": "Mith"
+    },
+    {
+      "name": "Ombré Leather (2018)",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Jade Petals",
+      "brand": "Mith"
+    },
+    {
+      "name": "Majestic Oud",
+      "brand": "Mith"
+    },
+    {
+      "name": "Cherry Syrup",
+      "brand": "Proad"
+    },
+    {
+      "name": "Original Vetiver",
+      "brand": "Creed"
+    },
+    {
+      "name": "The Odyssey",
+      "brand": "Mith"
+    },
+    {
+      "name": "Cherry Syrup Black",
+      "brand": "Proad"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Proad"
+    },
+    {
+      "name": "Althaïr",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Royal Oud",
+      "brand": "Mith"
+    },
+    {
+      "name": "When A Woman Falls In Love",
+      "brand": "Mith"
+    },
+    {
+      "name": "Knight Oud",
+      "brand": "Mith"
+    },
+    {
+      "name": "Rose Of Male Planet",
+      "brand": "Mith"
+    },
+    {
+      "name": "Bade'e Al Oud Oud for Glory",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Sauvage Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Reflection Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Straight to Heaven",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Satyr",
+      "brand": "Seven Gates"
+    },
+    {
+      "name": "Neon Nights",
+      "brand": "Seven Gates"
+    },
+    {
+      "name": "Immortal Shade",
+      "brand": "Seven Gates"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 25.0,
+    "summer": 0.0,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

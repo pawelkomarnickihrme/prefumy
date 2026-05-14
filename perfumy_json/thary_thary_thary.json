@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Thary Thary",
+  "brand": "Thary",
+  "description": "Thary by Thary is a Woody fragrance for women and men. Thary was launched in 2020. Top notes are Raspberry and Bergamot; middle notes are Labdanum, Amber and Sandalwood; base notes are Agarwood (Oud), Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67462.jpg",
+  "rating": 1.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Labdanum",
+      "Amber",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Fragrance World Suits"
+    },
+    {
+      "name": "French Avenue Taurus"
+    },
+    {
+      "name": "Ex Nihilo Spiky Muse"
+    },
+    {
+      "name": "Essential Parfums Nice Bergamote Extrait"
+    },
+    {
+      "name": "Yves Rocher Voile d'Ocre"
+    },
+    {
+      "name": "Amouage Interlude Man"
+    },
+    {
+      "name": "Tom Ford Oud Wood"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Uomo"
+    },
+    {
+      "name": "Escentric Molecules Escentric 01"
+    },
+    {
+      "name": "Guerlain Angélique Noire"
+    },
+    {
+      "name": "d'Annam Vietnamese Coffee"
+    },
+    {
+      "name": "Penhaligon's Luna"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 50.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

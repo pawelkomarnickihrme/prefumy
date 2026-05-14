@@ -1,0 +1,197 @@
+{
+  "perfumeName": "Iseberg Kesma",
+  "brand": "Kesma",
+  "description": "Iseberg by Kesma is a Citrus Aromatic fragrance for men. Iseberg was launched during the 1960's.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21820.jpg",
+  "rating": 4.0,
+  "ratingCount": 23,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chloé Cedrus Intense"
+    },
+    {
+      "name": "Versace Eros Najim"
+    },
+    {
+      "name": "Bath & Body Works Warm Vanilla Sugar"
+    },
+    {
+      "name": "Maison Martin Margiela By the Fireplace"
+    },
+    {
+      "name": "Zoologist Perfumes Cow"
+    },
+    {
+      "name": "Versace Eros Energy"
+    },
+    {
+      "name": "Cartier La Treizieme Heure XIII"
+    },
+    {
+      "name": "Mugler Mugler Cologne Come Together"
+    },
+    {
+      "name": "ONNO Passion"
+    },
+    {
+      "name": "SweDoft Swedoft For Women"
+    },
+    {
+      "name": "Guerlain Pêche Mirage"
+    },
+    {
+      "name": "Hilde Soliani Crema di Latte"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Zino Davidoff",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Lalique Pour Homme Equus",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Egoiste",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Gucci Eau de Parfum II",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Antaeus",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Bogart",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Yatagan",
+      "brand": "Caron"
+    },
+    {
+      "name": "Dior Homme",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mémoire d’une Odeur",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Bvlgari Pour Homme",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "J'ai Osé",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "I'm Not Going to Disturb You Homme",
+      "brand": "Yohji Yamamoto"
+    },
+    {
+      "name": "Equipage",
+      "brand": "Hermès"
+    },
+    {
+      "name": "White Linen",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Eau de Rochas Homme",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Cruise Collection Escale a Portofino",
+      "brand": "Dior"
+    },
+    {
+      "name": "Cognac",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Beach",
+      "brand": "Bobbi Brown"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 3,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 5,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 36.3636,
+    "spring": 63.6364,
+    "summer": 45.4545,
+    "fall": 81.8182,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 27.2727,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 3,
+    "strong": 3,
+    "enormous": 2,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

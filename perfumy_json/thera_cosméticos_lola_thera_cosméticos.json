@@ -1,0 +1,207 @@
+{
+  "perfumeName": "Lola Thera Cosméticos",
+  "brand": "Thera Cosméticos",
+  "description": "Lola by Thera Cosméticos is a Floral fragrance for women. Lola was launched in 2022. The nose behind this fragrance is Mário Torri Neto. Top notes are Tunisian Orange Blossom and Sicilian Bergamot; middle notes are Tuberose and Jasmine; base notes are White Musk, Cedar and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77369.jpg",
+  "rating": 4.29,
+  "ratingCount": 17,
+  "notes": {
+    "topNotes": [
+      "Tunisian Orange Blossom",
+      "Sicilian Bergamot"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Cedar",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mugler Alien Goddess"
+    },
+    {
+      "name": "BDK Parfums Pas Сe Soir"
+    },
+    {
+      "name": "Aedes de Venustas Copal Azur"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Indecent Cherry"
+    },
+    {
+      "name": "Lush Scooby Snacks"
+    },
+    {
+      "name": "Chris Collins Lust Oud Delice"
+    },
+    {
+      "name": "Amouage Honour Man"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Intense"
+    },
+    {
+      "name": "Dior J'adore"
+    },
+    {
+      "name": "Versace Versace Pour Homme Dylan Blue"
+    },
+    {
+      "name": "Estée Lauder Azurée"
+    },
+    {
+      "name": "Hugo Boss Hugo Dark Blue"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Samia",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "My Way",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Kyra",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Dã",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Aura Alba",
+      "brand": "Natura"
+    },
+    {
+      "name": "Darkness Roses",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Far Away Beyond The Moon",
+      "brand": "Avon"
+    },
+    {
+      "name": "Harmonie",
+      "brand": "Nuancielo"
+    },
+    {
+      "name": "Sofia",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Esmirna",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Gautan",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Amatus",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Nomade",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Intuição",
+      "brand": "Natura"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Burberry Her",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Nina Illusion",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Kenzo Amour",
+      "brand": "Kenzo"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "My Way",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Her Choice",
+      "brand": "La Rive"
+    },
+    {
+      "name": "My Way Nacre",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Kyara",
+      "brand": "Sacratu"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 5,
+    "longLasting": 5,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 10,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 9,
+    "excellentQuality": 4,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 58.3333,
+    "spring": 100.0,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 5,
+    "strong": 7,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

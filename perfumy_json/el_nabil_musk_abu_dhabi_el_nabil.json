@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Musk Abu Dhabi El Nabil",
+  "brand": "El Nabil",
+  "description": "Musk Abu Dhabi by El Nabil is a Woody Aromatic fragrance for men. Top notes are Bergamot, Lemon, Rosemary and Tarragon; middle notes are Mint, Rose, Juniper and Geranium; base notes are Patchouli, Vanilla, Sandalwood and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64912.jpg",
+  "rating": 4.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Rosemary",
+      "Tarragon"
+    ],
+    "heartNotes": [
+      "Mint",
+      "Rose",
+      "Juniper",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Sandalwood",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Givenchy Irresistible Nude Velvet"
+    },
+    {
+      "name": "Clean Sparkling Sugar"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male On Board"
+    },
+    {
+      "name": "Serge Lutens Nuit de Cellophane"
+    },
+    {
+      "name": "Comptoir Sud Pacifique Vanille Abricot"
+    },
+    {
+      "name": "PARIS CORNER Taskeen"
+    },
+    {
+      "name": "DS&Durga I Don’t Know What"
+    },
+    {
+      "name": "Xerjoff Alexandria II"
+    },
+    {
+      "name": "Sorce Stuck on You"
+    },
+    {
+      "name": "Argos Sacred Flame"
+    },
+    {
+      "name": "By Kilian Apple Brandy on the Rocks"
+    },
+    {
+      "name": "Imaginary Authors The Language Of Glaciers"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Classique Summer 2011",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "XS",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

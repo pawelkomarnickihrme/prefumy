@@ -1,0 +1,225 @@
+{
+  "perfumeName": "Bart Simpson Avon",
+  "brand": "Avon",
+  "description": "Bart Simpson by Avon is a Aromatic Green fragrance for men. Bart Simpson was launched in 1993.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82213.jpg",
+  "rating": 4.61,
+  "ratingCount": 23,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Phenom Crème de Santal"
+    },
+    {
+      "name": "Rabanne 1 Million"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Arte Profumi Bohemien"
+    },
+    {
+      "name": "CoSTUME NATIONAL Costume National Homme Parfum"
+    },
+    {
+      "name": "Prada Luna Rossa Ocean"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Kayali Fragrances Lovefest Burning Cherry | 48 Eau de Parfum"
+    },
+    {
+      "name": "Rabanne Oud Montaigne"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Roberto Cavalli Roberto Cavalli Nero Assoluto"
+    },
+    {
+      "name": "Chloé Nomade"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Spicebomb Extreme",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Emporio Armani Stronger With You Intensely",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "L’Homme Idéal Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Allure Homme",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Antaeus",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Insolence",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "A*Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Guerlain Homme",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "La Petite Robe Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Miss Dior (2012)",
+      "brand": "Dior"
+    },
+    {
+      "name": "SpongeBob",
+      "brand": "SpongeBob Squarepants"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Shaghaf Oud Abyad",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Shumukh",
+      "brand": "The Spirit of Dubai"
+    },
+    {
+      "name": "Polo",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Roja Haute Luxe",
+      "brand": "Roja Dove"
+    },
+    {
+      "name": "Legende de Michael Jackson",
+      "brand": "Michael Jackson"
+    },
+    {
+      "name": "Layton",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Santal 33",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Paco Rabanne Pour Homme",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Coney Island Baby",
+      "brand": "Scout Dixon West"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 12,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 13,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 11,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 60.0,
+    "summer": 70.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 80.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 11,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

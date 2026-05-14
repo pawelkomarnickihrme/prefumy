@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Amaze Me Jean-Pierre Sand",
+  "brand": "Jean-Pierre Sand",
+  "description": "Amaze Me by Jean-Pierre Sand is a Floral Fruity Gourmand fragrance for women. Top notes are Orange, Neroli and Raspberry; middle notes are Jasmine, Orange Blossom and Gardenia; base notes are Patchouli, Honey and Sweet Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27622.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Neroli",
+      "Raspberry"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Orange Blossom",
+      "Gardenia"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Honey",
+      "Sweet Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Pierre Guillaume Paris L'Eau Guerriere 20"
+    },
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez for Him Bleu Noir"
+    },
+    {
+      "name": "Nest Balinese Coconut Perfume Oil"
+    },
+    {
+      "name": "Rouge Bunny Rouge Embers"
+    },
+    {
+      "name": "Atelier Cologne Cedrat Enivrant"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Aramis Aramis"
+    },
+    {
+      "name": "James Heeley Cardinal"
+    },
+    {
+      "name": "Rabanne 1 Million"
+    },
+    {
+      "name": "Marie Jeanne ローズ シソ (Rose Shiso)"
+    },
+    {
+      "name": "Yves Saint Laurent Kouros"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Tres Altin",
+      "brand": "Armaf"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

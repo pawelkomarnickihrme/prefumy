@@ -1,0 +1,100 @@
+{
+  "perfumeName": "Halima Roccobarocco",
+  "brand": "Roccobarocco",
+  "description": "Halima by Roccobarocco is a fragrance for women and men. Halima was launched in 2017. Top notes are Lemon and Wormwood; middle notes are Turkish Rose Oil and Violet Leaf; base notes are Agarwood (Oud), Cedar, Vanilla and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46920.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Wormwood"
+    ],
+    "heartNotes": [
+      "Turkish Rose Oil",
+      "Violet Leaf"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Cedar",
+      "Vanilla",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Patek Maison Merakái Passion"
+    },
+    {
+      "name": "Phlur Strawberry Letter"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Ellis Brooklyn Guava Granita"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Extreme"
+    },
+    {
+      "name": "Ralph Lauren Polo Blue Parfum"
+    },
+    {
+      "name": "Prin Burmite Honey"
+    },
+    {
+      "name": "Mancera French Riviera"
+    },
+    {
+      "name": "Byredo Alto Astral"
+    },
+    {
+      "name": "Tom Ford Oud Wood"
+    },
+    {
+      "name": "Miller Harris L'Air de Rien"
+    },
+    {
+      "name": "Britney Spears Fantasy"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

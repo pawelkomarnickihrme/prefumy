@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Ice by Sakamichi Bleu Men Sakamichi Parfums",
+  "brand": "Sakamichi Parfums",
+  "description": "Ice by Sakamichi Bleu Men by Sakamichi Parfums is a Woody Spicy fragrance for men. Ice by Sakamichi Bleu Men was launched in 2019. Top notes are Lemon, Grapefruit, Pink Pepper and Mint; middle notes are Ginger, Ambrarome, Nutmeg and Jasmine; base notes are Sandalwood, Patchouli, Musk, Labdanum, Vetiver, Incense and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62404.jpg",
+  "rating": 3.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Grapefruit",
+      "Pink Pepper",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Ginger",
+      "Ambrarome",
+      "Nutmeg",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Musk",
+      "Labdanum",
+      "Vetiver",
+      "Incense",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Sunrise on the Red Sand Dunes Intense"
+    },
+    {
+      "name": "Kayali Fragrances Vanilla Candy Rock Sugar | 42"
+    },
+    {
+      "name": "By Kilian Love Don't Be Shy"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Paris Hilton Just Me"
+    },
+    {
+      "name": "Glossier You"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Hugo Boss The Collection Magnetic Musk"
+    },
+    {
+      "name": "Byredo Gypsy Water"
+    },
+    {
+      "name": "St. Clair Scents Casablanca"
+    },
+    {
+      "name": "St. Clair Scents Song of Aubrac"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

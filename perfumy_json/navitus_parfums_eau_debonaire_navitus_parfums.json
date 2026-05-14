@@ -1,0 +1,220 @@
+{
+  "perfumeName": "Eau Debonaire Navitus Parfums",
+  "brand": "Navitus Parfums",
+  "description": "Eau Debonaire by Navitus Parfums is a fragrance for women and men. Eau Debonaire was launched in 2022. Top notes are Sicilian Bergamot, Petitgrain, Citron and Pink Pepper; middle notes are Tunisian Orange Blossom, Indian Tuberose, Lavender and Indian Jasmine; base notes are Oakmoss, Siam Benzoin, Ambroxan and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77208.jpg",
+  "rating": 3.9,
+  "ratingCount": 41,
+  "notes": {
+    "topNotes": [
+      "Sicilian Bergamot",
+      "Petitgrain",
+      "Citron",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Tunisian Orange Blossom",
+      "Indian Tuberose",
+      "Lavender",
+      "Indian Jasmine"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Siam Benzoin",
+      "Ambroxan",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Habit Rouge L'Instinct"
+    },
+    {
+      "name": "Hugo Boss Boss Number One"
+    },
+    {
+      "name": "Borsalino Black Iris"
+    },
+    {
+      "name": "Kayali Fragrances Eden Sparkling Lychee | 39 Eau de Parfum"
+    },
+    {
+      "name": "Theodoros Kalotinis Tiramisu"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Avon Casbah"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Oud for Glory"
+    },
+    {
+      "name": "Parfums de Marly Carlisle"
+    },
+    {
+      "name": "Zara Gleam Of The Moon (Into The Gourmand)"
+    },
+    {
+      "name": "Malin+Goetz Strawberry"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Layton",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Divine Aphrodisiac",
+      "brand": "Navitus Parfums"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Triumph Of Bacchus",
+      "brand": "Argos"
+    },
+    {
+      "name": "Reflection Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Sartorial Nuit",
+      "brand": "Navitus Parfums"
+    },
+    {
+      "name": "Noir Extreme",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Imperium",
+      "brand": "Electimuss"
+    },
+    {
+      "name": "Tony Iommi Monkey Special",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Jubilation XXV Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Percival",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Oajan",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Mercedes Benz Club Black Eau de Toilette",
+      "brand": "Mercedes-Benz"
+    },
+    {
+      "name": "Carlisle",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Vivamor",
+      "brand": "Navitus Parfums"
+    },
+    {
+      "name": "Ani",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Reflection Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Mercurial Cashmere",
+      "brand": "Electimuss"
+    },
+    {
+      "name": "Vixere",
+      "brand": "Electimuss"
+    },
+    {
+      "name": "Colognise",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Magic Mango",
+      "brand": "Fugazzi"
+    },
+    {
+      "name": "Prada L Homme",
+      "brand": "Prada"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 6,
+    "longLasting": 16,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 2,
+    "unisex": 9,
+    "moreMale": 10,
+    "male": 9,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 5,
+    "overpriced": 1,
+    "fair": 12,
+    "goodQuality": 7,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 32.0,
+    "spring": 100.0,
+    "summer": 80.0,
+    "fall": 80.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 88.0,
+    "night": 64.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 15,
+    "strong": 9,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

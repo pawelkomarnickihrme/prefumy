@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Olimpia I Profumi di Firenze",
+  "brand": "I Profumi di Firenze",
+  "description": "Olimpia by I Profumi di Firenze is a Chypre Fruity fragrance for women and men. Olimpia was launched in 2019. Top notes are Anise, Bitter Orange, Olive and Grapefruit; middle notes are Cinnamon, Blackberry, Rose and Violet; base notes are Vanilla, Myrhh, Patchouli and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55312.jpg",
+  "rating": 4.1,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Anise",
+      "Bitter Orange",
+      "Olive",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Blackberry",
+      "Rose",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Myrhh",
+      "Patchouli",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lush Time of the Season"
+    },
+    {
+      "name": "Rasasi Hawas Elixir"
+    },
+    {
+      "name": "Jovoy Paris Remember Me"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Lattafa Perfumes Ramz Lattafa Silver"
+    },
+    {
+      "name": "Lush Chelsea Morning"
+    },
+    {
+      "name": "Anfar London Date Nights"
+    },
+    {
+      "name": "Amouage Overture Man"
+    },
+    {
+      "name": "Evody Parfums Cuir Blanc"
+    },
+    {
+      "name": "Lush The Bee's Knees"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Infinite"
+    },
+    {
+      "name": "Anfar 1950 Artisan Blu"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Datura Noir",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Femme Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Feminité du Bois",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Honey Oud",
+      "brand": "Floris"
+    },
+    {
+      "name": "Cape Heartache",
+      "brand": "Imaginary Authors"
+    },
+    {
+      "name": "Lune Feline",
+      "brand": "Atelier des Ors"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Fan Your Flames",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Muscs Koublai Khan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "En Passant",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Coromandel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Mitsouko Eau de Parfum",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bombay Bling",
+      "brand": "Neela Vermeire Creations"
+    },
+    {
+      "name": "Les Fleurs de la Pluie",
+      "brand": "Parfumeurs du Monde"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 5,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 5,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 60.0,
+    "summer": 20.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 5,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

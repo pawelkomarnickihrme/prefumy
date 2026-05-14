@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Sublime Flower Lonkoom Parfum",
+  "brand": "Lonkoom Parfum",
+  "description": "Sublime Flower by Lonkoom Parfum is a Oriental Floral fragrance for women. Sublime Flower was launched in 2023. Top notes are Papaya, Jasmine and Violet Leaf; middle notes are Rose, Rose Leaf and Lily of the Valley; base notes are Musk, Rose and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82976.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Papaya",
+      "Jasmine",
+      "Violet Leaf"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Rose Leaf",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Rose",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Monotheme Venezia Lime"
+    },
+    {
+      "name": "Maison Martin Margiela Autumn Vibes"
+    },
+    {
+      "name": "Strangers Parfumerie Cherry Amaretto"
+    },
+    {
+      "name": "Lush Ectoplasm"
+    },
+    {
+      "name": "Atralia Sugar Mallow"
+    },
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Rayhaan Lion"
+    },
+    {
+      "name": "Dior Vanilla Diorama"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gioia"
+    },
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Pound Cake"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Voyage"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Rose Rush",
+      "brand": "Paris Hilton"
+    },
+    {
+      "name": "Rose Goldea Blossom Delight",
+      "brand": "Bvlgari"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

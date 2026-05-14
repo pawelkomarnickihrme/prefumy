@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Imanem Ésika",
+  "brand": "Ésika",
+  "description": "Imanem by Ésika is a Woody Spicy fragrance for men. Imanem was launched in 2010.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36658.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff Richwood"
+    },
+    {
+      "name": "Tom Ford Soleil Blanc"
+    },
+    {
+      "name": "Parfums de Marly Althaïr"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Infinite"
+    },
+    {
+      "name": "VÛRV Royce Black"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Salvador Dali Dali Parfum de Toilette"
+    },
+    {
+      "name": "Fragrance World Barakkat Satin Oud"
+    },
+    {
+      "name": "Afnan Supremacy Not Only Intense"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Toilette"
+    },
+    {
+      "name": "French Avenue Spectre Wraith"
+    },
+    {
+      "name": "Snif Hot Cakes"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Exclusive",
+      "brand": "Avon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 33.3333,
+    "summer": 0.0,
+    "fall": 33.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

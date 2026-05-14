@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Club Ricco Chris Adams",
+  "brand": "Chris Adams",
+  "description": "Club Ricco by Chris Adams is a Woody Spicy fragrance for men. Top notes are Grapefruit, Apple and Violet Leaf; middle notes are Cardamom, Geranium and Nutmeg; base notes are Cedar, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33062.jpg",
+  "rating": 3.83,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Apple",
+      "Violet Leaf"
+    ],
+    "heartNotes": [
+      "Cardamom",
+      "Geranium",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Armaf Club de Nuit Bling"
+    },
+    {
+      "name": "Parfums de Marly Delina Exclusif"
+    },
+    {
+      "name": "Natura Ilía Completa"
+    },
+    {
+      "name": "Avatim Sublime Lume"
+    },
+    {
+      "name": "VÛRV Royce Black"
+    },
+    {
+      "name": "Lattafa Perfumes Art Of Nature II"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Infinite Beauty Little Black Dress"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Flirt"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Atralia Absolute Chill"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 2,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

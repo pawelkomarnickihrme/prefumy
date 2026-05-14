@@ -1,0 +1,152 @@
+{
+  "perfumeName": "Snug Parfums Genty",
+  "brand": "Parfums Genty",
+  "description": "Snug by Parfums Genty is a Floral Green fragrance for women. Snug was launched in 2022. Top notes are Kiwi and Bergamot; middle notes are Jasmine, Frangipani and Gardenia; base notes are Musk, Sandalwood and Cedarwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88527.jpg",
+  "rating": 3.38,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Kiwi",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Frangipani",
+      "Gardenia"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Cedarwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "Lattafa Perfumes Ana Abiyedh Scarlet"
+    },
+    {
+      "name": "By Kilian Good Girl Gone Bad"
+    },
+    {
+      "name": "Maison Martin Margiela On A Date"
+    },
+    {
+      "name": "Matiere Premiere Parisian Musc"
+    },
+    {
+      "name": "LoveShackFancy Secret Crush"
+    },
+    {
+      "name": "Givenchy Gentleman Society Eau de Parfum Ambrée"
+    },
+    {
+      "name": "Arabiyat Sugar Dulce de Leche"
+    },
+    {
+      "name": "Juliette Has A Gun Moscow Mule"
+    },
+    {
+      "name": "Une Nuit Nomade Chemin D'Amande"
+    },
+    {
+      "name": "Memo Paris Shams Oud"
+    },
+    {
+      "name": "Fugazzi Fugazzi Parfum 1"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Devil's Intrigue",
+      "brand": "Haute Fragrance Company HFC"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Cuddle",
+      "brand": "Parfums Genty"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dolce",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Bella Blanca",
+      "brand": "Oscar de la Renta"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 1,
+    "longLasting": 5,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 6,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 83.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 3,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

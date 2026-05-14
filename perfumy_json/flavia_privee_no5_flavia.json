@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Privee No5 Flavia",
+  "brand": "Flavia",
+  "description": "Privee No5 by Flavia is a fragrance for women and men. This is a new fragrance. Privee No5 was launched in 2024. Top notes are Pear and Ambrette; middle notes are Narcissus, Ylang Ylang and Jasmine; base notes are Oakmoss and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91321.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Ambrette"
+    ],
+    "heartNotes": [
+      "Narcissus",
+      "Ylang Ylang",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "BellaVita Oud Gold"
+    },
+    {
+      "name": "Afnan Turathi Blue"
+    },
+    {
+      "name": "Snif Hot Cakes"
+    },
+    {
+      "name": "OUAI Rue St Honore"
+    },
+    {
+      "name": "Maison Martin Margiela When the Rain Stops"
+    },
+    {
+      "name": "Mancera Aoud Lemon Mint"
+    },
+    {
+      "name": "Ariana Grande God Is A Woman"
+    },
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Kenzo Kenzo Homme Eau de Parfum"
+    },
+    {
+      "name": "ÉDIT(h) Cocktail Lane"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Coeur Battant",
+      "brand": "Louis Vuitton"
+    },
+    {
+      "name": "A Chant for the Nymph",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Narcissus",
+      "brand": "Nemat International"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

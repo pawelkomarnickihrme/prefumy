@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Lavender Hills Skylar",
+  "brand": "Skylar",
+  "description": "Lavender Hills by Skylar is a Aromatic Green fragrance for women. Lavender Hills was launched in 2023. Top notes are Bergamot, Orange, Honey and Flowers; middle notes are Freesia, Lavender and Orange Blossom; base notes are Musk, Amber and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88031.jpg",
+  "rating": 3.62,
+  "ratingCount": 21,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Orange",
+      "Honey",
+      "Flowers"
+    ],
+    "heartNotes": [
+      "Freesia",
+      "Lavender",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Azzaro Forever Wanted Elixir"
+    },
+    {
+      "name": "Jo Malone London Poppy & Barley"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "Prada Prada L'Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Jasmine Musc"
+    },
+    {
+      "name": "Dior Tobacolor"
+    },
+    {
+      "name": "Nasomatto Narcotic Venus"
+    },
+    {
+      "name": "Cartier Pur Lilas"
+    },
+    {
+      "name": "The Woods Collection Dusk"
+    },
+    {
+      "name": "Gucci A Floral Verse"
+    },
+    {
+      "name": "Tauer Perfumes 06 Incense Rose"
+    },
+    {
+      "name": "Versace Eros Najim"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vanilla Sky",
+      "brand": "Skylar"
+    },
+    {
+      "name": "Coconut Cove",
+      "brand": "Skylar"
+    },
+    {
+      "name": "Pink Canyon",
+      "brand": "Skylar"
+    },
+    {
+      "name": "Boardwalk Delight",
+      "brand": "Skylar"
+    },
+    {
+      "name": "Sunkissed Dahlia",
+      "brand": "Skylar"
+    },
+    {
+      "name": "Tropical Harvest",
+      "brand": "Skylar"
+    },
+    {
+      "name": "Sweet Morningside",
+      "brand": "Skylar"
+    },
+    {
+      "name": "Skin",
+      "brand": "Clean"
+    },
+    {
+      "name": "Daisy",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Acqua di Gioia",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Bonbon",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Vanilla Vibes",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "You",
+      "brand": "Glossier"
+    },
+    {
+      "name": "Killer Queen",
+      "brand": "Katy Perry"
+    },
+    {
+      "name": "Cocoa Cabin",
+      "brand": "Skylar"
+    },
+    {
+      "name": "Agave Sunrise",
+      "brand": "Skylar"
+    },
+    {
+      "name": "Cheirosa '59",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Missing Person",
+      "brand": "Phlur"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Honey Wildflower",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Gisou Honey Infused Hair Perfume Floral Edition",
+      "brand": "Gisou"
+    },
+    {
+      "name": "R E M",
+      "brand": "Ariana Grande"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 3,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 83.3333,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

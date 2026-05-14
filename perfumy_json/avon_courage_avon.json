@@ -1,0 +1,105 @@
+{
+  "perfumeName": "Courage Avon",
+  "brand": "Avon",
+  "description": "Courage by Avon is a Aromatic Fougere fragrance for men. Courage was launched in 2020. Top note is Lavender; middle note is Moss; base note is Woodsy Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73614.jpg",
+  "rating": 3.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Moss"
+    ],
+    "baseNotes": [
+      "Woodsy Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Toskovat' Age of Innocence"
+    },
+    {
+      "name": "Mugler A*Men Stellar"
+    },
+    {
+      "name": "Etat Libre d'Orange Exit The King"
+    },
+    {
+      "name": "Al-Rehab Superman"
+    },
+    {
+      "name": "Fragrance World Montera Instant Love"
+    },
+    {
+      "name": "Fragrance World Ace"
+    },
+    {
+      "name": "Afnan 9 PM Rebel"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "Hermès Eau des Merveilles"
+    },
+    {
+      "name": "Montale Dallachaï"
+    },
+    {
+      "name": "Orto Parisi Boccanera"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 5,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

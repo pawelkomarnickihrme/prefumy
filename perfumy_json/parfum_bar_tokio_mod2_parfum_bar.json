@@ -1,0 +1,195 @@
+{
+  "perfumeName": "Tokio Mod.2 Parfum Bar",
+  "brand": "Parfum Bar",
+  "description": "Tokio Mod.2 by Parfum Bar is a Oriental Spicy fragrance for women. Top notes are Cardamom, Caraway and Mandarin Orange; middle notes are Licorice, Mango and Ylang-Ylang; base notes are Resins, Patchouli and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25735.jpg",
+  "rating": 4.2,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Caraway",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Licorice",
+      "Mango",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Resins",
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "BDK Parfums Tubereuse Imperiale"
+    },
+    {
+      "name": "Philosophy Snow Angel"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    },
+    {
+      "name": "Van Cleef & Arpels Orchidée Vanille"
+    },
+    {
+      "name": "Aquolina Pink Sugar Red Velvet"
+    },
+    {
+      "name": "Ledda 20 Bourbon Brûlée"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Chanel No 5 Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chanel No 19 Poudre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Flora by Gucci Glamorous Magnolia",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Arabie",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Belle d'Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Dahlia Noir L’Eau",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Eau des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "L'Instant de Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dioressence",
+      "brand": "Dior"
+    },
+    {
+      "name": "Aromatics Elixir",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Cinnabar",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Private Collection",
+      "brand": "Estée Lauder"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Kenzo Jungle L Elephant",
+      "brand": "Kenzo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

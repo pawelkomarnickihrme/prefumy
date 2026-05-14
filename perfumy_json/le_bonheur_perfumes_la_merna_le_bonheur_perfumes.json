@@ -1,0 +1,120 @@
+{
+  "perfumeName": "La Merna Le Bonheur Perfumes",
+  "brand": "Le Bonheur Perfumes",
+  "description": "La Merna by Le Bonheur Perfumes is a Floral Aldehyde fragrance for women and men. This is a new fragrance. La Merna was launched in 2024. Top notes are Green Notes, Pineapple and Cardamom; middle notes are Lily of the Valley, Violet and Orris; base notes are Cedarwood, Tonka and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96761.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Green Notes",
+      "Pineapple",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Violet",
+      "Orris"
+    ],
+    "baseNotes": [
+      "Cedarwood",
+      "Tonka",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Amouage Memoir Woman"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Maïssa Parfums Tobacco"
+    },
+    {
+      "name": "Lush Super Milk"
+    },
+    {
+      "name": "The Eyes Are Always There Abduction"
+    },
+    {
+      "name": "Maïssa Parfums Oud Sakura"
+    },
+    {
+      "name": "Afnan Highness White"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa 67"
+    },
+    {
+      "name": "Binaurale Supersolid"
+    },
+    {
+      "name": "The Merchant of Venice Queen of The Night"
+    },
+    {
+      "name": "Lush Sticky Dates"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ajwad Pink to Pink",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "If You Musk",
+      "brand": "Bath & Body Works"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

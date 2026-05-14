@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Feel The Rhythm The Fragrance Kitchen",
+  "brand": "The Fragrance Kitchen",
+  "description": "Feel The Rhythm by The Fragrance Kitchen is a Woody Spicy fragrance for women and men. Feel The Rhythm was launched in 2015. Top notes are Pepper and Coriander; middle note is Incense; base notes are Birch, Cedar and Benzoin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50439.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Pepper",
+      "Coriander"
+    ],
+    "heartNotes": [
+      "Incense"
+    ],
+    "baseNotes": [
+      "Birch",
+      "Cedar",
+      "Benzoin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nasomatto Baraonda"
+    },
+    {
+      "name": "Acqua di Parma Essenza di Colonia"
+    },
+    {
+      "name": "Mugler Alien Man Fusion"
+    },
+    {
+      "name": "Oakcha Love in Rome"
+    },
+    {
+      "name": "Sofia Vergara Sofia"
+    },
+    {
+      "name": "Guerlain Patchouli Paris"
+    },
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Lorenzo Villoresi Uomo"
+    },
+    {
+      "name": "Lattafa Perfumes Najdia"
+    },
+    {
+      "name": "Xerjoff Torino22"
+    },
+    {
+      "name": "Celine La Peau Nue"
+    },
+    {
+      "name": "Fragrance World Mocha Wood"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Another 13",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

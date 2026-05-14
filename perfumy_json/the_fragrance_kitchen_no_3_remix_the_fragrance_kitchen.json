@@ -1,0 +1,197 @@
+{
+  "perfumeName": "No. 3 Remix The Fragrance Kitchen",
+  "brand": "The Fragrance Kitchen",
+  "description": "No. 3 Remix by The Fragrance Kitchen is a Woody Aromatic fragrance for women and men. Top notes are Lemon, Rosemary and Petitgrain; middle notes are Geranium, Lavender and Pineapple; base notes are Woody Notes, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20550.jpg",
+  "rating": 3.56,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Rosemary",
+      "Petitgrain"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Lavender",
+      "Pineapple"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": ".Oddity Resonant"
+    },
+    {
+      "name": "Overose Angel Baby"
+    },
+    {
+      "name": "Lattafa Perfumes Ramz Lattafa (Gold)"
+    },
+    {
+      "name": "Ormonde Jayne Bukhara"
+    },
+    {
+      "name": "Bortnikoff Moss Cologne"
+    },
+    {
+      "name": "Nishane Mana"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Bourbon"
+    },
+    {
+      "name": "Loewe A Mi Aire"
+    },
+    {
+      "name": "Akro Ink"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Bond No 9 Greenwich Village"
+    },
+    {
+      "name": "Jo Malone London Ginger Biscuit Cologne (2023)"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Lalique Pour Homme",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Gone with the Smell",
+      "brand": "The Fragrance Kitchen"
+    },
+    {
+      "name": "Fahrenheit Le Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Encre Noire A L'Extreme",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Baccarat Rouge 540 Extrait de Parfum",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dolce&Gabbana pour Homme (1994)",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Obsession for Men",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Herrera For Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Zino Davidoff",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Egoiste",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Roma Uomo",
+      "brand": "Laura Biagiotti"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 60.0,
+    "summer": 60.0,
+    "fall": 80.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

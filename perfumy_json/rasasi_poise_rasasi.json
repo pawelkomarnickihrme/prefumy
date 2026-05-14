@@ -1,0 +1,181 @@
+{
+  "perfumeName": "Poise Rasasi",
+  "brand": "Rasasi",
+  "description": "Poise by Rasasi is a Floral Woody Musk fragrance for women and men. Poise was launched in 2023. Top notes are Grapefruit, Bergamot, Cardamom and Saffron; middle notes are Bulgarian Rose, Jasmine and Nutmeg; base notes are Sandalwood, Leather, Cedar, Amber, Tonka and Musk. Poise by Rasasi is a fragrance designed for both women and men, launched in 2023. It features a spicy citrus opening, a floral heart, and a rich, woody-amber base.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101002.jpg",
+  "rating": 4.0,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Bergamot",
+      "Cardamom",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Bulgarian Rose",
+      "Jasmine",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Leather",
+      "Cedar",
+      "Amber",
+      "Tonka",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Tharwah Silver"
+    },
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Comme des Garcons Comme des Garcons Series 3 Incense: Zagorsk"
+    },
+    {
+      "name": "BDK Parfums Impadia"
+    },
+    {
+      "name": "Reminiscence Le Patchouli"
+    },
+    {
+      "name": "Layer+ Musky"
+    },
+    {
+      "name": "Afnan 9pm"
+    },
+    {
+      "name": "Athena Fragrances Smokey Plum"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Diptyque Eau des Sens Eau de Toilette"
+    },
+    {
+      "name": "Alexander McQueen McQueen Eau de Parfum"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Women"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Oud 24 Hours",
+      "brand": "Ard Al Zaafaran"
+    },
+    {
+      "name": "Turathi Brown",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Odyssey Homme",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Opulent Oud",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Bade'e Al Oud Honor & Glory",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Hypnotic Oud Quinze XV",
+      "brand": "North Stag"
+    },
+    {
+      "name": "Club de Nuit Precieux I",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Hercules",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Liquid Brun",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Harmony Code Absolute",
+      "brand": "Fragrance World"
+    },
+    {
+      "name": "Galatea",
+      "brand": "Maison Alhambra"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Halfeti",
+      "brand": "Penhaligon s"
+    },
+    {
+      "name": "Tiger",
+      "brand": "Rayhaan"
+    },
+    {
+      "name": "Brut",
+      "brand": "Faberge"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 3,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

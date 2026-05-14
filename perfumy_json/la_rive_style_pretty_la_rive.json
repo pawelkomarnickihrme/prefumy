@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Style Pretty La Rive",
+  "brand": "La Rive",
+  "description": "Style Pretty by La Rive is a Floral Green fragrance for women. Style Pretty was launched in 2012. Top notes are Yuzu, Pomegranate and Watery Notes; middle notes are Magnolia, Lotus and Peony; base notes are Amber, Musk and Mahogany.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36236.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Yuzu",
+      "Pomegranate",
+      "Watery Notes"
+    ],
+    "heartNotes": [
+      "Magnolia",
+      "Lotus",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk",
+      "Mahogany"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff Torino22"
+    },
+    {
+      "name": "Celine La Peau Nue"
+    },
+    {
+      "name": "Fragrance World Mocha Wood"
+    },
+    {
+      "name": "Navitus Parfums Bake Me Happy"
+    },
+    {
+      "name": "French Avenue Atlantis Extrait"
+    },
+    {
+      "name": "Matiere Premiere Bois d'Ebene"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Elixir"
+    },
+    {
+      "name": "Versace The Dreamer"
+    },
+    {
+      "name": "Khadlaj Perfumes Azure Velvet"
+    },
+    {
+      "name": "Phlur Apricot Privee"
+    },
+    {
+      "name": "Tom Ford White Suede"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Bright Crystal Absolu",
+      "brand": "Versace"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

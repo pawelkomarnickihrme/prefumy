@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Le Gemme Zaffiro Battistoni",
+  "brand": "Battistoni",
+  "description": "Le Gemme Zaffiro by Battistoni is a Aromatic Aquatic fragrance for women. Top notes are Orange, Bergamot and Lemon; middle notes are Rosemary, Sea Notes, Eucalyptus and Lotus; base notes are White Musk and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27289.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Rosemary",
+      "Sea Notes",
+      "Eucalyptus",
+      "Lotus"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "French Avenue Grecia Rosa Extrait"
+    },
+    {
+      "name": "Coach Coach Blue"
+    },
+    {
+      "name": "Ramon Monegal Next To Me"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "d'Annam Pomelo Oolong"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Kayali Fragrances Fleur Majesty Rose Royale | 31"
+    },
+    {
+      "name": "Parfum d'Empire Un Bel Amour D’été"
+    },
+    {
+      "name": "Bath & Body Works Milk Bar Birthday Cake"
+    },
+    {
+      "name": "PARIS CORNER Khair Pistachio"
+    },
+    {
+      "name": "Hiram Green Slowdive"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 66.6667,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Orge De Fleur Persifleur",
+  "brand": "Persifleur",
+  "description": "Orge De Fleur by Persifleur is a fragrance for women and men. Orge De Fleur was launched in 2017. Top notes are Tangerine, Apple and Pepper; middle notes are Jasmine, Lily-of-the-Valley, Rose and Violet; base notes are Patchouli, Sandalwood, Amber and Vanilla. \"Welcome into a joyful dream. Succomb to this enticing blend of irresistible flowers and woody notes for an irresistible trail!\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48483.jpg",
+  "rating": 2.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Tangerine",
+      "Apple",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Lily-of-the-Valley",
+      "Rose",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Sandalwood",
+      "Amber",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Sapil Legend"
+    },
+    {
+      "name": "Elie Saab Le Parfum Lumière"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion Pour Homme Parfum"
+    },
+    {
+      "name": "The Nue Co. First Milk"
+    },
+    {
+      "name": "The Nue Co. Water Therapy"
+    },
+    {
+      "name": "Byredo Bal d'Afrique Absolu"
+    },
+    {
+      "name": "PARIS CORNER AZM"
+    },
+    {
+      "name": "Alexandria Fragrances Oriental Oud"
+    },
+    {
+      "name": "Tauer Perfumes Rose Absolue"
+    },
+    {
+      "name": "British Sterling Cologne HIM (His Imperial Majesty) Reserve"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Voyage"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

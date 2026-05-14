@@ -1,0 +1,100 @@
+{
+  "perfumeName": "Sweet Sparkling Skinfood",
+  "brand": "Skinfood",
+  "description": "Sweet Sparkling by Skinfood is a Floral Fruity fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37628.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "BDK Parfums Vanille Caviar"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Dirty Rice"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Jorum Studio Healing Berry"
+    },
+    {
+      "name": "Pierre Guillaume Paris L'Eau Guerriere 20"
+    },
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez for Him Bleu Noir"
+    },
+    {
+      "name": "Nest Balinese Coconut Perfume Oil"
+    },
+    {
+      "name": "Rouge Bunny Rouge Embers"
+    },
+    {
+      "name": "Atelier Cologne Cedrat Enivrant"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Fresh, bright, and classy. This scent is the perfect scent for someone in their late 20s to early 30s, sweet and fresh without being immature. Tragic that they're not producing it anymore that I can tell, almost finished my bottle."
+  ]
+}

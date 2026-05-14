@@ -1,0 +1,126 @@
+{
+  "perfumeName": "Royal Amber RoseMary",
+  "brand": "RoseMary",
+  "description": "Royal Amber by RoseMary is a Oriental fragrance for women and men. Top notes are Citron, Mandarin Orange, Cardamom, Ginger and Mint; middle notes are Tonka Bean, Geranium, Pepper, White Wood, Patchouli and Vetiver; base notes are Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36682.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Citron",
+      "Mandarin Orange",
+      "Cardamom",
+      "Ginger",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Tonka Bean",
+      "Geranium",
+      "Pepper",
+      "White Wood",
+      "Patchouli",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Goutal Encens Flamboyant"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Eau de Toilette"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Renaissance"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "BDK Parfums Vanille Caviar"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Dirty Rice"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Jorum Studio Healing Berry"
+    },
+    {
+      "name": "Pierre Guillaume Paris L'Eau Guerriere 20"
+    },
+    {
+      "name": "Chanel Allure Homme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Cabotine",
+      "brand": "Grès"
+    },
+    {
+      "name": "Infusion d'Iris",
+      "brand": "Prada"
+    },
+    {
+      "name": "Perfume Calligraphy Rose",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Perles De Lalique",
+      "brand": "Lalique"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

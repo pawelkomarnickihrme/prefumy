@@ -1,0 +1,131 @@
+{
+  "perfumeName": "Tycoon Marbert",
+  "brand": "Marbert",
+  "description": "Tycoon by Marbert is a Oriental Fougere fragrance for men. Tycoon was launched in 1997. Top notes are Apricot, Mirabelle, White Pepper, Mandarin Orange, Grapefruit, Sea Notes and Green Leaves; middle notes are Geranium, Neroli, Honeysuckle, Sage, Cyclamen, Nutmeg and Ylang-Ylang; base notes are Sandalwood, Patchouli, Ambergris, Moss, Musk and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30000.jpg",
+  "rating": 4.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Apricot",
+      "Mirabelle",
+      "White Pepper",
+      "Mandarin Orange",
+      "Grapefruit",
+      "Sea Notes",
+      "Green Leaves"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Neroli",
+      "Honeysuckle",
+      "Sage",
+      "Cyclamen",
+      "Nutmeg",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Ambergris",
+      "Moss",
+      "Musk",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Dolce&Gabbana The One for Men Eau de Parfum"
+    },
+    {
+      "name": "Dior Spice Blend"
+    },
+    {
+      "name": "Burberry Burberry Brit"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Guerlain Cuir Intense"
+    },
+    {
+      "name": "Xerjoff Deified Tony Iommi Parfum"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Montana Montana Black Edition"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Very Irresistible for men",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Galion d'Or",
+      "brand": "Новая Заря (The New Dawn)"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

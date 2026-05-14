@@ -1,0 +1,230 @@
+{
+  "perfumeName": "Paillettes Enrico Coveri",
+  "brand": "Enrico Coveri",
+  "description": "Paillettes by Enrico Coveri is a Chypre Floral fragrance for women. Paillettes was launched in 1983. Top notes are Galbanum, Aldehydes, Coriander, Fruity Notes, Tarragon, Bergamot, Black Currant and Mandarin Orange; middle notes are Mimosa, Iris, Carnation, Camellia, Orange Blossom, Tuberose, Jasmine, Orchid and Rose; base notes are Vetiver, Civet, Benzoin, Patchouli, Amber, Ambergris, Tonka Bean and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52219.jpg",
+  "rating": 4.03,
+  "ratingCount": 36,
+  "notes": {
+    "topNotes": [
+      "Galbanum",
+      "Aldehydes",
+      "Coriander",
+      "Fruity Notes",
+      "Tarragon",
+      "Bergamot",
+      "Black Currant",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Mimosa",
+      "Iris",
+      "Carnation",
+      "Camellia",
+      "Orange Blossom",
+      "Tuberose",
+      "Jasmine",
+      "Orchid",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Civet",
+      "Benzoin",
+      "Patchouli",
+      "Amber",
+      "Ambergris",
+      "Tonka Bean",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lush Turmeric Latte Perfume"
+    },
+    {
+      "name": "Maison Francis Kurkdjian APOM Pour Femme"
+    },
+    {
+      "name": "Sorce Ephemera"
+    },
+    {
+      "name": "Lush Super Fairy"
+    },
+    {
+      "name": "DedCool Milk"
+    },
+    {
+      "name": "Nishane Nefs"
+    },
+    {
+      "name": "Santa Maria Novella Acqua di Sicilia"
+    },
+    {
+      "name": "Alfred Ritchy Nassau"
+    },
+    {
+      "name": "Fragrance World Soir"
+    },
+    {
+      "name": "Santa Maria Novella Acqua Della Regina"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Anais Anais",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Rive Gauche",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Aromatics Elixir",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Diorissimo",
+      "brand": "Dior"
+    },
+    {
+      "name": "Ysatis",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Enrico Coveri Paillettes Classico",
+      "brand": "Enrico Coveri"
+    },
+    {
+      "name": "Tocade",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Youth-Dew",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Safari",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "24 Faubourg",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Amarige",
+      "brand": "Givenchy"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Chamade",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Gabriela Sabatini",
+      "brand": "Gabriela Sabatini"
+    },
+    {
+      "name": "Infinitif",
+      "brand": "Infinitif"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 5,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 3,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 75.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 91.6667,
+    "night": 91.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 10,
+    "strong": 3,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "A very Italian take on the 80s/90s fruity peach chypre. It's juicy, citrusy, & herbal in the top, quickly moving towards a powdery green drydown. I can't quite put my finger on what it reminds me of. Pailletes has a bit of everything, and yet it's not quite like anything.",
+    "Paillettes seems to belong in the esoteric category of aldehydic fruity floral chypre-amber hybrid. A soaring and sunny opening of aldehydes, citrus and coriander is soon followed by this sweetness and tartness that makes Paillettes feel colorful and breezy. It immediately recalls the way a fine fruit-scented soap would smell. Blackcurrant is the most prominent fruit, but there are various esters and butyrates that give the impression of a fruit cocktail, especially after the aldehydes settle. This fruit cocktail, however, has these rose and violet accents to its \"flavor\" and it soon transforms into a flower cocktail, with a straw-like and sunny mimosa most prominent on my skin. The cheerful disposition of Paillettes soon parts the petals of its flowers and discloses a more sensuous and twilit side, with vetiver, benzoin-forward amber and a civet murmur. The concoction of Paillette, traveling through soapy and clean, fruits and bouquets, to its evocative base, could be seen as a precursor to classics such as Dior's Poison and Prescriptives Calyx, daring to move from articulated green and prototypically perfume-y to deeper explorations of fruits in perfume. That is, fruits beyond that of chypre-staple stone fruits such as plum and peach or Roudnitska melons, into the realm of mixed berries and tropical fruits.",
+    "Questi profumi vintage se sono d'epoca, sono delle vere risorse preziose di materie naturali e con efficaci risultati di seduzione e sensualità. Ho questo del1983,un tripudio di colori,di aromi,di fiori e di sensazioni muticolor,forte,tenero,piccante,selvatico,animale,colorato... Bei tempi gli anni 80! Questo Paillettes è caldo,riscalda i sensi e l'animo,riporta indietro chi li ha vissuti a quegli anni spettacolari. meraviglioso.",
+    "Paillettes is a hazy caramel-colored floral woody. There is a very prominent benzoin note, and the most prominent flower is iris, with a hint of the Oriental spice/sweetness of carnation. Everything else is very restrained sweet powder, with a dusting of white flowers. But the lightness of it all I attribute to aldehydes, and maybe some freshness from the rose note. This is classified as a Chypre Floral, but the patchouli is not noticeable, there is no moss, no galbanum...vetiver is present but not noted here. The benzoin, sandalwood, amber and tonka make this smell like a fresher(by 80's standards), brighter Trussardi Python. In other words, smells thoroughly Oriental. This is nice, but is not really my style. I like more prominent florals, and I don't know what exactly I need in Orientals, but I guess on my skin, most ambery perfumes end up boring me, or eventually annoying me.",
+    "Paillettes is a hazy caramel-colored floral woody. There is a very prominent benzoin note, and the most prominent flower is iris, with a hint of the Oriental spice/sweetness of carnation. Everything else is very restrained sweet powder, with a dusting of white flowers. But the lightness of it all I attribute to aldehydes, and maybe some freshness from the rose note. This is classified as a Chypre Floral, but the patchouli is not noticeable, there is no moss, no galbanum...vetiver is present but not noted here. The benzoin, sandalwood, amber and tonka make this smell like a fresher(by 80's standards), brighter Trussardi Python. In other words, smells thoroughly Oriental. This is nice, but is not really my style. I like more prominent florals, and I don't know what exactly I need in Orientals, but I guess on my skin, most ambery perfumes end up boring me, or eventually annoying me.",
+    "Paillettes seems to belong in the esoteric category of aldehydic fruity floral chypre-amber hybrid. A soaring and sunny opening of aldehydes, citrus and coriander is soon followed by this sweetness and tartness that makes Paillettes feel colorful and breezy. It immediately recalls the way a fine fruit-scented soap would smell. Blackcurrant is the most prominent fruit, but there are various esters and butyrates that give the impression of a fruit cocktail, especially after the aldehydes settle. This fruit cocktail, however, has these rose and violet accents to its \"flavor\" and it soon transforms into a flower cocktail, with a straw-like and sunny mimosa most prominent on my skin. The cheerful disposition of Paillettes soon parts the petals of its flowers and discloses a more sensuous and twilit side, with vetiver, benzoin-forward amber and a civet murmur. The concoction of Paillette, traveling through soapy and clean, fruits and bouquets, to its evocative base, could be seen as a precursor to classics such as Dior's Poison and Prescriptives Calyx, daring to move from articulated green and prototypically perfume-y to deeper explorations of fruits in perfume. That is, fruits beyond that of chypre-staple stone fruits such as plum and peach or Roudnitska melons, into the realm of mixed berries and tropical fruits.",
+    "A very Italian take on the 80s/90s fruity peach chypre. It's juicy, citrusy, & herbal in the top, quickly moving towards a powdery green drydown. I can't quite put my finger on what it reminds me of. Pailletes has a bit of everything, and yet it's not quite like anything.",
+    "Questi profumi vintage se sono d'epoca, sono delle vere risorse preziose di materie naturali e con efficaci risultati di seduzione e sensualità. Ho questo del1983,un tripudio di colori,di aromi,di fiori e di sensazioni muticolor,forte,tenero,piccante,selvatico,animale,colorato... Bei tempi gli anni 80! Questo Paillettes è caldo,riscalda i sensi e l'animo,riporta indietro chi li ha vissuti a quegli anni spettacolari. meraviglioso."
+  ]
+}

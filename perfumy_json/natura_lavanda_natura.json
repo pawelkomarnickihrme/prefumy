@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Lavanda Natura",
+  "brand": "Natura",
+  "description": "Lavanda by Natura is a Floral fragrance for women. Lavanda was launched in 2021. The nose behind this fragrance is Verônica Kato. Top note is Lavender; middle notes are Rosemary, Basil, Sage, Lily-of-the-Valley, Violet Leaf and Jasmine; base notes are Musk, Amber, Vanilla, Cinnamon and Black Pepper.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66346.jpg",
+  "rating": 4.24,
+  "ratingCount": 132,
+  "notes": {
+    "topNotes": [
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Rosemary",
+      "Basil",
+      "Sage",
+      "Lily-of-the-Valley",
+      "Violet Leaf",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber",
+      "Vanilla",
+      "Cinnamon",
+      "Black Pepper"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "SweDoft Cambodian Oud"
+    },
+    {
+      "name": "Yves Saint Laurent La Nuit de l'Homme"
+    },
+    {
+      "name": "Zara Mango Coffee"
+    },
+    {
+      "name": "Villa Erbatium Hotel Cotton"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Cuvee Skin"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "SweDoft X Oud"
+    },
+    {
+      "name": "Andromeda's Curse XV The Devil"
+    },
+    {
+      "name": "Scents of Wood Plum in Cognac"
+    },
+    {
+      "name": "Mugler Aura Mugler"
+    },
+    {
+      "name": "Matiere Premiere Vanilla Powder"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Luna",
+      "brand": "Natura"
+    },
+    {
+      "name": "Lírio",
+      "brand": "Natura"
+    },
+    {
+      "name": "Luna Intenso",
+      "brand": "Natura"
+    },
+    {
+      "name": "Humor 1",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Supreme",
+      "brand": "Natura"
+    },
+    {
+      "name": "Flor de Laranjeira",
+      "brand": "Natura"
+    },
+    {
+      "name": "Mamãe e Bebê",
+      "brand": "Natura"
+    },
+    {
+      "name": "Ilía",
+      "brand": "Natura"
+    },
+    {
+      "name": "Thaty",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Frescor de Maracujá",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kriska Jeans",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Exclusivo Floral",
+      "brand": "Natura"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Una Senses",
+      "brand": "Natura"
+    },
+    {
+      "name": "Biografia Encontros",
+      "brand": "Natura"
+    },
+    {
+      "name": "Ma Chérie",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Exclusivo",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Feminino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Free Hugs",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Esta Flor Lavanda",
+      "brand": "Natura"
+    },
+    {
+      "name": "Banho de Lavanda",
+      "brand": "Natura"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 22,
+    "weak": 24,
+    "moderate": 30,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 19,
+    "moreFemale": 18,
+    "unisex": 48,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 4,
+    "fair": 18,
+    "goodQuality": 36,
+    "excellentQuality": 15,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 36.0,
+    "spring": 92.0,
+    "summer": 89.3333,
+    "fall": 56.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 61.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 38,
+    "moderate": 36,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Турнир Сувенир (Краснодар)",
+  "brand": "Сувенир (Краснодар)",
+  "description": "Турнир by Сувенир (Краснодар) is a Citrus Aromatic fragrance for men. Турнир was launched in 1980. Top notes are Lemon and Orange; middle notes are Lavender and Rose; base notes are Vetiver and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.86850.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hermès Hermessence Agar Ebene"
+    },
+    {
+      "name": "Chanel Bleu de Chanel"
+    },
+    {
+      "name": "Ahmed Al Maghribi Leather"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighra'a"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighraa"
+    },
+    {
+      "name": "Kayali Fragrances Vanilla Candy Rock Sugar | 42"
+    },
+    {
+      "name": "Arabian Oud Majestic Woody Intense"
+    },
+    {
+      "name": "Ahmed Al Maghribi Summer Oud"
+    },
+    {
+      "name": "Toskovat' Born Screaming"
+    },
+    {
+      "name": "Guerlain Rose Barbare"
+    },
+    {
+      "name": "Lattafa Perfumes Oudain"
+    },
+    {
+      "name": "Bortnikoff Spanish Honey"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

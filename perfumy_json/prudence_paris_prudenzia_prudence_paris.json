@@ -1,0 +1,214 @@
+{
+  "perfumeName": "Prudenzia Prudence Paris",
+  "brand": "Prudence Paris",
+  "description": "Prudenzia by Prudence Paris is a Floral fragrance for women. Prudenzia was launched in 2013. Top notes are Peony, Litchi and Freesia; middle notes are Rose, Lily-of-the-Valley and Magnolia; base notes are Powdery Notes, Musk, Amber and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.23877.jpg",
+  "rating": 3.83,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Peony",
+      "Litchi",
+      "Freesia"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Lily-of-the-Valley",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Powdery Notes",
+      "Musk",
+      "Amber",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Sauvage Eau Forte"
+    },
+    {
+      "name": "Al-Rehab Spanish Vanilla Concentrated Perfume Oil"
+    },
+    {
+      "name": "SpongeBob Squarepants SpongeBob"
+    },
+    {
+      "name": "Victoria's Secret Glazed Vanilla & Dreamy"
+    },
+    {
+      "name": "Arabiyat Prestige Marwa"
+    },
+    {
+      "name": "Estée Lauder Youth-Dew"
+    },
+    {
+      "name": "Akro Crush"
+    },
+    {
+      "name": "Vilhelm Parfumerie Poets of Berlin"
+    },
+    {
+      "name": "Kayali Fragrances Oudgasm Chocolate Oud | 11"
+    },
+    {
+      "name": "Boy Smells Woodphoria (2025)"
+    },
+    {
+      "name": "Chloé Jasminum Sambac"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Innocent",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Fleur Narcotique",
+      "brand": "Ex Nihilo"
+    },
+    {
+      "name": "Forbidden Games",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Empreinte (new)",
+      "brand": "Courrèges"
+    },
+    {
+      "name": "Noir de Noir",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Fidji Eau de Toilette",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Rose Alexandrie",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Peut-Etre (La Collection Fragrances)",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Versense",
+      "brand": "Versace"
+    },
+    {
+      "name": "Isabey Gardenia",
+      "brand": "Isabey"
+    },
+    {
+      "name": "Franck Olivier",
+      "brand": "Franck Olivier"
+    },
+    {
+      "name": "Songe d'un Bois d'Ete",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Turbulences",
+      "brand": "Revillon"
+    },
+    {
+      "name": "Encens Mythique D'Orient",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Ananda",
+      "brand": "M. Micallef"
+    },
+    {
+      "name": "Risque",
+      "brand": "Roja Dove"
+    },
+    {
+      "name": "Chanel No 19 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Essence No. 1 Rose",
+      "brand": "Elie Saab"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Chloe Eau de Parfum",
+      "brand": "Chloe"
+    },
+    {
+      "name": "Amazing Grace Ballet Rose",
+      "brand": "Philosophy"
+    },
+    {
+      "name": "Feerie Rose des Neiges",
+      "brand": "Van Cleef Arpels"
+    },
+    {
+      "name": "Sexy Blossom",
+      "brand": "Michael Kors"
+    },
+    {
+      "name": "La Volee",
+      "brand": "Sergio Tacchini"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

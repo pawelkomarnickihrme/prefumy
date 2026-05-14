@@ -1,0 +1,261 @@
+{
+  "perfumeName": "FR34K Str8",
+  "brand": "STR8",
+  "description": "FR34K by Str8 is a Citrus Aromatic fragrance for men. FR34K was launched in 2020. Top notes are Bergamot, Pepper and Ginger; middle notes are Pineapple, Clary Sage and Tarragon; base notes are Tonka Bean, Amberwood and Cacao.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69074.jpg",
+  "rating": 3.69,
+  "ratingCount": 134,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Pepper",
+      "Ginger"
+    ],
+    "heartNotes": [
+      "Pineapple",
+      "Clary Sage",
+      "Tarragon"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Amberwood",
+      "Cacao"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "By Kilian Angel's Share On The Rocks"
+    },
+    {
+      "name": "Portals Parfums The Contortionist"
+    },
+    {
+      "name": "Maison Alhambra Lovely Chèrie"
+    },
+    {
+      "name": "Xerjoff Torino25"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Reef Perfumes Titan"
+    },
+    {
+      "name": "Louis Vuitton Moon Tale"
+    },
+    {
+      "name": "Ralph Lauren Romance"
+    },
+    {
+      "name": "EIGHT & BOB Le Pari d'Honfleur"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Guerlain Épices Exquises"
+    },
+    {
+      "name": "Alkemia Perfumes Chocolat Noir"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Red Code",
+      "brand": "STR8"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Eros Flame",
+      "brand": "Versace"
+    },
+    {
+      "name": "Le Male Elixir",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "9pm",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Emporio Armani Stronger With You Intensely",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Nautica Voyage",
+      "brand": "Nautica"
+    },
+    {
+      "name": "Ahead",
+      "brand": "STR8"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Spicebomb Extreme",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Spicebomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Blue Jeans",
+      "brand": "Versace"
+    },
+    {
+      "name": "Explorer",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Eros Eau de Parfum",
+      "brand": "Versace"
+    },
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bad Boy",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Le Beau",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Y Le Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Hayaati",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Hawas for Him",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Eau de Lacoste L 12 12 White",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Imperia",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Boss Bottled United Eau de Parfum",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Eros Flame",
+      "brand": "Versace"
+    },
+    {
+      "name": "Africa",
+      "brand": "AXE"
+    },
+    {
+      "name": "Le Male In The Navy",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Invictus Platinum",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "L Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "A Men Fantasm",
+      "brand": "Mugler"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 17,
+    "weak": 40,
+    "moderate": 49,
+    "longLasting": 11,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 29,
+    "male": 78,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 2,
+    "fair": 13,
+    "goodQuality": 26,
+    "excellentQuality": 67,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 37.2093,
+    "spring": 94.186,
+    "summer": 90.6977,
+    "fall": 55.814,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 51.1628,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 43,
+    "moderate": 56,
+    "strong": 11,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

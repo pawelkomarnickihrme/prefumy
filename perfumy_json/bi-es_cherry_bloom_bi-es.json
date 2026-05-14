@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Cherry Bloom Bi-es",
+  "brand": "Bi-es",
+  "description": "Cherry Bloom by Bi-es is a Floral Fruity fragrance for women. Top notes are Green Grass and Grapes; middle notes are Jasmine, Cherry, Violet and Almond; base notes are Iris and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30374.jpg",
+  "rating": 3.12,
+  "ratingCount": 26,
+  "notes": {
+    "topNotes": [
+      "Green Grass",
+      "Grapes"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Cherry",
+      "Violet",
+      "Almond"
+    ],
+    "baseNotes": [
+      "Iris",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sisley Eau du Soir"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "PARIS CORNER North Stag Expressions IV QUATRE"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Phlur Beach Skin"
+    },
+    {
+      "name": "Poesie Amaterasu"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Zoologist Perfumes Bat Edition 2020"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Heat Rush",
+      "brand": "Beyoncé"
+    },
+    {
+      "name": "Avon Life by Kenzo Takada for Her",
+      "brand": "Avon"
+    },
+    {
+      "name": "Majestic",
+      "brand": "Fiorucci"
+    },
+    {
+      "name": "Pur Blanca Noite",
+      "brand": "Avon"
+    },
+    {
+      "name": "Avon Luck for Her",
+      "brand": "Avon"
+    },
+    {
+      "name": "Femme",
+      "brand": "Avon"
+    },
+    {
+      "name": "Isa",
+      "brand": "Ulric de Varens"
+    },
+    {
+      "name": "Ops! Fashion",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "In Control Curious",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Curious",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Agent Provocateur Maitresse",
+      "brand": "Agent Provocateur"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Gaby",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Paris",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Passione",
+      "brand": "Fiorucci"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Essencial Exclusivo",
+      "brand": "Natura"
+    },
+    {
+      "name": "Ma Dame",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Cherry in the Air",
+      "brand": "Escada"
+    },
+    {
+      "name": "La Petite Robe Noire Eau de Toilette Collector Edition",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "L Heure Bleue Extract",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Eclat Festivite",
+      "brand": "Oriflame"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 75.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

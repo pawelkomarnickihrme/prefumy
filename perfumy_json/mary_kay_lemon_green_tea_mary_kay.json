@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Lemon Green Tea Mary Kay",
+  "brand": "Mary Kay",
+  "description": "Lemon Green Tea by Mary Kay is a Floral Green fragrance for women. Lemon Green Tea was launched in 2015. Top notes are Lemon Zest, Green Notes, Anise and Pineapple; middle notes are Green Tea, Jasmine, Cyclamen and Osmanthus; base notes are Musk, Sandalowood, Vetiver and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35620.jpg",
+  "rating": 3.67,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Lemon Zest",
+      "Green Notes",
+      "Anise",
+      "Pineapple"
+    ],
+    "heartNotes": [
+      "Green Tea",
+      "Jasmine",
+      "Cyclamen",
+      "Osmanthus"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalowood",
+      "Vetiver",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Labo Gaiac 10 Tokyo"
+    },
+    {
+      "name": "Afnan Supremacy Not Only Intense"
+    },
+    {
+      "name": "Prada Prada Paradoxe Virtual Flower"
+    },
+    {
+      "name": "Lattafa Perfumes Liam"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Rasasi La Yuqawam Jasmine Wisp"
+    },
+    {
+      "name": "Régime des Fleurs Rock River Melody"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Xerjoff Richwood"
+    },
+    {
+      "name": "Tom Ford Soleil Blanc"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Frescor Madeira em Flor",
+      "brand": "Natura"
+    },
+    {
+      "name": "Água de Banho Cheiro de Moça Bonita",
+      "brand": "Natura"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "O d'Azur",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Frescor de Pitanga",
+      "brand": "Natura"
+    },
+    {
+      "name": "Cereja e Avelã",
+      "brand": "Natura"
+    },
+    {
+      "name": "Italian Summer Fig",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "Ilía Secreto",
+      "brand": "Natura"
+    },
+    {
+      "name": "Cheap & Chic I Love Love",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Jabuticaba",
+      "brand": "Natura"
+    },
+    {
+      "name": "Mademoiselle",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Floratta in Blue",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Idylle",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Ilía",
+      "brand": "Natura"
+    },
+    {
+      "name": "Borbulhas de Humor",
+      "brand": "Natura"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Lovely",
+      "brand": "Sarah Jessica Parker"
+    },
+    {
+      "name": "Limão Siciliano",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Esta Flor Rosa",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Charli XCX Why Not",
+      "brand": "Impulse"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 33.3333,
+    "summer": 83.3333,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

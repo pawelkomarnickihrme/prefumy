@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Cruiser Ultra Faberlic",
+  "brand": "Faberlic",
+  "description": "Cruiser Ultra by Faberlic is a Aromatic Aquatic fragrance for men. Cruiser Ultra was launched in 2003. The nose behind this fragrance is Thomas Fontaine. Top notes are Apple, Black Currant and Grapefruit; middle notes are Black Pepper, Cloves and Sea Notes; base notes are Patchouli and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19315.jpg",
+  "rating": 3.5,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Black Currant",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Black Pepper",
+      "Cloves",
+      "Sea Notes"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Givenchy Gentleman Eau de Parfum Reserve Privée"
+    },
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Marc-Antoine Barrois Ganymede"
+    },
+    {
+      "name": "Narciso Rodriguez Musc Noir For Her"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Universal Flowering Poems One Through Twelve"
+    },
+    {
+      "name": "Montale Oudmazing"
+    },
+    {
+      "name": "Davidoff Hot Water"
+    },
+    {
+      "name": "French Avenue Spectre Ghost"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez For Her Pink Edition"
+    },
+    {
+      "name": "Argos Triumph Of Bacchus"
+    },
+    {
+      "name": "Lattafa Perfumes Musamam White Intense"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 80.0,
+    "summer": 100.0,
+    "fall": 60.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

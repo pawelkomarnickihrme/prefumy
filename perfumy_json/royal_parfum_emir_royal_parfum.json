@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Emir Royal Parfum",
+  "brand": "Royal Parfum",
+  "description": "Emir by Royal Parfum is a Oriental fragrance for women and men. Emir was launched in 2015.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.53628.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Victoria's Secret Rocket Pop"
+    },
+    {
+      "name": "Phlur Soft Spot"
+    },
+    {
+      "name": "Victoria's Secret Bare Sueded Vanilla"
+    },
+    {
+      "name": "Victoria's Secret Pure Seduction Untamed"
+    },
+    {
+      "name": "Givenchy Gentleman Society Eau de Parfum Ambrée"
+    },
+    {
+      "name": "Boy Smells Coco Cream"
+    },
+    {
+      "name": "Armaf Yum Yum"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Bath & Body Works All Eyes On Her"
+    },
+    {
+      "name": "Bath & Body Works Pink Obsessed"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Amouage Interlude Man"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

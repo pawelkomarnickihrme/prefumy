@@ -1,0 +1,120 @@
+{
+  "perfumeName": "15 The Fragrance Kitchen",
+  "brand": "The Fragrance Kitchen",
+  "description": "15 by The Fragrance Kitchen is a Oriental Spicy fragrance for women and men. Top notes are Incense, Mandarin Orange and Petitgrain Paraguay; middle notes are Hyacinth, Rose and Ylang-Ylang; base notes are Oakmoss, Musk and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16775.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Incense",
+      "Mandarin Orange",
+      "Petitgrain Paraguay"
+    ],
+    "heartNotes": [
+      "Hyacinth",
+      "Rose",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Musk",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": ".Oddity Resonant"
+    },
+    {
+      "name": "Overose Angel Baby"
+    },
+    {
+      "name": "Lattafa Perfumes Ramz Lattafa (Gold)"
+    },
+    {
+      "name": "Ormonde Jayne Bukhara"
+    },
+    {
+      "name": "Bortnikoff Moss Cologne"
+    },
+    {
+      "name": "Nishane Mana"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Bourbon"
+    },
+    {
+      "name": "Loewe A Mi Aire"
+    },
+    {
+      "name": "Akro Ink"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Bond No 9 Greenwich Village"
+    },
+    {
+      "name": "Jo Malone London Ginger Biscuit Cologne (2023)"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Jaipur Bracelet",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Jaipur Bracelet Limited Edition",
+      "brand": "Boucheron"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 3,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 2,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

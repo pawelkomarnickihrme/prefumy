@@ -1,0 +1,105 @@
+{
+  "perfumeName": "Tendresse Marc de la Morandiere",
+  "brand": "Marc de la Morandiere",
+  "description": "Tendresse by Marc de la Morandiere is a Floral Fruity fragrance for women. Top notes are Peach, Apple, Bergamot, Mandarin Orange, Pink Pepper, Peppermint, Pear and Melon; middle notes are Jasmine, Rose, Tonka Bean and Orange Blossom; base notes are Musk, Vanilla and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.23308.jpg",
+  "rating": 2.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Apple",
+      "Bergamot",
+      "Mandarin Orange",
+      "Pink Pepper",
+      "Peppermint",
+      "Pear",
+      "Melon"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Rose",
+      "Tonka Bean",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    },
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    },
+    {
+      "name": "President Trump Victory 45-47 for Women"
+    },
+    {
+      "name": "Rayhaan Tiger"
+    },
+    {
+      "name": "Abercrombie & Fitch Authentic Night Homme"
+    },
+    {
+      "name": "Nasomatto Sadonaso"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Mondo Mondo Doll"
+    },
+    {
+      "name": "Zoologist Perfumes Civet"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

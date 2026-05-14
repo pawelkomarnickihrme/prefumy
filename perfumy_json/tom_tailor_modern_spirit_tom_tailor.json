@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Modern Spirit Tom Tailor",
+  "brand": "Tom Tailor",
+  "description": "Modern Spirit by Tom Tailor is a fragrance for women. Modern Spirit was launched in 2023. Top notes are Water Notes, Bergamot and Mango; middle notes are Orange Blossom, Amber and White Flowers; base notes are Sandalwood, Vanilla and Musk. Tom Tailor Modern Spirit is a women's fragrance that embodies a modern mindset with a vegan formula. It features a seductive top note with aquatic notes of sparkling bergamot and sweet mango, complemented by a floral heart of orange blossom, white flowers, and warm amber. The base notes include powdery nuances of musk with sensual vanilla and sandalwood, creating a memorable and invigorating scent.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99033.jpg",
+  "rating": 3.67,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Water Notes",
+      "Bergamot",
+      "Mango"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Amber",
+      "White Flowers"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Billie Eilish Eilish"
+    },
+    {
+      "name": "Elizabeth Arden Untold Eau de Parfum"
+    },
+    {
+      "name": "Montale Sweet Vanilla"
+    },
+    {
+      "name": "Ralph Lauren Romance for Men"
+    },
+    {
+      "name": "Amouage Search"
+    },
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    },
+    {
+      "name": "Mexx Diversity"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Lattafa Perfumes Fakhar Black"
+    },
+    {
+      "name": "Ulric de Varens Varens Sweet Vanille Caramel"
+    },
+    {
+      "name": "Ahmed Al Maghribi Aqua Oud"
+    },
+    {
+      "name": "Armaf Black"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fame",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 6,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 5,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 57.1429,
+    "spring": 100.0,
+    "summer": 42.8571,
+    "fall": 42.8571,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 71.4286,
+    "night": 42.8571,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

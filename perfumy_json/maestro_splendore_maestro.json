@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Splendore Maestro",
+  "brand": "Maestro",
+  "description": "Splendore by Maestro is a Oriental Vanilla fragrance for women and men. This is a new fragrance. Splendore was launched in 2024. Top notes are Mandarin Orange, Bergamot, Saffron and Ginger; middle notes are Orange Blossom and Lavender; base notes are Bourbon Vanilla, Tonka Bean, Vetiver and Honey. \"Splendore\" is a captivating fragrance that combines the invigorating notes of Ginger, Saffron, Mandarin Orange, and Bergamot with the delicate floral tones of Orange Blossom and Lavender. It settles into a warm and sensual embrace of Bourbon Vanilla, Honey, Tonka Bean, and Vetiver, creating a luxurious and unforgettable scent experience.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91450.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Bergamot",
+      "Saffron",
+      "Ginger"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Bourbon Vanilla",
+      "Tonka Bean",
+      "Vetiver",
+      "Honey"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Royal Copenhagen 1775 Classic For Men"
+    },
+    {
+      "name": "Laboratory Perfumes Gorse"
+    },
+    {
+      "name": "Initio Parfums Prives Can't Get Enough"
+    },
+    {
+      "name": "Kenzo Rêve Lotus"
+    },
+    {
+      "name": "Samam Kiss & Sea Nicotine"
+    },
+    {
+      "name": "French Avenue Royal Blend Nero"
+    },
+    {
+      "name": "TSU LANGE YOR Sage’s Rose"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Yves Rocher Vanille Noire"
+    },
+    {
+      "name": "Al Absar Hiyam"
+    },
+    {
+      "name": "Ghalati Eternal Passion"
+    },
+    {
+      "name": "Guerlain Vétiver Fauve"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

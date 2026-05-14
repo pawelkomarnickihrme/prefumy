@@ -1,0 +1,203 @@
+{
+  "perfumeName": "Stigma Jequiti",
+  "brand": "Jequiti",
+  "description": "Stigma by Jequiti is a Citrus Aromatic fragrance for women. Stigma was launched in 2012. Top notes are Mandarin Orange, Green Leaves, Bergamot and Lime; middle notes are Iris, Lavender, Geranium and Jasmine; base notes are Iris, Lavender and Jasmine.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25239.jpg",
+  "rating": 3.83,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Green Leaves",
+      "Bergamot",
+      "Lime"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Lavender",
+      "Geranium",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Iris",
+      "Lavender",
+      "Jasmine"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Maison Alhambra Minérale"
+    },
+    {
+      "name": "Tauer Perfumes 05 Incense Extreme"
+    },
+    {
+      "name": "Gulf Orchid Sweet Heaven Ice"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Bath & Body Works Midnight Addiction"
+    },
+    {
+      "name": "Matiere Premiere Santal Austral"
+    },
+    {
+      "name": "Ajmal Jewel Of Kimberly"
+    },
+    {
+      "name": "BDK Parfums 312 Saint-Honoré"
+    },
+    {
+      "name": "Grimoire Parfums Nephilim"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Qaed Al Fursan"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Insensatez",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Capricho Tenho Super Poderes",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Capricho",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Floratta in Blue",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Kaiak",
+      "brand": "Natura"
+    },
+    {
+      "name": "Cuté",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Mamãe e Bebê",
+      "brand": "Natura"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Floratta in Rose",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Floratta Amor de Lavanda",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Pomar de Cítricos",
+      "brand": "Natura"
+    },
+    {
+      "name": "Ilía Secreto",
+      "brand": "Natura"
+    },
+    {
+      "name": "Aquavibe Dança",
+      "brand": "Avon"
+    },
+    {
+      "name": "Mira",
+      "brand": "Korres"
+    },
+    {
+      "name": "Luz dos Olhos Teus",
+      "brand": "Avon"
+    },
+    {
+      "name": "Kriska",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Spectral Doorway",
+      "brand": "DS Durga"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

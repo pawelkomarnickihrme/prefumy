@@ -1,0 +1,126 @@
+{
+  "perfumeName": "I’MAN Atomic Ciclo Cosméticos",
+  "brand": "Ciclo Cosméticos",
+  "description": "I’MAN Atomic by Ciclo Cosméticos is a Aromatic Aquatic fragrance for men. I’MAN Atomic was launched in 2021. The nose behind this fragrance is Luciana Bergamasco. Top notes are Watery Notes, Grapefruit, Tangerine and Lemon; middle notes are Bay Leaf, Jasmine and Sandalwood; base notes are Guaiac Wood, Oakmoss and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71359.jpg",
+  "rating": 3.53,
+  "ratingCount": 17,
+  "notes": {
+    "topNotes": [
+      "Watery Notes",
+      "Grapefruit",
+      "Tangerine",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Bay Leaf",
+      "Jasmine",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Guaiac Wood",
+      "Oakmoss",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Khadlaj Perfumes Shiyaaka Snow"
+    },
+    {
+      "name": "John Varvatos Artisan Blu"
+    },
+    {
+      "name": "Lattafa Perfumes Her Confession"
+    },
+    {
+      "name": "Tiziana Terenzi Tughra"
+    },
+    {
+      "name": "Natura Humor 6 Paz e Humor"
+    },
+    {
+      "name": "Lush Super Milk"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Roja Dove Aoud Extraordinaire"
+    },
+    {
+      "name": "d'Annam Tokyo Nights"
+    },
+    {
+      "name": "Kenzo Flower by Kenzo"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Classic Blue",
+      "brand": "David Beckham"
+    },
+    {
+      "name": "Egeo Beat",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 9,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 6,
+    "moreMale": 3,
+    "male": 3,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 3,
+    "excellentQuality": 6,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 62.5,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 7,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

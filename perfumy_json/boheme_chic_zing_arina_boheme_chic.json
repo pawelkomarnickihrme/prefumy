@@ -1,0 +1,100 @@
+{
+  "perfumeName": "Zing Arina Boheme Chic",
+  "brand": "Boheme Chic",
+  "description": "Zing Arina by Boheme Chic is a Oriental Floral fragrance for women. Top notes are Rose and Cinnamon; middle notes are Cedar and Cloves; base notes are Amber, Sandalwood, Tonka Bean and Benzoin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16501.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Cinnamon"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "Cloves"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Sandalwood",
+      "Tonka Bean",
+      "Benzoin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Farah"
+    },
+    {
+      "name": "Hermès Hermessence Vanille Galante"
+    },
+    {
+      "name": "Victoria's Secret Midnight Magic"
+    },
+    {
+      "name": "Prada Prada L'Homme Intense"
+    },
+    {
+      "name": "Areej Le Doré Royal Barn"
+    },
+    {
+      "name": "Essential Parfums Fig Infusion"
+    },
+    {
+      "name": "Essential Parfums Velvet Iris"
+    },
+    {
+      "name": "Rasasi Hawas Kobra"
+    },
+    {
+      "name": "Revlon Aquamarine"
+    },
+    {
+      "name": "Nina Ricci Rose Extase"
+    },
+    {
+      "name": "Avon Mesmerize"
+    },
+    {
+      "name": "Maison Alhambra Tobacco Touch"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

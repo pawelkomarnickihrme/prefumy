@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Desiderio Paolo Gigli",
+  "brand": "Paolo Gigli",
+  "description": "Desiderio by Paolo Gigli is a Floral Fruity fragrance for men. Desiderio was launched in 2016. Top notes are Mandarin Orange and Lemon; middle notes are Peach, Passionfruit and Coconut; base notes are Tonka Bean, Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.38172.jpg",
+  "rating": 4.35,
+  "ratingCount": 17,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Peach",
+      "Passionfruit",
+      "Coconut"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Brioche Vanille"
+    },
+    {
+      "name": "Parfums de Marly Oriana"
+    },
+    {
+      "name": "Granado Esplendor"
+    },
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "Maison Martin Margiela When the Rain Stops"
+    },
+    {
+      "name": "Hermès H24"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Amouage Figment Man"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    },
+    {
+      "name": "Zadig & Voltaire This is Her"
+    },
+    {
+      "name": "Maison Martin Margiela Ideal One"
+    },
+    {
+      "name": "Phlur Not Your Baby"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Oud Zanzibar",
+      "brand": "Blend Oud"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Oajan",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Rouge Assassin",
+      "brand": "Jovoy Paris"
+    },
+    {
+      "name": "Passione",
+      "brand": "Paolo Gigli"
+    },
+    {
+      "name": "Aziyade",
+      "brand": "Parfum d'Empire"
+    },
+    {
+      "name": "Lyric Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Noir Extreme",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Ciel Pour Femme",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Epic Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "1740 Marquis de Sade",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "Oud Sapphire",
+      "brand": "Blend Oud"
+    },
+    {
+      "name": "D600",
+      "brand": "Carner Barcelona"
+    },
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Jubilation XXV Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Isabey Gardenia",
+      "brand": "Isabey"
+    },
+    {
+      "name": "Baptême du Feu",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Hour",
+      "brand": "Blend Oud"
+    },
+    {
+      "name": "L'amante Douce",
+      "brand": "L'Atelier Boheme"
+    },
+    {
+      "name": "Fruits du Mouvement",
+      "brand": "Lalique"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Dahab",
+      "brand": "Kajal"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 4,
+    "eternal": 4,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 5,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 2,
+    "goodQuality": 4,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 75.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 62.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 4,
+    "enormous": 5,
+    "mostVoted": "enormous"
+  },
+  "review": [
+    "Sweet, creamy, fruity, tropical. Projects like a beast and stays on skin for 10+ hours. My summer signature scent, wildly underrated"
+  ]
+}

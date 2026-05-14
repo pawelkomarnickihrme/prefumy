@@ -1,0 +1,194 @@
+{
+  "perfumeName": "Sicilia Paolo Gigli",
+  "brand": "Paolo Gigli",
+  "description": "Sicilia by Paolo Gigli is a Aromatic fragrance for women and men. Top notes are elemi, Mint, Lavender and Rosemary; middle notes are Balsam Fir and Violet; base notes are Patchouli, Sandalwood, Cashmeran, Guaiac Wood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35631.jpg",
+  "rating": 4.0,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [
+      "elemi",
+      "Mint",
+      "Lavender",
+      "Rosemary"
+    ],
+    "heartNotes": [
+      "Balsam Fir",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Sandalwood",
+      "Cashmeran",
+      "Guaiac Wood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Issey Miyake L'eau d'Issey"
+    },
+    {
+      "name": "Henry Rose Boys of Summer"
+    },
+    {
+      "name": "Nemat International Amber Fragrance Oil"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Unlimited"
+    },
+    {
+      "name": "Maison IRFÉ Marshmallow Musk"
+    },
+    {
+      "name": "Parfums de Marly Athalia"
+    },
+    {
+      "name": "Noyz Sh**ty Day"
+    },
+    {
+      "name": "DedCool Mochi Milk"
+    },
+    {
+      "name": "Lush Vanillary"
+    },
+    {
+      "name": "Byredo Alto Astral"
+    },
+    {
+      "name": "Brioni Brioni Eau de Parfum Intense"
+    },
+    {
+      "name": "Cra-yon The Dusk Daze"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Knowing",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Iris Dore",
+      "brand": "Korloff Paris"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Five O'Clock Au Gingembre",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Jour d'Hermes",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Ritratto Notturno",
+      "brand": "Flumen Profumi"
+    },
+    {
+      "name": "La Fille de Berlin",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Traversee du Bosphore",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Chanel No 19 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Santal Majuscule",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Shalimar Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    },
+    {
+      "name": "Canali Men",
+      "brand": "Canali"
+    },
+    {
+      "name": "Comme des Garcons 2",
+      "brand": "Comme des Garcons"
+    },
+    {
+      "name": "Quel Amour!",
+      "brand": "Goutal"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "01 Le Maroc Pour Elle",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Terra",
+      "brand": "Paolo Gigli"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

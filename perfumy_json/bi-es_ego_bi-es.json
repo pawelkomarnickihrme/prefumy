@@ -1,0 +1,238 @@
+{
+  "perfumeName": "Ego Bi-es",
+  "brand": "Bi-es",
+  "description": "Ego by Bi-es is a Oriental Fougere fragrance for men. Top notes are Grapefruit, Green Notes, Basil, Bergamot, Lavender, Mint and Artemisia; middle notes are Pine Tree, Sea Notes, Geranium, Jasmine and Thyme; base notes are Leather, Patchouli, Amber, Sandalwood, Cedar and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30434.jpg",
+  "rating": 3.14,
+  "ratingCount": 28,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Green Notes",
+      "Basil",
+      "Bergamot",
+      "Lavender",
+      "Mint",
+      "Artemisia"
+    ],
+    "heartNotes": [
+      "Pine Tree",
+      "Sea Notes",
+      "Geranium",
+      "Jasmine",
+      "Thyme"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Patchouli",
+      "Amber",
+      "Sandalwood",
+      "Cedar",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Viktor&Rolf Spicebomb Dark Leather"
+    },
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Arabiyat Prestige Nyla"
+    },
+    {
+      "name": "Atelier des Ors Novae Vanilla"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba Wood Intense"
+    },
+    {
+      "name": "Memo Paris Abu Dhabi"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Maison Alhambra Sceptre Malachite"
+    },
+    {
+      "name": "Yves Saint Laurent Libre"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Tuscan Leather",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Gentleman (1974)",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "1740 Marquis de Sade",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "A*Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "A*Men Pure Havane",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Casanova",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Arsenico",
+      "brand": "V Canto"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Sartorial",
+      "brand": "Penhaligon's"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Hugo",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Mon Roi",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Prince d Or",
+      "brand": "Brocard"
+    },
+    {
+      "name": "For Rest",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "X Series Surfing",
+      "brand": "Avon"
+    },
+    {
+      "name": "Elysium Pour Homme Parfum Cologne",
+      "brand": "Roja Dove"
+    },
+    {
+      "name": "Color Feeling Green",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Space",
+      "brand": "Al Rehab"
+    },
+    {
+      "name": "Perceive for Men",
+      "brand": "Avon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 2,
+    "moderate": 6,
+    "longLasting": 7,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 9,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 5,
+    "excellentQuality": 4,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 12.5,
+    "spring": 81.25,
+    "summer": 100.0,
+    "fall": 37.5,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 18.75,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 11,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

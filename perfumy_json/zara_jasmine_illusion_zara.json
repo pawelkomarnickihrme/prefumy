@@ -1,0 +1,107 @@
+{
+  "perfumeName": "Jasmine Illusion Zara",
+  "brand": "Zara",
+  "description": "Jasmine Illusion by Zara is a Floral Fruity fragrance for women. Jasmine Illusion was launched in 2021. Top note is Pineapple; middle note is Rose; base note is Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66918.jpg",
+  "rating": 4.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Pineapple"
+    ],
+    "heartNotes": [
+      "Rose"
+    ],
+    "baseNotes": [
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Amouage Reflection Man"
+    },
+    {
+      "name": "Parfums de Rue Mr Blue"
+    },
+    {
+      "name": "Marc-Antoine Barrois Ganymede"
+    },
+    {
+      "name": "Mango Suede Cream"
+    },
+    {
+      "name": "Tubbees Chocolate Fudge"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "Lattafa Perfumes Tharwah Gold"
+    },
+    {
+      "name": "Le Labo The Matcha 26"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Burberry Hero Parfum Intense"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "You gotta love Zara. We complain about performance, they do Eau de Cologne haha"
+  ]
+}

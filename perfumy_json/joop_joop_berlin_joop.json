@@ -1,0 +1,241 @@
+{
+  "perfumeName": "Joop! Berlin Joop!",
+  "brand": "Joop!",
+  "description": "Joop! Berlin by Joop! is a Floral Fruity fragrance for women. Joop! Berlin was launched in 1990. Top notes are Plum, Peach, Green Notes, Bergamot and Karo-Korund; middle notes are Tuberose, Heliotrope, Ylang-Ylang, Orris Root, Carnation, Jasmine, Rose and Lily-of-the-Valley; base notes are Caramel, Vanilla, Tonka Bean, Sandalwood, Musk, Cedar, Amber and Benzoin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.4360.jpg",
+  "rating": 4.18,
+  "ratingCount": 234,
+  "notes": {
+    "topNotes": [
+      "Plum",
+      "Peach",
+      "Green Notes",
+      "Bergamot",
+      "Karo-Korund"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Heliotrope",
+      "Ylang-Ylang",
+      "Orris Root",
+      "Carnation",
+      "Jasmine",
+      "Rose",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Caramel",
+      "Vanilla",
+      "Tonka Bean",
+      "Sandalwood",
+      "Musk",
+      "Cedar",
+      "Amber",
+      "Benzoin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Overose Clean Matcha"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Nissaba LES ALPES"
+    },
+    {
+      "name": "4711 4711 Acqua Colonia Goji & Cactus Extract"
+    },
+    {
+      "name": "Lush Cardamom Coffee"
+    },
+    {
+      "name": "Versace Versace Pour Homme Dylan Blue"
+    },
+    {
+      "name": "Guerlain Habit Rouge Eau de Toilette"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Franck Boclet Vanille"
+    },
+    {
+      "name": "Oriflame Divine Dark Velvet"
+    },
+    {
+      "name": "Atralia Sugar Mallow"
+    },
+    {
+      "name": "Spiritica LYNCH aka smoked styrax"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Casmir",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Joop! Le Bain",
+      "brand": "Joop!"
+    },
+    {
+      "name": "Joop! Femme",
+      "brand": "Joop!"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    },
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Mayotte",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Mahora Extrait de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Anouchka",
+      "brand": "Revillon"
+    },
+    {
+      "name": "Mahora",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Be Bop",
+      "brand": "Kesling"
+    },
+    {
+      "name": "No 9 Posala Odin",
+      "brand": "Odin"
+    },
+    {
+      "name": "Mary Ann Powder",
+      "brand": "Dilis Parfum"
+    },
+    {
+      "name": "Tresor",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Feminite du Bois",
+      "brand": "Shiseido"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 19,
+    "longLasting": 23,
+    "eternal": 10,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 10,
+    "moreFemale": 4,
+    "unisex": 9,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 10,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 83.6066,
+    "spring": 70.4918,
+    "summer": 50.8197,
+    "fall": 98.3607,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 80.3279,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 7,
+    "moderate": 30,
+    "strong": 26,
+    "enormous": 18,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

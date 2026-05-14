@@ -1,0 +1,114 @@
+{
+  "perfumeName": "King Salas",
+  "brand": "Salas",
+  "description": "King by Salas is a fragrance for women and men. Top notes are Sage and Basil; middle notes are Violet and Incense; base notes are Leather, Musk and Agarwood (Oud).",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78794.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Sage",
+      "Basil"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Incense"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Musk",
+      "Agarwood (Oud)"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Boadicea the Victorious Blue Sapphire Supercharged"
+    },
+    {
+      "name": "M. Micallef Notorious XO"
+    },
+    {
+      "name": "Wesker Histria"
+    },
+    {
+      "name": "Amouage Lyric Man"
+    },
+    {
+      "name": "Zara Fashionably London Elixir"
+    },
+    {
+      "name": "Mith Blue Wood"
+    },
+    {
+      "name": "Les Soeurs de Noe Mitsio Vanille"
+    },
+    {
+      "name": "Jo Malone London Red Hibiscus"
+    },
+    {
+      "name": "Mith Mystery For Him"
+    },
+    {
+      "name": "Kayali Fragrances Yum Pistachio Gelato | 33"
+    },
+    {
+      "name": "Bortnikoff Triad"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Angel",
+      "brand": "Salas"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

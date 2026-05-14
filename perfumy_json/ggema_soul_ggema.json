@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Soul Ggema",
+  "brand": "Ggema",
+  "description": "Soul by Ggema is a Citrus fragrance for women and men. Soul was launched in 2023. The nose behind this fragrance is Nisrine Bouazzaoui Grillié. Top notes are Bergamot, Citron, Grapefruit, Lime, Red Berries and Orange; middle notes are Petitgrain and Rose; base notes are Amber and Serenolide.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80438.jpg",
+  "rating": 3.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Citron",
+      "Grapefruit",
+      "Lime",
+      "Red Berries",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Petitgrain",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Serenolide"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Juliette Has A Gun Juliette"
+    },
+    {
+      "name": "Parfums de Marly Eragon"
+    },
+    {
+      "name": "Lush Scooby Snacks"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Pound Cake"
+    },
+    {
+      "name": "Omanluxury Caden"
+    },
+    {
+      "name": "Aurora Scents Cherry in The Woods"
+    },
+    {
+      "name": "Ex Nihilo Gold Immortals Extrait de Parfum"
+    },
+    {
+      "name": "City Rhythm Puerto Rico"
+    },
+    {
+      "name": "Byredo Mixed Emotions"
+    },
+    {
+      "name": "Dior Dior Homme Parfum 2025"
+    },
+    {
+      "name": "Calvin Klein Defy Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Empower You",
+      "brand": "Orlov Paris"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

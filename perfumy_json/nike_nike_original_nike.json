@@ -1,0 +1,176 @@
+{
+  "perfumeName": "Nike Original Nike",
+  "brand": "Nike",
+  "description": "Nike Original by Nike is a Floral Fruity fragrance for women. Top note is Fruity Notes; middle note is Floral Notes; base notes are Sandalwood and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21429.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Fruity Notes"
+    ],
+    "heartNotes": [
+      "Floral Notes"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Courrèges L'Eau de Liesse"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Forte Nerolia Vetiver"
+    },
+    {
+      "name": "SweDoft Darin's Musk"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Dolly Parton Smoky Mountain Gold Parfum Limited Edition"
+    },
+    {
+      "name": "SweDoft 1000'1 Nights"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Bois Bélize Intense"
+    },
+    {
+      "name": "Armaf Club de Nuit Untold"
+    },
+    {
+      "name": "Armaf Club de Nuit Blue Iconic"
+    },
+    {
+      "name": "NEH The Opening"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lady Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Still",
+      "brand": "Jennifer Lopez"
+    },
+    {
+      "name": "My Insolence",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Jasmin Noir",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Jimmy Choo",
+      "brand": "Jimmy Choo"
+    },
+    {
+      "name": "Icø",
+      "brand": "Impulse"
+    },
+    {
+      "name": "Boss Nuit Pour Femme",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Chloé Roses de Chloé",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Arden Beauty",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "DKNY Be Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Ralph",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "CK IN2U for Her",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Le Parfum",
+      "brand": "Elie Saab"
+    },
+    {
+      "name": "Trussardi Donna (2011)",
+      "brand": "Trussardi"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Royal King",
+      "brand": "Samy Andraus Fragrances"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

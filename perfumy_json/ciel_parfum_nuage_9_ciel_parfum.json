@@ -1,0 +1,197 @@
+{
+  "perfumeName": "Nuage № 9 CIEL Parfum",
+  "brand": "CIEL Parfum",
+  "description": "Nuage № 9 by CIEL Parfum is a Floral Fruity fragrance for women. Top notes are Blackberry, Mandarin Orange and Quince; middle notes are Orchid, Rose, Plum and Violet; base notes are Amaranth, Musk and Black Currant.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34110.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Blackberry",
+      "Mandarin Orange",
+      "Quince"
+    ],
+    "heartNotes": [
+      "Orchid",
+      "Rose",
+      "Plum",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Amaranth",
+      "Musk",
+      "Black Currant"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lush Time of the Season"
+    },
+    {
+      "name": "Rasasi Hawas Elixir"
+    },
+    {
+      "name": "Jovoy Paris Remember Me"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Lattafa Perfumes Ramz Lattafa Silver"
+    },
+    {
+      "name": "Lush Chelsea Morning"
+    },
+    {
+      "name": "Anfar London Date Nights"
+    },
+    {
+      "name": "Amouage Overture Man"
+    },
+    {
+      "name": "Evody Parfums Cuir Blanc"
+    },
+    {
+      "name": "Lush The Bee's Knees"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Infinite"
+    },
+    {
+      "name": "Anfar 1950 Artisan Blu"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lalique",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Burberry Brit Eau de Toilette",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Walking On Via Fiori Oscuri",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Eternity Flame For Women",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Beautiful Belle",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Le Parfum in White",
+      "brand": "Elie Saab"
+    },
+    {
+      "name": "Wonderlust Sensual Essence",
+      "brand": "Michael Kors"
+    },
+    {
+      "name": "McQueen Eau de Parfum",
+      "brand": "Alexander McQueen"
+    },
+    {
+      "name": "Voulez-Vous Coucher Avec Moi",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "5th Avenue NYC Premiere",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Yohji Senses",
+      "brand": "Yohji Yamamoto"
+    },
+    {
+      "name": "Putain des Palaces",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Carolina Herrera by Carolina Herrera",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Fragile Eau de Toilette",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Laguna",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Burberry Women",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Isabey Gardenia",
+      "brand": "Isabey"
+    },
+    {
+      "name": "Feminité du Bois",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "J adore",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

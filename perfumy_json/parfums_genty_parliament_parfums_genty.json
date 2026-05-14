@@ -1,0 +1,176 @@
+{
+  "perfumeName": "Parliament Parfums Genty",
+  "brand": "Parfums Genty",
+  "description": "Parliament by Parfums Genty is a Floral Fruity Gourmand fragrance for men. Top notes are Water Lily, Melon, Cyclamen, Black Currant and Hiacynth; middle notes are Jasmine, Rose, Plum, Passionfruit and Pineapple; base notes are Musk, Vetiver, Iris, Sandalwood, Vanilla and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51072.jpg",
+  "rating": 2.33,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Water Lily",
+      "Melon",
+      "Cyclamen",
+      "Black Currant",
+      "Hiacynth"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Rose",
+      "Plum",
+      "Passionfruit",
+      "Pineapple"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vetiver",
+      "Iris",
+      "Sandalwood",
+      "Vanilla",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sisley Eau du Soir"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "PARIS CORNER North Stag Expressions IV QUATRE"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Phlur Beach Skin"
+    },
+    {
+      "name": "Poesie Amaterasu"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Zoologist Perfumes Bat Edition 2020"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Galion d'Or",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Costume National I",
+      "brand": "CoSTUME NATIONAL"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Nuit d’Issey",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Parliament Platinum",
+      "brand": "Parfums Genty"
+    },
+    {
+      "name": "Free d'Homme",
+      "brand": "CoSTUME NATIONAL"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Queen of Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Niagara",
+      "brand": "Parfums Genty"
+    },
+    {
+      "name": "Blue Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Larimar",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Aquamania Mellow",
+      "brand": "Parfums Genty"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 5,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 83.3333,
+    "summer": 100.0,
+    "fall": 16.6667,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 83.3333,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

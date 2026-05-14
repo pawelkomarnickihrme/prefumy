@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Jasmine Roberto Capucci",
+  "brand": "Roberto Capucci",
+  "description": "Jasmine by Roberto Capucci is a Floral fragrance for women. Top notes are Sweet Orange, Coconut and Green Notes; middle notes are Jasmine, Tuberose and Papyrus; base notes are White Musk, Vanilla, Sandalwood, Ambroxan and Precious Woods. \"Jasmine is a sensual and charming woman, she does not go unnoticed, loves without measures and leaves an indelible mark on those who meets her. Capucci Parfum Spray Jasmine is like her, an intense and sweet scent like jasmine and vanilla, unmistakable like white musk.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.60238.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Sweet Orange",
+      "Coconut",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Tuberose",
+      "Papyrus"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Vanilla",
+      "Sandalwood",
+      "Ambroxan",
+      "Precious Woods"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Oud Satin"
+    },
+    {
+      "name": "Frederic Malle Acne Studios"
+    },
+    {
+      "name": "Al-Rehab Spanish Vanilla Concentrated Perfume Oil"
+    },
+    {
+      "name": "Lattafa Perfumes King Of Arabia"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Guess Guess By Marciano"
+    },
+    {
+      "name": "Christian Audigier Ed Hardy Love & Luck"
+    },
+    {
+      "name": "Montale Black Musk"
+    },
+    {
+      "name": "Juliette Has A Gun Not A Perfume"
+    },
+    {
+      "name": "Yves Saint Laurent Babycat"
+    },
+    {
+      "name": "Mauboussin Mauboussin Homme"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

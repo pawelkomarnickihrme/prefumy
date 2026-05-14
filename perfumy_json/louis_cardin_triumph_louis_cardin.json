@@ -1,0 +1,198 @@
+{
+  "perfumeName": "Triumph Louis Cardin",
+  "brand": "Louis Cardin",
+  "description": "Triumph by Louis Cardin is a Aromatic Spicy fragrance for men. Top notes are Orange and Bergamot; middle notes are Cardamom and Spicy Notes; base notes are Vetiver and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.43103.jpg",
+  "rating": 4.2,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Cardamom",
+      "Spicy Notes"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Roja Dove Champagne At BG"
+    },
+    {
+      "name": "PARIS CORNER Ophidian Black Cherry"
+    },
+    {
+      "name": "Nemat International Vanilla Musk Eau de Parfum"
+    },
+    {
+      "name": "Yardley English Lavender Contemporary Edition"
+    },
+    {
+      "name": "Zara Ebony Wood"
+    },
+    {
+      "name": "Parfums de Marly Greenley"
+    },
+    {
+      "name": "BDK Parfums Wood Jasmin"
+    },
+    {
+      "name": "Commodity Milk"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Dark Leather"
+    },
+    {
+      "name": "Le Falconé Perfumes Symphony Melody"
+    },
+    {
+      "name": "Natura Essencial Atrai"
+    },
+    {
+      "name": "Zara Gourmand Coffee"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Oud Ispahan",
+      "brand": "Dior"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "London for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Sama Al Emarat",
+      "brand": "Louis Cardin"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Pi",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Junoon",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Shunkoin",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "More Than Words",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Encre Noire Sport",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Dia Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Cabochard",
+      "brand": "Grès"
+    },
+    {
+      "name": "Raghba",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Gold Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Bvlgari Man In Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Fougere Royale (2010)",
+      "brand": "Houbigant"
+    },
+    {
+      "name": "Opus 1144",
+      "brand": "Filippo Sorcinelli"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Terre d Hermes",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Declaration",
+      "brand": "Cartier"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Juicy Monolab",
+  "brand": "Monolab",
+  "description": "Juicy by Monolab is a fragrance for women and men. Juicy was launched in 2019. Top notes are Raspberry and Blackberry; middle notes are Leather and Black Pepper; base notes are Ambroxan and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.57140.jpg",
+  "rating": 3.25,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Blackberry"
+    ],
+    "heartNotes": [
+      "Leather",
+      "Black Pepper"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "In The Box Colônia Aventhis"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium"
+    },
+    {
+      "name": "Argos Sacred Flame"
+    },
+    {
+      "name": "Mugler A*Men Fantasm"
+    },
+    {
+      "name": "Zadig & Voltaire This is Her"
+    },
+    {
+      "name": "Imaginary Authors In Love With Everything"
+    },
+    {
+      "name": "Scentsation Luscious"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Marc-Antoine Barrois Tilia"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Seduction"
+    },
+    {
+      "name": "Imaginary Authors Untamable"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 4,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 14.2857,
+    "fall": 57.1429,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 71.4286,
+    "night": 85.7143,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 3,
+    "enormous": 3,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

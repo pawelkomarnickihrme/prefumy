@@ -1,0 +1,129 @@
+{
+  "perfumeName": "Felt Cute DIME Beauty",
+  "brand": "DIME Beauty",
+  "description": "Felt Cute by DIME Beauty is a Oriental Vanilla fragrance for women. Top notes are Bergamot, Pear and Pink Pepper; middle notes are Night Blooming Jasmine, Coffee and Orange Blossom; base notes are Vanilla, Musk and Cashmere Wood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99163.jpg",
+  "rating": 3.7,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Pear",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Night Blooming Jasmine",
+      "Coffee",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Cashmere Wood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Parfums de Marly Oriana"
+    },
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Kayali Fragrances Maldives in a Bottle Ylang Coco | 20 Eau de Parfum"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Victoria's Secret Bare Sueded Vanilla"
+    },
+    {
+      "name": "Les Liquides Imaginaires Blanche Bête"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Fragrance World ALLURE COUTURE"
+    },
+    {
+      "name": "Lush Cardamom Coffee"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Dans Les Bois",
+      "brand": "DIME Beauty"
+    },
+    {
+      "name": "7 Summers",
+      "brand": "DIME Beauty"
+    },
+    {
+      "name": "Myth",
+      "brand": "Ellis Brooklyn"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 8,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 4,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 60.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 80.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

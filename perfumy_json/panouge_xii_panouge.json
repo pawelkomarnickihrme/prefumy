@@ -1,0 +1,125 @@
+{
+  "perfumeName": "XII Panouge",
+  "brand": "Panouge",
+  "description": "XII by Panouge is a Aromatic Fruity fragrance for men. Top notes are Mango, Orange and Tangerine; middle notes are Hazelnut, Peach and Pineapple; base notes are Amber, Vanilla, Precious Woods and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65046.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Mango",
+      "Orange",
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Hazelnut",
+      "Peach",
+      "Pineapple"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla",
+      "Precious Woods",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "BDK Parfums Gris Charnel"
+    },
+    {
+      "name": "DedCool Sunlit Blooms"
+    },
+    {
+      "name": "Matteo Parfums Lovers' Dew"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Intense"
+    },
+    {
+      "name": "Montale Soleil de Capri"
+    },
+    {
+      "name": "Comptoir Sud Pacifique Vanille Abricot"
+    },
+    {
+      "name": "Sorce Vampire Wife"
+    },
+    {
+      "name": "Givenchy Irresistible Nude Velvet"
+    },
+    {
+      "name": "Clean Sparkling Sugar"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male On Board"
+    },
+    {
+      "name": "Serge Lutens Nuit de Cellophane"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Jade",
+      "brand": "Signature"
+    },
+    {
+      "name": "Cassius Extreme",
+      "brand": "Palquis"
+    },
+    {
+      "name": "Amber Oud Gold Edition",
+      "brand": "Al Haramain Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

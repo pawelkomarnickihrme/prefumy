@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Florida Kolmaz",
+  "brand": "Kolmaz",
+  "description": "Florida by Kolmaz is a fragrance for women. \"This is a combination of calm along with coolness. It sports a perfect, minimalistic look which can be daunted at every occasion. It comes in an extremely classy bottle which has been designed intensively. The bottle comes in a quantity of 80 ml and is extremely travel-friendly, being completely compact.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50000.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rayhaan Corium"
+    },
+    {
+      "name": "Lattafa Perfumes Mallow Maddnes"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Khadlaj Perfumes Shiyaaka Shadow"
+    },
+    {
+      "name": "Rasasi Hawas Elixir"
+    },
+    {
+      "name": "Givenchy Gentlemen Only"
+    },
+    {
+      "name": "Heretic Parfum Dirty Grapefruit Body & Hair Mist"
+    },
+    {
+      "name": "Maison Alhambra Kismet Magic"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Men"
+    },
+    {
+      "name": "Jacques Fath Le Loden"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Ariana Grande God Is A Woman"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Moments Parfum",
+      "brand": "Priscilla Presley"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

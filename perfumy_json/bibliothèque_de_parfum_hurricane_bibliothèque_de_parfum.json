@@ -1,0 +1,126 @@
+{
+  "perfumeName": "Hurricane Bibliothèque de Parfum",
+  "brand": "Bibliothèque de Parfum",
+  "description": "Hurricane by Bibliothèque de Parfum is a Oriental Fougere fragrance for men. Top notes are Orange Blossom, Grapefruit and Sage; middle notes are Orris Root, Red Pepper and Nutmeg; base notes are Vetiver, Woody Notes, Oakmoss and Amber. Hurricane by Bibliothèque de Parfum is a fragrance designed for men. It features a vibrant blend of notes, including grapefruit, orange blossom, and sage at the top, followed by a heart of nutmeg, orris root, and red pepper. The base is composed of amber, oakmoss, vetiver, and woody notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99434.jpg",
+  "rating": 4.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Grapefruit",
+      "Sage"
+    ],
+    "heartNotes": [
+      "Orris Root",
+      "Red Pepper",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Woody Notes",
+      "Oakmoss",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Barbie Barbie Sirena"
+    },
+    {
+      "name": "ZARKOPERFUME MOLéCULE 234.38"
+    },
+    {
+      "name": "Yves Rocher Pur Desir de Rose"
+    },
+    {
+      "name": "Room 1015 Wavechild"
+    },
+    {
+      "name": "Yves Rocher Pivoine"
+    },
+    {
+      "name": "Patek Maison Luminous Ghost"
+    },
+    {
+      "name": "Essential Parfums The Musc"
+    },
+    {
+      "name": "Zara Pistachio Butter"
+    },
+    {
+      "name": "L'Occitane en Provence Eau de Miel"
+    },
+    {
+      "name": "Aroma Concepts Ginger Babe"
+    },
+    {
+      "name": "Place des Lices Safran Gourmand"
+    },
+    {
+      "name": "Bon Parfumeur 107 Nappa Tuberosa"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Crystal Aoud",
+      "brand": "Montale"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Grey Vetiver",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Bois Imperial",
+      "brand": "Essential Parfums"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 75.0,
+    "fall": 25.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

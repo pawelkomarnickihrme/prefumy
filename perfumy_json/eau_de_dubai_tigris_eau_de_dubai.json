@@ -1,0 +1,89 @@
+{
+  "perfumeName": "Tigris Eau de Dubai",
+  "brand": "Eau de Dubai",
+  "description": "Tigris by Eau de Dubai is a Woody fragrance for women and men. Tigris was launched in 2022.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71642.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Rasasi Hawas Kobra"
+    },
+    {
+      "name": "Cum Cura Ignis"
+    },
+    {
+      "name": "Hekayat Attar GENZEE MARSHMALLOW"
+    },
+    {
+      "name": "Byredo Blanche"
+    },
+    {
+      "name": "Jo Milano Paris Game of Spades Full House"
+    },
+    {
+      "name": "Rasasi Shuhrah Pour Homme"
+    },
+    {
+      "name": "Estée Lauder SpellBound"
+    },
+    {
+      "name": "Elie Saab Le Parfum Bridal"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Hermès Elixir des Merveilles"
+    },
+    {
+      "name": "Parfums de Marly Castley"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

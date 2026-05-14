@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Fragrance №06 Nikkos-Oskol Fragrance",
+  "brand": "Nikkos-Oskol Fragrance",
+  "description": "Fragrance №06 by Nikkos-Oskol Fragrance is a fragrance for women and men. Fragrance №06 was launched in 2013. Fragrance №06 was created by Alice Lavenat and Gerard Anthony. Top notes are Amaretto, Cloves and Chili Pepper; middle notes are Tobacco, Immortelle and Tonka Bean; base notes are Vanilla, Benzoin and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37936.jpg",
+  "rating": 3.58,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Amaretto",
+      "Cloves",
+      "Chili Pepper"
+    ],
+    "heartNotes": [
+      "Tobacco",
+      "Immortelle",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Benzoin",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Diptyque Eau Duelle Eau de Toilette"
+    },
+    {
+      "name": "French Avenue Spectre Wraith"
+    },
+    {
+      "name": "Snif Hot Cakes"
+    },
+    {
+      "name": "Initio Parfums Prives Paragon"
+    },
+    {
+      "name": "Initio Parfums Prives Side Effect"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Foresta Magica"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Lalique Amethyst"
+    },
+    {
+      "name": "Omanluxury Mariya"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Dark Leather"
+    },
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fille en Aiguilles",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Fragrance №19",
+      "brand": "Nikkos-Oskol Fragrance"
+    },
+    {
+      "name": "Five O'Clock Au Gingembre",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Chanel N°5 Eau Premiere",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Habanita Eau de Parfum",
+      "brand": "Molinard"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Elixir des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Climat",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Cuir Venenum 03",
+      "brand": "Pierre Guillaume Paris"
+    },
+    {
+      "name": "Forever and Ever",
+      "brand": "Dior"
+    },
+    {
+      "name": "Cristalle Eau Verte",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Louve",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "A Killer Vanilla",
+      "brand": "Blood Concept"
+    },
+    {
+      "name": "Irish Leather",
+      "brand": "Memo Paris"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 25.0,
+    "summer": 0.0,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

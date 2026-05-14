@@ -1,0 +1,122 @@
+{
+  "perfumeName": "No. 02 Giesso",
+  "brand": "Giesso",
+  "description": "No. 02 by Giesso is a fragrance for women. No. 02 was launched during the 2020's. Top notes are Litchi and Ambrette; middle notes are Iris and Osmanthus; base notes are Amber and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91293.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Litchi",
+      "Ambrette"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Osmanthus"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Royal Blend Nero"
+    },
+    {
+      "name": "TSU LANGE YOR Sage’s Rose"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Yves Rocher Vanille Noire"
+    },
+    {
+      "name": "Al Absar Hiyam"
+    },
+    {
+      "name": "Ghalati Eternal Passion"
+    },
+    {
+      "name": "Guerlain Vétiver Fauve"
+    },
+    {
+      "name": "Nusuk Saher"
+    },
+    {
+      "name": "Testament London Tea On A Cruise"
+    },
+    {
+      "name": "Kayali Fragrances Yum Boujee Marshmallow | 81"
+    },
+    {
+      "name": "AXE Gold (Oud Wood and Dark Vanilla)"
+    },
+    {
+      "name": "L'Occitane en Provence Néroli & Orchidée"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Mayar",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Light Blue Dreaming in Portofino",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 100.0,
+    "summer": 60.0,
+    "fall": 40.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

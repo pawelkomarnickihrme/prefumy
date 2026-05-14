@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Mojito Perfume Dress Code",
+  "brand": "Perfume Dress Code",
+  "description": "Mojito by Perfume Dress Code is a Aromatic Green fragrance for women and men. Mojito was launched in 2023. Top notes are Lime, Green Accord and Grapefruit; middle notes are Iris, Patchouli and Amber; base notes are Amber and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88926.jpg",
+  "rating": 2.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Green Accord",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Patchouli",
+      "Amber"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Moth and Rabbit Perfumes Melancholia"
+    },
+    {
+      "name": "Oakcha Night Whispers"
+    },
+    {
+      "name": "Elyon Dubai Aria"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods Elixir"
+    },
+    {
+      "name": "Dior New Look 2024"
+    },
+    {
+      "name": "Nishane Hundred Silent Ways"
+    },
+    {
+      "name": "Essential Parfums The Musc"
+    },
+    {
+      "name": "Goldfield & Banks Australia Tales of Amber"
+    },
+    {
+      "name": "D’ORSAY Tonka Hysteria"
+    },
+    {
+      "name": "Ex Nihilo The Irreverents"
+    },
+    {
+      "name": "Moth and Rabbit Perfumes The Lobster"
+    },
+    {
+      "name": "Molton Brown Wild Mint & Lavandin"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

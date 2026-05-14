@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Turn 1 Eau de Parfum F1 Parfums",
+  "brand": "F1 Parfums",
+  "description": "Turn 1 Eau de Parfum by F1 Parfums is a fragrance for women and men. Turn 1 Eau de Parfum was launched in 2021. Top notes are Mandarin Orange, Bergamot and Pink Pepper; middle note is Sea Salt; base notes are Leather and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68686.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Bergamot",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Sea Salt"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Original Penguin Ice Blue"
+    },
+    {
+      "name": "Régime des Fleurs Chloë Sevigny Little Flower"
+    },
+    {
+      "name": "Armaf Odyssey Mandarin Sky"
+    },
+    {
+      "name": "Initio Parfums Prives Narcotic Delight"
+    },
+    {
+      "name": "Riiffs Perfumes Ciao Pour Femme"
+    },
+    {
+      "name": "Essential Parfums Fig Infusion"
+    },
+    {
+      "name": "Billie Eilish Eilish"
+    },
+    {
+      "name": "Stora Skuggan Mistpouffer"
+    },
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Clue Perfumery Morel Map"
+    },
+    {
+      "name": "Ex Nihilo Lust in Paradise"
+    },
+    {
+      "name": "Roja Dove Isola Blu"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Megamare",
+      "brand": "Orto Parisi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

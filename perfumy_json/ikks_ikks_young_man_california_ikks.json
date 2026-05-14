@@ -1,0 +1,118 @@
+{
+  "perfumeName": "IKKS Young Man California IKKS",
+  "brand": "IKKS",
+  "description": "IKKS Young Man California by IKKS is a Citrus Gourmand fragrance for men. Top notes are Apple, Blood Orange, Lime and Pink Grapefruit; middle notes are Sea Notes, Anise, Cinnamon and Pear; base notes are Coconut Milk, Cedar and Amberwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50836.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Blood Orange",
+      "Lime",
+      "Pink Grapefruit"
+    ],
+    "heartNotes": [
+      "Sea Notes",
+      "Anise",
+      "Cinnamon",
+      "Pear"
+    ],
+    "baseNotes": [
+      "Coconut Milk",
+      "Cedar",
+      "Amberwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Xerjoff Torino21"
+    },
+    {
+      "name": "Filippo Sorcinelli Lavs"
+    },
+    {
+      "name": "Lush Alina"
+    },
+    {
+      "name": "Dolce&Gabbana K by Dolce & Gabbana"
+    },
+    {
+      "name": "Ex Nihilo Blue Talisman Extrait de Parfum"
+    },
+    {
+      "name": "Armaf Club de Nuit Man"
+    },
+    {
+      "name": "Lush Shade"
+    },
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Reef Perfumes Reef 10"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Cuir Cuba Intense"
+    },
+    {
+      "name": "Charlotte Tilbury More Sex"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Missoni Eau de Toilette",
+      "brand": "Missoni"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

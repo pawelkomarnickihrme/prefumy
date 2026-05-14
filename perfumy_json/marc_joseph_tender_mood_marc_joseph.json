@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Tender Mood Marc Joseph",
+  "brand": "Marc Joseph",
+  "description": "Tender Mood by Marc Joseph is a Floral Fruity fragrance for women. Top notes are Palisander Rosewood, Red Apple, Bitter Orange and Raspberry Leaf; middle notes are Violet, May Rose, Lily-of-the-Valley and Raspberry; base notes are Musk, Patchouli, Vanilla, Jasmine and Fruity Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27193.jpg",
+  "rating": 4.7,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Palisander Rosewood",
+      "Red Apple",
+      "Bitter Orange",
+      "Raspberry Leaf"
+    ],
+    "heartNotes": [
+      "Violet",
+      "May Rose",
+      "Lily-of-the-Valley",
+      "Raspberry"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli",
+      "Vanilla",
+      "Jasmine",
+      "Fruity Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Lush Lust"
+    },
+    {
+      "name": "Day Three Midnight Raspberry"
+    },
+    {
+      "name": "JAFRA Meet Me In Dubai"
+    },
+    {
+      "name": "Rayhaan Tiger"
+    },
+    {
+      "name": "Merit Retrospect"
+    },
+    {
+      "name": "Burberry My Burberry Blush"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Armaf Club de Nuit Precieux I"
+    },
+    {
+      "name": "Dior Sauvage Eau Forte"
+    },
+    {
+      "name": "Orto Parisi Boccanera"
+    },
+    {
+      "name": "Zara Cocoa Bliss"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Deep Sense Sport",
+      "brand": "Prime Collection"
+    },
+    {
+      "name": "Killer",
+      "brand": "Marc Joseph"
+    },
+    {
+      "name": "Mine Pour Homme",
+      "brand": "Marc Joseph"
+    },
+    {
+      "name": "MJ Man",
+      "brand": "Marc Joseph"
+    },
+    {
+      "name": "Elysees Wood",
+      "brand": "Elysees Fashion"
+    },
+    {
+      "name": "Happy Lady",
+      "brand": "Elysees Fashion"
+    },
+    {
+      "name": "Marconi Black",
+      "brand": "Elysees Fashion"
+    },
+    {
+      "name": "Arbre De Nuit Rose",
+      "brand": "Marc Joseph"
+    },
+    {
+      "name": "Killer Intense",
+      "brand": "Marc Joseph"
+    },
+    {
+      "name": "Merazur Pink",
+      "brand": "Prestigious"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Attraction",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Black Pearls",
+      "brand": "Elizabeth Taylor"
+    },
+    {
+      "name": "Valentino Donna Acqua",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Mine Noir 1950 Paris",
+      "brand": "Marc Joseph"
+    },
+    {
+      "name": "Merazur Red",
+      "brand": "Prestigious"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Nina",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Axis So Precious",
+      "brand": "Axis"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 5,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 7,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 6,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 83.3333,
+    "summer": 83.3333,
+    "fall": 83.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 83.3333,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 9,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

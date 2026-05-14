@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Kanons Dzintars",
+  "brand": "Dzintars",
+  "description": "Kanons by Dzintars is a fragrance for women. Kanons was launched in 1987. Top notes are Lily-of-the-Valley, Jasmine, Raspberry and Tuberose; middle notes are Violet, Carnation, Rose and Sandalwood; base notes are Galbanum, Musk, Amber and Black Pepper.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39572.jpg",
+  "rating": 4.33,
+  "ratingCount": 24,
+  "notes": {
+    "topNotes": [
+      "Lily-of-the-Valley",
+      "Jasmine",
+      "Raspberry",
+      "Tuberose"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Carnation",
+      "Rose",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Galbanum",
+      "Musk",
+      "Amber",
+      "Black Pepper"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "MDCI Parfums Chypre Palatin"
+    },
+    {
+      "name": "TUMI 19 Degree"
+    },
+    {
+      "name": "Victoria's Secret Pink by Pink"
+    },
+    {
+      "name": "Dumont Nitro Blue"
+    },
+    {
+      "name": "Lattafa Perfumes Brioche Vanille"
+    },
+    {
+      "name": "Parfums de Marly Oriana"
+    },
+    {
+      "name": "Granado Esplendor"
+    },
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "Maison Martin Margiela When the Rain Stops"
+    },
+    {
+      "name": "Hermès H24"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Amouage Figment Man"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Кузнецкий мост (Kuznetsky Most)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Dia Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Paloma Picasso",
+      "brand": "Paloma Picasso"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Cristalle Eau Verte",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chanel No 5 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Anais Anais",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Mystere",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "La Belle de Russie",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Lubimye Favorite",
+      "brand": "Khar kovskaa parfumerno kosmeticeskaa fabrika Kharkov perfume factory"
+    },
+    {
+      "name": "Manon Manon",
+      "brand": "Novaa Zara The New Dawn"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 5,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 100.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 62.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 4,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

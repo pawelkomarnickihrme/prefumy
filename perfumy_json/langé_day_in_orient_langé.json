@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Day in Orient Langé",
+  "brand": "Langé",
+  "description": "Day in Orient by Langé is a Oriental Floral fragrance for women. Top notes are Mandarin Orange and Peach; middle notes are Bulgarian Rose, Cardamom and Jasmine; base notes are Amber, Patchouli Leaf and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.23390.jpg",
+  "rating": 3.5,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Bulgarian Rose",
+      "Cardamom",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli Leaf",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Clive Christian Matsukita"
+    },
+    {
+      "name": "Victoria's Secret Body by Victoria 2002"
+    },
+    {
+      "name": "Omnia Profumi Platino"
+    },
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    },
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    },
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    },
+    {
+      "name": "President Trump Victory 45-47 for Women"
+    },
+    {
+      "name": "Rayhaan Tiger"
+    },
+    {
+      "name": "Abercrombie & Fitch Authentic Night Homme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Van Cleef",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chanel No 5 Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Strass",
+      "brand": "Luciano Soprani"
+    },
+    {
+      "name": "Red Pearl",
+      "brand": "Red Pearl"
+    },
+    {
+      "name": "Habanita",
+      "brand": "Molinard"
+    },
+    {
+      "name": "Baghari 2006",
+      "brand": "Robert Piguet"
+    },
+    {
+      "name": "Mauboussin",
+      "brand": "Mauboussin"
+    },
+    {
+      "name": "Fidji Eau de Toilette",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Prada",
+      "brand": "Prada"
+    },
+    {
+      "name": "Eau du Soir",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Diva",
+      "brand": "Emanuel Ungaro"
+    },
+    {
+      "name": "Dali Parfum de Toilette",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Safari",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Youth-Dew",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Kenzo Jungle L Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Tuberosa",
+      "brand": "Carthusia"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 33.3333,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

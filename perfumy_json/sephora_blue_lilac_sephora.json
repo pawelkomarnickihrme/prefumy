@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Blue Lilac Sephora",
+  "brand": "Sephora",
+  "description": "Blue Lilac by Sephora is a Floral fragrance for women. Blue Lilac was launched in 2012.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67034.jpg",
+  "rating": 4.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Aromatix X French Avenue Magnetiq"
+    },
+    {
+      "name": "Givenchy Ysatis"
+    },
+    {
+      "name": "Essential Parfums Velvet Iris"
+    },
+    {
+      "name": "Tubbees Cookies & Cream"
+    },
+    {
+      "name": "Tom Ford White Suede"
+    },
+    {
+      "name": "Mango Oud Organza"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    },
+    {
+      "name": "Parfums de Rue Mr Blue"
+    },
+    {
+      "name": "Marc-Antoine Barrois Ganymede"
+    },
+    {
+      "name": "Mango Suede Cream"
+    },
+    {
+      "name": "Tubbees Chocolate Fudge"
+    },
+    {
+      "name": "Creed Aventus"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

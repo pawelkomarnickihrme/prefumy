@@ -1,0 +1,128 @@
+{
+  "perfumeName": "Lelas Artistic LELAS",
+  "brand": "LELAS",
+  "description": "Lelas Artistic by LELAS is a Oriental Floral fragrance for men. Lelas Artistic was launched in 2019. Top notes are Bergamot, Black Currant, Pineapple and Apple; middle notes are Rose, Birch, Moroccan Jasmine and Patchouli; base notes are Oakmoss, Musk, Ambergris and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62108.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Black Currant",
+      "Pineapple",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Birch",
+      "Moroccan Jasmine",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Musk",
+      "Ambergris",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Aquolina Pink Sugar"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Parfum"
+    },
+    {
+      "name": "Gulf Orchid Exotic Oud"
+    },
+    {
+      "name": "Bon Parfumeur 502 Iris Cartagena"
+    },
+    {
+      "name": "Dossier Woody Chestnut"
+    },
+    {
+      "name": "Louis Vuitton Fantasmagory"
+    },
+    {
+      "name": "Floris White Rose"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Juicy Couture Viva la Juicy Gold Couture"
+    },
+    {
+      "name": "Lattafa Perfumes Nebras"
+    },
+    {
+      "name": "Phenom Crème de Santal"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lelas Eclat de Lelas",
+      "brand": "LELAS"
+    },
+    {
+      "name": "Lelas Everlasting",
+      "brand": "LELAS"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

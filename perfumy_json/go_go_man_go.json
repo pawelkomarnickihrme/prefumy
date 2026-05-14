@@ -1,0 +1,118 @@
+{
+  "perfumeName": "GO. Man GO.",
+  "brand": "GO.",
+  "description": "GO. Man by GO. is a Oriental fragrance for men. GO. Man was launched in 2022. The nose behind this fragrance is Thierry Bessard. Top notes are Tangerine and Marine notes; middle notes are Ambergris and Jasmine; base notes are Guaiac Wood, Moss and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88738.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Tangerine",
+      "Marine notes"
+    ],
+    "heartNotes": [
+      "Ambergris",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Guaiac Wood",
+      "Moss",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Essential Parfums The Musc"
+    },
+    {
+      "name": "Goldfield & Banks Australia Tales of Amber"
+    },
+    {
+      "name": "D’ORSAY Tonka Hysteria"
+    },
+    {
+      "name": "Ex Nihilo The Irreverents"
+    },
+    {
+      "name": "Moth and Rabbit Perfumes The Lobster"
+    },
+    {
+      "name": "Molton Brown Wild Mint & Lavandin"
+    },
+    {
+      "name": "Givenchy Gentleman (2017)"
+    },
+    {
+      "name": "BDK Parfums Rouge Smoking"
+    },
+    {
+      "name": "Byredo Gypsy Water"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Le Monarque Le Monarque I"
+    },
+    {
+      "name": "Laboratorio Olfattivo Tiglio Mirabilis"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Vodka Brasil Yellow",
+      "brand": "Paris Elysees"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,105 @@
+{
+  "perfumeName": "Anomalo G-Nose Perfumes",
+  "brand": "G-Nose Perfumes",
+  "description": "Anomalo by G-Nose Perfumes is a fragrance for women and men. Top notes are Sea water and Pink Pepper; middle note is Agarwood (Oud); base note is Ambergris. Unexpected journeys, never experienced sensations, exploration of worlds that have new perspectives. A last breath, strong and deep, gives way to diving into an unknown sea. At first blurred backdrops, then increasingly clearer, reveal surreal paths, marked by trails of pink pepper. A perfume that can do everything, and that indicates the path between the abysses without the use of sight or light. The grains then disappear, the trail stops, and a glance upwards reveals a last, unexpected vision: underwater woody forests, fairy-tale corals of oud that indicate the way back to the surface, after an unexpected, intriguing alchemy.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69169.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Sea water",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Agarwood (Oud)"
+    ],
+    "baseNotes": [
+      "Ambergris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Gisada Titanium"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Le Parfum"
+    },
+    {
+      "name": "Maison Crivelli Oud Maracujá"
+    },
+    {
+      "name": "L'Atelier Parfum Dose of Rose"
+    },
+    {
+      "name": "d'Annam Pho Breakfast"
+    },
+    {
+      "name": "Byredo Animalique"
+    },
+    {
+      "name": "Stora Skuggan Monkeyflower"
+    },
+    {
+      "name": "Etat Libre d'Orange Exit The King"
+    },
+    {
+      "name": "Marc Jacobs Perfect"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion Intense"
+    },
+    {
+      "name": "Maison Crivelli Oud Stallion"
+    },
+    {
+      "name": "Nusuk Ana Al Awwal Golden"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

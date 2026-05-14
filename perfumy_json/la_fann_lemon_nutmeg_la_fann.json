@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Lemon & Nutmeg La Fann",
+  "brand": "La Fann",
+  "description": "Lemon & Nutmeg by La Fann is a Citrus Aromatic fragrance for women and men. Lemon & Nutmeg was launched in 2021. Top notes are Grapefruit and Lemon; middle notes are Pink Pepper and Nutmeg; base notes are Vetiver and Musk. It is blended with the earthy scent of nutmeg and vetiver, invigorating lemon and grapefruit. You will be refreshed with this fresh cologne.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82095.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Pink Pepper",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Alexandria Fragrances Visionary"
+    },
+    {
+      "name": "Lattafa Perfumes Habik For Men"
+    },
+    {
+      "name": "Karl Lagerfeld Chloé (Parfums Lagerfeld)"
+    },
+    {
+      "name": "The Sugar Societies Eau de Sucre"
+    },
+    {
+      "name": "Rasasi Daarej pour Homme"
+    },
+    {
+      "name": "Rasasi Fattan"
+    },
+    {
+      "name": "Flavia L'Impression"
+    },
+    {
+      "name": "The Sugar Societies Creme Caramel"
+    },
+    {
+      "name": "Juliette Has A Gun Pear Inc"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue"
+    },
+    {
+      "name": "Fragrance World Notes Classics"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eau de Citron Noir",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Dark Blue",
+      "brand": "La Fann"
+    },
+    {
+      "name": "Citrus Bliss",
+      "brand": "La Fann"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

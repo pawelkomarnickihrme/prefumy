@@ -1,0 +1,245 @@
+{
+  "perfumeName": "Summer Mania Avon",
+  "brand": "Avon",
+  "description": "Summer Mania by Avon is a Aromatic Fruity fragrance for women. Summer Mania was launched in 2021. Top note is Blood Orange; middle note is Coconut Water; base note is Cashmere Wood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69721.jpg",
+  "rating": 3.95,
+  "ratingCount": 20,
+  "notes": {
+    "topNotes": [
+      "Blood Orange"
+    ],
+    "heartNotes": [
+      "Coconut Water"
+    ],
+    "baseNotes": [
+      "Cashmere Wood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Flavia Pure Scent"
+    },
+    {
+      "name": "The Dua Brand Almond Milk"
+    },
+    {
+      "name": "Mancera Choco Violette"
+    },
+    {
+      "name": "Le Jardin Retrouve Violette Kew"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Voyage"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Lush Super Fairy"
+    },
+    {
+      "name": "Arabiyat Prestige Uhud"
+    },
+    {
+      "name": "Alfred Sung Hei"
+    },
+    {
+      "name": "Atelier des Ors Lune Feline"
+    },
+    {
+      "name": "Cave Sunset Caramel"
+    },
+    {
+      "name": "Mes Bisous Crumble Me Softly"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Rare Flowers Solar Narcissus",
+      "brand": "Avon"
+    },
+    {
+      "name": "Mesmerize Black for Her",
+      "brand": "Avon"
+    },
+    {
+      "name": "Attraction",
+      "brand": "Avon"
+    },
+    {
+      "name": "Today",
+      "brand": "Avon"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Far Away Glamour",
+      "brand": "Avon"
+    },
+    {
+      "name": "Avon Luck for Her",
+      "brand": "Avon"
+    },
+    {
+      "name": "Incandessence Lotus",
+      "brand": "Avon"
+    },
+    {
+      "name": "Jade flower and silk (Нефритовый цветок и шелк)",
+      "brand": "Avon"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Attraction Intense",
+      "brand": "Avon"
+    },
+    {
+      "name": "Lucky Me Intense",
+      "brand": "Avon"
+    },
+    {
+      "name": "Mesmerize Mystique Amber",
+      "brand": "Avon"
+    },
+    {
+      "name": "Eve Confidence",
+      "brand": "Avon"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Far Away Rebel",
+      "brand": "Avon"
+    },
+    {
+      "name": "Incandessence",
+      "brand": "Avon"
+    },
+    {
+      "name": "Attraction Rush for Her",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bella Trinacria",
+      "brand": "Lunio"
+    },
+    {
+      "name": "Rose Dunes",
+      "brand": "Molton Brown"
+    },
+    {
+      "name": "Gelsomino a Freddo Ambrosia",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Cool Elixir",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Van Cleef 2025",
+      "brand": "Van Cleef Arpels"
+    },
+    {
+      "name": "Encens Sacre",
+      "brand": "Perris Monte Carlo"
+    },
+    {
+      "name": "Mole cu lar Super Amber",
+      "brand": "Tuoksu"
+    },
+    {
+      "name": "Coco Island",
+      "brand": "Duduar Milano"
+    },
+    {
+      "name": "Perceive Dew",
+      "brand": "Avon"
+    },
+    {
+      "name": "Steel Elixir",
+      "brand": "Rammstein"
+    },
+    {
+      "name": "Armani Code Elixir",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Spicebomb Metallic Musk",
+      "brand": "Viktor Rolf"
+    },
+    {
+      "name": "Indomitable",
+      "brand": "PARIS CORNER"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 4,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 9,
+    "moreFemale": 1,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 3,
+    "goodQuality": 7,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 12.5,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 93.75,
+    "night": 18.75,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 7,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "Avon is Online shop, You can choose what you want by seller sending you the catalogue of every month. I have tested this fragrance as a body mist. Cozy fresh juicy fruity sweety body mist, Blood Orange is very clear and Dominated even the dry down, Coconut Water is very sweety like you drink it as a juice, also Cashmere Wood scent remains in the background not very clear as both of Coconut Water and Blood Orange. I think this perfume deserves it name, this fragrance as a body mist suitable to wear it during the day at summer and spring seasons, It lasts 2 hours on the leather and 3 hours on the clothes. If you searching on fresh juicy fruity perfume or body mist I advise to test this perfume or purchase the mini size 10ml before buying the full size if it available with the seller. Very suitable to be a scent for the morning or using it for the gym training. Avon have a lot of perfumes Distinguished with; excellant Price, 50ml, High quality, From High to Satisfied Performance. Note: This scent as a body mist has a drawback of its small size compared to other body mists, 100 ml is the same price as 250 ml from other brands and with a higher stability. أفون هو متجر الكتروني يمكنك اختيار ما تريد من خلال البائع الذي يرسل لك كتالوج كل شهر. لقد اختبرت هذه الرائحة كرذاذ للجسم. رذاذ للجسم منعش كالعصير فاكهي وحلو، البرتقال الدموي واضح جدًا وتهيمن رائحته حتى في القاعدة، ماء جوز الهند حلو جدًا كما لو كنت تشربه كعصير، كما تظل رائحة خشب الكشمير في الخلفية غير واضحة تمامًا كوضوح رائحة كل من: ماء جوز الهند والبرتقال الدموي. أعتقد أن هذا العطر يستحق اسمه، هذه الرائحة كرذاذ للجسم مناسبة لارتدائها أثناء النهار في فصلي الصيف والربيع، تدوم لمدة ساعتين على الجلد و3 ساعات على الملابس. إذا كنتِ تبحثين عن عطر أو رذاذ للجسم فاكهي ومنعش، أنصحك باختبار هذا العطر أو شراء الحجم الصغير 10 مل قبل شراء الحجم الكامل إذا كان متاحًا لدى البائع. مناسب جدًا ليكون عطرًا أو رذاذاً للجسم في الصباح أو كاستخدامه أثناء للتدريب في صالة الألعاب الرياضية. لدى أفون الكثير من العطور المتميزة بـ؛ سعر ممتاز، 50 مل، جودة عالية، من الأداء العالي إلى الأداء المُرضي. ملاحظة: هذه الرائحة كرذاذ للجسم يعيبها حجمها الصغير مقارنة بأنوع أخرى من رذاذات الجسم فهي 100 مل بنفس سعر 250 مل من أنواع ماركات أخرى وربما بثبات أعلى.",
+    "I got this bottle through a swap business and it wasn't a successful one.. I don't get much coconut water and I think this isn't blood orange, more like tangerine.. First spritz made me retch to be honest, but the drydown has some musk going on so it turns out to be okay. Just okay. Wouldn't buy it though, it smells a bit plastic to me.. It lasts 2-4 hours solid.",
+    "something is missing there or something is too much......... It's like a bowl of sweet fruit mix, but for me it immediately started to raise headache signals.",
+    "Avon is Online shop, You can choose what you want by seller sending you the catalogue of every month. I have tested this fragrance as a body mist. Cozy fresh juicy fruity sweety body mist, Blood Orange is very clear and Dominated even the dry down, Coconut Water is very sweety like you drink it as a juice, also Cashmere Wood scent remains in the background not very clear as both of Coconut Water and Blood Orange. I think this perfume deserves it name, this fragrance as a body mist suitable to wear it during the day at summer and spring seasons, It lasts 2 hours on the leather and 3 hours on the clothes. If you searching on fresh juicy fruity perfume or body mist I advise to test this perfume or purchase the mini size 10ml before buying the full size if it available with the seller. Very suitable to be a scent for the morning or using it for the gym training. Avon have a lot of perfumes Distinguished with; excellant Price, 50ml, High quality, From High to Satisfied Performance. Note: This scent as a body mist has a drawback of its small size compared to other body mists, 100 ml is the same price as 250 ml from other brands and with a higher stability. أفون هو متجر الكتروني يمكنك اختيار ما تريد من خلال البائع الذي يرسل لك كتالوج كل شهر. لقد اختبرت هذه الرائحة كرذاذ للجسم. رذاذ للجسم منعش كالعصير فاكهي وحلو، البرتقال الدموي واضح جدًا وتهيمن رائحته حتى في القاعدة، ماء جوز الهند حلو جدًا كما لو كنت تشربه كعصير، كما تظل رائحة خشب الكشمير في الخلفية غير واضحة تمامًا كوضوح رائحة كل من: ماء جوز الهند والبرتقال الدموي. أعتقد أن هذا العطر يستحق اسمه، هذه الرائحة كرذاذ للجسم مناسبة لارتدائها أثناء النهار في فصلي الصيف والربيع، تدوم لمدة ساعتين على الجلد و3 ساعات على الملابس. إذا كنتِ تبحثين عن عطر أو رذاذ للجسم فاكهي ومنعش، أنصحك باختبار هذا العطر أو شراء الحجم الصغير 10 مل قبل شراء الحجم الكامل إذا كان متاحًا لدى البائع. مناسب جدًا ليكون عطرًا أو رذاذاً للجسم في الصباح أو كاستخدامه أثناء للتدريب في صالة الألعاب الرياضية. لدى أفون الكثير من العطور المتميزة بـ؛ سعر ممتاز، 50 مل، جودة عالية، من الأداء العالي إلى الأداء المُرضي. ملاحظة: هذه الرائحة كرذاذ للجسم يعيبها حجمها الصغير مقارنة بأنوع أخرى من رذاذات الجسم فهي 100 مل بنفس سعر 250 مل من أنواع ماركات أخرى وربما بثبات أعلى.",
+    "something is missing there or something is too much......... It's like a bowl of sweet fruit mix, but for me it immediately started to raise headache signals."
+  ]
+}

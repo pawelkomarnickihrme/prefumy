@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Monoi de Tahiti Dans un Jardin",
+  "brand": "Dans un Jardin",
+  "description": "Monoi de Tahiti by Dans un Jardin is a Floral Green fragrance for women and men. Top notes are Orange Blossom, Bergamot and Mimosa; middle notes are Gardenia, Jasmine and Monoi Oil; base notes are Vanilla Bean and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87619.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Bergamot",
+      "Mimosa"
+    ],
+    "heartNotes": [
+      "Gardenia",
+      "Jasmine",
+      "Monoi Oil"
+    ],
+    "baseNotes": [
+      "Vanilla Bean",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Afnan Turathi Blue"
+    },
+    {
+      "name": "MAISON ASRAR Faris Al Arab"
+    },
+    {
+      "name": "Mancera Xplicit Vanilla"
+    },
+    {
+      "name": "19-69 INTER 19-08 BLACK"
+    },
+    {
+      "name": "Giorgio Armani Si Passione Red Musk"
+    },
+    {
+      "name": "Bvlgari Omnia Crystalline Eau de Parfum (2024)"
+    },
+    {
+      "name": "French Avenue Vulcan Feu"
+    },
+    {
+      "name": "Afnan Mystique Bouquet"
+    },
+    {
+      "name": "Le Labo Tonka 25"
+    },
+    {
+      "name": "Prada Infusion de Santal Chai"
+    },
+    {
+      "name": "Issey Miyake Le Sel d’Issey"
+    },
+    {
+      "name": "Khadlaj Perfumes Nafais Sharq"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Intense Tiare",
+      "brand": "Montale"
+    },
+    {
+      "name": "Monoi Vague d ete",
+      "brand": "Yves Rocher"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Te' Nero Derbe",
+  "brand": "Derbe",
+  "description": "Te' Nero by Derbe is a Aromatic fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34918.jpg",
+  "rating": 3.5,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Contradictions in ILK Libertine"
+    },
+    {
+      "name": "Etro Palais Jamais"
+    },
+    {
+      "name": "Maison Crivelli Safran Secret"
+    },
+    {
+      "name": "Armaf Club de Nuit Bling"
+    },
+    {
+      "name": "Bentley Bentley For Men Absolute"
+    },
+    {
+      "name": "Kleio Sema"
+    },
+    {
+      "name": "Guerlain Cuir Béluga"
+    },
+    {
+      "name": "Coty L'Aimant"
+    },
+    {
+      "name": "Façonnable Regatta"
+    },
+    {
+      "name": "Ex Nihilo Blue Talisman"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Voyage"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 60.0,
+    "summer": 60.0,
+    "fall": 60.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

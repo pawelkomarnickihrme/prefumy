@@ -1,0 +1,199 @@
+{
+  "perfumeName": "Lateefa Azha Perfumes",
+  "brand": "Azha Perfumes",
+  "description": "Lateefa by Azha Perfumes is a fragrance for women and men. Top notes are Rose, Chili Pepper and Pink Pepper; middle notes are Tobacco, Rum, Gaiac Wood and Labdanum; base notes are Tobacco, Papyrus, Saffron and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100842.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Chili Pepper",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Tobacco",
+      "Rum",
+      "Gaiac Wood",
+      "Labdanum"
+    ],
+    "baseNotes": [
+      "Tobacco",
+      "Papyrus",
+      "Saffron",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ariana Grande Sweet Like Candy"
+    },
+    {
+      "name": "Clean H2Eau Waterfall"
+    },
+    {
+      "name": "Gucci Gucci Bloom Profumo Di Fiori"
+    },
+    {
+      "name": "Laboratorio Olfattivo Tonkade"
+    },
+    {
+      "name": "J. Janan Platinum"
+    },
+    {
+      "name": "Al Haramain Perfumes Al Haramain Oudh Patchouli"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Loewe Loewe Pour Homme"
+    },
+    {
+      "name": "Dolce&Gabbana The Only One"
+    },
+    {
+      "name": "Byredo Blanche"
+    },
+    {
+      "name": "Lolita Lempicka LolitaLand"
+    },
+    {
+      "name": "Initio Parfums Prives Atomic Rose"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Supremacy Not Only Intense",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Percival",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Evoke Gold For Him",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Moustache Eau de Parfum",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Amber Oud Tobacco Edition",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Overture Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Tarteel Silver",
+      "brand": "Arabian Oud"
+    },
+    {
+      "name": "Pegasus Exclusif",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Bentley For Men Silverlake",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Bin Shaikh",
+      "brand": "Ahmed Al Maghribi"
+    },
+    {
+      "name": "Intense For Men",
+      "brand": "Sapil"
+    },
+    {
+      "name": "Bound For Men",
+      "brand": "Sapil"
+    },
+    {
+      "name": "Hawas for Him",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Opus XIV – Royal Tobacco",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Club de Nuit Blue Iconic",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Ishq Al Shuyukh Gold",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Odyssey Mandarin Sky",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Jean Lowe Immortal",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "His Confession",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Somow Al Rasasi Ma ali",
+      "brand": "Rasasi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

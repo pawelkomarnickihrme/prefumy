@@ -1,0 +1,125 @@
+{
+  "perfumeName": "Cereza The Fruit Company",
+  "brand": "The Fruit Company",
+  "description": "Cereza by The Fruit Company is a Aromatic Fruity fragrance for women and men. This is a new fragrance. Cereza was launched in 2024.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96135.jpg",
+  "rating": 4.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Moth and Rabbit Perfumes The Lobster"
+    },
+    {
+      "name": "Molton Brown Wild Mint & Lavandin"
+    },
+    {
+      "name": "Givenchy Gentleman (2017)"
+    },
+    {
+      "name": "BDK Parfums Rouge Smoking"
+    },
+    {
+      "name": "Byredo Gypsy Water"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Le Monarque Le Monarque I"
+    },
+    {
+      "name": "Laboratorio Olfattivo Tiglio Mirabilis"
+    },
+    {
+      "name": "Creed Silver Mountain Water"
+    },
+    {
+      "name": "Goldfield & Banks Australia Sunset Hour"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Monogotas Vainilla",
+      "brand": "Mercadona"
+    },
+    {
+      "name": "Coco",
+      "brand": "Mercadona"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 2,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 7,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 80.0,
+    "fall": 40.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

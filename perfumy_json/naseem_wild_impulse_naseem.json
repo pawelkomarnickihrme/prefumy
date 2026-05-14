@@ -1,0 +1,130 @@
+{
+  "perfumeName": "Wild Impulse Naseem",
+  "brand": "Naseem",
+  "description": "Wild Impulse by Naseem is a fragrance for women and men. Top notes are Mandarin Orange, Pink Pepper and Bergamot; middle notes are Lavender, Leather and Thyme; base notes are Patchouli, Amber, Musk and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81438.jpg",
+  "rating": 4.0,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Pink Pepper",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Leather",
+      "Thyme"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amber",
+      "Musk",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Monde Gourmand Chai Épicé"
+    },
+    {
+      "name": "Mind Games French Defense"
+    },
+    {
+      "name": "Boucheron Iris de Syracuse"
+    },
+    {
+      "name": "Hermès Terre d'Hermes Parfum"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Hugo Boss Boss Number One"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    },
+    {
+      "name": "Hermès Terre D'Hermes Eau Intense Vetiver"
+    },
+    {
+      "name": "Jean Paul Gaultier Monsieur Eau du Matin"
+    },
+    {
+      "name": "Roja Dove Isola Blu"
+    },
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Urban Beat",
+      "brand": "Naseem"
+    },
+    {
+      "name": "Turn Up The Volume",
+      "brand": "Naseem"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Sauvage Eau de Parfum",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 5,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 5,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

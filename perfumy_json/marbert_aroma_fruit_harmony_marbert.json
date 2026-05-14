@@ -1,0 +1,105 @@
+{
+  "perfumeName": "Aroma Fruit Harmony Marbert",
+  "brand": "Marbert",
+  "description": "Aroma Fruit Harmony by Marbert is a Aromatic Fruity fragrance for women. Aroma Fruit Harmony was launched in 2012. Top note is Pineapple; middle notes are Peach and Pear; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.29997.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Pineapple"
+    ],
+    "heartNotes": [
+      "Peach",
+      "Pear"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bvlgari BLV Notte Pour Homme"
+    },
+    {
+      "name": "Zoologist Perfumes Bee"
+    },
+    {
+      "name": "Commodity Milk -"
+    },
+    {
+      "name": "Billie Eilish Eilish No 2"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud Tonka"
+    },
+    {
+      "name": "Monotheme Venezia Wisteria"
+    },
+    {
+      "name": "Dolce&Gabbana D&G Anthology L'Imperatrice 3"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Parfum"
+    },
+    {
+      "name": "Bvlgari BLV Notte Pour Femme"
+    },
+    {
+      "name": "PARIS CORNER Khair Felicity"
+    },
+    {
+      "name": "Profumum Roma Arso"
+    },
+    {
+      "name": "Lattafa Perfumes Art Of Universe"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

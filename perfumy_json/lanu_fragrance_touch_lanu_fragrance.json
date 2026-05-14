@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Touch Lanu Fragrance",
+  "brand": "Lanu Fragrance",
+  "description": "Touch by Lanu Fragrance is a Oriental fragrance for women and men. Touch was launched in 2022. Top notes are Tobacco, Vanilla and Lemon; middle notes are Rum, Cinnamon and Ginger; base notes are Amber, Patchouli and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79860.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Tobacco",
+      "Vanilla",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Rum",
+      "Cinnamon",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sarah Baker Perfumes Peach's Revenge"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Absolutely"
+    },
+    {
+      "name": "Yves Saint Laurent La Nuit de L'Homme Eau de Parfum"
+    },
+    {
+      "name": "Narcotica Maniac"
+    },
+    {
+      "name": "Philosophy Amazing Grace Bergamot"
+    },
+    {
+      "name": "Armaf Club De Nuit Lionheart Woman"
+    },
+    {
+      "name": "Puredistance Ysayo"
+    },
+    {
+      "name": "Penhaligon's Daphne Bouquet"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club Eau de Toilette"
+    },
+    {
+      "name": "LoveShackFancy Secret Crush"
+    },
+    {
+      "name": "Aquolina Pink Sugar Body Mist"
+    },
+    {
+      "name": "Mugler Angel"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Side Effect",
+      "brand": "Initio Parfums Prives"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

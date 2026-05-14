@@ -1,0 +1,204 @@
+{
+  "perfumeName": "No.1 M. Asam",
+  "brand": "M. Asam",
+  "description": "No.1 by M. Asam is a Citrus Aromatic fragrance for women. Top notes are Lime, Bergamot, Grapefruit and Tangerine; middle notes are Tea and Cardamom; base notes are Virginia Cedar and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.6720.jpg",
+  "rating": 4.03,
+  "ratingCount": 33,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Bergamot",
+      "Grapefruit",
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Tea",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Virginia Cedar",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Mon Guerlain"
+    },
+    {
+      "name": "BeauFort London The Grudge"
+    },
+    {
+      "name": "d'Annam Spring Festival"
+    },
+    {
+      "name": "Giorgio Armani My Way"
+    },
+    {
+      "name": "Carolina Herrera Very Good Girl"
+    },
+    {
+      "name": "d'Annam Mooncake"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Bon Parfumeur 103 tiare flower, jasmine, hibiscus"
+    },
+    {
+      "name": "Mancera Xplicit Vanilla"
+    },
+    {
+      "name": "Francesca Bianchi Angel's Dust"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Une Nuit Nomade Chemin D'Amande"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Casmir",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Comme une Evidence",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "L’Ambre des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Ô de Lancôme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Vanille Noire",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Aromatics Elixir",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Aqua Allegoria Pamplelune",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Ciel",
+      "brand": "Ulric de Varens"
+    },
+    {
+      "name": "L'Instant Magic",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Voile d'Ambre",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Sculpture",
+      "brand": "Nikos"
+    },
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    },
+    {
+      "name": "Narciso Rodriguez for Her Musc Eau de Parfum Intense",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Shalimar Ode a la Vanille Sur la Route du Mexique",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fuji Green Tea",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "Aroma Tonic",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Ame de The Vert",
+      "brand": "Jardin de France"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 3,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 16.6667,
+    "spring": 72.2222,
+    "summer": 100.0,
+    "fall": 27.7778,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 94.4444,
+    "night": 22.2222,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 6,
+    "strong": 4,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

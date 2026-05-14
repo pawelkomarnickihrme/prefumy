@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Tucuma Do Brasil",
+  "brand": "Do Brasil",
+  "description": "Tucuma by Do Brasil is a Citrus fragrance for women and men. Top notes are Blood Orange, Grapefruit, Sage and Mint; middle notes are Cinnamon, Orange, Coumarin, Nutmeg and Geranium; base notes are Patchouli, Amber and Tobacco.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33388.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Blood Orange",
+      "Grapefruit",
+      "Sage",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Orange",
+      "Coumarin",
+      "Nutmeg",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amber",
+      "Tobacco"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    },
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    },
+    {
+      "name": "President Trump Victory 45-47 for Women"
+    },
+    {
+      "name": "Rayhaan Tiger"
+    },
+    {
+      "name": "Abercrombie & Fitch Authentic Night Homme"
+    },
+    {
+      "name": "Nasomatto Sadonaso"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Mondo Mondo Doll"
+    },
+    {
+      "name": "Zoologist Perfumes Civet"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

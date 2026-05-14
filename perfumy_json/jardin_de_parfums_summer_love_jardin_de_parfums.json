@@ -1,0 +1,223 @@
+{
+  "perfumeName": "Summer Love Jardin de Parfums",
+  "brand": "Jardin de Parfums",
+  "description": "Summer Love by Jardin de Parfums is a fragrance for women and men. Summer Love was launched in 2021. Top notes are Lemon, Bergamot, Mandarin Orange, Sea Notes and Grapefruit; middle notes are Jasmine, White Flowers, Ginger and Tea; base notes are White Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67750.jpg",
+  "rating": 3.77,
+  "ratingCount": 22,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Bergamot",
+      "Mandarin Orange",
+      "Sea Notes",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "White Flowers",
+      "Ginger",
+      "Tea"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Energetically New York"
+    },
+    {
+      "name": "Jo Malone London Peony & Blush Suede"
+    },
+    {
+      "name": "Gucci Intense Oud"
+    },
+    {
+      "name": "Van Cleef & Arpels Bois d'Iris"
+    },
+    {
+      "name": "Jo Malone London Wood Sage & Sea Salt"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Mochiglow Grape Ramune"
+    },
+    {
+      "name": "Jo Malone London Vetiver & Golden Vanilla"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Parfums Berdoues Musc Blanc & Lin"
+    },
+    {
+      "name": "Kylie Cosmetics Sweet Éclair"
+    },
+    {
+      "name": "Armaf Odyssey Spectra"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Dear Polly",
+      "brand": "Vilhelm Parfumerie"
+    },
+    {
+      "name": "Un Bois Vanille",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Orange X Santal",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Liaisons Dangereuses",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Panettone",
+      "brand": "Milano Fragranze"
+    },
+    {
+      "name": "Bitter Peach",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Escentric 04",
+      "brand": "Escentric Molecules"
+    },
+    {
+      "name": "Good Girl Gone Bad",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Santal Majuscule",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Gypsy Water",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Blackberry & Bay",
+      "brand": "Jo Malone London"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Acqua di Parma Blu Mediterraneo Arancia di Capri",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Bergamotto di Calabria La Spugnatura",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Aqua de Dora",
+      "brand": "Pana Dora"
+    },
+    {
+      "name": "Uomo Felice Portofino",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Mandarino di Amalfi",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Aqua Allegoria Pamplelune",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Orange Blossom",
+      "brand": "Jo Malone London"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 8,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 2,
+    "unisex": 5,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 5,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 10.0,
+    "spring": 70.0,
+    "summer": 100.0,
+    "fall": 20.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 70.0,
+    "night": 10.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 6,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

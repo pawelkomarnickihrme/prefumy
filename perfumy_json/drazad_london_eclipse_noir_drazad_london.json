@@ -1,0 +1,140 @@
+{
+  "perfumeName": "Eclipse Noir Drazad London",
+  "brand": "Drazad London",
+  "description": "Eclipse Noir by Drazad London is a Floral fragrance for women and men. Eclipse Noir was launched in 2024. Top notes are Cassis and Peppermint; middle notes are Hibiscus and Damask Rose; base notes are Ambrette (Musk Mallow), Cinnamon, Vanilla and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94813.jpg",
+  "rating": 4.44,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Cassis",
+      "Peppermint"
+    ],
+    "heartNotes": [
+      "Hibiscus",
+      "Damask Rose"
+    ],
+    "baseNotes": [
+      "Ambrette (Musk Mallow)",
+      "Cinnamon",
+      "Vanilla",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Emir Acadia Intenso"
+    },
+    {
+      "name": "Zara A Day Fragrance"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Coffeee Passion"
+    },
+    {
+      "name": "Clue Perfumery Dandelion Butter"
+    },
+    {
+      "name": "KREPIDA Dacia"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You"
+    },
+    {
+      "name": "Melanie Martinez Cry Baby Perfume Milk"
+    },
+    {
+      "name": "Rayhaan Rayhaan Elixir"
+    },
+    {
+      "name": "Armaf Club De Nuit Lionheart Man"
+    },
+    {
+      "name": "Atralia Tonka Gold"
+    },
+    {
+      "name": "Jo Malone London Silk Blossom Cologne (2019)"
+    },
+    {
+      "name": "L'Artisan Parfumeur Timbuktu"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Felicity",
+      "brand": "Paradis des Sens"
+    },
+    {
+      "name": "Teatime",
+      "brand": "Sense of Scent"
+    },
+    {
+      "name": "Mango Symphony",
+      "brand": "Drazad London"
+    },
+    {
+      "name": "Symposium",
+      "brand": "Theodoros Kalotinis"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Hibiscus Mahajad",
+      "brand": "Maison Crivelli"
+    },
+    {
+      "name": "Beaming Buenos Aires",
+      "brand": "Viage"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 5,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 6,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 4,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 60.0,
+    "summer": 60.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 3,
+    "enormous": 4,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

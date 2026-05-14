@@ -1,0 +1,188 @@
+{
+  "perfumeName": "Gallant Fragram Gramado",
+  "brand": "Fragram Gramado",
+  "description": "Gallant by Fragram Gramado is a Citrus fragrance for men. Gallant was launched in 2017. Top notes are Apple, Lemon, Plum and Bergamot; middle notes are Rose, Jasmine, Cinnamon and Cardamom; base notes are Musk, Cedar, Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67414.jpg",
+  "rating": 3.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Lemon",
+      "Plum",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Cinnamon",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedar",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Ella K Parfums Reflet Sur L'Okavango"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "Bortnikoff Vesna Cologne"
+    },
+    {
+      "name": "Abercrombie & Fitch Away Weekend Woman"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 Pink Boa"
+    },
+    {
+      "name": "DedCool Fragrance 01 Taunt"
+    },
+    {
+      "name": "Chloé Chloé Le Parfum"
+    },
+    {
+      "name": "Initio Parfums Prives Oud for Greatness"
+    },
+    {
+      "name": "Miller et Bertaux Menta y Menta"
+    },
+    {
+      "name": "Dior Cruise Collection Escale Aux Marquises"
+    },
+    {
+      "name": "4711 4711 Acqua Colonia Intense Pure Breeze Of Himalaya"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Homem Verum",
+      "brand": "Natura"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Lyric Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "L’Homme Idéal",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Eternity For Men",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "L'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Paco",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Prada L'Homme",
+      "brand": "Prada"
+    },
+    {
+      "name": "Kaiak Aero",
+      "brand": "Natura"
+    },
+    {
+      "name": "L’Expérience 706",
+      "brand": "O.U.i Original Unique Individual"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "The Secret Temptation",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Segno",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Ferrari Black",
+      "brand": "Ferrari"
+    },
+    {
+      "name": "Sintonia",
+      "brand": "Natura"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

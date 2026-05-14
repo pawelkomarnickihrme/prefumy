@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Just For Me Linn Young",
+  "brand": "Linn Young",
+  "description": "Just For Me by Linn Young is a Floral fragrance for women. Just For Me was launched in 2013. Top note is Magnolia; middle notes are White Flowers and Patchouli; base notes are Tonka Bean and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82404.jpg",
+  "rating": 3.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Magnolia"
+    ],
+    "heartNotes": [
+      "White Flowers",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Triquetra Australia Spring Fling"
+    },
+    {
+      "name": "Kylie Cosmetics Cosmic Kylie Jenner"
+    },
+    {
+      "name": "Azzaro Wanted Girl"
+    },
+    {
+      "name": "Marc-Antoine Barrois Aldebaran"
+    },
+    {
+      "name": "Ffern Spring 24"
+    },
+    {
+      "name": "Jovoy Paris Fire At Will"
+    },
+    {
+      "name": "Czech & Speake No 88 Cologne"
+    },
+    {
+      "name": "Byredo Bal d'Afrique"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Donna"
+    },
+    {
+      "name": "Atelier des Ors Novae Vanilla"
+    },
+    {
+      "name": "BellaVita White Oud"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "La Vie Est Belle L Eau de Toilette",
+      "brand": "Lancome"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 25.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

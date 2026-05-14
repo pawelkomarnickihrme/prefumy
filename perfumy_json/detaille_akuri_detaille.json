@@ -1,0 +1,237 @@
+{
+  "perfumeName": "Akuri Detaille",
+  "brand": "Detaille",
+  "description": "Akuri by Detaille is a Floral Fruity fragrance for women. Akuri was launched in 2015. Top notes are Litchi, Freesia, Raspberry and Bergamot; middle notes are Lily-of-the-Valley, Rose, Lilac, Jasmine, Peony and Ylang-Ylang; base notes are Patchouli and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.44139.jpg",
+  "rating": 4.12,
+  "ratingCount": 25,
+  "notes": {
+    "topNotes": [
+      "Litchi",
+      "Freesia",
+      "Raspberry",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Rose",
+      "Lilac",
+      "Jasmine",
+      "Peony",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Parfums de Marly Eragon"
+    },
+    {
+      "name": "Jo Malone London Fig & Lotus Flower"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Eau de Parfum"
+    },
+    {
+      "name": "Giorgio Armani My Way"
+    },
+    {
+      "name": "Serge Lutens Ambre Sultan"
+    },
+    {
+      "name": "Serge Lutens La Fille de Berlin"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Sora Dora Lü Bu"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Pera Granita"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Carolina Herrera Good Girl Suprême"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Chanel No 5 Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Acqua di Parma Magnolia Nobile",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "1905",
+      "brand": "Detaille"
+    },
+    {
+      "name": "Fleur de Peau",
+      "brand": "Detaille"
+    },
+    {
+      "name": "Isabey Gardenia",
+      "brand": "Isabey"
+    },
+    {
+      "name": "La Chasse aux Papillons Extreme",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Apple Brandy on the Rocks",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "La Tulipe",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Voyage d'Hermes",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Versense",
+      "brand": "Versace"
+    },
+    {
+      "name": "Un Jardin Sur Le Toit",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Trussardi Donna Eau de Toilette",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "L'Eau d'Hiver",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Playing With The Devil",
+      "brand": "By Kilian"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Chloe Eau de Parfum",
+      "brand": "Chloe"
+    },
+    {
+      "name": "Springtime in a Park",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Guess for Women",
+      "brand": "Guess"
+    },
+    {
+      "name": "Rose Magnetic",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Eternity",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Coeur de Petales",
+      "brand": "L Atelier Parfum"
+    },
+    {
+      "name": "Coeur de Petales Hair and Body Mist",
+      "brand": "L Atelier Parfum"
+    },
+    {
+      "name": "Diva Rose",
+      "brand": "Emanuel Ungaro"
+    },
+    {
+      "name": "Sexy Blossom",
+      "brand": "Michael Kors"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 9,
+    "longLasting": 3,
+    "eternal": 3,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 10,
+    "moreFemale": 3,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 3,
+    "fair": 9,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 16.6667,
+    "spring": 94.4444,
+    "summer": 44.4444,
+    "fall": 44.4444,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 22.2222,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 7,
+    "strong": 3,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "niche Chloe eau de parfum, rosy and whimsical",
+    "In contrast to other detaille fragrances the great many notes listed does not translate to a powerful, complex and changing fragrance. In fact this one really suits it's name. If you could imagine what watery, light japanese blossoms might be like with some fruity berry like notes on top (presumably the lychee, which is not the same lychee note you would recognise from designer or celebrity fragrances, this is more subtle and gentle). Fresh, gentle, good for work on a hot day. This is a scent you wear during the day not for a big night out (if that's still a thing). If you want to go bolder try fleur de peau.",
+    "In contrast to other detaille fragrances the great many notes listed does not translate to a powerful, complex and changing fragrance. In fact this one really suits it's name. If you could imagine what watery, light japanese blossoms might be like with some fruity berry like notes on top (presumably the lychee, which is not the same lychee note you would recognise from designer or celebrity fragrances, this is more subtle and gentle). Fresh, gentle, good for work on a hot day. This is a scent you wear during the day not for a big night out (if that's still a thing). If you want to go bolder try fleur de peau.",
+    "niche Chloe eau de parfum, rosy and whimsical"
+  ]
+}

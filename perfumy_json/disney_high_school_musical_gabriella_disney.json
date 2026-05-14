@@ -1,0 +1,112 @@
+{
+  "perfumeName": "High School Musical Gabriella Disney",
+  "brand": "Disney",
+  "description": "High School Musical Gabriella by Disney is a Floral Fruity fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.15883.jpg",
+  "rating": 2.5,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Virilis"
+    },
+    {
+      "name": "The Body Shop Tender Tonka"
+    },
+    {
+      "name": "Dior Sauvage Eau de Parfum"
+    },
+    {
+      "name": "Essential Parfums Fig Infusion"
+    },
+    {
+      "name": "Swiss Arabian Incense 01"
+    },
+    {
+      "name": "Maison Martin Margiela Coffee Break"
+    },
+    {
+      "name": "Serge Lutens Chergui"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme"
+    },
+    {
+      "name": "Rabanne Invictus Victory Elixir"
+    },
+    {
+      "name": "Les Liquides Imaginaires Tapis Volant"
+    },
+    {
+      "name": "Aedes de Venustas Copal Azur"
+    },
+    {
+      "name": "Theodoros Kalotinis Velvet Chocolate"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Office For Men",
+      "brand": "Fragrance One"
+    },
+    {
+      "name": "Gabrielle Fragrance Primer",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Gabrielle",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

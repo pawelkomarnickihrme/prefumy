@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Via Venti Luxe Lady Sergio Soldano",
+  "brand": "Sergio Soldano",
+  "description": "Via Venti Luxe Lady by Sergio Soldano is a Floral Fruity Gourmand fragrance for women. Top notes are Peach, Strawberry, Red Fruits, Coconut and Orange; middle notes are Cinnamon, Lily-of-the-Valley and Rose; base notes are Cedar, Patchouli, Vanilla and Whipped Cream.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46340.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Strawberry",
+      "Red Fruits",
+      "Coconut",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Lily-of-the-Valley",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli",
+      "Vanilla",
+      "Whipped Cream"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sol de Janeiro Cheirosa '87"
+    },
+    {
+      "name": "Une Nuit Nomade Fleur des Fleurs"
+    },
+    {
+      "name": "Initio Parfums Prives Can't Get Enough"
+    },
+    {
+      "name": "Roja Dove Diaghilev"
+    },
+    {
+      "name": "Calvin Klein My Euphoria"
+    },
+    {
+      "name": "Commodity Milk +"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Revlon Charlie Red"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Sisley Eau du Soir"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Miss Dior Cherie",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

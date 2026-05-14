@@ -1,0 +1,139 @@
+{
+  "perfumeName": "Covent Garden Royal Apothic",
+  "brand": "Royal Apothic",
+  "description": "Covent Garden by Royal Apothic is a fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16724.jpg",
+  "rating": 3.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Parfum"
+    },
+    {
+      "name": "Nikos Sculpture Homme"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    },
+    {
+      "name": "Lattafa Perfumes Kashan"
+    },
+    {
+      "name": "Creed Absolu Aventus"
+    },
+    {
+      "name": "Kayali Fragrances Eden Sparkling Lychee | 39 Eau de Parfum"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 God of Fire"
+    },
+    {
+      "name": "Rasasi Faqat Lil Rijal"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Bvlgari Omnia Amethyste"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Acqua di Parma Magnolia Nobile",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Baiser Vole",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Innocent",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Guerlain Shalimar Parfum Initial L'Eau",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Le Charme",
+      "brand": "12 Parfumeurs Francais"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "smells very fresh but is very soapy if that’s your thing."
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "perfumeName": "200 Very Imp Men Estiara",
+  "brand": "Estiara",
+  "description": "200 Very Imp Men by Estiara is a Oriental Spicy fragrance for men. Top notes are Black Pepper, Lemon, Mint and Citruses; middle notes are Cinnamon, Cloves and Ginger; base notes are Amber, Spicy Notes, Woody Notes and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27725.jpg",
+  "rating": 4.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Black Pepper",
+      "Lemon",
+      "Mint",
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Cloves",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Spicy Notes",
+      "Woody Notes",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "BDK Parfums Vanille Caviar"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Dirty Rice"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Jorum Studio Healing Berry"
+    },
+    {
+      "name": "Pierre Guillaume Paris L'Eau Guerriere 20"
+    },
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez for Him Bleu Noir"
+    },
+    {
+      "name": "Nest Balinese Coconut Perfume Oil"
+    },
+    {
+      "name": "Rouge Bunny Rouge Embers"
+    },
+    {
+      "name": "Atelier Cologne Cedrat Enivrant"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "212 VIP Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Joop Homme Hot Contact",
+      "brand": "Joop"
+    },
+    {
+      "name": "Unbreakable",
+      "brand": "Zara"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

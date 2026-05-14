@@ -1,0 +1,101 @@
+{
+  "perfumeName": "Tuberosa Imperiale Officine del Profumo",
+  "brand": "Officine del Profumo",
+  "description": "Tuberosa Imperiale by Officine del Profumo is a Oriental Floral fragrance for women. Tuberosa Imperiale was launched in 2013.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.17533.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "The Body Shop You, Me & Bubble Tea"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Hanae Mori Hanae by Hanae Mori"
+    },
+    {
+      "name": "Kerosene Followed"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Portals Parfums Cry Baby"
+    },
+    {
+      "name": "Victoria's Secret Very Sexy Now 2017"
+    },
+    {
+      "name": "Aromatix X French Avenue Magnetiq"
+    },
+    {
+      "name": "Glossier You Rêve"
+    },
+    {
+      "name": "Le Labo Rose 31"
+    },
+    {
+      "name": "Nishane EGE / ΑΙΓΑΙΟ"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": [
+    "A nice vintage tuberose scent. A little goes a long way."
+  ]
+}

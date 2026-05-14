@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Berlin Summer '23 For Women Michael Michalsky",
+  "brand": "Michael Michalsky",
+  "description": "Berlin Summer '23 For Women by Michael Michalsky is a Floral Fruity Gourmand fragrance for women. Berlin Summer '23 For Women was launched in 2023. Top notes are Bergamot, Coconut and Sea water; middle notes are Tiare Flower, Jasmine and White Rose; base notes are Cashmere Wood, Nutmeg and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83009.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Coconut",
+      "Sea water"
+    ],
+    "heartNotes": [
+      "Tiare Flower",
+      "Jasmine",
+      "White Rose"
+    ],
+    "baseNotes": [
+      "Cashmere Wood",
+      "Nutmeg",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Neroli Portofino"
+    },
+    {
+      "name": "Bvlgari Amunae"
+    },
+    {
+      "name": "d'Annam Tokyo Nights"
+    },
+    {
+      "name": "Al Haramain Perfumes Zahara Ajwa Dubai"
+    },
+    {
+      "name": "Rabanne Phantom"
+    },
+    {
+      "name": "Dior La Collection Couturier Parfumeur Mitzah"
+    },
+    {
+      "name": "4711 4711 Jasmine Eau de Cologne"
+    },
+    {
+      "name": "Les EAUX Primordiales Couleur Primaire"
+    },
+    {
+      "name": "By Kilian Straight to Heaven"
+    },
+    {
+      "name": "Diptyque Eau Rose"
+    },
+    {
+      "name": "Jo Malone London Velvet Rose & Oud"
+    },
+    {
+      "name": "Victoria's Secret Bare Vanilla"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

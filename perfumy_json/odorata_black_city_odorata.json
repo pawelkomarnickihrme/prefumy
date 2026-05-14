@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Black City Odorata",
+  "brand": "Odorata",
+  "description": "Black City by Odorata is a Oriental Woody fragrance for men. Black City was launched in 2018. Top notes are Bergamot, Green Leaves and Grapefruit; middle notes are Jasmine, Brazilian Rosewood and Ylang-Ylang; base notes are Precious Woods, Musk, Cedar and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71393.jpg",
+  "rating": 4.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Green Leaves",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Brazilian Rosewood",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Precious Woods",
+      "Musk",
+      "Cedar",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Honor & Glory"
+    },
+    {
+      "name": "Vilhelm Parfumerie Basilico & Fellini"
+    },
+    {
+      "name": "Gucci The Voice Of The Snake Eau de Parfum"
+    },
+    {
+      "name": "Chanel Gabrielle"
+    },
+    {
+      "name": "Cartier Must de Cartier Pour Homme"
+    },
+    {
+      "name": "Penhaligon's The Tragedy of Lord George"
+    },
+    {
+      "name": "Malbrum Parfums Godspeed"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Khadlaj Perfumes Shiyaaka Snow"
+    },
+    {
+      "name": "John Varvatos Artisan Blu"
+    },
+    {
+      "name": "Lattafa Perfumes Her Confession"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Blue Jeans",
+      "brand": "Versace"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 2,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

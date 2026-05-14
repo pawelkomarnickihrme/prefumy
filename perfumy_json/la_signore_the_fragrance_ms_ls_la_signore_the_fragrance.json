@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Ms. LS La Signore The Fragrance",
+  "brand": "La Signore The Fragrance",
+  "description": "Ms. LS by La Signore The Fragrance is a Chypre Floral fragrance for women. Ms. LS was launched in 2018. Top notes are Orange, Lemon and Bergamot; middle notes are Rose and Jasmine; base notes are Patchouli, Vanilla and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52309.jpg",
+  "rating": 1.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jacques Bogart Riviera Nights"
+    },
+    {
+      "name": "Gulf Orchid Cookie Bite"
+    },
+    {
+      "name": "Penhaligon's The Bewitching Yasmine"
+    },
+    {
+      "name": "Xerjoff Tony Iommi Monkey Special"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Cobalt Elixir"
+    },
+    {
+      "name": "Nishane Hacivat X"
+    },
+    {
+      "name": "Chanel 1957 Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Atheeri"
+    },
+    {
+      "name": "Rayhaan Corium"
+    },
+    {
+      "name": "Lattafa Perfumes Mallow Maddnes"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Daisy",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Yellow",
+      "brand": "Morgane le Fay"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,212 @@
+{
+  "perfumeName": "Sans Égal Parfums Sophiste",
+  "brand": "Parfums Sophiste",
+  "description": "Sans Égal by Parfums Sophiste is a Woody Spicy fragrance for men. Sans Égal was launched in 2012. Top notes are Sage, Coriander and Grapefruit; middle notes are Patchouli, Cedar, Guaiac Wood and Cinnamon; base notes are Leather, Musk, Tobacco, Plum and Precious Woods.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.23509.jpg",
+  "rating": 3.96,
+  "ratingCount": 23,
+  "notes": {
+    "topNotes": [
+      "Sage",
+      "Coriander",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Cedar",
+      "Guaiac Wood",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Musk",
+      "Tobacco",
+      "Plum",
+      "Precious Woods"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zimaya Zahir Gold"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Afnan 9am pour Femme"
+    },
+    {
+      "name": "Lush Lord of Misrule Body Spray"
+    },
+    {
+      "name": "Clive Christian Matsukita"
+    },
+    {
+      "name": "Victoria's Secret Body by Victoria 2002"
+    },
+    {
+      "name": "Omnia Profumi Platino"
+    },
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    },
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "1740 Marquis de Sade",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "Comme des Garcons 2 Man",
+      "brand": "Comme des Garcons"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Bois d'Ascese",
+      "brand": "Naomi Goodsir"
+    },
+    {
+      "name": "Ambre Russe",
+      "brand": "Parfum d'Empire"
+    },
+    {
+      "name": "Kinski",
+      "brand": "Kinski"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Gaultier 2",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Egoiste",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Bel Ami",
+      "brand": "Hermès"
+    },
+    {
+      "name": "M/Mink",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Rien",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Fougere Bengale",
+      "brand": "Parfum d'Empire"
+    },
+    {
+      "name": "Costume National Homme",
+      "brand": "CoSTUME NATIONAL"
+    },
+    {
+      "name": "Aziyade",
+      "brand": "Parfum d'Empire"
+    },
+    {
+      "name": "03 Lonestar Memories",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Bandit",
+      "brand": "Robert Piguet"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Habit Rouge Eau de Toilette",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Flaming Red",
+      "brand": "Santi Burgas"
+    },
+    {
+      "name": "Oudh Infini",
+      "brand": "Parfums Dusita"
+    },
+    {
+      "name": "Tellus",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Sandor 70 s",
+      "brand": "Carner Barcelona"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 5,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 7,
+    "enormous": 6,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

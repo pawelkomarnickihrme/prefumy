@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Sal Venezia 1600",
+  "brand": "Venezia 1600",
+  "description": "Sal by Venezia 1600 is a Aromatic Aquatic fragrance for women and men. Sal was launched in 2021. Top notes are Sea Notes, Freesia and Cardamom; middle notes are Red Algae, Lily, Lily-of-the-Valley and Narcissus; base notes are White Musk, White Amber, Anise and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68103.jpg",
+  "rating": 4.0,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Sea Notes",
+      "Freesia",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Red Algae",
+      "Lily",
+      "Lily-of-the-Valley",
+      "Narcissus"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "White Amber",
+      "Anise",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ellis Brooklyn Myth"
+    },
+    {
+      "name": "Armaf Hunter Men"
+    },
+    {
+      "name": "Versace Crystal Noir"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Diptyque Orphéon Eau de Parfum"
+    },
+    {
+      "name": "Cave Sunset Caramel"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '59"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Bouquet | 27 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Tokyo Bloom",
+      "brand": "The Different Company"
+    },
+    {
+      "name": "Orchid Soleil",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 4,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 4,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 75.0,
+    "summer": 100.0,
+    "fall": 12.5,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

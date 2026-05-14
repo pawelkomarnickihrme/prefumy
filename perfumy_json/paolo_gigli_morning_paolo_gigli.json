@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Morning Paolo Gigli",
+  "brand": "Paolo Gigli",
+  "description": "Morning by Paolo Gigli is a Floral Fruity fragrance for women. Top notes are Apple, Plum, Pineapple and Bergamot; middle notes are Rose, Jasmine and Lily-of-the-Valley; base notes are Vanilla, Agarwood (Oud) and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.15679.jpg",
+  "rating": 3.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Plum",
+      "Pineapple",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Agarwood (Oud)",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Molten Caramel"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '71"
+    },
+    {
+      "name": "Dolce&Gabbana The One For Men Eau de Parfum Intense"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense"
+    },
+    {
+      "name": "Roja Dove Apex"
+    },
+    {
+      "name": "Aaron Terence Hughes Icon"
+    },
+    {
+      "name": "Louis Vuitton Nuit de Feu"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Phlur Missing Person"
+    },
+    {
+      "name": "Good Chemistry Gardenia Palm"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Extreme 2025"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Kurky"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Hacivat Oud",
+      "brand": "Nishane"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

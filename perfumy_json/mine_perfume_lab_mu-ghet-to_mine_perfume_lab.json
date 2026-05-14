@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Mu-ghet-to Mine Perfume Lab",
+  "brand": "Mine Perfume Lab",
+  "description": "Mu-ghet-to by Mine Perfume Lab is a fragrance for women and men. This is a new fragrance. Mu-ghet-to was launched in 2024. Top note is Lemon; middle notes are Lily of the Valley, Ylang Ylang and Rose; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94854.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Ylang Ylang",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Laboratorio Olfattivo Tiglio Mirabilis"
+    },
+    {
+      "name": "Creed Silver Mountain Water"
+    },
+    {
+      "name": "Goldfield & Banks Australia Sunset Hour"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Dior Fahrenheit"
+    },
+    {
+      "name": "Jacques Fath Encens Copal"
+    },
+    {
+      "name": "Afnan Turathi Electric"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Rue Broca Théorème Matrix"
+    },
+    {
+      "name": "Azzaro Forever Wanted Elixir"
+    },
+    {
+      "name": "Jo Malone London Poppy & Barley"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Diorissimo",
+      "brand": "Dior"
+    },
+    {
+      "name": "Diorissimo Extrait de Parfum",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 100.0,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

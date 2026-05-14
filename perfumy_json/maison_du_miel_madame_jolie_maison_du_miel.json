@@ -1,0 +1,124 @@
+{
+  "perfumeName": "Madame Jolie Maison Du Miel",
+  "brand": "Maison Du Miel",
+  "description": "Madame Jolie by Maison Du Miel is a Oriental Floral fragrance for women and men. This is a new fragrance. Madame Jolie was launched in 2024. Top notes are Green Notes, Raspberry and Cardamom; middle notes are Rose, White Flowers and Litchi; base notes are Woody Notes, Patchouli and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91459.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Green Notes",
+      "Raspberry",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Rose",
+      "White Flowers",
+      "Litchi"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Patchouli",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nette Coco Fleur"
+    },
+    {
+      "name": "Dior Hypnotic Poison"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Guerlain Tonka Sarrapia Extrait 75"
+    },
+    {
+      "name": "Tommy Bahama Tommy Bahama Very Cool"
+    },
+    {
+      "name": "Acqua di Parma Zafferano"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Paradise Garden"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Metallic Musk"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Oakcha Parallel"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Attrape Reves",
+      "brand": "Louis Vuitton"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Coco Mademoiselle Parfum",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

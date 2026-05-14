@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Oros Sacre Blue Oros",
+  "brand": "Oros",
+  "description": "Oros Sacre Blue by Oros is a Oriental Floral fragrance for men. Top notes are Pink Pepper, Grapefruit, Galbanum, Lemon and Lime; middle notes are Woody Notes, Jasmine, Apple and Rose; base notes are Labdanum, Vanilla, Benzoin, Leather and Musk. Oros Sacre Blue by Armaf is a sophisticated Eau De Parfum that combines a vibrant blend of citrus and spicy notes with a heart of woody and floral elements. The base is rich and warm, featuring musk, benzoin, leather, vanilla, and labdanum.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94305.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Grapefruit",
+      "Galbanum",
+      "Lemon",
+      "Lime"
+    ],
+    "heartNotes": [
+      "Woody Notes",
+      "Jasmine",
+      "Apple",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Labdanum",
+      "Vanilla",
+      "Benzoin",
+      "Leather",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Philosophy Falling in Love"
+    },
+    {
+      "name": "Zimaya Reverie Aqua"
+    },
+    {
+      "name": "Prada Prada L'Homme Intense"
+    },
+    {
+      "name": "Diptyque Tam Dao Eau de Toilette"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa 67"
+    },
+    {
+      "name": "Nusuk Falak"
+    },
+    {
+      "name": "Marc Jacobs Daisy Love"
+    },
+    {
+      "name": "Roja Dove Apex Eau Intense"
+    },
+    {
+      "name": "Matiere Premiere Falcon Leather"
+    },
+    {
+      "name": "Jo Malone London Velvet Rose & Oud"
+    },
+    {
+      "name": "Kayali Fragrances Vanilla | 28"
+    },
+    {
+      "name": "Billie Eilish Your Turn II"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Elysium Pour Homme Parfum Cologne",
+      "brand": "Roja Dove"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 3,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

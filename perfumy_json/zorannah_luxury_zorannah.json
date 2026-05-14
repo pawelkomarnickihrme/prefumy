@@ -1,0 +1,231 @@
+{
+  "perfumeName": "Luxury Zorannah",
+  "brand": "Zorannah",
+  "description": "Luxury by Zorannah is a Oriental Woody fragrance for women. This is a new fragrance. Luxury was launched in 2024.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100273.jpg",
+  "rating": 4.2,
+  "ratingCount": 30,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "Jorum Studio Unspoken Gesture"
+    },
+    {
+      "name": "Bath & Body Works Bourbon Strawberry & Vanilla"
+    },
+    {
+      "name": "Juicy Couture Viva la Juicy"
+    },
+    {
+      "name": "Maison Crivelli Tubéreuse Astrale"
+    },
+    {
+      "name": "Narciso Rodriguez Musc Noir Rose For Her"
+    },
+    {
+      "name": "Alexandria Fragrances Apple Crumb"
+    },
+    {
+      "name": "Dior Dior Homme Parfum 2025"
+    },
+    {
+      "name": "DefineMe Lalawoo"
+    },
+    {
+      "name": "Gloria Vanderbilt Vanderbilt"
+    },
+    {
+      "name": "House of BŌ Infinitoud"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2025"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Devotion",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Zorannah Eau de Parfum",
+      "brand": "Zorannah"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Pure Musc For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Roberto Cavalli Eau de Parfum",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Good Girl Blush",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Bright Crystal Absolu",
+      "brand": "Versace"
+    },
+    {
+      "name": "La Nuit Trésor Nude",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Rifaaqat",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Nivea Eau de Toilette",
+      "brand": "Nivea"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bianco Latte",
+      "brand": "Giardini Di Toscana"
+    },
+    {
+      "name": "Eclaire",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Taskeen Caramel Cascade",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Cutie Pie",
+      "brand": "Miss Kay"
+    },
+    {
+      "name": "Angelic Vanilla",
+      "brand": "Zara"
+    },
+    {
+      "name": "Malizia Bon Bons Milk Shake",
+      "brand": "Malizia"
+    },
+    {
+      "name": "Qissa Delicious",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Pure Crystal",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Bois d Amande",
+      "brand": "Van Cleef Arpels"
+    },
+    {
+      "name": "Oh Sweet Dulce de Leche",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Brut",
+      "brand": "Brut Parfums Prestige"
+    },
+    {
+      "name": "Sweet Tooth Caramel Dream",
+      "brand": "Sabrina Carpenter"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 3,
+    "moderate": 8,
+    "longLasting": 8,
+    "eternal": 3,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 18,
+    "moreFemale": 4,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 7,
+    "goodQuality": 9,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 43.75,
+    "summer": 18.75,
+    "fall": 87.5,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 68.75,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 8,
+    "strong": 9,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "1:1 Lattafa Eclaire"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "perfumeName": "Maestro Dzintars",
+  "brand": "Dzintars",
+  "description": "Maestro by Dzintars is a Aromatic fragrance for men. Maestro was launched in 1985. The nose behind this fragrance is Antonina Vitkovskaya. Top notes are Lemon, Bergamot, Petitgrain and Lavender; middle notes are Vetiver, Patchouli, Clary Sage and Geranium; base notes are Juniper, Sandalwood, Leather and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.38486.jpg",
+  "rating": 4.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Bergamot",
+      "Petitgrain",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Vetiver",
+      "Patchouli",
+      "Clary Sage",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Juniper",
+      "Sandalwood",
+      "Leather",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sospiro Perfumes Basso"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighra'a"
+    },
+    {
+      "name": "Imaginary Authors Fox in the Flowerbed"
+    },
+    {
+      "name": "The Motley Palo Santo"
+    },
+    {
+      "name": "Haute Fragrance Company HFC Lucky One"
+    },
+    {
+      "name": "Contes de Parfums Salalah (Julien Rasquinet)"
+    },
+    {
+      "name": "Xerjoff Deified Tony Iommi Parfum"
+    },
+    {
+      "name": "Zara Nude Bouquet 2023"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Maison Crivelli Hibiscus Mahajád"
+    },
+    {
+      "name": "Laverne IN LOVE"
+    },
+    {
+      "name": "The 7 Virtues Vanilla Woods"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Eau du Soir",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Paloma Picasso",
+      "brand": "Paloma Picasso"
+    },
+    {
+      "name": "Tocade",
+      "brand": "Rochas"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Misters",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Cacharel pour L Homme",
+      "brand": "Cacharel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

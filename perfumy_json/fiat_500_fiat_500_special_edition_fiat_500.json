@@ -1,0 +1,127 @@
+{
+  "perfumeName": "Fiat 500 Special Edition Fiat 500",
+  "brand": "Fiat 500",
+  "description": "Fiat 500 Special Edition by Fiat 500 is a Citrus Aromatic fragrance for women and men. Fiat 500 Special Edition was launched in 2021. Top notes are Mandarin Orange, Sage and Basil; middle notes are Lily-of-the-Valley, Violet Leaf and Orange Blossom; base notes are Cedar, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70096.jpg",
+  "rating": 4.57,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Sage",
+      "Basil"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Violet Leaf",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Amouage Guidance"
+    },
+    {
+      "name": "Lake & Skye 11 11 Azure"
+    },
+    {
+      "name": "The Nue Co. Past Time"
+    },
+    {
+      "name": "Liz Claiborne Claiborne Sport"
+    },
+    {
+      "name": "Santa Maria Novella Gelsomino (2023)"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Portals Parfums Spider Web"
+    },
+    {
+      "name": "Kajal Sareef"
+    },
+    {
+      "name": "Ex Nihilo Santal Calling"
+    },
+    {
+      "name": "Giorgio Armani Armani Code Eau de Parfum"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "PARIS CORNER Dulzura"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Opium Eau de Toilette 2009",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "To Be Green",
+      "brand": "Police"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 5,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 83.3333,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Can you imagine that some guys in suits sat around a table and decided commonly together that it was a good idea to make a fiat 500 fragrance shaped as the fiat 500 face ?"
+  ]
+}

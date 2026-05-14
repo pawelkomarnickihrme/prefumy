@@ -1,0 +1,103 @@
+{
+  "perfumeName": "One and Only Ninel Perfume",
+  "brand": "Ninel Perfume",
+  "description": "One and Only by Ninel Perfume is a Woody fragrance for men. One and Only was launched in 2015. Top notes are Green Mandarin, Pink Pepper and Nutmeg; middle notes are White Cedar Extract, Patchouli and Vetiver; base notes are Musk and Incense.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45903.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Green Mandarin",
+      "Pink Pepper",
+      "Nutmeg"
+    ],
+    "heartNotes": [
+      "White Cedar Extract",
+      "Patchouli",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Incense"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Pierre Guillaume Paris Le Musc & La Peau 4.1"
+    },
+    {
+      "name": "Parfums de Marly Delina"
+    },
+    {
+      "name": "Guerlain Cherry Oud"
+    },
+    {
+      "name": "Guerlain Cuir Béluga"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Lolita Lempicka Mon Premier Parfum Edition Limitée 2025 (Flacon Mon Printemps)"
+    },
+    {
+      "name": "Nobile 1942 Perdizione"
+    },
+    {
+      "name": "Miu Miu Miutine"
+    },
+    {
+      "name": "Maison Crivelli Safran Secret"
+    },
+    {
+      "name": "Oriflame So Fever Together For Her"
+    },
+    {
+      "name": "Yves Saint Laurent Kouros"
+    },
+    {
+      "name": "Aaron Terence Hughes Red Fever"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Gentlemen Only",
+      "brand": "Givenchy"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

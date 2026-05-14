@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Senti #Soar Dilís Parfum",
+  "brand": "Dilís Parfum",
+  "description": "Senti #Soar by Dilís Parfum is a Floral Fruity fragrance for women. Senti #Soar was launched in 2019. Top notes are Mandarin Orange, Lemon and Orange; middle notes are Violet, Lily-of-the-Valley and Jasmine; base notes are White Musk and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.53155.jpg",
+  "rating": 3.3,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Lemon",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Lily-of-the-Valley",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sorce Stuck on You"
+    },
+    {
+      "name": "Clean Whipped Cherry"
+    },
+    {
+      "name": "Serge Lutens La Fille Tour De Fer"
+    },
+    {
+      "name": "Issey Miyake L'Eau Majeure d'Issey"
+    },
+    {
+      "name": "Maison Mataha Escapade Gourmande"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Sorce Witchery"
+    },
+    {
+      "name": "Marc Jacobs Daisy Eau So Fresh"
+    },
+    {
+      "name": "Lancôme La Nuit Trésor Nude"
+    },
+    {
+      "name": "Alvarez Gómez Agua de Colonia Concentrada Eau Fraîche"
+    },
+    {
+      "name": "Bath & Body Works Rain"
+    },
+    {
+      "name": "MAISON ASRAR Wadi"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Patchouli Magique",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "L'Instant de Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Chanel No 19 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Nochnaya Fialka",
+      "brand": "Dilís Parfum"
+    },
+    {
+      "name": "Dali Parfum",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Chanel No 5 Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Кузнецкий мост (Kuznetsky Most)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "L'Instant Magic",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Mitsouko Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Marina De Bourbon",
+      "brand": "Princesse Marina De Bourbon"
+    },
+    {
+      "name": "Isa",
+      "brand": "Ulric de Varens"
+    },
+    {
+      "name": "Perles De Lalique",
+      "brand": "Lalique"
+    },
+    {
+      "name": "J'ai Osé",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Eclat d Arpege",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Nuelle Innocent",
+      "brand": "Dilis Parfum"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 80.0,
+    "summer": 100.0,
+    "fall": 40.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

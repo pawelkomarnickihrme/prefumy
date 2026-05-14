@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Privé Rouge Riiffs Perfumes",
+  "brand": "Riiffs Perfumes",
+  "description": "Privé Rouge by Riiffs Perfumes is a fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98028.jpg",
+  "rating": 4.2,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Fragrance World Star Men Nebula"
+    },
+    {
+      "name": "Hermès Barénia Intense"
+    },
+    {
+      "name": "Arabiyat Prestige Nyla Vani-Elle"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Dirty Milk"
+    },
+    {
+      "name": "MiN NEW YORK MOON DUST"
+    },
+    {
+      "name": "Les Liquides Imaginaires Âme Du Coeur"
+    },
+    {
+      "name": "Balenciaga B. Balenciaga"
+    },
+    {
+      "name": "MAC Asphalt Flower"
+    },
+    {
+      "name": "Guess Bella Vita"
+    },
+    {
+      "name": "Nilafar du Nil Rasheed"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Baccarat Rouge 540 Extrait de Parfum",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Amber Oud Rouge",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Amber Oud Ruby Edition",
+      "brand": "Al Haramain Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 4,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 0.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": [
+    "is there anyone reviewing this"
+  ]
+}

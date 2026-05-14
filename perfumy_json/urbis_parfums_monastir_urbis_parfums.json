@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Monastir URBIS PARFUMS",
+  "brand": "URBIS PARFUMS",
+  "description": "Monastir by URBIS PARFUMS is a Woody Aquatic fragrance for women and men. Monastir was launched in 2023. Top notes are Jasmine, Pink Pepper and Mandarin Orange; middle notes are Soap, Lavender, Rosemary and Water Notes; base notes are Musk, Sandalwood, Vetiver and Cedarwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87450.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Jasmine",
+      "Pink Pepper",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Soap",
+      "Lavender",
+      "Rosemary",
+      "Water Notes"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Vetiver",
+      "Cedarwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giorgio Armani Si Passione Red Musk"
+    },
+    {
+      "name": "Bvlgari Omnia Crystalline Eau de Parfum (2024)"
+    },
+    {
+      "name": "French Avenue Vulcan Feu"
+    },
+    {
+      "name": "Afnan Mystique Bouquet"
+    },
+    {
+      "name": "Le Labo Tonka 25"
+    },
+    {
+      "name": "Prada Infusion de Santal Chai"
+    },
+    {
+      "name": "Issey Miyake Le Sel d’Issey"
+    },
+    {
+      "name": "Khadlaj Perfumes Nafais Sharq"
+    },
+    {
+      "name": "Afnan Rare Carbon"
+    },
+    {
+      "name": "Marc Jacobs Daisy"
+    },
+    {
+      "name": "Armaf Club de Nuit White Imperiale"
+    },
+    {
+      "name": "Versace Rêve De Myrrhe"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "AlULA",
+      "brand": "URBIS PARFUMS"
+    },
+    {
+      "name": "Nairobi",
+      "brand": "URBIS PARFUMS"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

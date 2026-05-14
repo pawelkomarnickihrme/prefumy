@@ -1,0 +1,163 @@
+{
+  "perfumeName": "Love's Way Riiffs Perfumes",
+  "brand": "Riiffs Perfumes",
+  "description": "Love's Way by Riiffs Perfumes is a Floral fragrance for women. This is a new fragrance. Love's Way was launched in 2024. Top notes are Orange Blossom and Bergamot; middle notes are Indian Jasmine and Tuberose; base notes are Madagascar Vanilla, Virginian Cedar and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99310.jpg",
+  "rating": 4.2,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Indian Jasmine",
+      "Tuberose"
+    ],
+    "baseNotes": [
+      "Madagascar Vanilla",
+      "Virginian Cedar",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "MAISON ASRAR Faris Al Arab"
+    },
+    {
+      "name": "Mancera Xplicit Vanilla"
+    },
+    {
+      "name": "19-69 INTER 19-08 BLACK"
+    },
+    {
+      "name": "Giorgio Armani Si Passione Red Musk"
+    },
+    {
+      "name": "Bvlgari Omnia Crystalline Eau de Parfum (2024)"
+    },
+    {
+      "name": "French Avenue Vulcan Feu"
+    },
+    {
+      "name": "Afnan Mystique Bouquet"
+    },
+    {
+      "name": "Le Labo Tonka 25"
+    },
+    {
+      "name": "Prada Infusion de Santal Chai"
+    },
+    {
+      "name": "Issey Miyake Le Sel d’Issey"
+    },
+    {
+      "name": "Khadlaj Perfumes Nafais Sharq"
+    },
+    {
+      "name": "Afnan Rare Carbon"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Sexy Amber",
+      "brand": "Michael Kors"
+    },
+    {
+      "name": "Armani Prive Vert Malachite",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Erba Pura",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Oriana",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Molecule 01",
+      "brand": "Escentric Molecules"
+    },
+    {
+      "name": "Fantasy Intimate Edition",
+      "brand": "Britney Spears"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "My Way",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Mystere",
+      "brand": "Riiffs Perfumes"
+    },
+    {
+      "name": "Game of Spades Full House",
+      "brand": "Jo Milano Paris"
+    },
+    {
+      "name": "Theoreme Femme",
+      "brand": "Rue Broca"
+    },
+    {
+      "name": "Pink Eclipse",
+      "brand": "Maison Alhambra"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

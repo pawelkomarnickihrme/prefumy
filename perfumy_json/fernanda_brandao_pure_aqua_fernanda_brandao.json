@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Pure Aqua Fernanda Brandao",
+  "brand": "Fernanda Brandao",
+  "description": "Pure Aqua by Fernanda Brandao is a Floral Aquatic fragrance for women. Pure Aqua was launched in 2015. Top notes are Apple and Cardamom; middle notes are Water Notes, Lily-of-the-Valley, Neroli and Rose; base notes are Solar Notes and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.38647.jpg",
+  "rating": 3.44,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Water Notes",
+      "Lily-of-the-Valley",
+      "Neroli",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Solar Notes",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Joop! Joop! Jump"
+    },
+    {
+      "name": "Zaharoff Seamless Soul"
+    },
+    {
+      "name": "Sergio Tacchini I Love Italy Man"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    },
+    {
+      "name": "Maison Martin Margiela Autumn Vibes"
+    },
+    {
+      "name": "Dr. Vranjes Firenze Intrigo"
+    },
+    {
+      "name": "Zaharoff Sun-Kissed Island"
+    },
+    {
+      "name": "Prissana Haxan"
+    },
+    {
+      "name": "Armaf Club de Nuit Blue Iconic"
+    },
+    {
+      "name": "Orto Parisi Bergamask"
+    },
+    {
+      "name": "Azzaro The Most Wanted Intense"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "She Wood",
+      "brand": "DSQUARED²"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Oxygene",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Ma Dame",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Christina Aguilera by Night",
+      "brand": "Christina Aguilera"
+    },
+    {
+      "name": "Baiser Vole",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Roma",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Venezia",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Kenzo Amour",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Still",
+      "brand": "Jennifer Lopez"
+    },
+    {
+      "name": "Miami Glow",
+      "brand": "Jennifer Lopez"
+    },
+    {
+      "name": "Escada Magnetism",
+      "brand": "Escada"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Dior Homme Intense 2007",
+      "brand": "Dior"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Wildbloom",
+      "brand": "Banana Republic"
+    },
+    {
+      "name": "DKNY Be Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Eternity Aqua for Women",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

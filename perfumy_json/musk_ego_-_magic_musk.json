@@ -1,0 +1,117 @@
+{
+  "perfumeName": "EGO - MAGIC Musk",
+  "brand": "Musk",
+  "description": "EGO - MAGIC by Musk is a Oriental Floral fragrance for women. EGO - MAGIC was launched in 2022. Top notes are Patchouli and Cacao; middle notes are Bulgarian Rose and Iris; base notes are Suede and Fruity Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76410.jpg",
+  "rating": 4.2,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Patchouli",
+      "Cacao"
+    ],
+    "heartNotes": [
+      "Bulgarian Rose",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Suede",
+      "Fruity Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Anfar London Midnight Frost Tangerine"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Tocca Colette"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    },
+    {
+      "name": "Al Haramain Perfumes Amber Oud Tobacco Edition"
+    },
+    {
+      "name": "By Kilian Imperial Tea (2024)"
+    },
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    },
+    {
+      "name": "Al-Rehab French Coffee"
+    },
+    {
+      "name": "By Kilian Angel's Share On The Rocks"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Universal Oud",
+      "brand": "Zara"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 66.6667,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

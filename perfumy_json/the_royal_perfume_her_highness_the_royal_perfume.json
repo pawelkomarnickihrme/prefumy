@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Her Highness The Royal Perfume",
+  "brand": "The Royal Perfume",
+  "description": "Her Highness by The Royal Perfume is a Oriental Floral fragrance for women. Her Highness was launched in 2014. Top notes are Bergamot, Mandarin Orange and Orange Blossom; middle notes are Ylang-Ylang, Jasmine and Turkish Rose; base notes are Patchouli, Vanilla, Agarwood (Oud) and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36646.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Mandarin Orange",
+      "Orange Blossom"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Jasmine",
+      "Turkish Rose"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Agarwood (Oud)",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "BORNTOSTANDOUT® Dirty Rice"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Jorum Studio Healing Berry"
+    },
+    {
+      "name": "Pierre Guillaume Paris L'Eau Guerriere 20"
+    },
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez for Him Bleu Noir"
+    },
+    {
+      "name": "Nest Balinese Coconut Perfume Oil"
+    },
+    {
+      "name": "Rouge Bunny Rouge Embers"
+    },
+    {
+      "name": "Atelier Cologne Cedrat Enivrant"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Aramis Aramis"
+    },
+    {
+      "name": "James Heeley Cardinal"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "1881",
+      "brand": "Cerruti"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,211 @@
+{
+  "perfumeName": "Côte Bleue Pastor Fragrances",
+  "brand": "Pastor Fragrances",
+  "description": "Côte Bleue by Pastor Fragrances is a Citrus Aromatic fragrance for women and men. Côte Bleue was launched in 2020. The nose behind this fragrance is Edgar Pastor. Top notes are Aldehydes, Petitgrain, Neroli, Lemon, Lime, Orange and Eucalyptus; middle notes are Orange Blossom, Verbena, Lavender and Jasmine; base notes are Sweet Notes, Citruses, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75240.jpg",
+  "rating": 4.58,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Aldehydes",
+      "Petitgrain",
+      "Neroli",
+      "Lemon",
+      "Lime",
+      "Orange",
+      "Eucalyptus"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Verbena",
+      "Lavender",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sweet Notes",
+      "Citruses",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Calvin Klein Obsession"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "d'Annam Mooncake"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Amethyst"
+    },
+    {
+      "name": "Navitus Parfums Mahni Cassonade"
+    },
+    {
+      "name": "Zoologist Perfumes Cow"
+    },
+    {
+      "name": "PARIS CORNER Molten Caramel"
+    },
+    {
+      "name": "Profumum Roma Tuberosa"
+    },
+    {
+      "name": "Byredo Blanche"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Montblanc Explorer Platinum"
+    },
+    {
+      "name": "Lattafa Perfumes Ishq Al Shuyukh Gold"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Héroïque",
+      "brand": "Pastor Fragrances"
+    },
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Ambre Gris Aventure",
+      "brand": "Pastor Fragrances"
+    },
+    {
+      "name": "Allure Homme Sport Eau Extreme",
+      "brand": "Chanel"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Allure Homme Sport",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Le Beau",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Cedrat Boise",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Jean Lowe Immortal",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Dior Homme Sport 2021",
+      "brand": "Dior"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Acqua di Giò Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Liberté Totale",
+      "brand": "Pastor Privé Parfums"
+    },
+    {
+      "name": "New Ambre Gris 2020",
+      "brand": "Pastor Fragrances"
+    },
+    {
+      "name": "Champs Élysées",
+      "brand": "Pastor Fragrances"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Neroli Portofino",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "4711 Original Eau de Cologne",
+      "brand": "4711"
+    },
+    {
+      "name": "Bergamote 22",
+      "brand": "Le Labo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 4,
+    "male": 2,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 7,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 10.0,
+    "spring": 80.0,
+    "summer": 100.0,
+    "fall": 60.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 30.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 4,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

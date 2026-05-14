@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Crystal 24 Les Parfums d'Igor",
+  "brand": "Les Parfums d'Igor",
+  "description": "Crystal 24 by Les Parfums d'Igor is a fragrance for women and men. Top notes are Orange and Sweet Notes; middle note is Caramel; base note is Vanilla. The sweet, fruity and vanilla notes give this precious object a soft and attractive envelope, an intensely delicious depth and a rarely observed power of attraction.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98603.jpg",
+  "rating": 3.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Sweet Notes"
+    ],
+    "heartNotes": [
+      "Caramel"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    },
+    {
+      "name": "Akro Glow"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled"
+    },
+    {
+      "name": "Creed Original Vetiver"
+    },
+    {
+      "name": "Donna Karan DKNY 24/7"
+    },
+    {
+      "name": "Pierre Balmain Ivoire"
+    },
+    {
+      "name": "Penhaligon's Sports Car Club"
+    },
+    {
+      "name": "Parfum Satori Hyouge"
+    },
+    {
+      "name": "By Corel Perfumes Invisible Desire"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Zefiro"
+    },
+    {
+      "name": "Byredo Inflorescence"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

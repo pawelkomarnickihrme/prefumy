@@ -1,0 +1,101 @@
+{
+  "perfumeName": "Voramar Ramon Monegal",
+  "brand": "Ramon Monegal",
+  "description": "Voramar by Ramon Monegal is a Floral Woody Musk fragrance for women and men. Voramar was launched in 2010.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22521.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Kayali Fragrances Eden Sparkling Lychee | 39 Eau de Parfum"
+    },
+    {
+      "name": "Maison Alhambra Delilah"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Mancera Red Tobacco"
+    },
+    {
+      "name": "Tom Ford Tobacco Oud"
+    },
+    {
+      "name": "By Kilian Moonlight in Heaven"
+    },
+    {
+      "name": "Guerlain L’Homme Idéal"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "PARIS CORNER December Ambar"
+    },
+    {
+      "name": "Roja Dove Aoud Extraordinaire"
+    },
+    {
+      "name": "Davidoff Cool Water Intense"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Marine Sel",
+      "brand": "Tokyo Milk Parfumerie Curiosite"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

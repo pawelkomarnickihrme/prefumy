@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Urban Edition Prime Collection",
+  "brand": "Prime Collection",
+  "description": "Urban Edition by Prime Collection is a Aromatic Spicy fragrance for men. Top notes are Bergamot and Cardamom; middle notes are Nutmeg and Lavender; base note is Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27227.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gioia"
+    },
+    {
+      "name": "Roberto Cavalli Just Cavalli"
+    },
+    {
+      "name": "Montblanc Legend"
+    },
+    {
+      "name": "Lattafa Perfumes Nebras Elixir"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Giorgio Armani Armani Code Parfum"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Unique'e Luxury Woud And Mood Absolute"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club"
+    },
+    {
+      "name": "Kayali Fragrances Oudgasm Vanilla Oud | 36 Eau de Parfum Intense"
+    },
+    {
+      "name": "Acqua di Parma Acqua di Parma Blu Mediterraneo - Mandorlo di Sicilia"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Carrera original",
+      "brand": "Carrera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

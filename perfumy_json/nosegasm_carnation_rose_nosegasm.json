@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Carnation Rose Nosegasm",
+  "brand": "Nosegasm",
+  "description": "Carnation Rose by Nosegasm is a Chypre Floral fragrance for women and men. Carnation Rose was launched in 2020. The nose behind this fragrance is Michael Boadi. Top notes are Musk and Clove; middle notes are Carnation, Lily, Jasmine and Tuberose; base notes are Musk, Sandalwood, Vanilla and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62407.jpg",
+  "rating": 1.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Musk",
+      "Clove"
+    ],
+    "heartNotes": [
+      "Carnation",
+      "Lily",
+      "Jasmine",
+      "Tuberose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Vanilla",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "NosegasmIncense Rose"
+    },
+    {
+      "name": "NosegasmPlatinum Rose"
+    },
+    {
+      "name": "NosegasmBlood Rose"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Garden of Botanical Dreams",
+      "brand": "The Dua Brand"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Hanami Montroi",
+  "brand": "Montroi",
+  "description": "Hanami by Montroi is a Floral fragrance for women and men. Hanami was launched in 2019. Top notes are Lemon, Bergamot and Mandarin Orange; middle notes are Rose, Watery Notes and Gardenia; base notes are Amber, Musk and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61336.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Watery Notes",
+      "Gardenia"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Initio Parfums Prives Can't Get Enough"
+    },
+    {
+      "name": "d'Annam Matcha Soft Serve"
+    },
+    {
+      "name": "Cerchi Nell’Acqua Risolatte"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Intense"
+    },
+    {
+      "name": "BDK Parfums Velvet Tonka"
+    },
+    {
+      "name": "Spiritica LYNCH aka smoked styrax"
+    },
+    {
+      "name": "Dior Dior Homme Sport 2021"
+    },
+    {
+      "name": "Guerlain Spiritueuse Double Vanille"
+    },
+    {
+      "name": "Nishane Nanshe"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "PARIS CORNER Confidential"
+    },
+    {
+      "name": "Bon Parfumeur 403 Myrrh Shadow"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

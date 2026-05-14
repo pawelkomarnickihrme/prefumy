@@ -1,0 +1,225 @@
+{
+  "perfumeName": "Manaqua Darkbeat Parfums",
+  "brand": "Darkbeat Parfums",
+  "description": "Manaqua by Darkbeat Parfums is a fragrance for women and men. Manaqua was launched in 2019. The nose behind this fragrance is José M. Giraldo. Top notes are Mandarin Orange, Rosemary and Sage; middle notes are Sea Notes and Rose Hip; base notes are Musk and Myrhh.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64970.jpg",
+  "rating": 4.3,
+  "ratingCount": 20,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Rosemary",
+      "Sage"
+    ],
+    "heartNotes": [
+      "Sea Notes",
+      "Rose Hip"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Myrhh"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Toskovat' Amaretto In The Melting Room"
+    },
+    {
+      "name": "By Kilian Incense Oud"
+    },
+    {
+      "name": "Juliette Has A Gun Mmmm..."
+    },
+    {
+      "name": "Skylar Double Dates"
+    },
+    {
+      "name": "Rasasi Hawas Malibu"
+    },
+    {
+      "name": "Kerosene Broken Theories"
+    },
+    {
+      "name": "Dior Poison Girl"
+    },
+    {
+      "name": "Amouage Interlude 53 Man"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Roja Dove Parfum De La Nuit No 2"
+    },
+    {
+      "name": "Khadlaj Perfumes Cloud Candy"
+    },
+    {
+      "name": "Zernell Gillie Hip-Hop"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Khaox",
+      "brand": "Darkbeat Parfums"
+    },
+    {
+      "name": "Verdial",
+      "brand": "Darkbeat Parfums"
+    },
+    {
+      "name": "Pardon",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Limae",
+      "brand": "Darkbeat Parfums"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Qelibar",
+      "brand": "Darkbeat Parfums"
+    },
+    {
+      "name": "Ambre Tabac",
+      "brand": "Daniel Josier"
+    },
+    {
+      "name": "Oud 24 Hours",
+      "brand": "Ard Al Zaafaran"
+    },
+    {
+      "name": "Hyde",
+      "brand": "Hiram Green"
+    },
+    {
+      "name": "Verhum",
+      "brand": "Darkbeat Parfums"
+    },
+    {
+      "name": "Promise",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Sombra",
+      "brand": "Darkbeat Parfums"
+    },
+    {
+      "name": "Megamare",
+      "brand": "Orto Parisi"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Au Coeur du Désert",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Bond-T",
+      "brand": "Sammarco"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Zara Collection Summer Eau de Toilette Pour Homme",
+      "brand": "Zara"
+    },
+    {
+      "name": "Mandarino di Amalfi Acqua",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Aqva Divina",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Aenotus No 09",
+      "brand": "Puredistance"
+    },
+    {
+      "name": "Florabotanica",
+      "brand": "Balenciaga"
+    },
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Zara Lisboa Colombo Avenida do Colegio Militar",
+      "brand": "Zara"
+    },
+    {
+      "name": "Lily Tangerine",
+      "brand": "Maison Label"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 7,
+    "longLasting": 9,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 11,
+    "moreMale": 3,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 5,
+    "excellentQuality": 5,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 22.2222,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 11.1111,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 9,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "A tangerine aroma over a fresh, marine and aromatic background, very easy to wear and pleasant. A fresh and citrus scent, ideal for everyday use, especially during the summer or spring seasons. A very Mediterranean aroma to smell clean and fresh without attracting too much attention. Scent: 9 Longevity: 8 Sillage: 6 Versatility: 9 Originality: 7 Global: 8"
+  ]
+}

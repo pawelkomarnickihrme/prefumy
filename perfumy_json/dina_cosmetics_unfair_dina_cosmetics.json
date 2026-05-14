@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Unfair Dina Cosmetics",
+  "brand": "Dina Cosmetics",
+  "description": "Unfair by Dina Cosmetics is a Floral Fruity Gourmand fragrance for women. Top notes are Fruity Notes and Citruses; middle notes are Floral Notes and Pine Tree; base notes are Sandalwood, Vanilla, Patchouli, Sugar, Sweet Notes and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20672.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Fruity Notes",
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Pine Tree"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vanilla",
+      "Patchouli",
+      "Sugar",
+      "Sweet Notes",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Mallow Maddnes"
+    },
+    {
+      "name": "Afnan Lynked Freedom"
+    },
+    {
+      "name": "Dossier Ambery Cherry"
+    },
+    {
+      "name": "Tonino Lamborghini Ginevra White Angel"
+    },
+    {
+      "name": "Le Labo Another 13"
+    },
+    {
+      "name": "Adidas Get Comfy"
+    },
+    {
+      "name": "Orientica Premium Amber Rouge"
+    },
+    {
+      "name": "Marissa Zappas Annabel's Birthday Cake"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Camille Leguay L'Arbre du Monde"
+    },
+    {
+      "name": "Giorgio Armani Armani Prive Vert Malachite"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Angel Eau de Toilette 2019",
+      "brand": "Mugler"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Smells very warm and homey, I tend to use it when I’m lounging around the house or fresh out of a bath."
+  ]
+}

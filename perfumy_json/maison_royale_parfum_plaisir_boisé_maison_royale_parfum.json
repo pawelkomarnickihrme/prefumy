@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Plaisir Boisé Maison Royale Parfum",
+  "brand": "Maison Royale Parfum",
+  "description": "Plaisir Boisé by Maison Royale Parfum is a fragrance for women and men. Top notes are Cypress, Iris and Juniper Berries; middle notes are Patchouli and Myrrh; base notes are Musk, Honey, Woody Notes, Vanilla, Leather, Amber and Resins.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77589.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Cypress",
+      "Iris",
+      "Juniper Berries"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Myrrh"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Honey",
+      "Woody Notes",
+      "Vanilla",
+      "Leather",
+      "Amber",
+      "Resins"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Argos Fall of Phaeton"
+    },
+    {
+      "name": "Papillon Artisan Perfumes Anubis"
+    },
+    {
+      "name": "Tauer Perfumes 05 Incense Extreme"
+    },
+    {
+      "name": "Mugler Alien Goddess"
+    },
+    {
+      "name": "BDK Parfums Pas Сe Soir"
+    },
+    {
+      "name": "Aedes de Venustas Copal Azur"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Indecent Cherry"
+    },
+    {
+      "name": "Lush Scooby Snacks"
+    },
+    {
+      "name": "Chris Collins Lust Oud Delice"
+    },
+    {
+      "name": "Amouage Honour Man"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Intense"
+    },
+    {
+      "name": "Dior J'adore"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Bois D Argent",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

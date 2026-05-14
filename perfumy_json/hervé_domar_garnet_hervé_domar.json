@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Garnet Hervé Domar",
+  "brand": "Hervé Domar",
+  "description": "Garnet by Hervé Domar is a Citrus fragrance for women and men. Garnet was launched in 2009. Top notes are Orange, Mandarin Orange and Green Notes; middle notes are Jasmine, Hyacinth and Rhubarb; base notes are White Woods and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36569.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Mandarin Orange",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Hyacinth",
+      "Rhubarb"
+    ],
+    "baseNotes": [
+      "White Woods",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "House of Dastan Unseen"
+    },
+    {
+      "name": "Juicy Couture Viva la Juicy"
+    },
+    {
+      "name": "Amouage Outlands"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Marc-Antoine Barrois Tilia"
+    },
+    {
+      "name": "Jo Milano Paris Game of Spades Full House"
+    },
+    {
+      "name": "Les Indemodables Vanille Havane"
+    },
+    {
+      "name": "Hermès L’Ambre des Merveilles"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Hermès Terre d'Hermes Eau Tres Fraiche"
+    },
+    {
+      "name": "Parfums de Marly Delina Exclusif"
+    },
+    {
+      "name": "Avon Honey Bee"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

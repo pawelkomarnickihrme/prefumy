@@ -1,0 +1,187 @@
+{
+  "perfumeName": "Art Nouveau Lily Brocard",
+  "brand": "Brocard",
+  "description": "Art Nouveau Lily by Brocard is a Floral fragrance for women. Top notes are Orange Blossom and Apple; middle notes are Lily and Jasmine; base notes are Benzoin and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35505.jpg",
+  "rating": 2.7,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Lily",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Benzoin",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Omnia Profumi Platino"
+    },
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    },
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    },
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    },
+    {
+      "name": "President Trump Victory 45-47 for Women"
+    },
+    {
+      "name": "Rayhaan Tiger"
+    },
+    {
+      "name": "Abercrombie & Fitch Authentic Night Homme"
+    },
+    {
+      "name": "Nasomatto Sadonaso"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Magie Noire Parfum",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Intense Cafe",
+      "brand": "Montale"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "DKNY Be Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Matsu",
+      "brand": "Masaki Matsushima"
+    },
+    {
+      "name": "Marry Me",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Ispahan",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Pure White Linen",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Anais Anais",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "L'Eau d'Issey Pure",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Eternity",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Chanel N°19",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Anais Anais L’Original Eau de Parfum",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Anais Anais L’Original Eau de Toilette",
+      "brand": "Cacharel"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 3,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

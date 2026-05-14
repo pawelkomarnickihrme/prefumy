@@ -1,0 +1,113 @@
+{
+  "perfumeName": "30 The Fragrance Kitchen",
+  "brand": "The Fragrance Kitchen",
+  "description": "30 by The Fragrance Kitchen is a Oriental Woody fragrance for women and men. Top notes are Mandarin Orange, Orange and Bergamot; middle notes are Sandalwood, Rose and Jasmine; base notes are Amber, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16815.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Sandalwood",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Versace Eros Najim"
+    },
+    {
+      "name": "Louis Vuitton Fleur du Désert"
+    },
+    {
+      "name": "Valentino Valentino Uomo Edition Noire"
+    },
+    {
+      "name": "Khadlaj Perfumes Titan"
+    },
+    {
+      "name": "Valentino Voce Viva Intensa"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Fornasetti Giardino Segreto"
+    },
+    {
+      "name": "Versace Yellow Diamond"
+    },
+    {
+      "name": "Hiram Green Ultra"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Parfums de Marly Perseus"
+    },
+    {
+      "name": "PARIS CORNER Farah"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Starts bright and zesty, like Jo Malone’s Orange Blossom, but takes a warmer turn. The amber-vanilla dry-down gives it a richer, more grounded feel… like swapping morning light for a glowing sunset."
+  ]
+}

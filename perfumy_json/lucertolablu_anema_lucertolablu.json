@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Anema Lucertolablu",
+  "brand": "Lucertolablu",
+  "description": "Anema by Lucertolablu is a Floral Fruity fragrance for women and men. Anema was launched in 2022. Top notes are Blueberry, Red Apple, Pineapple and Neroli; middle notes are Orange Blossom, Tuberose, Coconut Milk and Heliotrope; base notes are Musk, Vanilla, Sandalwood and Cashmere Wood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78445.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Blueberry",
+      "Red Apple",
+      "Pineapple",
+      "Neroli"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Tuberose",
+      "Coconut Milk",
+      "Heliotrope"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Sandalwood",
+      "Cashmere Wood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lake & Skye 11 11"
+    },
+    {
+      "name": "Tosca Tosca"
+    },
+    {
+      "name": "Tom Ford Ombré Leather Parfum"
+    },
+    {
+      "name": "Giorgio Armani Si Passione Red Musk"
+    },
+    {
+      "name": "Giorgio Armani Musc Shamal"
+    },
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "PARIS CORNER Vibrant Vetiver Delight"
+    },
+    {
+      "name": "Mind Games Double Attack"
+    },
+    {
+      "name": "Dior Hypnotic Poison"
+    },
+    {
+      "name": "Mind Games Queening"
+    },
+    {
+      "name": "Atkinsons Ambre Royal"
+    },
+    {
+      "name": "Giorgio Armani Armani Code Elixir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

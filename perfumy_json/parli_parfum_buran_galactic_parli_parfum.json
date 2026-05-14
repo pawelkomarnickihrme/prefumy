@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Buran Galactic Parli Parfum",
+  "brand": "Parli Parfum",
+  "description": "Buran Galactic by Parli Parfum is a fragrance for men. Buran Galactic was launched in 2018. Top notes are Mint and Lemon; middle note is Sage; base notes are Ambroxan and Tahitian Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50510.jpg",
+  "rating": 2.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Mint",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Sage"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Tahitian Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Marc Jacobs Daisy Eau So Fresh"
+    },
+    {
+      "name": "Lancôme La Nuit Trésor Nude"
+    },
+    {
+      "name": "Alvarez Gómez Agua de Colonia Concentrada Eau Fraîche"
+    },
+    {
+      "name": "Bath & Body Works Rain"
+    },
+    {
+      "name": "MAISON ASRAR Wadi"
+    },
+    {
+      "name": "Amouage Interlude 53 Man"
+    },
+    {
+      "name": "Le Couvent Maison de Parfum Kythnos"
+    },
+    {
+      "name": "Zimaya Sharaf Blend"
+    },
+    {
+      "name": "Killer Oud Midnight Ecstasy"
+    },
+    {
+      "name": "Floraïku Sand and Skin"
+    },
+    {
+      "name": "Lattafa Perfumes Ishq Al Shuyukh Silver"
+    },
+    {
+      "name": "Francesca Bianchi The Dark Side"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Gentlemen Only Fraiche",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Gentlemen Only Parisian Break",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Ambassador in Aqua Blue",
+      "brand": "Parfums Genty"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

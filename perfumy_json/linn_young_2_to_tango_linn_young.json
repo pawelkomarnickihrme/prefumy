@@ -1,0 +1,119 @@
+{
+  "perfumeName": "2 To Tango Linn Young",
+  "brand": "Linn Young",
+  "description": "2 To Tango by Linn Young is a Floral Green fragrance for women and men. Top notes are Bergamot, Cardamom, Papaya and Pineapple; middle notes are Rose, Jasmine, Nutmeg and Violet; base notes are Green Tea, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21249.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Cardamom",
+      "Papaya",
+      "Pineapple"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Nutmeg",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Green Tea",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Filippo Sorcinelli Lavs"
+    },
+    {
+      "name": "Orto Parisi Risvelium"
+    },
+    {
+      "name": "Chopard Oud Malaki"
+    },
+    {
+      "name": "Victoria's Secret Bare Vanilla Brulee"
+    },
+    {
+      "name": "Victoria's Secret Victoria's Secret Pink Sweet & Flirty"
+    },
+    {
+      "name": "Gucci Gucci Guilty Elixir de Parfum pour Femme"
+    },
+    {
+      "name": "Charlotte Tilbury More Sex"
+    },
+    {
+      "name": "Bath & Body Works Inner Angel"
+    },
+    {
+      "name": "By / Rosie Jane Rosie"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Riiffs Perfumes Areebah"
+    },
+    {
+      "name": "Commodity Milk +"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "CK be",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

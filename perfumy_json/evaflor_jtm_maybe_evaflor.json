@@ -1,0 +1,103 @@
+{
+  "perfumeName": "JTM Maybe Evaflor",
+  "brand": "Evaflor",
+  "description": "JTM Maybe by Evaflor is a Floral Fruity Gourmand fragrance for women. Top notes are Mandarin Orange, Big Strawberry and Green Notes; middle notes are Jasmine, Orange Blossom and Raspberry; base notes are Patchouli, Caramel and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22249.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Big Strawberry",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Orange Blossom",
+      "Raspberry"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Caramel",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Neroli Portofino"
+    },
+    {
+      "name": "Hermès Eau d'Orange Verte"
+    },
+    {
+      "name": "Parfum d'Empire Aziyade"
+    },
+    {
+      "name": "Mugler Mugler Cologne"
+    },
+    {
+      "name": "Guerlain L’Homme Idéal"
+    },
+    {
+      "name": "Al-Rehab Choco Musk"
+    },
+    {
+      "name": "Cartier Santos de Cartier"
+    },
+    {
+      "name": "Nasomatto Blamage"
+    },
+    {
+      "name": "Mugler Alien Musc Mysterieux"
+    },
+    {
+      "name": "Bath & Body Works Mrs. Claus' Cocktail"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Me Espresso"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Miss Dior Cherie 2007",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

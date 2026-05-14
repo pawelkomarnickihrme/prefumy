@@ -1,0 +1,256 @@
+{
+  "perfumeName": "Peace AXE",
+  "brand": "AXE",
+  "description": "Peace by AXE is a Aromatic fragrance for men. Peace was launched in 2014. Top notes are Violet Leaf, Yuzu, Bergamot, Lemon and Mandarin Orange; middle notes are Violet, Nutmeg, Hedione and Apricot; base notes are Cedar, Patchouli, Musk, Amber and Wolfwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.29887.jpg",
+  "rating": 4.2,
+  "ratingCount": 101,
+  "notes": {
+    "topNotes": [
+      "Violet Leaf",
+      "Yuzu",
+      "Bergamot",
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Nutmeg",
+      "Hedione",
+      "Apricot"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli",
+      "Musk",
+      "Amber",
+      "Wolfwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Flirt"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Atralia Absolute Chill"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Risala Elite Aroosat Al Arab"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "BDK Parfums Tubereuse Imperiale"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Dark Temptation",
+      "brand": "AXE"
+    },
+    {
+      "name": "CK One Shock For Him",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Allure Homme Sport Eau Extreme",
+      "brand": "Chanel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mercedes Benz",
+      "brand": "Mercedes Benz"
+    },
+    {
+      "name": "Quios",
+      "brand": "Thera Cosmeticos"
+    },
+    {
+      "name": "Man",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Aqua Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mercedes Benz Intense",
+      "brand": "Mercedes Benz"
+    },
+    {
+      "name": "L Homme Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Bois Luxura",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Gentlemen Only",
+      "brand": "Givenchy"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 11,
+    "moderate": 17,
+    "longLasting": 10,
+    "eternal": 7,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 2,
+    "male": 17,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 5,
+    "excellentQuality": 16,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 41.6667,
+    "spring": 91.6667,
+    "summer": 75.0,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 17,
+    "moderate": 18,
+    "strong": 13,
+    "enormous": 6,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "This stuff smells so close to the vintage Fahrenheit edt to my nose, it’s crazy. I remember back in 2013-14 when it launched Gamestop had a promo going on and they were giving away bagged gift sets of this Axe Peace and the kid there gave me like 40 bags with mini sprays in them. I still have a few left. Definitely a top 5 Axe spray.",
+    "My father in law suffers from the same fragrance obsession that I have lol. I was very excited when I went to visit him in Dubai and he was wearing “Fahrenheit”. I told him how much I love this fragrance as it brings me back to freshman year. He laughed and told me he had forgotten to pack a cologne and picked up Axe from the drug store near the hotel. I was absolutely blown away by this as I was convinced this was Fahrenheit. Not sure how Fahrenheit has changed since circa 2001 but this Axe is 100% the same as (2001) Fahrenheit.",
+    "It starts too strong but once it dries down it becomes very pleasant. The smell is quite unique, apart of the violet nothing else stands out. A fresh scent that deviates from what we usually associate with that category. It is a long-lasting skin scent but the projection soon becomes anemic.",
+    "me and my assistant principal would rock this back in 2016/2017. this smelt so clean and relaxing. woody.",
+    "The body spray and all from the North American release is VERY similar to Dior Fahrenheit so the \"smells similar\" I totally agree with the 139+ people who agreed and weren't disappointed their 80+ dollar cologne smells similar to a 5$ body spray. I know how dare they! Of course the longevity, quality and so forth of Dior is 100x better but if you sprayed this on there is no denying that it was heavily inspired by Dior. I've owned both. A lot of these designer fragrances need to stop putting crappy deodorants and shaving balms in the gift sets and put an antiperspirant in it instead so I'd stop having to hunt things like this down. The more recently made body wash with the updated logo and mentioning some of the notes \"musk\" and \"lemon zest\" I got at an Asian market the other day it's as if they updated it compared to the North American release. I believe the bottle is from Europe. This has much more lemon in it so that may explain some of the thumbs down from people who have working noses and aren't fragrance snobs who only wear 300$ niche colognes. The other big difference is the shower gel is this light blue color instead. If you're a Dior Fahrenheit fan I highly recommend if you can get the original body wash to get it. If not have realistic expectations out of your next 3-6$ purchase. This isn't my favorite axe ever made by a long shot but it's much more identifiable where people would know it , it has more of an identity than most of the uninspired borderline new car smells such as the \"sneakers and cookies\" and \"skateboards and roses\" ones where unless they mentioned the fragrance notes you'd never know it's prominent in the scent.",
+    "A co-worker of mine brings a can of this with him to work so I sprayed it in the air. Was not expecting it at all but this smells like an extremely dank, potent, and musky version of Fahrenheit. Basically, Fahrenheit without any of the citrus or spicy notes and way toned down petrol.. Just a violet MUSK. I didn't try it on my skin, it's Axe so it probably lasts an hour tops. It smells decent but because of that added extreme muskyness IMO it's unwearable. My other co-workers did not like it at all either. Well, like I said it's Axe, so kudos to them for the idea to copy Fahrenheit. I'll just wear Fahrenheit itself, which is truly excellent even today in 2018.",
+    "Peace (Axe) Body Spray Powerful stuff when you spray it on your armpits across your abdomen and chest after a work out so that you're sure to get some looks from people at the gym as you walk out. Must be the chemical note in this thing called hedione. This is the top note for me not the citruses. In fact I didn't get any citric notes of lemon or orange. This is mainly a musk based fragrance and loads of green patchouli leaves. When it settles down and the volume of the hedione is turned down, there is something powdery, oddly powdery for a man's scent, which I think is perhaps the violet note in the formula. It has very little sweetness but it does turn powdery and is quite clean. This is a clean scent for after a shower and or after a work out when you have been perspiring profusely. The clean musk is mingling with green notes that smell like patchouli and grass. This is a green themed fragrance which makes me wonder is this why they called it PEACE as in green peace or the serenity of green open spaces in nature. I do detect a bit of nutmeg and perhaps another spice. But definitely green. This is a casual day to day body spray and can be worn by young men and older men alike. Is it cheap? Yeah. But that doesn't make it any less useful and it has it's place. This is a good utilitarian fragrance. Not a cologne. Not a soap. Not an aftershave. It's a good full fledged body spray for males. Have fun shopping",
+    "I picked up the aftershave version of this for 1.99 euros at a discount store recently. It's not half bad! The patchouli is the main note and is fresh and clean. I've used this stuff as a cologne, in the bath and also as a basis for poo-pourri (you put it down the loo before using...) and it works very well! I might also use it to scent drawer liners and mouse-repellers in my sewing room. So, even the cheapest and most commercial fragrance has its uses. :)",
+    "I received this as a gift from a family member a couple years ago - through another family member - and they just found it in their closet and gave it to me a couple WEEKS ago, lol. There is definitely a Fahrenheit vibe going on here. You will get all of the violets but none of the gasoline, as far as I am able to detect. In fact it directly reminds me of some of the better knockoffs of Fahrenheit at the time when the Dior fragrance ruled the land, and seemingly everyone wore it. For what this product is: Peace is nicely done and a refreshing change of pace from current trends.",
+    ":) yea, another Fahrenheit check-in, but peace? :)",
+    "@Sproaty I actually searched for \"Axe Peace\" to see if anyone else was noticing the Farenheit similarity. You're right.",
+    "I bought this today after spraying it on my arm and doing a double take - \"Fahrenheit?!\" Must be that violet leaf note - I can't help but think of Fahrenheit whenever I smell it now. I'm pleased to have discovered this - as an antiperspirant this will work great in the mornings before heading to work.",
+    "Smells incredibly well. Better than many perfumes that only have great price.",
+    "Axe Peace is a great scent It does have a little bit of a fahrenheit smell to it. I used to wear fahrenheit This is a much lighter version. I think it smells even better than the classic Fahrenheit I still like them both",
+    "I get that Fahrenheit is a massively popular fragrance, but I don't think being insincere about the similarities between it and Peace are helping those who are looking for a great Fahrenheit alternative. Peace is essentially \"Eau de Fahrenheit\", and in my opinion it smells much better than the love-it-or-hate-it classic. The bodywash is even better in my opinion, with much more prominent citrus and dry rubber notes and less emphasis on the exhaust and oil notes. If Axe tweaked the formula to make it more like the bodywash it would be a front-runner for the best cheap fragrance on the market. Food for thought: if Dior had released it as an EdC the fragrance world would praise Peace as an amazing flanker, better than Fahrenheit Summers, 32, and Aqua combined.",
+    "why would eany one call Fahrenheit smelling fragrance PEAC?!",
+    "Not the best one to come out of the Lynx/Axe range (\"Instinct\" is far better, and has a great leather note). Peace is a bit of a violet bomb (nice if you like Parma Violets) and has a soft powdery sweetness, with a bit of musk and ambroxan in there to keep it masculine. Pleasant, but not remarkable and the longevity is not great (3-4 hours), sillage equally mediocre. EDIT: actually, maybe I was a bit harsh there...Peace is rather less sweet and more subtle than \"Instinct\" (or any other Axe member) and in the dry down I do get the \"ozonic\" note which is rather appealing and different....where Instinct is hot and spicy, Peace is cool and understated....and neither of them smell like Dior Fahrenheit!",
+    "Fahrenheit light without the leather.",
+    "It starts too strong but once it dries down it becomes very pleasant. The smell is quite unique, apart of the violet nothing else stands out. A fresh scent that deviates from what we usually associate with that category. It is a long-lasting skin scent but the projection soon becomes anemic.",
+    "me and my assistant principal would rock this back in 2016/2017. this smelt so clean and relaxing. woody.",
+    "This stuff smells so close to the vintage Fahrenheit edt to my nose, it’s crazy. I remember back in 2013-14 when it launched Gamestop had a promo going on and they were giving away bagged gift sets of this Axe Peace and the kid there gave me like 40 bags with mini sprays in them. I still have a few left. Definitely a top 5 Axe spray."
+  ]
+}

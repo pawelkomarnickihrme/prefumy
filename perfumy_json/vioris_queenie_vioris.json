@@ -1,0 +1,152 @@
+{
+  "perfumeName": "Queenie Vioris",
+  "brand": "Vioris",
+  "description": "Queenie by Vioris is a Floral fragrance for women. Top notes are Bergamot, Galbanum and Lemon; middle notes are Orange Blossom, Ylang Ylang, Tuberose, Jasmine, Cloves, Honey, Blue Lilies, Violet and Rose; base notes are Sandalwood, Tonka Bean, Oakmoss, Cedar and Musk. Queenie is a perfume that expresses authentic elegance. It is a luxurious and harmonious blend of floral notes, primarily jasmine, tuberose, lilies, violets, roses, ylang-ylang, and orange blossom, refreshed by bergamot, galbanum, and lemon. A hint of cloves and a touch of honey add a subtle spiciness. Beneath this floral symphony lies a precious base of oakmoss, sandalwood, cedar, musk, and tonka bean, completing this wonderful fragrance that exudes femininity and envelops you in its eloquent elegance.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100071.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Galbanum",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Ylang Ylang",
+      "Tuberose",
+      "Jasmine",
+      "Cloves",
+      "Honey",
+      "Blue Lilies",
+      "Violet",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Tonka Bean",
+      "Oakmoss",
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Goldfield & Banks Australia Silky Woods"
+    },
+    {
+      "name": "Phlur Mango Mood"
+    },
+    {
+      "name": "Serge Lutens La Religieuse"
+    },
+    {
+      "name": "L'Occitane en Provence Osmanthus"
+    },
+    {
+      "name": "Penhaligon's LP No.9 for Men"
+    },
+    {
+      "name": "U Beauty PROEM"
+    },
+    {
+      "name": "Fragrance World Fresh As Citrus"
+    },
+    {
+      "name": "Lattafa Perfumes Eternal Oud"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Olympic Orchids Artisan Perfumes DEV #3: The Inevitable"
+    },
+    {
+      "name": "Rasasi Hawas Viper"
+    },
+    {
+      "name": "Navitus Parfums Baklava Royale"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Innocent White Lilac",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "White Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Lady Like",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Amber Elixir",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Possess",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Golden Decade",
+      "brand": "Zara"
+    },
+    {
+      "name": "Lost In You For Her",
+      "brand": "Oriflame"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Encanto Mireille Provence",
+  "brand": "Mireille Provence",
+  "description": "Encanto by Mireille Provence is a Floral Woody Musk fragrance for women and men. Encanto was launched in 2022. Top notes are Juniper, elemi, Coriander and Rosebud; middle notes are Myrrh, Incense and Iris; base notes are Sage, Labdanum, Amber, White Musk and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78455.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Juniper",
+      "elemi",
+      "Coriander",
+      "Rosebud"
+    ],
+    "heartNotes": [
+      "Myrrh",
+      "Incense",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Sage",
+      "Labdanum",
+      "Amber",
+      "White Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Escentric Molecules Escentric 01"
+    },
+    {
+      "name": "Guerlain Angélique Noire"
+    },
+    {
+      "name": "d'Annam Vietnamese Coffee"
+    },
+    {
+      "name": "Penhaligon's Luna"
+    },
+    {
+      "name": "19-69 Pink Jesus"
+    },
+    {
+      "name": "d'Annam White Rice"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Parfum"
+    },
+    {
+      "name": "Tom Ford Oud Voyager"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Byredo De Los Santos"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Zadig & Voltaire This is Him"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

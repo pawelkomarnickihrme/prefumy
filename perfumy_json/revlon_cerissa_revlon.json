@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Cerissa Revlon",
+  "brand": "Revlon",
+  "description": "Cerissa by Revlon is a Floral fragrance for women. Cerissa was launched in 1974. Top notes are Bergamot, Raspberry, Green Notes, Aldehydes and Cinnamon; middle notes are Tuberose, Rose, Narcissus, Lily of the Valley, Jasmine and Honeysuckle; base notes are Siam Benzoin, Cedar, Oakmoss, Sandalowood, Patchouli, Musk, Ambergris, Labdanum and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87213.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Raspberry",
+      "Green Notes",
+      "Aldehydes",
+      "Cinnamon"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Rose",
+      "Narcissus",
+      "Lily of the Valley",
+      "Jasmine",
+      "Honeysuckle"
+    ],
+    "baseNotes": [
+      "Siam Benzoin",
+      "Cedar",
+      "Oakmoss",
+      "Sandalowood",
+      "Patchouli",
+      "Musk",
+      "Ambergris",
+      "Labdanum",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Valentino Valentino Donna Born in Roma Ivory"
+    },
+    {
+      "name": "Lush Chelsea Morning"
+    },
+    {
+      "name": "Nusuk Ateeq"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Lancôme Idôle Nectar"
+    },
+    {
+      "name": "Vivamor Parfums Main Character"
+    },
+    {
+      "name": "Lush Super Milk"
+    },
+    {
+      "name": "Olympic Orchids Artisan Perfumes Chevalier Vert"
+    },
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "Valentino Valentino Uomo 2021"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

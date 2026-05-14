@@ -1,0 +1,219 @@
+{
+  "perfumeName": "Pure Samantha Faiers",
+  "brand": "Samantha Faiers",
+  "description": "Pure by Samantha Faiers is a Floral fragrance for women. Pure was launched in 2015. Top notes are Mandarin Orange, Violet Leaf, Apple and Bergamot; middle notes are Ylang-Ylang, Jasmine Sambac and Orange Blossom; base notes are Black Pepper, Patchouli, Musk and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37129.jpg",
+  "rating": 4.16,
+  "ratingCount": 25,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Violet Leaf",
+      "Apple",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Jasmine Sambac",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Black Pepper",
+      "Patchouli",
+      "Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Viktor&Rolf Spicebomb"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Issey Miyake L'eau d'Issey"
+    },
+    {
+      "name": "Henry Rose Boys of Summer"
+    },
+    {
+      "name": "Nemat International Amber Fragrance Oil"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Unlimited"
+    },
+    {
+      "name": "Maison IRFÉ Marshmallow Musk"
+    },
+    {
+      "name": "Parfums de Marly Athalia"
+    },
+    {
+      "name": "Noyz Sh**ty Day"
+    },
+    {
+      "name": "DedCool Mochi Milk"
+    },
+    {
+      "name": "Lush Vanillary"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Adam Levine for Women",
+      "brand": "Adam Levine"
+    },
+    {
+      "name": "Hidden Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Decadence",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Lovely",
+      "brand": "Sarah Jessica Parker"
+    },
+    {
+      "name": "Amethyst",
+      "brand": "Lalique"
+    },
+    {
+      "name": "La Bella",
+      "brand": "Samantha Faiers"
+    },
+    {
+      "name": "Roberto Cavalli Eau de Parfum",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Fame",
+      "brand": "Lady Gaga"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Volupté",
+      "brand": "Oscar de la Renta"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Womanity",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Roberto Cavalli Nero Assoluto",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Si Lolita",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Rebelle",
+      "brand": "Rihanna"
+    },
+    {
+      "name": "Madame Gres",
+      "brand": "Grès"
+    },
+    {
+      "name": "Truth or Dare",
+      "brand": "Madonna"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Pure Turquoise",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Emporio Armani Lei",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Amor Amor Tentation",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Magnolia en Fleurs",
+      "brand": "Avon"
+    },
+    {
+      "name": "Tomorrow for Men",
+      "brand": "Avon"
+    },
+    {
+      "name": "Twilly d Hermes",
+      "brand": "Hermes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 7,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 36.3636,
+    "spring": 81.8182,
+    "summer": 72.7273,
+    "fall": 45.4545,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 27.2727,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 6,
+    "strong": 4,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,117 @@
+{
+  "perfumeName": "LCW Jeans 1988 LC Waikiki",
+  "brand": "LC Waikiki",
+  "description": "LCW Jeans 1988 by LC Waikiki is a Aromatic Aquatic fragrance for women. Top notes are Sea Notes and Green Leaves; middle notes are Aromatic Spices and Floral Notes; base notes are Woody Notes and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52972.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Sea Notes",
+      "Green Leaves"
+    ],
+    "heartNotes": [
+      "Aromatic Spices",
+      "Floral Notes"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Immortal Vanilla"
+    },
+    {
+      "name": "Mancera Eternal Wood"
+    },
+    {
+      "name": "Rasasi Royale Blue"
+    },
+    {
+      "name": "Jimmy Choo I Want Choo"
+    },
+    {
+      "name": "Ferrari Leather Essence"
+    },
+    {
+      "name": "BellaVita CEO Man Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Bourbon"
+    },
+    {
+      "name": "Malin+Goetz Dark Rum"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Pistache"
+    },
+    {
+      "name": "Rabanne Fame"
+    },
+    {
+      "name": "DedCool Xtra Milk"
+    },
+    {
+      "name": "Kayali Fragrances Musk 12"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Narciso Rodriguez for Her Eau de Parfum",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "INCEPTION",
+      "brand": "ZARKOPERFUME"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

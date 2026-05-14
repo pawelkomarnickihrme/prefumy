@@ -1,0 +1,250 @@
+{
+  "perfumeName": "Valentin Fragonard",
+  "brand": "Fragonard",
+  "description": "Valentin by Fragonard is a Woody Spicy fragrance for men. Top notes are Lavender, Lemon and Bergamot; middle notes are Cardamom, Violet, Ginger and Nutmeg; base notes are Vanilla, Sandalwood, Cedar, Patchouli, Vetiver and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.59888.jpg",
+  "rating": 4.19,
+  "ratingCount": 104,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Cardamom",
+      "Violet",
+      "Ginger",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood",
+      "Cedar",
+      "Patchouli",
+      "Vetiver",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Miss Dior Parfum (2024)"
+    },
+    {
+      "name": "Ligne St. Barth Vanille West Indies"
+    },
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Diptyque Eau Rose Eau De Parfum"
+    },
+    {
+      "name": "Calvin Klein CK One Essence"
+    },
+    {
+      "name": "Yves Saint Laurent 6 place Saint Sulpice"
+    },
+    {
+      "name": "Jacques Bogart Furyo"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Heretic Parfum Poltergeist"
+    },
+    {
+      "name": "Diptyque Tam Dao Eau de Parfum"
+    },
+    {
+      "name": "Ard Al Zaafaran Oud 24 Hours"
+    },
+    {
+      "name": "Lattafa Perfumes Dynasty"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "L'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Prada L'Homme",
+      "brand": "Prada"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Vetiver",
+      "brand": "Fragonard"
+    },
+    {
+      "name": "Desert",
+      "brand": "Fragonard"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "The One for Men",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Luna Rossa Black",
+      "brand": "Prada"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Spicebomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "La Nuit de l Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Gris Charnel",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "L Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "The One for Men",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Origino",
+      "brand": "Jeroboam"
+    },
+    {
+      "name": "1725",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "Riflesso",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Endymion Concentre",
+      "brand": "Penhaligon s"
+    },
+    {
+      "name": "Ambassador Men",
+      "brand": "Gisada"
+    },
+    {
+      "name": "Legend Eau de Parfum",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Rivage",
+      "brand": "Maison Violet"
+    },
+    {
+      "name": "Wanderlust",
+      "brand": "Omanluxury"
+    },
+    {
+      "name": "Musc Pallas",
+      "brand": "Jovoy Paris"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 8,
+    "moderate": 46,
+    "longLasting": 12,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 12,
+    "moreMale": 33,
+    "male": 27,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 10,
+    "goodQuality": 28,
+    "excellentQuality": 31,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 9,
+    "moderate": 48,
+    "strong": 9,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Looking for a scent for my husband i tried this and it's just a big no. It smells like if you make a basic men's deodorant smell into an expensive version of itself. Maybe this works with some body chemistry, but on it's own it's a steong deodorant scent. Pass.",
+    "Valentin is a very pleasant Sprint/Fall fragrance that operates more like a body mist",
+    "My amazing daughter went on a trip to Paris and brought this back for me because she knows I ❤️❤️❤️❤️ cologne and perfume. I love this!!! It is an EDT and what I detect as it opens with nice light & spicy 🌶️ air is a middle blend of citrus and sandlewood followed by patchouli and Amber .. becomes very please intimate scent ! I’m very happy with this gift 🎁 !",
+    "Just bought it yesterday in Fragonard store while visiting Montmartre in Paris. Its just an amazing scent for very affordable price. Great combination of fresh and spicy with just enough sweetness. I get a good amount of patchouly in the drydown enriched with woods and vanilla. Performance i think is moderate but i will update on that after more wearings. It is versatile but i would see it best suited for evening because it have depth and complexity. Just like someone mentioned below it does remind me too on YSL L'homme. If you like YSL L'homme and D&G The One, this lies somewhere in between with added Fragonard touch.",
+    "I have a few Fragonard perfumes and Valentin is not my favorite of the lot, but it certainly has a place in my collection. It's definitely a heavier perfume, one full of a lot of interesting aromas with a hint of citrus freshness at the beginning from the bergamot lemon and lavender, with a small twinge of floral violet and a generous mingling of spices like ginger and cardamom. It's intoxicating, and wearing it on a night out is sure to impress. On the drydown this fragrance takes us somewhere to the middle east with its incredible melange of woody scents, which include patchouli, cedar, oakmoss and sandalwood, coupled with vetiver and vanilla. The entire accord is kind of difficult to describe, but the melange is fantastically blended and gives a rich depth to the flavor, with layers of complexity revealing a mysterious and enticing aroma. It's definitely not a perfume I would wear to work and isn't one for general use I would say unless you're really the type of person who thinks they can pull off wearing such a complex scent on a daily basis. On an evening out, a date night, or a night clubbing, you'll be sure to entice people you meet with this fragrance. It should last through a sweaty evening on the dance floor and leave you smelling divine for that person you take home. It's very strong, some might even say a little overpowering because of the heavy mix of woody scents and vanilla, and is one of the strongest performing perfumes I own. It will definitely last you through the evening with a generous application, and even longer if you manage to put some on your clothes. For the price, I wouldn't hesitate to pick up a small bottle if you're interested in having a special occasion or date night perfume to impress that special someone in your life. It's interesting, elegant, and has a sophisticated mystery to it that generic designer perfumes frequently lack. It's a memorable, interesting scent.",
+    "Fragonard Valentin... ...holds a very special place in my collection as it is the only fragrance which i bought directly from the factory. It was on my last vacation with my whole family after finishing high school. After that i went my own way. We spent our vacation at the Italian flower Riviera and the French Riviera. We visited Grasse and Fragonard. This blend smells similar to Armani pour homme and it is a very nice reflection of a true French herbal spicy fragrance. Unfortunately my bottle has turned which makes me a bit sad as it is a special fragrance with lots of memories. I can still wear it but it smells different. It has lost a few notes.",
+    "Sunny Side of the Boulevard (Olivier Pescheux, 2019) Scentrack: Sixpence Non The Richer – Kiss Me Fragonard is a well-known fragrance house from Grasse that dates back to 1920s, However, for some reason it is not very popular in the Fragcom. There is not a lot of talk about Fragonard, reviews are scarce, and even their shop at Blvd Saint Germain in Paris is easily missed. I am glad I finally entered the shop, thanks to my fragrance-wise totally ignorant girlfriend who took me there because a travel guide suggested, I have discovered something I have been looking for years. After spending around half an hour chatting with a very friendly and knowledgeable shopping assistant, I decided to take Valentin home. Valentin was so friendly, optimistic, and quite familiar. Still, I could not pinpoint the composition that Valentin reminded me of. It took me some time before I finally realized Valentin is a take on the old formulation of YSL L’Homme with a touch of Orient. The opening is similar, light citrus accompanied by ginger. While L’Homme possesses a muffled spicy character, Valentin shouts. The ginger is paired with a high dose of cardamom and nutmeg. L’Homme continues to stronger cedar base, while Valentin travels to the East. The more accented Oriental character of Valentin gives another dimension to the composition. The cedar is perfectly paired with a cozy nutty quality of Tonka bean and a touch of vanilla. Wearing Valentin in the Latin Quarter is like magic, and I have not felt so enthusiastic for years. The performance is only average, but for the price one could reapply the fragrance often. Valentin is a small hidden gem waiting to be discovered, like most of the Fragonard collection and their charming boutique. From now on, whenever I am in Paris, Fragonard is the place to go. Rating 7/10 Scentimentalwords",
+    "Just bought it yesterday in Fragonard store while visiting Montmartre in Paris. Its just an amazing scent for very affordable price. Great combination of fresh and spicy with just enough sweetness. I get a good amount of patchouly in the drydown enriched with woods and vanilla. Performance i think is moderate but i will update on that after more wearings. It is versatile but i would see it best suited for evening because it have depth and complexity. Just like someone mentioned below it does remind me too on YSL L'homme. If you like YSL L'homme and D&G The One, this lies somewhere in between with added Fragonard touch.",
+    "Sunny Side of the Boulevard (Olivier Pescheux, 2019) Scentrack: Sixpence Non The Richer – Kiss Me Fragonard is a well-known fragrance house from Grasse that dates back to 1920s, However, for some reason it is not very popular in the Fragcom. There is not a lot of talk about Fragonard, reviews are scarce, and even their shop at Blvd Saint Germain in Paris is easily missed. I am glad I finally entered the shop, thanks to my fragrance-wise totally ignorant girlfriend who took me there because a travel guide suggested, I have discovered something I have been looking for years. After spending around half an hour chatting with a very friendly and knowledgeable shopping assistant, I decided to take Valentin home. Valentin was so friendly, optimistic, and quite familiar. Still, I could not pinpoint the composition that Valentin reminded me of. It took me some time before I finally realized Valentin is a take on the old formulation of YSL L’Homme with a touch of Orient. The opening is similar, light citrus accompanied by ginger. While L’Homme possesses a muffled spicy character, Valentin shouts. The ginger is paired with a high dose of cardamom and nutmeg. L’Homme continues to stronger cedar base, while Valentin travels to the East. The more accented Oriental character of Valentin gives another dimension to the composition. The cedar is perfectly paired with a cozy nutty quality of Tonka bean and a touch of vanilla. Wearing Valentin in the Latin Quarter is like magic, and I have not felt so enthusiastic for years. The performance is only average, but for the price one could reapply the fragrance often. Valentin is a small hidden gem waiting to be discovered, like most of the Fragonard collection and their charming boutique. From now on, whenever I am in Paris, Fragonard is the place to go. Rating 7/10 Scentimentalwords",
+    "I have a few Fragonard perfumes and Valentin is not my favorite of the lot, but it certainly has a place in my collection. It's definitely a heavier perfume, one full of a lot of interesting aromas with a hint of citrus freshness at the beginning from the bergamot lemon and lavender, with a small twinge of floral violet and a generous mingling of spices like ginger and cardamom. It's intoxicating, and wearing it on a night out is sure to impress. On the drydown this fragrance takes us somewhere to the middle east with its incredible melange of woody scents, which include patchouli, cedar, oakmoss and sandalwood, coupled with vetiver and vanilla. The entire accord is kind of difficult to describe, but the melange is fantastically blended and gives a rich depth to the flavor, with layers of complexity revealing a mysterious and enticing aroma. It's definitely not a perfume I would wear to work and isn't one for general use I would say unless you're really the type of person who thinks they can pull off wearing such a complex scent on a daily basis. On an evening out, a date night, or a night clubbing, you'll be sure to entice people you meet with this fragrance. It should last through a sweaty evening on the dance floor and leave you smelling divine for that person you take home. It's very strong, some might even say a little overpowering because of the heavy mix of woody scents and vanilla, and is one of the strongest performing perfumes I own. It will definitely last you through the evening with a generous application, and even longer if you manage to put some on your clothes. For the price, I wouldn't hesitate to pick up a small bottle if you're interested in having a special occasion or date night perfume to impress that special someone in your life. It's interesting, elegant, and has a sophisticated mystery to it that generic designer perfumes frequently lack. It's a memorable, interesting scent."
+  ]
+}

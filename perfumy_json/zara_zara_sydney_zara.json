@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Zara Sydney Zara",
+  "brand": "Zara",
+  "description": "Zara Sydney by Zara is a Woody Aromatic fragrance for men. Zara Sydney was launched in 2014. Top notes are Grapefruit and Elemi resin; middle notes are Rose and Incense; base notes are Vetiver and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28871.jpg",
+  "rating": 4.0,
+  "ratingCount": 25,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Elemi resin"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Incense"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rayhaan Pacific Aura"
+    },
+    {
+      "name": "Mind Games Opera Mate"
+    },
+    {
+      "name": "Zimaya Sharaf The Club"
+    },
+    {
+      "name": "Initio Parfums Prives Musk Therapy"
+    },
+    {
+      "name": "Loree Rodkin Gothic II"
+    },
+    {
+      "name": "Tom Ford Noir Extreme"
+    },
+    {
+      "name": "Lush Turmeric Latte Perfume"
+    },
+    {
+      "name": "Maison Francis Kurkdjian APOM Pour Femme"
+    },
+    {
+      "name": "Sorce Ephemera"
+    },
+    {
+      "name": "Lush Super Fairy"
+    },
+    {
+      "name": "DedCool Milk"
+    },
+    {
+      "name": "Nishane Nefs"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Encre Noire Sport",
+      "brand": "Lalique"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "A*Men Pure Havane",
+      "brand": "Mugler"
+    },
+    {
+      "name": "The One for Men",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "CH Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Avant Garde",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Midnight in Paris",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Dreamer The Original Edition",
+      "brand": "Versace"
+    },
+    {
+      "name": "Individuel",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "London for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Versace Man",
+      "brand": "Versace"
+    },
+    {
+      "name": "CK One Shock For Him",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "CH Men Prive",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Terre d Hermes",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Citrus and Wood",
+      "brand": "Yardley"
+    },
+    {
+      "name": "In Black",
+      "brand": "Byblos"
+    },
+    {
+      "name": "Terre d Hermes flacon H 2013",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Absolu Aventus 2025",
+      "brand": "Creed"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 4,
+    "moderate": 12,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 14.2857,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 71.4286,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 92.8571,
+    "night": 7.14286,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 17,
+    "strong": 8,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

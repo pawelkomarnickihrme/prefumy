@@ -1,0 +1,275 @@
+{
+  "perfumeName": "Something Gold Oscar de la Renta",
+  "brand": "Oscar de la Renta",
+  "description": "Something Gold by Oscar de la Renta is a Chypre Floral fragrance for women. Something Gold was launched in 2006. Top notes are Citruses, Mandarin Orange and Bergamot; middle notes are Orris Root, Jasmine, Orange Blossom and Rose; base notes are Vanilla and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63287.jpg",
+  "rating": 3.85,
+  "ratingCount": 55,
+  "notes": {
+    "topNotes": [
+      "Citruses",
+      "Mandarin Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Orris Root",
+      "Jasmine",
+      "Orange Blossom",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Extreme 2025"
+    },
+    {
+      "name": "Al Haramain Perfumes Belle"
+    },
+    {
+      "name": "Squishmallows Pink Possibilities"
+    },
+    {
+      "name": "By Kilian Apple Brandy on the Rocks"
+    },
+    {
+      "name": "Initio Parfums Prives Rehab"
+    },
+    {
+      "name": "PARIS CORNER Prodigy"
+    },
+    {
+      "name": "Orientica Premium Velvet Gold"
+    },
+    {
+      "name": "Bois 1920 Classic Paradise"
+    },
+    {
+      "name": "Marc-Antoine Barrois Tilia"
+    },
+    {
+      "name": "Jean Paul Gaultier La Belle"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lalique Le Parfum",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Esprit d’Oscar",
+      "brand": "Oscar de la Renta"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Casmir",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Vanderbilt",
+      "brand": "Gloria Vanderbilt"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "L'Instant de Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Cabotine",
+      "brand": "Grès"
+    },
+    {
+      "name": "Roberto Cavalli Eau de Parfum",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Angel Muse",
+      "brand": "Mugler"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Diamonds and Emeralds",
+      "brand": "Elizabeth Taylor"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Eternia Women",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Rue Rance Eau Sublime",
+      "brand": "Rance 1795"
+    },
+    {
+      "name": "Alibi Eau de Parfum",
+      "brand": "Oscar de la Renta"
+    },
+    {
+      "name": "Vahina",
+      "brand": "Sylvaine Delacourte"
+    },
+    {
+      "name": "Florist",
+      "brand": "Ellis Brooklyn"
+    },
+    {
+      "name": "Live In Love Paris",
+      "brand": "Oscar de la Renta"
+    },
+    {
+      "name": "Dreams",
+      "brand": "Mariah Carey"
+    },
+    {
+      "name": "Fleur de Femme",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Bronze Goddess Eau de Parfum",
+      "brand": "Estee Lauder"
+    },
+    {
+      "name": "White for Her",
+      "brand": "Kenneth Cole"
+    },
+    {
+      "name": "Just For You Pour Femme",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Bronze Goddess Eau de Parfum 2019",
+      "brand": "Estee Lauder"
+    },
+    {
+      "name": "Poison Girl",
+      "brand": "Dior"
+    },
+    {
+      "name": "LoveMe The Silver Parfum",
+      "brand": "Tous"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Rogue Love",
+      "brand": "Rihanna"
+    },
+    {
+      "name": "Victory Perfume",
+      "brand": "President Trump"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 6,
+    "moderate": 15,
+    "longLasting": 5,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 28,
+    "moreFemale": 3,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 11,
+    "excellentQuality": 14,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 73.913,
+    "spring": 56.5217,
+    "summer": 69.5652,
+    "fall": 82.6087,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 52.1739,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 7,
+    "moderate": 15,
+    "strong": 6,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "I was really hoping the orris in this would shine, but for me the sweet, fruity notes are too strong to discern anything else. As others have mentioned, the sweet vanilla and citrus make for an almost pineapple or tropical fruit accord, which is very strong. It reminds me of the pineapple note in Creed Aventus, which I love - but here it has no woody note to round it out - the strength of it sits like cordial. I vacillate between enjoying this and finding it nauseating. There is just something about this combination that doesn't gel with me. Definitely try before committing, particularly now this is discontinued and can cost a bomb via ebay.",
+    "Big delicious Summery fruit. I know it's not in there, but I smell pineapple! 🍍",
+    "Oh! Why has this gone under the radar?? It's great! It does have bit of a citrus-candy opening and it has a fair amount of sweetness, but it's far from the syrupy, sugary mess I feared after reading the reviews. It starts out quite refreshing! Not cloying in any way to me, and I am someone who struggles with being nauseated by A LOT of scents. Jasmine can ruin a perfume for me, but it's not overwhelming here. Something Gold is a super yummy fruity-floral vanilla that would be a huge hit if it was marketed differently or by another brand. Such a shame it sells for nothing and probably will be discontinued, if it isn't already. Update: it's interesting how the reviews go in all directions on this, but I am so glad I took the chance to blind buy. It has become an easy to reach for scent for me. It never feels wrong, it's great even in the summer heat. In the drydown it does turn into a quite dull and synthetic candy-vanilla, but I don't mind my perfumes smelling a bit reminescent of my childhood eraser collection. I don't find the patchouli very prominent btw. I highly recommend those with a sweet tooth to try it before it's gone!",
+    "This is new to my collection and it was a blind buy. First impression is that it’s very bubblegumesk. It’s not very impressive. It’s a bit blah to be honest. I can’t pick out any particular note. To me it smells of tuber-rose which is not my favourite. The patchouli is very dirty. Goes straight to smelling like soil. I’m pretty disappointed.",
+    "A very fragrant jasmine and butter orris fragrance. The citrus notes provide a lot of balance, so it maintains its freshness and doesn't delve into super-sweet territory. Really affordable too, I definitely look forward to wearing this in the spring/summer.",
+    "I came across this at TJ Maxx for $14. I looked up the notes and thought why not. This was a blind buy for me... It comes off as a mature fruity fresh scent. A little to mature for me.",
+    "Easygoing citrus vanilla. It sort of smells like a buttery vanilla popcorn-flavoured bubblegum- if there was such a thing! Sillage is small-moderate. Longevity about 3-4 hours.",
+    "Potent, voluptuous concoction, really enormous sillage and projection. This will be a massive hit with vanilla lovers, as it is heady on buttery/vanilly note (from the orris). Light citrus, strong backing floral notes. Sugary and enveloping, this scent will rack many fans! It is lovely, but not for me. But then, I am not a sugary person, don't crave sugar, don't even put it in my drinks and never dream of cakes. Despite being on trend, it stand outside of its mainstream (more berry fuelled than this) - not sure if this makes sense, but if you put your hands on it to test you'll understand. I give it 8 out of 10 even not being up my ally.",
+    "This was a blind buy for me as there was no tester and it was really cheap. I think a lot of people might like it, but it’s just not for me unfortunately. Too sweet, reminds me bit of dior’s poison girl, which is also nice but doesn’t go well with my chemistry. I will Give to my daughter as I’m sure she would appreciate it.",
+    "Potent, voluptuous concoction, really enormous sillage and projection. This will be a massive hit with vanilla lovers, as it is heady on buttery/vanilly note (from the orris). Light citrus, strong backing floral notes. Sugary and enveloping, this scent will rack many fans! It is lovely, but not for me. But then, I am not a sugary person, don't crave sugar, don't even put it in my drinks and never dream of cakes. Despite being on trend, it stand outside of its mainstream (more berry fuelled than this) - not sure if this makes sense, but if you put your hands on it to test you'll understand. I give it 8 out of 10 even not being up my ally.",
+    "A very fragrant jasmine and butter orris fragrance. The citrus notes provide a lot of balance, so it maintains its freshness and doesn't delve into super-sweet territory. Really affordable too, I definitely look forward to wearing this in the spring/summer.",
+    "Oh! Why has this gone under the radar?? It's great! It does have bit of a citrus-candy opening and it has a fair amount of sweetness, but it's far from the syrupy, sugary mess I feared after reading the reviews. It starts out quite refreshing! Not cloying in any way to me, and I am someone who struggles with being nauseated by A LOT of scents. Jasmine can ruin a perfume for me, but it's not overwhelming here. Something Gold is a super yummy fruity-floral vanilla that would be a huge hit if it was marketed differently or by another brand. Such a shame it sells for nothing and probably will be discontinued, if it isn't already. Update: it's interesting how the reviews go in all directions on this, but I am so glad I took the chance to blind buy. It has become an easy to reach for scent for me. It never feels wrong, it's great even in the summer heat. In the drydown it does turn into a quite dull and synthetic candy-vanilla, but I don't mind my perfumes smelling a bit reminescent of my childhood eraser collection. I don't find the patchouli very prominent btw. I highly recommend those with a sweet tooth to try it before it's gone!",
+    "This was a blind buy for me as there was no tester and it was really cheap. I think a lot of people might like it, but it’s just not for me unfortunately. Too sweet, reminds me bit of dior’s poison girl, which is also nice but doesn’t go well with my chemistry. I will Give to my daughter as I’m sure she would appreciate it."
+  ]
+}

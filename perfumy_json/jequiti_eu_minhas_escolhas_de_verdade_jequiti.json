@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Eu Minhas Escolhas de Verdade Jequiti",
+  "brand": "Jequiti",
+  "description": "Eu Minhas Escolhas de Verdade by Jequiti is a Floral Fruity fragrance for women. This is a new fragrance. Eu Minhas Escolhas de Verdade was launched in 2024. The nose behind this fragrance is Thomas Seifert. Top notes are Red Mulberry, Aquatic notes and Bergamot; middle notes are Violet and Hibiscus; base notes are Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101740.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Red Mulberry",
+      "Aquatic notes",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Hibiscus"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rasasi Hawas Kobra"
+    },
+    {
+      "name": "Estée Lauder Bronze Goddess Nuit"
+    },
+    {
+      "name": "Heretic Parfum Nosferatu"
+    },
+    {
+      "name": "Matiere Premiere Encens Suave Extrait"
+    },
+    {
+      "name": "Xerjoff Lira"
+    },
+    {
+      "name": "Juicy Couture Viva la Juicy"
+    },
+    {
+      "name": "Bvlgari Bvlgari Man In Black"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Chanel Le Lion Eau de Parfum"
+    },
+    {
+      "name": "The Nue Co. Past Time"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Intense"
+    },
+    {
+      "name": "By Kilian Angel's Share On The Rocks"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,99 @@
+{
+  "perfumeName": "One Love The Face Shop",
+  "brand": "The Face Shop",
+  "description": "One Love by The Face Shop is a Floral Fruity fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34745.jpg",
+  "rating": 3.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Philosophy Fresh Cream Warm Cashmere"
+    },
+    {
+      "name": "Narcotica Dulce Diablo"
+    },
+    {
+      "name": "Imaginary Authors Sundrunk"
+    },
+    {
+      "name": "President Trump Fight Fight Fight Cologne for Men"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes-Benz Select Night"
+    },
+    {
+      "name": "Le Labo Another 13"
+    },
+    {
+      "name": "Gulf Orchid Cookie Bite"
+    },
+    {
+      "name": "Maison Alhambra Floral Profumo"
+    },
+    {
+      "name": "Victoria's Secret Tease Candy Noir"
+    },
+    {
+      "name": "Lattafa Perfumes Masa"
+    },
+    {
+      "name": "Davidoff Zino Davidoff"
+    },
+    {
+      "name": "Ard Al Zaafaran Mousuf Wardi"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

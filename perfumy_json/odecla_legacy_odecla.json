@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Legacy Odecla",
+  "brand": "Odecla",
+  "description": "Legacy by Odecla is a Floral Woody Musk fragrance for women and men. Legacy was launched in 2016. Top notes are Mandarin Orange, Lemon and Black Currant; middle notes are Patchouli, Magnolia and Rose; base notes are Rose, Amber, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62029.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Lemon",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Magnolia",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Rose",
+      "Amber",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "d'Annam Matcha Soft Serve"
+    },
+    {
+      "name": "Floris Elite"
+    },
+    {
+      "name": "Imaginary Authors The Soft Lawn: Edition 2.0"
+    },
+    {
+      "name": "Armaf Odyssey BA HA MAS"
+    },
+    {
+      "name": "Tom Ford Oud Wood Intense"
+    },
+    {
+      "name": "Naomi Goodsir Nuit de Bakélite"
+    },
+    {
+      "name": "Marissa Zappas The Sun Card"
+    },
+    {
+      "name": "Victorinox Swiss Army Swiss Army Altitude"
+    },
+    {
+      "name": "Portals Parfums Faerie Soirée"
+    },
+    {
+      "name": "WIDIAN London"
+    },
+    {
+      "name": ".Oddity Dead Air"
+    },
+    {
+      "name": "Portals Parfums Light Shower"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

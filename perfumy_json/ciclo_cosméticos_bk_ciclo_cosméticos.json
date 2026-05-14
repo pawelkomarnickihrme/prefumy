@@ -1,0 +1,116 @@
+{
+  "perfumeName": "BK Ciclo Cosméticos",
+  "brand": "Ciclo Cosméticos",
+  "description": "BK by Ciclo Cosméticos is a Aromatic Fougere fragrance for men. BK was launched in 2017. Top notes are Bergamot, Sicilian Lemon and Tangerine; middle notes are Lavender Extract, White Flowers and Wild Lavender; base notes are Musk, Oakmoss and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66735.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Sicilian Lemon",
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Lavender Extract",
+      "White Flowers",
+      "Wild Lavender"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Oakmoss",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Burberry Hero Parfum Intense"
+    },
+    {
+      "name": "Etat Libre d'Orange Divin'Enfant"
+    },
+    {
+      "name": "Rituals Rêve de Hanami"
+    },
+    {
+      "name": "Penhaligon's The Tragedy of Lord George"
+    },
+    {
+      "name": "Zirh Ikon"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Eau Intense Pour Homme"
+    },
+    {
+      "name": "Carolina Herrera Cedar Chic"
+    },
+    {
+      "name": "Clive Christian Jump Up And Kiss Me Hedonistic (2021)"
+    },
+    {
+      "name": "Issey Miyake Nuit d'Issey Polaris"
+    },
+    {
+      "name": "Xerjoff More Than Words"
+    },
+    {
+      "name": "Montale Honey Aoud"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "212 VIP Men",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Cardamom Mythos",
+  "brand": "Mythos",
+  "description": "Cardamom by Mythos is a Aromatic Spicy fragrance for men. Top notes are Lemon, Bergamot, Grapefruit and Orange; middle notes are Cardamom and Geranium; base notes are Patchouli, Vetiver and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36861.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Bergamot",
+      "Grapefruit",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Cardamom",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vetiver",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir Absolu"
+    },
+    {
+      "name": "Yves Saint Laurent Tuxedo Sharp Patchouli"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Extreme"
+    },
+    {
+      "name": "Aurora Scents Cherry in The Woods"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Elixir"
+    },
+    {
+      "name": "Flavia Kiss Me for Women"
+    },
+    {
+      "name": "Xerjoff Torino24"
+    },
+    {
+      "name": "Amouage Jubilation 40 Man"
+    },
+    {
+      "name": "Le Labo Rose 31"
+    },
+    {
+      "name": "Maison Mataha Escapade Gourmande"
+    },
+    {
+      "name": "Serge Lutens Sa Majeste la Rose"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Lil Fleur",
+      "brand": "Byredo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

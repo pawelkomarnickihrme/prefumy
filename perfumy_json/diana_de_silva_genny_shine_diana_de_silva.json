@@ -1,0 +1,208 @@
+{
+  "perfumeName": "Genny Shine Diana de Silva",
+  "brand": "Diana de Silva",
+  "description": "Genny Shine by Diana de Silva is a Floral Fruity fragrance for women. Top notes are Peach, Passionfruit, Pineapple and Bergamot; middle notes are Freesia, Lily-of-the-Valley, Jasmine, Peony and Rose; base notes are Cedar, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.23564.jpg",
+  "rating": 3.78,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Passionfruit",
+      "Pineapple",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Freesia",
+      "Lily-of-the-Valley",
+      "Jasmine",
+      "Peony",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zimaya Zahir Gold"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Afnan 9am pour Femme"
+    },
+    {
+      "name": "Lush Lord of Misrule Body Spray"
+    },
+    {
+      "name": "Clive Christian Matsukita"
+    },
+    {
+      "name": "Victoria's Secret Body by Victoria 2002"
+    },
+    {
+      "name": "Omnia Profumi Platino"
+    },
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    },
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "The Iceberg Fragrance",
+      "brand": "Iceberg"
+    },
+    {
+      "name": "Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Sun",
+      "brand": "Jil Sander"
+    },
+    {
+      "name": "Cabochard",
+      "brand": "Grès"
+    },
+    {
+      "name": "Charlie",
+      "brand": "Revlon"
+    },
+    {
+      "name": "Fleur d'Eau",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Si Lolita",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Femme Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Rive Gauche",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Ferre Eau de Parfum",
+      "brand": "Gianfranco Ferre"
+    },
+    {
+      "name": "Sikkim",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Mitsouko Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Eau Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Gloria",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Dolce&Gabbana",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Zino Davidoff",
+      "brand": "Davidoff"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Tresor",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Solo Rosa",
+      "brand": "Luciano Soprani"
+    },
+    {
+      "name": "My Genny",
+      "brand": "Genny"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

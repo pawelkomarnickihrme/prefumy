@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Loop Pink Água de Cheiro",
+  "brand": "Água de Cheiro",
+  "description": "Loop Pink by Água de Cheiro is a Floral Fruity fragrance for women. Loop Pink was launched in 2008.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68636.jpg",
+  "rating": 4.2,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Farah"
+    },
+    {
+      "name": "Juicy Couture Viva La Juicy Sucre"
+    },
+    {
+      "name": "Hermès Kelly Calèche"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Oud"
+    },
+    {
+      "name": "Lou De Pre Amber Flame"
+    },
+    {
+      "name": "Perris Monte Carlo Santal du Pacifique"
+    },
+    {
+      "name": "Borouj Modernity"
+    },
+    {
+      "name": "Snif Heal the Way by Alex Elle"
+    },
+    {
+      "name": "Serge Lutens Dans Le Bleu Qui Pétille"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum"
+    },
+    {
+      "name": "Armaf Club De Nuit Maleka"
+    },
+    {
+      "name": "The Unleashed Apothecary Musk Vernaculaire"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "DKNY Be Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Ralph",
+      "brand": "Ralph Lauren"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Ralph",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Paris Hilton",
+      "brand": "Paris Hilton"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

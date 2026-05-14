@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Sun Flower Madamirma",
+  "brand": "Madamirma",
+  "description": "Sun Flower by Madamirma is a Floral fragrance for women and men. Top notes are Mandarin, Peony and Monoi Oil; middle notes are Tiare Flower and Almond; base notes are Sandalwood, Musk and Vanilla. Sun Flower by Madamirma is a captivating fragrance that combines floral and gourmand notes. The scent opens with the fresh and exotic notes of monoï, peony, and mandarin. The heart reveals a blend of almond and white tiaré, while the base is composed of sandalwood, musk, and vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93969.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Mandarin",
+      "Peony",
+      "Monoi Oil"
+    ],
+    "heartNotes": [
+      "Tiare Flower",
+      "Almond"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mes Bisous Passion Island"
+    },
+    {
+      "name": "Bath & Body Works Gingham"
+    },
+    {
+      "name": "Maison Martin Margiela Jazz Club"
+    },
+    {
+      "name": "Tom Ford Costa Azzurra"
+    },
+    {
+      "name": "Roja Dove Diaghilev"
+    },
+    {
+      "name": "Parfum d'Empire Ambre Russe"
+    },
+    {
+      "name": "Dior Sauvage"
+    },
+    {
+      "name": "Acqua di Parma Osmanthus Eau de Parfum"
+    },
+    {
+      "name": "Snif Gentle Reminder"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Elie Saab Le Parfum in White"
+    },
+    {
+      "name": "Snif Hazel Split"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Stella",
+      "brand": "Tocca"
+    },
+    {
+      "name": "Stella Hair Fragrance",
+      "brand": "Tocca"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

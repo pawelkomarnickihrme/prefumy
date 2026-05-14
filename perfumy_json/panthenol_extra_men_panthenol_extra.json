@@ -1,0 +1,151 @@
+{
+  "perfumeName": "Men Panthenol EXTRA",
+  "brand": "Panthenol EXTRA",
+  "description": "Men by Panthenol EXTRA is a Oriental Woody fragrance for men. Top notes are Dry Wood, Exotic Fruits and Flowers; middle note is Chocolate; base notes are Amber, Oriental notes and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75539.jpg",
+  "rating": 4.67,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Dry Wood",
+      "Exotic Fruits",
+      "Flowers"
+    ],
+    "heartNotes": [
+      "Chocolate"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Oriental notes",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Aqua Allegoria Forte Mandarine Basilic"
+    },
+    {
+      "name": "Lattafa Perfumes Qaed Al Fursan"
+    },
+    {
+      "name": "Dior Hypnotic Poison"
+    },
+    {
+      "name": "Comme des Garcons Odeur 53"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Le Monde Gourmand Chai Épicé"
+    },
+    {
+      "name": "Mind Games Double Attack"
+    },
+    {
+      "name": "Imaginary Authors Untamable"
+    },
+    {
+      "name": "Toskovat' Amaretto In The Melting Room"
+    },
+    {
+      "name": "Monotheme Venezia Lime"
+    },
+    {
+      "name": "Maison Martin Margiela Autumn Vibes"
+    },
+    {
+      "name": "Strangers Parfumerie Cherry Amaretto"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eau des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Eau des Baux",
+      "brand": "L'Occitane en Provence"
+    },
+    {
+      "name": "Rehab",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Encens Suave",
+      "brand": "Matiere Premiere"
+    },
+    {
+      "name": "Molecule 01 + Iris",
+      "brand": "Escentric Molecules"
+    },
+    {
+      "name": "Rose 31",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Parisian Musc",
+      "brand": "Matiere Premiere"
+    },
+    {
+      "name": "1922 by J.M. Keune",
+      "brand": "Keune"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "212 Heroes for Her Collector Edition",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Spicebomb Extreme",
+      "brand": "Viktor Rolf"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 4,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 6,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 87.5,
+    "spring": 37.5,
+    "summer": 12.5,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 75.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 6,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,133 @@
+{
+  "perfumeName": "Ginger e Jasmine Derbe",
+  "brand": "Derbe",
+  "description": "Ginger e Jasmine by Derbe is a fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37280.jpg",
+  "rating": 4.11,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Grecia Rosa Extrait"
+    },
+    {
+      "name": "Coach Coach Blue"
+    },
+    {
+      "name": "Ramon Monegal Next To Me"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "d'Annam Pomelo Oolong"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Kayali Fragrances Fleur Majesty Rose Royale | 31"
+    },
+    {
+      "name": "Parfum d'Empire Un Bel Amour D’été"
+    },
+    {
+      "name": "Bath & Body Works Milk Bar Birthday Cake"
+    },
+    {
+      "name": "PARIS CORNER Khair Pistachio"
+    },
+    {
+      "name": "Hiram Green Slowdive"
+    },
+    {
+      "name": "ÄRIÂZ Rizz"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Toy Boy",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Aqua Allegoria Herba Fresca",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Sì Intense",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "L'Eau d'Issey Pure",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Idôle",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "The One",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 62.5,
+    "spring": 62.5,
+    "summer": 37.5,
+    "fall": 87.5,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 5,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

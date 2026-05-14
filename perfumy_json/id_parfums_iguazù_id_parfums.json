@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Iguazù ID Parfums",
+  "brand": "ID Parfums",
+  "description": "Iguazù by ID Parfums is a Woody Spicy fragrance for men. The nose behind this fragrance is Claire Chambert. Top notes are Cardamom, Mandarin Orange and Bergamot; middle notes are Ginger, Coriander and Iris; base notes are Vetiver and Australian Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25785.jpg",
+  "rating": 4.11,
+  "ratingCount": 37,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Mandarin Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Ginger",
+      "Coriander",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Australian Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "BDK Parfums Tubereuse Imperiale"
+    },
+    {
+      "name": "Philosophy Snow Angel"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    },
+    {
+      "name": "Van Cleef & Arpels Orchidée Vanille"
+    },
+    {
+      "name": "Aquolina Pink Sugar Red Velvet"
+    },
+    {
+      "name": "Ledda 20 Bourbon Brûlée"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ilaya",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Vertige",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Ame Toscane",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "So Elixir",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Madras",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Voile d'Ambre",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Secrets de Volupte",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Comme une Evidence",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Andalucia Sensuelle",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Eclat Eternel",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Rose Absolue",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Naturelle",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Vanille Noire",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Tendre Jasmin",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Ame Toscane Renaissance",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Autour de Minuit",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Frey",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "BLV Pour Homme",
+      "brand": "Bvlgari"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 4,
+    "moderate": 8,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 30.0,
+    "spring": 90.0,
+    "summer": 60.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 8,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

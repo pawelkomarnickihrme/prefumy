@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Palmeiras Jequiti",
+  "brand": "Jequiti",
+  "description": "Palmeiras by Jequiti is a Aromatic fragrance for men. Palmeiras was launched in 2020. Top notes are Bergamot, Lavender and Sage; middle notes are Geranium, Aromatic Notes and Dihydromyrcenol; base notes are Coumarin, Amber and Cashmeran.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72759.jpg",
+  "rating": 3.17,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lavender",
+      "Sage"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Aromatic Notes",
+      "Dihydromyrcenol"
+    ],
+    "baseNotes": [
+      "Coumarin",
+      "Amber",
+      "Cashmeran"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ahmed Al Maghribi Summer Oud"
+    },
+    {
+      "name": "Toskovat' Born Screaming"
+    },
+    {
+      "name": "Guerlain Rose Barbare"
+    },
+    {
+      "name": "Lattafa Perfumes Oudain"
+    },
+    {
+      "name": "Bortnikoff Spanish Honey"
+    },
+    {
+      "name": "Montblanc Femme Individuelle"
+    },
+    {
+      "name": "Sol de Janeiro Summer é Amor"
+    },
+    {
+      "name": "Nest Wild Poppy"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "DS&Durga I Don’t Know What"
+    },
+    {
+      "name": "Rasasi Hawas for Him"
+    },
+    {
+      "name": "Panier des Sens Precious Jasmine"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Animale for Men",
+      "brand": "Animale"
+    },
+    {
+      "name": "Homem Especiarias",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Sagaz",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Verum",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Styletto",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "015",
+      "brand": "Avon"
+    },
+    {
+      "name": "Aire",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Homem",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Essence",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Cor.Agio",
+      "brand": "Natura"
+    },
+    {
+      "name": "Quasar Brave",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Homem Dom",
+      "brand": "Natura"
+    },
+    {
+      "name": "Quasar 2019",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Homem Tato",
+      "brand": "Natura"
+    },
+    {
+      "name": "Black Essential Hot",
+      "brand": "Avon"
+    },
+    {
+      "name": "Malbec Black",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Paco Rabanne Pour Homme",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Arbo",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Botafogo F R",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Corvette Night Drive",
+      "brand": "Agua de Cheiro"
+    },
+    {
+      "name": "Aire Altitude",
+      "brand": "Jequiti"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

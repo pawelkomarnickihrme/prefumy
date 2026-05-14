@@ -1,0 +1,256 @@
+{
+  "perfumeName": "FeHom Hayari Parfums",
+  "brand": "Hayari Parfums",
+  "description": "FeHom by Hayari Parfums is a Oriental Floral fragrance for women and men. FeHom was launched in 2015. Top notes are Juniper Berries, Cardamom and Bergamot; middle notes are Sandalwood, Grasse Rose and Freesia; base notes are Amber, Vanilla and Benzoin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30467.jpg",
+  "rating": 4.02,
+  "ratingCount": 124,
+  "notes": {
+    "topNotes": [
+      "Juniper Berries",
+      "Cardamom",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Sandalwood",
+      "Grasse Rose",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla",
+      "Benzoin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Infinite Beauty Little Black Dress"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Flirt"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Atralia Absolute Chill"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Risala Elite Aroosat Al Arab"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Bottega Veneta",
+      "brand": "Bottega Veneta"
+    },
+    {
+      "name": "Sunshine Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Noir Pour Femme",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Memoir Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Velvet Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Ambre 114",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Narciso Poudree",
+      "brand": "Narciso Rodriguez"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Indochine 25",
+      "brand": "Pierre Guillaume Paris"
+    },
+    {
+      "name": "Ambre Ceruleen",
+      "brand": "Pierre Guillaume Paris"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Voyage sur la route des Epices",
+      "brand": "La Sultane de Saba"
+    },
+    {
+      "name": "Paris Izmir",
+      "brand": "Carven"
+    },
+    {
+      "name": "Tango",
+      "brand": "Masque Milano"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Irae",
+      "brand": "V Canto"
+    },
+    {
+      "name": "Fabulous Marudhai",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Amber Elixir Night",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Or Intemporel",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Coromandel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 3,
+    "moderate": 11,
+    "longLasting": 31,
+    "eternal": 14,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 8,
+    "unisex": 27,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 3,
+    "fair": 13,
+    "goodQuality": 7,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 86.6667,
+    "spring": 37.7778,
+    "summer": 15.5556,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 68.8889,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 32,
+    "strong": 19,
+    "enormous": 27,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "It is a gorgeous, deep, soft, juicy fragrance. It is very prominent but in the best possible way, magic in the bottle. All notes dance in perfect harmony, although the Ambre plays a leading role in this masterpiece. It's like a scarf you wrap around yourself and dive into.",
+    "Love love love. Very Ambre Sultan, with herbal nuances, but different herbs this time. I'm usually not a huge juniper berry fan but here it works really nicely - just like in Ambre sultan with just the right amount of herbs. The herbs are different yes, but the oomphy honeyed resinous true amber plus the soft herbs beneath really create a similar effect.",
+    "Ambercloud I agree! But definitely NOT unisex at all imo. Very feminine, pouderroomy-boudoir. Juniper berries were not that prominent on my skin.",
+    "• Juniper berries should be on a top of all listed notes. • Amber is sweet and powdery, everything is fine, but this strong spruce an pine needle scent that comes from juniper berries and cardamom is so prominent that made this fragrance very specific and strange for a very long lasting time. • If you like juniper berries and conifers, this amber and freesia fragrance is for you.",
+    "This one should be called AMBER CLOUD Perfectly unisex it surrounds you with softest creamy Amber fog Really reminds me of Coromandel / Terra Rossa with Amber instead of Patchouli",
+    "از سری رز هایاری شامل رز، زعفران، عنبر و وانیل ----------- Scent & Qualiy: 6/10 Longevity: 7/10 Sillage: 7/10 Creativity & Uniqueness: 6/10 Affordability: 3/10 ----------- Overall: 5.8/10",
+    "FEHOM is a very, very weird scent. First of all - juniper berries! I don't think I've tried any perfume where this note is so strong. It's herbal, it's bitter and it feels extremely dry and in all honesty it's not wearable. There is also something sharply green, I could swear there is galbanum. Heart part is a bit more calm as the sandalwood and amber hit in for me. Cardamon also gives a really nice warmness. The cold and bitter opening still lingers making this a bit scratchy, both parts are so different yet perfumeur has tried to put them all together. But maybe it's just my skin. Drydown is the same old sandalwood-amber duet - nice and pleasant. Like with other perfumes by \"Hayari Parfums\" this has a really nice silage, though not as loud. Longevity is good 8 hours.",
+    "FEHOM is a very, very weird scent. First of all - juniper berries! I don't think I've tried any perfume where this note is so strong. It's herbal, it's bitter and it feels extremely dry and in all honesty it's not wearable. There is also something sharply green, I could swear there is galbanum. Heart part is a bit more calm as the sandalwood and amber hit in for me. Cardamon also gives a really nice warmness. The cold and bitter opening still lingers making this a bit scratchy, both parts are so different yet perfumeur has tried to put them all together. But maybe it's just my skin. Drydown is the same old sandalwood-amber duet - nice and pleasant. Like with other perfumes by \"Hayari Parfums\" this has a really nice silage, though not as loud. Longevity is good 8 hours.",
+    "It is a gorgeous, deep, soft, juicy fragrance. It is very prominent but in the best possible way, magic in the bottle. All notes dance in perfect harmony, although the Ambre plays a leading role in this masterpiece. It's like a scarf you wrap around yourself and dive into.",
+    "This one should be called AMBER CLOUD Perfectly unisex it surrounds you with softest creamy Amber fog Really reminds me of Coromandel / Terra Rossa with Amber instead of Patchouli"
+  ]
+}

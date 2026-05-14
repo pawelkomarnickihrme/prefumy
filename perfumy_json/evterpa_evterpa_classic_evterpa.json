@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Evterpa Classic Evterpa",
+  "brand": "Evterpa",
+  "description": "Evterpa Classic by Evterpa is a Floral fragrance for women. Top notes are Hyacinth, Peony and Freesia; middle notes are Jasmine, Magnolia and Rose; base notes are Sandalwood, White Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36378.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Hyacinth",
+      "Peony",
+      "Freesia"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Magnolia",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "White Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Maison Crivelli Patchouli Magnetik"
+    },
+    {
+      "name": "d'Annam Monsoon Tea"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Nettare di Sole"
+    },
+    {
+      "name": "Courrèges Slogan"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Parfums de Marly Valaya"
+    },
+    {
+      "name": "Afnan Rare Reef"
+    },
+    {
+      "name": "Areej Le Doré Oud Luwak II"
+    },
+    {
+      "name": "Juliette Has A Gun Juliette"
+    },
+    {
+      "name": "Le Labo Aldehyde 44 Dallas"
+    },
+    {
+      "name": "Jo Malone London Blackberry & Bay"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Miss Soprani",
+      "brand": "Luciano Soprani"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

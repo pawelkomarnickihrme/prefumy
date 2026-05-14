@@ -1,0 +1,180 @@
+{
+  "perfumeName": "Perseus Parfums Sophiste",
+  "brand": "Parfums Sophiste",
+  "description": "Perseus by Parfums Sophiste is a fragrance for men. Perseus was launched in 2013.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.23512.jpg",
+  "rating": 4.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zimaya Zahir Gold"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Afnan 9am pour Femme"
+    },
+    {
+      "name": "Lush Lord of Misrule Body Spray"
+    },
+    {
+      "name": "Clive Christian Matsukita"
+    },
+    {
+      "name": "Victoria's Secret Body by Victoria 2002"
+    },
+    {
+      "name": "Omnia Profumi Platino"
+    },
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    },
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vibrant Scent",
+      "brand": "M.INT"
+    },
+    {
+      "name": "Pohadka",
+      "brand": "Ys-Uzac"
+    },
+    {
+      "name": "Bergamote 22",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Preparation Parfumee",
+      "brand": "Andree Putman"
+    },
+    {
+      "name": "La Danza delle Libellule",
+      "brand": "Nobile 1942"
+    },
+    {
+      "name": "Comme des Garcons 2 Man",
+      "brand": "Comme des Garcons"
+    },
+    {
+      "name": "Aedes de Venustas Eau de Parfum",
+      "brand": "Aedes de Venustas"
+    },
+    {
+      "name": "Sensual Orchid",
+      "brand": "Laurent Mazzone Parfums"
+    },
+    {
+      "name": "Cuir Velours",
+      "brand": "Naomi Goodsir"
+    },
+    {
+      "name": "Dries Van Noten par Frederic Malle",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Iris Nazarena",
+      "brand": "Aedes de Venustas"
+    },
+    {
+      "name": "Tumultu",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Hard Leather",
+      "brand": "Laurent Mazzone Parfums"
+    },
+    {
+      "name": "Or du Serail",
+      "brand": "Naomi Goodsir"
+    },
+    {
+      "name": "Palissandre d'Or",
+      "brand": "Aedes de Venustas"
+    },
+    {
+      "name": "Vanille Benjoin",
+      "brand": "Affinessence"
+    },
+    {
+      "name": "Cedrè Iris",
+      "brand": "Affinessence"
+    },
+    {
+      "name": "Paradis Lointains",
+      "brand": "Olibere Parfums"
+    },
+    {
+      "name": "Sine Die",
+      "brand": "Laurent Mazzone Parfums"
+    },
+    {
+      "name": "Zeste d'Or",
+      "brand": "Evody Parfums"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 50.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

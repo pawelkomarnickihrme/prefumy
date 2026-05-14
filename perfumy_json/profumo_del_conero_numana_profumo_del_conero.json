@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Numana Profumo del Conero",
+  "brand": "Profumo del Conero",
+  "description": "Numana by Profumo del Conero is a fragrance for women and men. Top notes are Sea Notes, Orange, Grapefruit, Lemon and Bergamot; middle notes are Juniper, Pink Pepper, Cardamom, Geranium and Nutmeg; base notes are Cedar, Patchouli, Sandalwood and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79953.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Sea Notes",
+      "Orange",
+      "Grapefruit",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Juniper",
+      "Pink Pepper",
+      "Cardamom",
+      "Geranium",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli",
+      "Sandalwood",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Cave Sunset Caramel"
+    },
+    {
+      "name": "Mes Bisous Crumble Me Softly"
+    },
+    {
+      "name": "Byredo Reine de Nuit 2019"
+    },
+    {
+      "name": "Heretic Parfum Dirty Vanilla"
+    },
+    {
+      "name": "Burberry London for Men"
+    },
+    {
+      "name": "Heretic Parfum Voodoo Lily"
+    },
+    {
+      "name": "Floraïku Sand and Skin"
+    },
+    {
+      "name": "Chambre52 Tobacco Memories"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Initio Parfums Prives High Frequency"
+    },
+    {
+      "name": "Jul et Mad Paris Aqua Sextius"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

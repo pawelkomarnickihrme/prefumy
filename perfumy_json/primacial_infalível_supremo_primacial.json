@@ -1,0 +1,229 @@
+{
+  "perfumeName": "Infalível Supremo Primacial",
+  "brand": "Primacial",
+  "description": "Infalível Supremo by Primacial is a Leather fragrance for men. Infalível Supremo was launched in 2023. Top notes are Mandarin Orange, Apricot and Bergamot; middle notes are Patchouli, Caramel and Tonka Bean; base notes are Vetiver, Amber and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93709.jpg",
+  "rating": 3.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Apricot",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Caramel",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Amber",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Snif Gentle Reminder"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Elie Saab Le Parfum in White"
+    },
+    {
+      "name": "Snif Hazel Split"
+    },
+    {
+      "name": "Bohoboco Coffee White Flowers"
+    },
+    {
+      "name": "Al Wataniah Khayaali"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Oud Satin Mood"
+    },
+    {
+      "name": "LR Pseudonym"
+    },
+    {
+      "name": "Elie Saab Le Parfum Royal"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum Reserve Privée"
+    },
+    {
+      "name": "Miguel Matos Electric Dreams"
+    },
+    {
+      "name": "Prada Luna Rossa Black"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Essencial Ato",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Essence",
+      "brand": "Natura"
+    },
+    {
+      "name": "Caribbean",
+      "brand": "Nuancielo"
+    },
+    {
+      "name": "Olympéa Flora",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Boss The Scent Elixir For Her",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Floratta Romance de Verão",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Fervo Intenso",
+      "brand": "Granado"
+    },
+    {
+      "name": "Homem Dom",
+      "brand": "Natura"
+    },
+    {
+      "name": "Una Blush",
+      "brand": "Natura"
+    },
+    {
+      "name": "Lily Lumière",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Scandal Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Scandal Pour Homme",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Shameless",
+      "brand": "Alkemia Perfumes"
+    },
+    {
+      "name": "Boss Bitch",
+      "brand": "Aaron Terence Hughes"
+    },
+    {
+      "name": "Gay Diversion",
+      "brand": "Evyan"
+    },
+    {
+      "name": "Pussy",
+      "brand": "Rammstein"
+    },
+    {
+      "name": "Chivalrous Bastard",
+      "brand": "Eauk"
+    },
+    {
+      "name": "Neandertal Them",
+      "brand": "Neandertal"
+    },
+    {
+      "name": "Pride Edition Man",
+      "brand": "Bruno Banani"
+    },
+    {
+      "name": "Kokain",
+      "brand": "Rammstein"
+    },
+    {
+      "name": "Fetish Spank",
+      "brand": "Opus Oils"
+    },
+    {
+      "name": "I am Trash Les Fleurs du Dechet",
+      "brand": "Etat Libre d Orange"
+    },
+    {
+      "name": "Holy Shit",
+      "brand": "Pekji"
+    },
+    {
+      "name": "Kiss My Ass AngelOrazioPregoni",
+      "brand": "O Driu"
+    },
+    {
+      "name": "Drugs",
+      "brand": "Victorine"
+    },
+    {
+      "name": "Horny Cow",
+      "brand": "Cowshed"
+    },
+    {
+      "name": "Death and Decay",
+      "brand": "Lush"
+    },
+    {
+      "name": "Elvira s Zombie",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "Afraid of the Dark Ode de Vampyre",
+      "brand": "Opus Oils"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 25.0,
+    "summer": 0.0,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

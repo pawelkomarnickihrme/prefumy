@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Moon Light Luxury Scent",
+  "brand": "Luxury Scent",
+  "description": "Moon Light by Luxury Scent is a fragrance for women. Top notes are Orange Blossom, Bergamot and Almond; middle notes are Jasmine, Cacao, Rose and Orris; base notes are Cashmere Wood, Sandalwood, Musk and Tonka.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96341.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Bergamot",
+      "Almond"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Cacao",
+      "Rose",
+      "Orris"
+    ],
+    "baseNotes": [
+      "Cashmere Wood",
+      "Sandalwood",
+      "Musk",
+      "Tonka"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Snif Rose Era"
+    },
+    {
+      "name": "Le Labo The Noir 29"
+    },
+    {
+      "name": "John Varvatos Artisan Acqua"
+    },
+    {
+      "name": "Nasomatto Nudiflorum"
+    },
+    {
+      "name": "Heretic Parfum Midnight Toker 2025"
+    },
+    {
+      "name": "French Avenue Royal Blend Bourbon"
+    },
+    {
+      "name": "Karl Lagerfeld Bois de Yuzu"
+    },
+    {
+      "name": "Valentino Valentino Donna Born in Roma Ivory"
+    },
+    {
+      "name": "Kenzo Flower Ikebana"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Night Vision Eau de Parfum"
+    },
+    {
+      "name": "Lancôme Idôle Aura"
+    },
+    {
+      "name": "Burberry Goddess"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "A sweet scent, floral with some sweetness. Very smooth."
+  ]
+}

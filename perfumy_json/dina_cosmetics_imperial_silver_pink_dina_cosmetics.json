@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Imperial Silver Pink Dina Cosmetics",
+  "brand": "Dina Cosmetics",
+  "description": "Imperial Silver Pink by Dina Cosmetics is a Floral Fruity fragrance for women. Top notes are Raspberry, Mandarin Orange and Fruity Notes; middle note is Floral Notes; base notes are Musk and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20665.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Mandarin Orange",
+      "Fruity Notes"
+    ],
+    "heartNotes": [
+      "Floral Notes"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Alhambra Jorge di Profumo Aqua"
+    },
+    {
+      "name": "Initio Parfums Prives Addictive Vibration"
+    },
+    {
+      "name": "Afnan Historic Sahara"
+    },
+    {
+      "name": "Sorce 2 AM in Lafayette"
+    },
+    {
+      "name": "Sorce The Cookie Party"
+    },
+    {
+      "name": "Frapin Isle of Man"
+    },
+    {
+      "name": "Fragrance World Aqua de Classic"
+    },
+    {
+      "name": "Muscent Purple Star"
+    },
+    {
+      "name": "Jean Patou Patou For Ever"
+    },
+    {
+      "name": "Lattafa Perfumes Nebras Elixir"
+    },
+    {
+      "name": "Angelos Créations Olfactives Yloud-Yloud"
+    },
+    {
+      "name": "Maison Crivelli Hibiscus Mahajád"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Wood for Her",
+      "brand": "DSQUARED2"
+    },
+    {
+      "name": "Pink Friday",
+      "brand": "Nicki Minaj"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

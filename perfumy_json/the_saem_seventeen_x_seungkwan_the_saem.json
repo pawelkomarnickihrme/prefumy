@@ -1,0 +1,100 @@
+{
+  "perfumeName": "Seventeen X Seungkwan The SAEM",
+  "brand": "The SAEM",
+  "description": "Seventeen X Seungkwan by The SAEM is a Oriental Floral fragrance for men. Seventeen X Seungkwan was launched in 2018. Top notes are Grapefruit, Mandarin Orange and Black Currant; middle notes are Rose, Iris and Orange Blossom; base notes are Amber and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70215.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Mandarin Orange",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Iris",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Caviar Bergamot"
+    },
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Sarah Baker Perfumes Pastel Rumours"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "PARIS CORNER Tiramisu Speculoos"
+    },
+    {
+      "name": "Hilde Soliani Latte Freddo"
+    },
+    {
+      "name": "Francesca Bianchi The Code of Emotion"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue pour Homme"
+    },
+    {
+      "name": "Guerlain Habit Rouge Parfum"
+    },
+    {
+      "name": "Dior Sauvage"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle"
+    },
+    {
+      "name": "Guerlain Mon Guerlain Eau de Parfum Intense"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

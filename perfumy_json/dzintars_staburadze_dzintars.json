@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Staburadze Dzintars",
+  "brand": "Dzintars",
+  "description": "Staburadze by Dzintars is a Floral Green fragrance for women. Staburadze was launched in 1970. Top notes are Lily of the Valley and Bergamot; middle notes are Lilac, Hyacinth and Vetiver; base notes are Galbanum, Musk and Ambergris.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83407.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lily of the Valley",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lilac",
+      "Hyacinth",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Galbanum",
+      "Musk",
+      "Ambergris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hugo Boss Boss Bottled Beyond"
+    },
+    {
+      "name": "Zara (Leather Fever)"
+    },
+    {
+      "name": "Tocca Cleopatra"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud"
+    },
+    {
+      "name": "PARIS CORNER Khair Peach Delulu"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Snif Me"
+    },
+    {
+      "name": "Fragrance World John Gustav Homme Le Parfum"
+    },
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    },
+    {
+      "name": "Zara Gourmand Coffee"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Meza Vejs Lesnoj veter",
+      "brand": "Dzintars"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Olympus Afrodite Yes! Cosmetics",
+  "brand": "Yes! Cosmetics",
+  "description": "Olympus Afrodite by Yes! Cosmetics is a Floral Woody Musk fragrance for women. Olympus Afrodite was launched in 2018. Top notes are Bergamot, Peach and Cassis; middle notes are Rose, Jasmine and Magnolia; base notes are Patchouli, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68832.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Peach",
+      "Cassis"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Crivelli Hibiscus Mahajád"
+    },
+    {
+      "name": "Fine'ry. Smoke & Leather"
+    },
+    {
+      "name": "PARIS CORNER Mango Jugoso"
+    },
+    {
+      "name": "Twist Red Velvet No.4"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Cobalt Parfum Electrique"
+    },
+    {
+      "name": "Maison Crivelli Oud Cadenza"
+    },
+    {
+      "name": "Maison Francis Kurkdjian L'Homme À la Rose"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent Private Accord"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Tous"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Uomo"
+    },
+    {
+      "name": "Khadlaj Perfumes Lé Prestige Royal"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "La Nuit Tresor",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

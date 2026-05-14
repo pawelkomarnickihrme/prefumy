@@ -1,0 +1,198 @@
+{
+  "perfumeName": "Naked Hint",
+  "brand": "Hint",
+  "description": "Naked by Hint is a fragrance for women and men. This is a new fragrance. Naked was launched in 2024. Top notes are Bergamot, Orange and Pear; middle notes are Tuberose, Rose and Spices; base notes are Sandalwood, Patchouli, Oud and Guaiac Wood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93290.jpg",
+  "rating": 4.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Orange",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Rose",
+      "Spices"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Oud",
+      "Guaiac Wood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lush The Comforter"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Henry Rose Windows Down"
+    },
+    {
+      "name": "Aesop Above Us, Steorra"
+    },
+    {
+      "name": "Aramis New West for Him"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Van De Zotte Polder"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Bouquet | 27 Eau de Parfum"
+    },
+    {
+      "name": "Ard Al Zaafaran Oud 24 Hours"
+    },
+    {
+      "name": "Lattafa Perfumes Yara"
+    },
+    {
+      "name": "Afnan 9pm"
+    },
+    {
+      "name": "PARIS CORNER Soothing Zephyr"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Alpha",
+      "brand": "HMNS"
+    },
+    {
+      "name": "Farhampton",
+      "brand": "HMNS"
+    },
+    {
+      "name": "Pure Musc For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "L’Homme Idéal",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Oud Satin Mood",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Ambre Nuit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mercedes Benz Club Black Eau de Toilette",
+      "brand": "Mercedes-Benz"
+    },
+    {
+      "name": "Prada L'Homme Intense",
+      "brand": "Prada"
+    },
+    {
+      "name": "Barakkat Gentle Gold",
+      "brand": "Fragrance World"
+    },
+    {
+      "name": "White Musk L'Eau",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "Minouet",
+      "brand": "SAFF & Co."
+    },
+    {
+      "name": "Vanilla | 28",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Holy Peony",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Coffee Break",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Thé Yulong",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "More Than Words",
+      "brand": "Xerjoff"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

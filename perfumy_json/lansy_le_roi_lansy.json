@@ -1,0 +1,142 @@
+{
+  "perfumeName": "LE ROI LANSY",
+  "brand": "LANSY",
+  "description": "LE ROI by LANSY is a Oriental Spicy fragrance for women and men. LE ROI was launched in 2021. Top notes are Lemon, Cinnamon and Cardamom; middle notes are Jasmine, Rose and Pine; base notes are Patchouli, Benzoin, Olibanum and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73931.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Cinnamon",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Rose",
+      "Pine"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Benzoin",
+      "Olibanum",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Oud Minérale (2023)"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Memo Paris African Leather"
+    },
+    {
+      "name": "Haeckels 51° 19’ 9”N / 1° 21’ 30”E"
+    },
+    {
+      "name": "Etat Libre d'Orange You Or Someone Like You"
+    },
+    {
+      "name": "French Avenue NECTARE Extradose"
+    },
+    {
+      "name": "Etat Libre d'Orange Divin'Enfant"
+    },
+    {
+      "name": "Xerjoff Fatal Charme"
+    },
+    {
+      "name": "Burberry My Burberry Black"
+    },
+    {
+      "name": "Lush Fresh As"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "New York Oud",
+      "brand": "Bond No 9"
+    },
+    {
+      "name": "Les Absolus d'Orient Santal Royal",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Davidoff Amber Blend",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Shaghaf Oud",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Moustache Eau de Parfum",
+      "brand": "Rochas"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Coromandel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 33.3333,
+    "summer": 0.0,
+    "fall": 33.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 66.6667,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Citrus Fresco The Perfume Shop",
+  "brand": "The Perfume Shop",
+  "description": "Citrus Fresco by The Perfume Shop is a Citrus fragrance for women and men. Citrus Fresco was launched in 2019. Top notes are Lime and Fruity Notes; middle notes are Geranium, Lavender and Rosemary; base notes are Indian Patchouli, Brazilian Redwood and Labdanum.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66976.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Fruity Notes"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Lavender",
+      "Rosemary"
+    ],
+    "baseNotes": [
+      "Indian Patchouli",
+      "Brazilian Redwood",
+      "Labdanum"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Les Indemodables Immortelle Solaire"
+    },
+    {
+      "name": "Armaf Odyssey Dubai Chocolat"
+    },
+    {
+      "name": "La Serra Binge Eating Vanilla"
+    },
+    {
+      "name": "Outremer Vanille"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Zanzibar"
+    },
+    {
+      "name": "Ex Nihilo Blue Talisman Extrait de Parfum"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Toilette"
+    },
+    {
+      "name": "Parfums de Marly Delina"
+    },
+    {
+      "name": "Juliette Has A Gun Another Oud"
+    },
+    {
+      "name": "Reef Perfumes Reef 33"
+    },
+    {
+      "name": "Creed Absolu Aventus 2025"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Jasmine"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Reveal",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Vaniglia Eau de Parfum",
+      "brand": "Acqua di Parma"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Sunsation Juvena",
+  "brand": "Juvena",
+  "description": "Sunsation by Juvena is a Oriental Floral fragrance for women. Sunsation was launched in 2015. Top notes are Mandarin Orange, Peach and Bergamot; middle notes are Iris, Jasmine and Rose; base notes are Vanilla, Musk, Amber and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.43083.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Peach",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Amber",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "JuvenaNitchevo"
+    },
+    {
+      "name": "JuvenaSarabe"
+    },
+    {
+      "name": "JuvenaLonestar"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Alien Essence Absolue",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Tangier Vanille",
+      "brand": "Aerin"
+    },
+    {
+      "name": "Dahlia Noir",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Private Collection Amber Ylang Ylang",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "L de Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "L'Instant Magic",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Teint de Neige",
+      "brand": "Lorenzo Villoresi"
+    },
+    {
+      "name": "Epic Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Opium Eau de Parfum 2009",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Lolita Lempicka Le Premier Parfum",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    },
+    {
+      "name": "La Petite Robe Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "This is Him",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "Shalimar Souffle de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "La Petite Robe Noire Légère",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Lolita Lempicka L Eau en Blanc",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Lolita Lempicka L Eau en Blanc Edition Perles",
+      "brand": "Lolita Lempicka"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

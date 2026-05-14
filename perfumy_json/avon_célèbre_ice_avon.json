@@ -1,0 +1,218 @@
+{
+  "perfumeName": "Célèbre Ice Avon",
+  "brand": "Avon",
+  "description": "Célèbre Ice by Avon is a Floral Fruity fragrance for women. Célèbre Ice was launched in 2013. Top notes are Grapefruit, Green Notes, Bergamot and Violet Leaf; middle notes are Rose, Freesia and Peach; base notes are Musk, Woody Notes and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22836.jpg",
+  "rating": 3.05,
+  "ratingCount": 128,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Green Notes",
+      "Bergamot",
+      "Violet Leaf"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Freesia",
+      "Peach"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Woody Notes",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Salvador Dali Dali Parfum de Toilette"
+    },
+    {
+      "name": "Fragrance World Barakkat Satin Oud"
+    },
+    {
+      "name": "Afnan Supremacy Not Only Intense"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Toilette"
+    },
+    {
+      "name": "French Avenue Spectre Wraith"
+    },
+    {
+      "name": "Snif Hot Cakes"
+    },
+    {
+      "name": "Initio Parfums Prives Paragon"
+    },
+    {
+      "name": "Initio Parfums Prives Side Effect"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Foresta Magica"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Lalique Amethyst"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Tomorrow",
+      "brand": "Avon"
+    },
+    {
+      "name": "Little Black Dress",
+      "brand": "Avon"
+    },
+    {
+      "name": "Incandessence",
+      "brand": "Avon"
+    },
+    {
+      "name": "Today",
+      "brand": "Avon"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Célèbre",
+      "brand": "Avon"
+    },
+    {
+      "name": "Little Red Dress",
+      "brand": "Avon"
+    },
+    {
+      "name": "Perceive Dew",
+      "brand": "Avon"
+    },
+    {
+      "name": "Passion Dance",
+      "brand": "Avon"
+    },
+    {
+      "name": "Acqua di Gioia",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Premiere Luxe",
+      "brand": "Avon"
+    },
+    {
+      "name": "Parisian Chic",
+      "brand": "Avon"
+    },
+    {
+      "name": "1881",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Treselle",
+      "brand": "Avon"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Rare Pearls",
+      "brand": "Avon"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Always",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Celebre Fresh",
+      "brand": "Avon"
+    },
+    {
+      "name": "Les Saisons Hiver",
+      "brand": "Van Cleef Arpels"
+    },
+    {
+      "name": "Folies de Saisons Fantaisies d Hiver",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Pret a Porter",
+      "brand": "Coty"
+    },
+    {
+      "name": "Roberto Cavalli Eau de Parfum",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Midsummer Woman",
+      "brand": "Oriflame"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 6,
+    "weak": 12,
+    "moderate": 17,
+    "longLasting": 3,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 10,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 5,
+    "goodQuality": 2,
+    "excellentQuality": 3,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 53.5714,
+    "spring": 67.8571,
+    "summer": 58.9286,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 10.7143,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 14,
+    "moderate": 21,
+    "strong": 5,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

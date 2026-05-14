@@ -1,0 +1,96 @@
+{
+  "perfumeName": "Nuage Spicy Evaflor",
+  "brand": "Evaflor",
+  "description": "Nuage Spicy by Evaflor is a fragrance for women. Top notes are Mandarin Orange and Mint; middle note is Peach; base notes are Cedar, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22263.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Peach"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Parfums de Marly Valero"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Tocca Stella"
+    },
+    {
+      "name": "Aaron Terence Hughes Supernova"
+    },
+    {
+      "name": "Massimo Dutti Black Evening"
+    },
+    {
+      "name": "BDK Parfums Oud Abramad"
+    },
+    {
+      "name": "Naomi Goodsir Iris Cendre"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium Over Red"
+    },
+    {
+      "name": "Liz Claiborne Mambo for Men"
+    },
+    {
+      "name": "d'Annam Strawberry Mochi"
+    },
+    {
+      "name": "Atralia Elixir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

@@ -1,0 +1,214 @@
+{
+  "perfumeName": "Follow Me on Everywhere Jean Monnet",
+  "brand": "Jean Monnet",
+  "description": "Follow Me on Everywhere by Jean Monnet is a Floral Fruity fragrance for women and men. Follow Me on Everywhere was launched in 2014. Top notes are Black Currant and Orange; middle notes are Patchouli and Jasmine; base notes are Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.38138.jpg",
+  "rating": 3.82,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [
+      "Black Currant",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sorce Witchery"
+    },
+    {
+      "name": "Marc Jacobs Daisy Eau So Fresh"
+    },
+    {
+      "name": "Lancôme La Nuit Trésor Nude"
+    },
+    {
+      "name": "Alvarez Gómez Agua de Colonia Concentrada Eau Fraîche"
+    },
+    {
+      "name": "Bath & Body Works Rain"
+    },
+    {
+      "name": "MAISON ASRAR Wadi"
+    },
+    {
+      "name": "Amouage Interlude 53 Man"
+    },
+    {
+      "name": "Le Couvent Maison de Parfum Kythnos"
+    },
+    {
+      "name": "Zimaya Sharaf Blend"
+    },
+    {
+      "name": "Killer Oud Midnight Ecstasy"
+    },
+    {
+      "name": "Floraïku Sand and Skin"
+    },
+    {
+      "name": "Lattafa Perfumes Ishq Al Shuyukh Silver"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Only You",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Laguna",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Rose Oud",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Maroussia",
+      "brand": "Slava Zaitsev"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Nina",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Sunshine Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Casmir",
+      "brand": "Chopard"
+    },
+    {
+      "name": "La Belle de Russie",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "So Elixir Purple Eau de Parfum",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Vanderbilt",
+      "brand": "Gloria Vanderbilt"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Boss Orange",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Authentic Maroussia",
+      "brand": "Slava Zaitsev"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Khaltat Night",
+      "brand": "Attar Collection"
+    },
+    {
+      "name": "Cherry",
+      "brand": "Max Philip"
+    },
+    {
+      "name": "Oriens",
+      "brand": "Van Cleef Arpels"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Dolcelisir",
+      "brand": "L Erbolario"
+    },
+    {
+      "name": "Opus XVI Timber",
+      "brand": "Amouage"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 4,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 75.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

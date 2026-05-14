@@ -1,0 +1,256 @@
+{
+  "perfumeName": "Lemon Sorbet Etro",
+  "brand": "Etro",
+  "description": "Lemon Sorbet by Etro is a Aromatic Fougere fragrance for women and men. Lemon Sorbet was launched in 1989. Top notes are Lemon, Petitgrain, Bergamot and Orange; middle notes are Rosemary and Lavender; base notes are Vetiver and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.4813.jpg",
+  "rating": 3.57,
+  "ratingCount": 293,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Petitgrain",
+      "Bergamot",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Rosemary",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Sorce Moon Magic"
+    },
+    {
+      "name": "Phlur Golden Rule"
+    },
+    {
+      "name": "Amouage Jubilation 25 Woman"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Louis Vuitton City Of Stars"
+    },
+    {
+      "name": "Xerjoff La Capitale"
+    },
+    {
+      "name": "Henry Rose Dave"
+    },
+    {
+      "name": "Michael Jordan Jordan Power"
+    },
+    {
+      "name": "Parfums de Marly Eragon"
+    },
+    {
+      "name": "Spiritica Yuzuyakuza"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Etra",
+      "brand": "Etro"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Feminité du Bois",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Un Jardin en Méditerranée",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Aqua Allegoria Herba Fresca",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "L Eau Neuve",
+      "brand": "Lubin"
+    },
+    {
+      "name": "Sol La",
+      "brand": "Reminiscence"
+    },
+    {
+      "name": "Saharienne",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Lemon Meringue",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "Eau Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Blenheim Bouquet",
+      "brand": "Penhaligon s"
+    },
+    {
+      "name": "Cedro di Calabria Calabrian Citron",
+      "brand": "L Erbolario"
+    },
+    {
+      "name": "Eau de Courreges",
+      "brand": "Courreges"
+    },
+    {
+      "name": "Vetiver",
+      "brand": "Carven"
+    },
+    {
+      "name": "untitled",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Loyal To You",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Lemoncello",
+      "brand": "Royal Apothic"
+    },
+    {
+      "name": "Aqua Allegoria Bergamote Calabria",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Eau d Hadrien",
+      "brand": "Goutal"
+    },
+    {
+      "name": "Acqua di Parma Blu Mediterraneo Bergamotto di Calabria",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Snow White Leather",
+      "brand": "Maybach"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 8,
+    "weak": 21,
+    "moderate": 35,
+    "longLasting": 15,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 26,
+    "moreMale": 8,
+    "male": 11,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 4,
+    "overpriced": 10,
+    "fair": 17,
+    "goodQuality": 4,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 2.22222,
+    "spring": 52.2222,
+    "summer": 96.6667,
+    "fall": 21.1111,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 8.88889,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 40,
+    "moderate": 42,
+    "strong": 18,
+    "enormous": 10,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,133 @@
+{
+  "perfumeName": "Men Inside Bi-es",
+  "brand": "Bi-es",
+  "description": "Men Inside by Bi-es is a Oriental Woody fragrance for men. Top notes are Bergamot, Orange and Pepper; middle note is Ylang-Ylang; base note is Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30432.jpg",
+  "rating": 2.89,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Orange",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Imaginary Authors Yesterday Haze"
+    },
+    {
+      "name": "Fragrance World Ameer Al Oud VIP White Oud"
+    },
+    {
+      "name": "Mancera Aoud Lemon Mint"
+    },
+    {
+      "name": "Kenzo Kenzo Jungle L'Elephant"
+    },
+    {
+      "name": "Victoria's Secret Merry Mocha"
+    },
+    {
+      "name": "Oakcha Lemon Cake"
+    },
+    {
+      "name": "Bath & Body Works White Pumpkin & Chai"
+    },
+    {
+      "name": "Bath & Body Works Twilight Woods"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Banana Republic Tobacco & Tonka Bean"
+    },
+    {
+      "name": "Bath & Body Works Country Apple"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "In Red",
+      "brand": "Armand Basi"
+    },
+    {
+      "name": "London for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "L'Eau par Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "L’Homme Idéal",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Allure Homme",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

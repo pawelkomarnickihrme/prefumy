@@ -1,0 +1,140 @@
+{
+  "perfumeName": "Everjet Ode Ona",
+  "brand": "Ode Ona",
+  "description": "Everjet by Ode Ona is a Leather fragrance for women and men. Everjet was launched in 2023. Top notes are Mandarin Orange, Bergamot and Lemon; middle notes are Leather, Lavender and Mimosa; base notes are Frankincense, Cocoa and Labdanum.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101021.jpg",
+  "rating": 3.9,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Leather",
+      "Lavender",
+      "Mimosa"
+    ],
+    "baseNotes": [
+      "Frankincense",
+      "Cocoa",
+      "Labdanum"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Green Irish Tweed"
+    },
+    {
+      "name": "By Kilian Back to Black"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Parfum"
+    },
+    {
+      "name": "Yves Saint Laurent L'Homme"
+    },
+    {
+      "name": "Diane Castel Very Oud"
+    },
+    {
+      "name": "Maison Alhambra Jean Lowe Immortal"
+    },
+    {
+      "name": "Azzaro Wanted"
+    },
+    {
+      "name": "Xerjoff Deified Tony Iommi Parfum"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Kerosene Broken Theories"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Carte Blanche",
+      "brand": "Ode Ona"
+    },
+    {
+      "name": "Dawn Earth",
+      "brand": "Ode Ona"
+    },
+    {
+      "name": "Moonkissed Rhapsody",
+      "brand": "Ode Ona"
+    },
+    {
+      "name": "Acne Studios",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Eden Bond",
+      "brand": "Ode Ona"
+    },
+    {
+      "name": "Tuscan Leather",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "L'Eau Papier",
+      "brand": "Diptyque"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 4,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 5,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

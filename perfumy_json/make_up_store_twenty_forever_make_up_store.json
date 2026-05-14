@@ -1,0 +1,165 @@
+{
+  "perfumeName": "Twenty Forever Make Up Store",
+  "brand": "Make Up Store",
+  "description": "Twenty Forever by Make Up Store is a Floral Woody Musk fragrance for women. Top notes are Bergamot, Black Currant and Freesia; middle notes are Apple Blossom, Rose and White Orchid; base notes are Musk, Sandalowood and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26432.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Black Currant",
+      "Freesia"
+    ],
+    "heartNotes": [
+      "Apple Blossom",
+      "Rose",
+      "White Orchid"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalowood",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Viktor&Rolf Spicebomb Dark Leather"
+    },
+    {
+      "name": "Le Falconé Perfumes Symphony Melody"
+    },
+    {
+      "name": "Natura Essencial Atrai"
+    },
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Armaf Odyssey Mandarin Sky"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 God of Fire"
+    },
+    {
+      "name": "Amouage Opus V – Woods Symphony"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "Louis Vuitton Les Sables Roses"
+    },
+    {
+      "name": "Sorce Strings of Light in the Forest"
+    },
+    {
+      "name": "Aesop Above Us, Steorra"
+    },
+    {
+      "name": "Philosophy Amazing Grace Snow Globe"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eau Duelle Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Narciso Rodriguez for Her Eau de Parfum",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    },
+    {
+      "name": "Molecule 01",
+      "brand": "Escentric Molecules"
+    },
+    {
+      "name": "Coco Noir",
+      "brand": "Chanel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Escada Moon Sparkle",
+      "brand": "Escada"
+    },
+    {
+      "name": "Skin Petals",
+      "brand": "Illuminum"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

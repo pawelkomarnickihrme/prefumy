@@ -1,0 +1,129 @@
+{
+  "perfumeName": "odosman brume orpin",
+  "brand": "brume orpin",
+  "description": "odosman by brume orpin is a Woody Aromatic fragrance for women and men. The nose behind this fragrance is Leslie Gauthier. Top notes are Violet Leaf, Bay Leaf and Pepper; middle notes are Iris, Egyptian Jasmine and Leather; base notes are Mineral notes, Labdanum and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101132.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Violet Leaf",
+      "Bay Leaf",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Egyptian Jasmine",
+      "Leather"
+    ],
+    "baseNotes": [
+      "Mineral notes",
+      "Labdanum",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Francis Kurkdjian Oud Satin Mood"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Zefiro"
+    },
+    {
+      "name": "Armaf King"
+    },
+    {
+      "name": "Anna Sui Violet Vibe"
+    },
+    {
+      "name": "Dossier Citrus Tea"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Juliette Has A Gun Not A Perfume"
+    },
+    {
+      "name": "Moth and Rabbit Perfumes The Colour of Pomegranate"
+    },
+    {
+      "name": "Francesca Bianchi Once Upon a Time"
+    },
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    },
+    {
+      "name": "Akro Glow"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Theor",
+      "brand": "brume orpin"
+    },
+    {
+      "name": "cade",
+      "brand": "brume orpin"
+    },
+    {
+      "name": "oratoa",
+      "brand": "brume orpin"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

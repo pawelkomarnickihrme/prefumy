@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Energy Edeniste",
+  "brand": "Edeniste",
+  "description": "Energy by Edeniste is a fragrance for women and men. Energy was launched in 2022. Energy was created by Aurélien Guichard and Jérôme di Marino. Top notes are Bergamot, Grapefruit and Lemon; middle notes are Ginger, Jasmine and Rose; base notes are Musk, Cedar and Amber. A reviving musky woody citrus. A refreshing splash of citruses from Italy, infused with the energizing essences of peppery bergamot and regenerative grapefruit, boosted with zingy ginger absolute from Ethiopia. As bright and empowering as a tall dewy glass of freshly squeezed juice. Get up and glow.Top Notes: Bergamot oil, Grapefruit oil, Lemon Middle Notes: Ginger co2, Jasmine, Rose Base Notes: Musk, Cedarwood, Oriental",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75440.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Grapefruit",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Ginger",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedar",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Strangers Parfumerie Cherry Amaretto"
+    },
+    {
+      "name": "Lush Ectoplasm"
+    },
+    {
+      "name": "Atralia Sugar Mallow"
+    },
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Rayhaan Lion"
+    },
+    {
+      "name": "Dior Vanilla Diorama"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gioia"
+    },
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Pound Cake"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Voyage"
+    },
+    {
+      "name": "d'Annam Pomelo Oolong"
+    },
+    {
+      "name": "Banana Republic Dark Cherry & Amber"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

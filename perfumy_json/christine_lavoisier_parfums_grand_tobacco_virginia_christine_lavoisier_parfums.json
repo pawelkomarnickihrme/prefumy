@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Grand Tobacco Virginia Christine Lavoisier Parfums",
+  "brand": "Christine Lavoisier Parfums",
+  "description": "Grand Tobacco Virginia by Christine Lavoisier Parfums is a Oriental fragrance for men. Top notes are Bergamot, Mandarin Orange, Rhubarb and Cardamom; middle notes are Nutmeg and Tonka Bean; base notes are Patchouli, Amber, Chocolate and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26941.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Mandarin Orange",
+      "Rhubarb",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amber",
+      "Chocolate",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Ebony Wood"
+    },
+    {
+      "name": "Parfums de Marly Greenley"
+    },
+    {
+      "name": "BDK Parfums Wood Jasmin"
+    },
+    {
+      "name": "Commodity Milk"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Dark Leather"
+    },
+    {
+      "name": "Le Falconé Perfumes Symphony Melody"
+    },
+    {
+      "name": "Natura Essencial Atrai"
+    },
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Armaf Odyssey Mandarin Sky"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 God of Fire"
+    },
+    {
+      "name": "Amouage Opus V – Woods Symphony"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

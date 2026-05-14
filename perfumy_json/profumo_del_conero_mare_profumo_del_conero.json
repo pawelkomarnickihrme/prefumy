@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Mare Profumo del Conero",
+  "brand": "Profumo del Conero",
+  "description": "Mare by Profumo del Conero is a fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79951.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dolce&Gabbana Light Blue Eau Intense Pour Homme"
+    },
+    {
+      "name": "Carolina Herrera Cedar Chic"
+    },
+    {
+      "name": "Clive Christian Jump Up And Kiss Me Hedonistic (2021)"
+    },
+    {
+      "name": "Issey Miyake Nuit d'Issey Polaris"
+    },
+    {
+      "name": "Xerjoff More Than Words"
+    },
+    {
+      "name": "Montale Honey Aoud"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Sonia Sieff Rendez-Vous!"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Donna"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "SweDoft Cambodian Oud"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Roma Uomo",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Ebony Wood",
+      "brand": "Zara"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 20.0,
+    "summer": 100.0,
+    "fall": 20.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

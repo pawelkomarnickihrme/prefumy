@@ -1,0 +1,207 @@
+{
+  "perfumeName": "Prestige Regalien",
+  "brand": "Regalien",
+  "description": "Prestige by Regalien is a fragrance for women and men. Prestige was launched in 2018. Prestige was created by MG Gulcicek and Firmenich. Top notes are Lemon, Bergamot, Cloves, Orange and Galbanum; middle notes are Rose, Jasmine, Ylang-Ylang and Gardenia; base notes are Vanilla, Oakmoss, Labdanum, Patchouli, Amber and Tolu Balsam. Grand and monumental… A mossy bittersweet beauty evoking the intersection where classic and modern meet.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69357.jpg",
+  "rating": 3.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Bergamot",
+      "Cloves",
+      "Orange",
+      "Galbanum"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Ylang-Ylang",
+      "Gardenia"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Oakmoss",
+      "Labdanum",
+      "Patchouli",
+      "Amber",
+      "Tolu Balsam"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Etat Libre d'Orange Tilda Swinton Like This"
+    },
+    {
+      "name": "Arabiyat Prestige Mahd Al Dhahab"
+    },
+    {
+      "name": "Kenzo Flower by Kenzo"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Initio Parfums Prives Blessed Baraka"
+    },
+    {
+      "name": "Juliette Has A Gun Musc Invisible"
+    },
+    {
+      "name": "Mancera Cedrat Boise"
+    },
+    {
+      "name": "Ralph Lauren Polo Blue"
+    },
+    {
+      "name": "Chloé Nomade Nuit d’Egypte"
+    },
+    {
+      "name": "Creation Lamis Everyone"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Her Confession"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Sir",
+      "brand": "Irisch Moos"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Velvet Rose & Oud",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Javanese Patchouli",
+      "brand": "Ermenegildo Zegna"
+    },
+    {
+      "name": "Encre Noire Sport",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Bel Ami Vetiver",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Bentley For Men Absolute",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Patchouli Nosy Be",
+      "brand": "Perris Monte Carlo"
+    },
+    {
+      "name": "Cuir Cuba Intense",
+      "brand": "Nicolai Parfumeur Createur"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Blessed Baraka",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Bel Ambre",
+      "brand": "Jacques Fath"
+    },
+    {
+      "name": "Craquelè",
+      "brand": "The Merchant of Venice"
+    },
+    {
+      "name": "Voyage d'Hermes Parfum",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Side Effect",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Polo",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Elysium Pour Homme Parfum Cologne",
+      "brand": "Roja Dove"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 2,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 75.0,
+    "summer": 75.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

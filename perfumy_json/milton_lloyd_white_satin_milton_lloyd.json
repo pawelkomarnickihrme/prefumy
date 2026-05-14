@@ -1,0 +1,221 @@
+{
+  "perfumeName": "White Satin Milton Lloyd",
+  "brand": "Milton Lloyd",
+  "description": "White Satin by Milton Lloyd is a Floral fragrance for women. Top notes are Bergamot and Grapefruit; middle notes are Jasmine, Lily-of-the-Valley, Rose, Tuberose, Geranium, Violet and Cherry Blossom; base notes are Amber, Cedar, Patchouli and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24023.jpg",
+  "rating": 3.78,
+  "ratingCount": 36,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Lily-of-the-Valley",
+      "Rose",
+      "Tuberose",
+      "Geranium",
+      "Violet",
+      "Cherry Blossom"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Cedar",
+      "Patchouli",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rayhaan Tiger"
+    },
+    {
+      "name": "Merit Retrospect"
+    },
+    {
+      "name": "Burberry My Burberry Blush"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Armaf Club de Nuit Precieux I"
+    },
+    {
+      "name": "Dior Sauvage Eau Forte"
+    },
+    {
+      "name": "Orto Parisi Boccanera"
+    },
+    {
+      "name": "Zara Cocoa Bliss"
+    },
+    {
+      "name": "Louis Vuitton Sur la Route"
+    },
+    {
+      "name": "Al-Rehab Spanish Vanilla Concentrated Perfume Oil"
+    },
+    {
+      "name": "SpongeBob Squarepants SpongeBob"
+    },
+    {
+      "name": "Victoria's Secret Glazed Vanilla & Dreamy"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vanderbilt",
+      "brand": "Gloria Vanderbilt"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Maroussia",
+      "brand": "Slava Zaitsev"
+    },
+    {
+      "name": "Tea Rose",
+      "brand": "Perfumer's Workshop"
+    },
+    {
+      "name": "Chanel N°19",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Aromatics Elixir",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Insolence",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Beautiful",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "4711 Original Eau de Cologne",
+      "brand": "4711"
+    },
+    {
+      "name": "Lace",
+      "brand": "Yardley"
+    },
+    {
+      "name": "Eau du Soir",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Midnight Poison",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "White Satin",
+      "brand": "Fine Fragrances Cosmetics"
+    },
+    {
+      "name": "White Satin",
+      "brand": "Yardley"
+    },
+    {
+      "name": "Chanel No 5 Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Lace",
+      "brand": "Milton Lloyd"
+    },
+    {
+      "name": "Charlie",
+      "brand": "Revlon"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 6,
+    "longLasting": 5,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 3,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 70.0,
+    "summer": 40.0,
+    "fall": 60.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 5,
+    "strong": 14,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

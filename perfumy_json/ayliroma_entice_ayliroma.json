@@ -1,0 +1,136 @@
+{
+  "perfumeName": "Entice Ayliroma",
+  "brand": "Ayliroma",
+  "description": "Entice by Ayliroma is a Leather fragrance for women and men. Entice was launched in 2019. The nose behind this fragrance is Ali Habibi. Top notes are Green Notes, Red Apple, Grapefruit and Lavender; middle notes are Clove, Patchouli, Leather, Rose and Jasmine; base notes are Vanilla, Musk, Moss and Woodsy Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55953.jpg",
+  "rating": 3.8,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Green Notes",
+      "Red Apple",
+      "Grapefruit",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Clove",
+      "Patchouli",
+      "Leather",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Moss",
+      "Woodsy Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jousset Parfums Pink Saffron"
+    },
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Louis Vuitton Matière Noire"
+    },
+    {
+      "name": "Zara Ancestral Papyrus"
+    },
+    {
+      "name": "Etat Libre d'Orange Tilda Swinton Like This"
+    },
+    {
+      "name": "Arabiyat Prestige Mahd Al Dhahab"
+    },
+    {
+      "name": "Kenzo Flower by Kenzo"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Initio Parfums Prives Blessed Baraka"
+    },
+    {
+      "name": "Juliette Has A Gun Musc Invisible"
+    },
+    {
+      "name": "Mancera Cedrat Boise"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Persianality",
+      "brand": "Ayliroma"
+    },
+    {
+      "name": "Sherlock Holmes",
+      "brand": "Ayliroma"
+    },
+    {
+      "name": "Sea Symphony",
+      "brand": "Ayliroma"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 7,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 85.7143,
+    "spring": 28.5714,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 14.2857,
+    "night": 57.1429,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 4,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

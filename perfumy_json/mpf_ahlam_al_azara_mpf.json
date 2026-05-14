@@ -1,0 +1,196 @@
+{
+  "perfumeName": "Ahlam Al Azara MPF",
+  "brand": "MPF",
+  "description": "Ahlam Al Azara by MPF is a Floral Fruity fragrance for women. Top notes are Citruses and Tropical Fruits; middle notes are Mimosa, Gardenia and White Rose; base note is White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25188.jpg",
+  "rating": 3.69,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Citruses",
+      "Tropical Fruits"
+    ],
+    "heartNotes": [
+      "Mimosa",
+      "Gardenia",
+      "White Rose"
+    ],
+    "baseNotes": [
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Alhambra Minérale"
+    },
+    {
+      "name": "Tauer Perfumes 05 Incense Extreme"
+    },
+    {
+      "name": "Gulf Orchid Sweet Heaven Ice"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Bath & Body Works Midnight Addiction"
+    },
+    {
+      "name": "Matiere Premiere Santal Austral"
+    },
+    {
+      "name": "Ajmal Jewel Of Kimberly"
+    },
+    {
+      "name": "BDK Parfums 312 Saint-Honoré"
+    },
+    {
+      "name": "Grimoire Parfums Nephilim"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Qaed Al Fursan"
+    },
+    {
+      "name": "Thomas Kosmala Nº4 Neon"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lyric Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Epic Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Fate Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Five O'Clock Au Gingembre",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Jeux de Peau",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Alien Sunessence Edition Limitee 2011 Or d'Ambre",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Honour Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "La Tulipe",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Creation 1984",
+      "brand": "Ted Lapidus"
+    },
+    {
+      "name": "Gardénia",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Prada",
+      "brand": "Prada"
+    },
+    {
+      "name": "The One for Men",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Jubilation 25 Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Sarrasins",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "4711 Original Eau de Cologne",
+      "brand": "4711"
+    },
+    {
+      "name": "1804",
+      "brand": "Histoires de Parfums"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

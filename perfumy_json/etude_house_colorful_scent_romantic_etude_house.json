@@ -1,0 +1,107 @@
+{
+  "perfumeName": "Colorful Scent Romantic Etude House",
+  "brand": "Etude House",
+  "description": "Colorful Scent Romantic by Etude House is a Floral fragrance for women. Colorful Scent Romantic was launched in 2016. Top notes are Rose and Geranium; middle notes are White Rose, Magnolia and Gardenia; base notes are Musk and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72027.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Geranium"
+    ],
+    "heartNotes": [
+      "White Rose",
+      "Magnolia",
+      "Gardenia"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Origine Paris O6è"
+    },
+    {
+      "name": "Lattafa Perfumes Peace & Love"
+    },
+    {
+      "name": "Amouage Guidance"
+    },
+    {
+      "name": "ŌURTE CRISPY PORN"
+    },
+    {
+      "name": "Phlur Caramel Skin"
+    },
+    {
+      "name": "PARIS CORNER Oud Satin"
+    },
+    {
+      "name": "Frederic Malle Acne Studios"
+    },
+    {
+      "name": "Al-Rehab Spanish Vanilla Concentrated Perfume Oil"
+    },
+    {
+      "name": "Lattafa Perfumes King Of Arabia"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Guess Guess By Marciano"
+    },
+    {
+      "name": "Christian Audigier Ed Hardy Love & Luck"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

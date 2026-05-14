@@ -1,0 +1,224 @@
+{
+  "perfumeName": "Milky Coco Marcoccia",
+  "brand": "Marcoccia",
+  "description": "Milky Coco by Marcoccia is a fragrance for women and men. The nose behind this fragrance is Andrea Marcoccia. Top notes are Coconut, Caramel and Pink Pepper; middle notes are Coconut Milk, Rose and Jasmine; base notes are Vanilla and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91801.jpg",
+  "rating": 3.14,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Coconut",
+      "Caramel",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Coconut Milk",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Brunello Cucinelli Brunello Cucinelli Pour Homme"
+    },
+    {
+      "name": "Jil Sander Earth"
+    },
+    {
+      "name": "Naomi Goodsir Bois d'Ascese"
+    },
+    {
+      "name": "Byredo Bal d'Afrique Absolu"
+    },
+    {
+      "name": "Casati Purple"
+    },
+    {
+      "name": "Nishane Shem"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud Azraq"
+    },
+    {
+      "name": "Xerjoff Goetheplatz (Frankfurt Exclusive)"
+    },
+    {
+      "name": "Jo Malone London Yuzu Zest Cologne"
+    },
+    {
+      "name": "Zara Fashionably London"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "Initio Parfums Prives Side Effect"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Creme Brûlée",
+      "brand": "Theodoros Kalotinis"
+    },
+    {
+      "name": "Yum Boujee Marshmallow | 81",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Escapade Gourmande",
+      "brand": "Maison Mataha"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Queen of Silk",
+      "brand": "Creed"
+    },
+    {
+      "name": "Coach Love Eau de Parfum",
+      "brand": "Coach"
+    },
+    {
+      "name": "Marshmallow Blush",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Fame",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Delina Exclusif",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Vanilla Haze",
+      "brand": "Fugazzi"
+    },
+    {
+      "name": "Cheirosa '71",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Tihota",
+      "brand": "Indult"
+    },
+    {
+      "name": "Amorous Intense",
+      "brand": "Navitus Parfums"
+    },
+    {
+      "name": "Cloud Pink",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Ambrosia Imperiale",
+      "brand": "Navitus Parfums"
+    },
+    {
+      "name": "Melon Kiss",
+      "brand": "Navitus Parfums"
+    },
+    {
+      "name": "Coco Vanille",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Mayar Cherry Intense",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Rockstud Noir",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Alba Chiara",
+      "brand": "Eolie Parfums"
+    },
+    {
+      "name": "Dallachai",
+      "brand": "Montale"
+    },
+    {
+      "name": "Makai",
+      "brand": "Amaranthvs"
+    },
+    {
+      "name": "Sogno In Rosso",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Putain des Palaces",
+      "brand": "Etat Libre d Orange"
+    },
+    {
+      "name": "Vanilla Powder",
+      "brand": "Matiere Premiere"
+    },
+    {
+      "name": "Sweet Dream",
+      "brand": "Walter Maiorano Parfums"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 3,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 5,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

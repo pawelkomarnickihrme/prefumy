@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Baby Essence Etnia",
+  "brand": "Etnia",
+  "description": "Baby Essence by Etnia is a Floral fragrance for women and men. Baby Essence was launched during the 2020's. Top notes are Bergamot, Sicilian Orange and Brazilian Rosewood; middle notes are Sunflower, Chamomile and Rose; base notes are Iris, Vanilla, White Peach and Powdery Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91616.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Sicilian Orange",
+      "Brazilian Rosewood"
+    ],
+    "heartNotes": [
+      "Sunflower",
+      "Chamomile",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Iris",
+      "Vanilla",
+      "White Peach",
+      "Powdery Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Fragrance World ALLURE COUTURE"
+    },
+    {
+      "name": "Lush Cardamom Coffee"
+    },
+    {
+      "name": "Roja Dove Parfum De La Nuit"
+    },
+    {
+      "name": "Lattafa Perfumes Shahd"
+    },
+    {
+      "name": "Fragrance Du Bois Rude Oud"
+    },
+    {
+      "name": "Khadlaj Perfumes Lé Prestige Empress"
+    },
+    {
+      "name": "Assaf Miss Arrogate"
+    },
+    {
+      "name": "Floral Street Black Lotus"
+    },
+    {
+      "name": "Teo Cabanel Je Ne Sais Quoi"
+    },
+    {
+      "name": "Dior J'adore L'Or (2023)"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Royal Copenhagen 1775 Classic For Men"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

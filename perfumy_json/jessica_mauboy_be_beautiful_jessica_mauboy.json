@@ -1,0 +1,231 @@
+{
+  "perfumeName": "Be Beautiful Jessica Mauboy",
+  "brand": "Jessica Mauboy",
+  "description": "Be Beautiful by Jessica Mauboy is a Floral Aquatic fragrance for women. Be Beautiful was launched in 2015. Top notes are Green Apple, Water Notes and Cucumber; middle notes are Floral Notes, Water Lily, Frangipani, Cyclamen and Magnolia; base notes are Musk, White Amber and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35016.jpg",
+  "rating": 3.82,
+  "ratingCount": 38,
+  "notes": {
+    "topNotes": [
+      "Green Apple",
+      "Water Notes",
+      "Cucumber"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Water Lily",
+      "Frangipani",
+      "Cyclamen",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Musk",
+      "White Amber",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Skylar Double Dates"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Juliette Has A Gun Vanilla Vibes"
+    },
+    {
+      "name": "Marc-Antoine Barrois Ganymede"
+    },
+    {
+      "name": "Guerlain Champs Elysees Eau de Toilette"
+    },
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Dior Fahrenheit 32"
+    },
+    {
+      "name": "Orto Parisi Boccanera"
+    },
+    {
+      "name": "Heretic Parfum Poltergeist"
+    },
+    {
+      "name": "PARIS CORNER December Vanilla"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Marshmallow"
+    },
+    {
+      "name": "John Varvatos John Varvatos XX Elixir"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Rebelle",
+      "brand": "Rihanna"
+    },
+    {
+      "name": "Reb'l Fleur",
+      "brand": "Rihanna"
+    },
+    {
+      "name": "Fame",
+      "brand": "Lady Gaga"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Ari",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Meow",
+      "brand": "Katy Perry"
+    },
+    {
+      "name": "Heat",
+      "brand": "Beyoncé"
+    },
+    {
+      "name": "Lovely",
+      "brand": "Sarah Jessica Parker"
+    },
+    {
+      "name": "Curious",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Fancy",
+      "brand": "Jessica Simpson"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Killer Queen",
+      "brand": "Katy Perry"
+    },
+    {
+      "name": "Princess",
+      "brand": "Vera Wang"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "White Musk",
+      "brand": "Jovan"
+    },
+    {
+      "name": "Live Luxe",
+      "brand": "Jennifer Lopez"
+    },
+    {
+      "name": "Burberry Brit",
+      "brand": "Burberry"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "DKNY Be Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Pure Lightness",
+      "brand": "Adidas"
+    },
+    {
+      "name": "DKNY Love from New York for Women",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Anarchy For Her",
+      "brand": "AXE"
+    },
+    {
+      "name": "D G Anthology L Imperatrice 3",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Bye Bye Blues",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Sunflowers",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Acqua di Gioia",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Spring Reign",
+      "brand": "Katy Perry"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 6,
+    "moderate": 11,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 47.0588,
+    "summer": 100.0,
+    "fall": 5.88235,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 88.2353,
+    "night": 5.88235,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 14,
+    "strong": 1,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

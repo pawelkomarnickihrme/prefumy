@@ -1,0 +1,220 @@
+{
+  "perfumeName": "Pure Homme Franck Olivier",
+  "brand": "Franck Olivier",
+  "description": "Pure Homme by Franck Olivier is a Woody fragrance for men. Pure Homme was launched in 2022. Top notes are Bergamot, Italian Mandarin and Ginger; middle notes are Guatemalan Cardamom and Nutmeg; base notes are White Cedar Extract, Oakmoss and White Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77019.jpg",
+  "rating": 3.65,
+  "ratingCount": 34,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Italian Mandarin",
+      "Ginger"
+    ],
+    "heartNotes": [
+      "Guatemalan Cardamom",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "White Cedar Extract",
+      "Oakmoss",
+      "White Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rabanne Fame"
+    },
+    {
+      "name": "DedCool Xtra Milk"
+    },
+    {
+      "name": "Kayali Fragrances Musk 12"
+    },
+    {
+      "name": ".Oddity Delulu"
+    },
+    {
+      "name": "French Avenue Essence de Blanc"
+    },
+    {
+      "name": "Al Haramain Perfumes Amber Oud Gold Edition"
+    },
+    {
+      "name": "Hilde Soliani Drink Cocco"
+    },
+    {
+      "name": "Salvatore Ferragamo F by Ferragamo Black"
+    },
+    {
+      "name": "Henry Rose Dave"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Nasomatto Fantomas"
+    },
+    {
+      "name": "Xyrena Scam (The First Unscented Perfume)"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Turathi Blue",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Jean Lowe Immortal",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Hawas for Him",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Eau de Passion Men",
+      "brand": "Franck Olivier"
+    },
+    {
+      "name": "9pm",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Boss The Scent For Him Magnetic",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Private Club for Men",
+      "brand": "Mauboussin"
+    },
+    {
+      "name": "Santal 33",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Prada L'Homme",
+      "brand": "Prada"
+    },
+    {
+      "name": "Guerlain Homme Eau de Parfum (2016)",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Acqua di Giò Profondo Parfum",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Chrome",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Regatta",
+      "brand": "Faconnable"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Artisan Pure",
+      "brand": "John Varvatos"
+    },
+    {
+      "name": "Passenger Cruise for Men",
+      "brand": "S T Dupont"
+    },
+    {
+      "name": "Essential",
+      "brand": "Lacoste Fragrances"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 4,
+    "moderate": 8,
+    "longLasting": 7,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 7,
+    "male": 14,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 9,
+    "excellentQuality": 10,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 10.5263,
+    "spring": 100.0,
+    "summer": 68.4211,
+    "fall": 63.1579,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 78.9474,
+    "night": 47.3684,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 13,
+    "strong": 5,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

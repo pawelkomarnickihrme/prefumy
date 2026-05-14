@@ -1,0 +1,244 @@
+{
+  "perfumeName": "Marte Concentree Battistoni",
+  "brand": "Battistoni",
+  "description": "Marte Concentree by Battistoni is a Woody Aromatic fragrance for men. Top notes are Geranium, Petitgrain, Bergamot, Rosemary, Artemisia and Basil; middle notes are Carnation, Pepper, Coriander and Jasmine; base notes are Bourbon Vetiver, Atlas Cedar and Brazilian Rosewood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27287.jpg",
+  "rating": 4.12,
+  "ratingCount": 69,
+  "notes": {
+    "topNotes": [
+      "Geranium",
+      "Petitgrain",
+      "Bergamot",
+      "Rosemary",
+      "Artemisia",
+      "Basil"
+    ],
+    "heartNotes": [
+      "Carnation",
+      "Pepper",
+      "Coriander",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Bourbon Vetiver",
+      "Atlas Cedar",
+      "Brazilian Rosewood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "French Avenue Grecia Rosa Extrait"
+    },
+    {
+      "name": "Coach Coach Blue"
+    },
+    {
+      "name": "Ramon Monegal Next To Me"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "d'Annam Pomelo Oolong"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Kayali Fragrances Fleur Majesty Rose Royale | 31"
+    },
+    {
+      "name": "Parfum d'Empire Un Bel Amour D’été"
+    },
+    {
+      "name": "Bath & Body Works Milk Bar Birthday Cake"
+    },
+    {
+      "name": "PARIS CORNER Khair Pistachio"
+    },
+    {
+      "name": "Hiram Green Slowdive"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Zino Davidoff",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Eau Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Quorum",
+      "brand": "Antonio Puig"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Gentleman (1974)",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Habit Rouge Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Aramis",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Vetiver",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Declaration",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Arrogance Pour Homme",
+      "brand": "Arrogance"
+    },
+    {
+      "name": "Antaeus",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Tsar",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "One Man Show",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Opium Pour Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Egoiste",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Giorgio for Men",
+      "brand": "Giorgio Beverly Hills"
+    },
+    {
+      "name": "Cacharel pour L'Homme",
+      "brand": "Cacharel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Massimo Dutti",
+      "brand": "Massimo Dutti"
+    },
+    {
+      "name": "Macerato Aromatico per Uomo al Legno Guajaco",
+      "brand": "I Coloniali"
+    },
+    {
+      "name": "Carlo Corinto",
+      "brand": "Carlo Corinto"
+    },
+    {
+      "name": "Armani Eau Pour Homme",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Armani Eau Pour Homme new",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Acqua di Parma Colonia",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Sareef",
+      "brand": "Kajal"
+    },
+    {
+      "name": "Original",
+      "brand": "Denim"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 18,
+    "longLasting": 11,
+    "eternal": 5,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 4,
+    "male": 25,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 5,
+    "goodQuality": 13,
+    "excellentQuality": 9,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 64.5161,
+    "spring": 80.6452,
+    "summer": 58.0645,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 87.0968,
+    "night": 67.7419,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 20,
+    "strong": 12,
+    "enormous": 6,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Review of Battistoni Roma Marte EDT (regular version, not the concentree version). Unfortunately there is not a dedicated page on Fragrantica for the regular version, so I write here. Opens green and bitter with citrus notes upfront. It immediatly gives a classic vibe. Opening is like a blend of Grey Flannel and Armani Pour Homme.Then it gets more and more soapy and ends quite musky and close to the skin. Performance is below average. Armani PH, Dior Eau Sauvage EDT and Capucci PH are much stronger.",
+    "I have the straight up Marte version (not concentree but it doesn't have it's own page, I've heard it smells basically the same). It's very much in the same vein as Versace L'Homme but a a bit more herbal and zero sweetness.",
+    "Update. A Swiss online shop has 75ml tester bottles. Mine came with caps. I couldn't resist the USD 20 price. The juice is a marvelous Time Machine. Someone over 50 or really 60 will recognize the authenticity. Yet I would like to smell this on a 20 year old today so I'm determined to find one willing to wear this and give him a bottle. Maybe some kid who likes the original Sauvage EDT could find a way in.",
+    "Tangy aromatic barbershop cologne. I have the concentre. Very masculine, bracing, and sexy. When I was a boy 50 years ago this is what a captivating man would smell like. 83% and it displays oomph and good materials. One could suspect that it is not IFRA compliant.",
+    "Marte (EDT) is a true juggernaut of Italian distinction, dry, bitter, herbal, spicy, just sensational. The geranium and carnation notes are the real stand outs here, however. Of course I am smitten, are among two of my favorites in any classic aromatic as they pull a fragrance in two complementary directions but somehow create a synergy that almost feels effervescent on the skin. This is only further elevated by an overarching rosewood imparting an old world elegance. Likewise, the geranium crossfades into vetiver, which isalso one of my favorite 'chord' progressions. Also, further into the dry down, there seems to be fresh tobacco leaves in the sun and a visit to a cedar sauna, getting smokier and drier down to the base. What a terrific development, and we are discussing a more recent formulation (as evident from the long list of ingredients listing potential allergens; hi oakmoss and treemoss!). Also, can we talk about this bottle? Pure art.",
+    "A true gem. Can see a smoker's 1990 black Mercedes SL500 and this is the smell inside that. In the same kind of vibe of Arrogance Pour Homme, the original one, but with less lemon and more bitter herbs, very very dry and bitter. Old school, manly elegance at its best. The bottle is a work of art.",
+    "I finally got my hands on this unique gem! If you're into old school, classically masculine, aromatic scents (like me) then this is one fragrance you can't miss. Think Antaeus, Aramis, Xeryus, Quorum, Paco Rabanne, Lauder Men and other similar structured scents and you'll get a general idea of Marte's scent profile. Longevity and sillage are at par with the pre-formulation classics, and this is the regular EDT I'm reviewing...Can only imagine how the concentree flanker would perform. That's next on my list. Whoever chose the name Marte (Mars) knew what he was doing. Get it/Sample it and thank me later!",
+    "Why there isn't a proper review of this fragrance yet?This edt is an absolute classic!It has a very aromatic vibe all around in it and is so much powerful!I can say that has some makeup smell somewhere in it(20 years before Dior homme)and it is masculine as the most classic colognes like Eau Sauvage or Monsieur de Givenchy!Get the Concentree version if you can!Highly suggested!",
+    "this perfume is my father signature its remind me of my father.",
+    "Marte (EDT) is a true juggernaut of Italian distinction, dry, bitter, herbal, spicy, just sensational. The geranium and carnation notes are the real stand outs here, however. Of course I am smitten, are among two of my favorites in any classic aromatic as they pull a fragrance in two complementary directions but somehow create a synergy that almost feels effervescent on the skin. This is only further elevated by an overarching rosewood imparting an old world elegance. Likewise, the geranium crossfades into vetiver, which isalso one of my favorite 'chord' progressions. Also, further into the dry down, there seems to be fresh tobacco leaves in the sun and a visit to a cedar sauna, getting smokier and drier down to the base. What a terrific development, and we are discussing a more recent formulation (as evident from the long list of ingredients listing potential allergens; hi oakmoss and treemoss!). Also, can we talk about this bottle? Pure art.",
+    "I finally got my hands on this unique gem! If you're into old school, classically masculine, aromatic scents (like me) then this is one fragrance you can't miss. Think Antaeus, Aramis, Xeryus, Quorum, Paco Rabanne, Lauder Men and other similar structured scents and you'll get a general idea of Marte's scent profile. Longevity and sillage are at par with the pre-formulation classics, and this is the regular EDT I'm reviewing...Can only imagine how the concentree flanker would perform. That's next on my list. Whoever chose the name Marte (Mars) knew what he was doing. Get it/Sample it and thank me later!",
+    "Why there isn't a proper review of this fragrance yet?This edt is an absolute classic!It has a very aromatic vibe all around in it and is so much powerful!I can say that has some makeup smell somewhere in it(20 years before Dior homme)and it is masculine as the most classic colognes like Eau Sauvage or Monsieur de Givenchy!Get the Concentree version if you can!Highly suggested!",
+    "Tangy aromatic barbershop cologne. I have the concentre. Very masculine, bracing, and sexy. When I was a boy 50 years ago this is what a captivating man would smell like. 83% and it displays oomph and good materials. One could suspect that it is not IFRA compliant.",
+    "this perfume is my father signature its remind me of my father."
+  ]
+}

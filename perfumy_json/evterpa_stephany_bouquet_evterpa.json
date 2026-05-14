@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Stephany Bouquet Evterpa",
+  "brand": "Evterpa",
+  "description": "Stephany Bouquet by Evterpa is a Floral fragrance for women. Top notes are Gardenia, Jasmine, Citruses, Bergamot, Ylang-Ylang and Blueberry; middle notes are Lotus, Black Orchid, Fruity Notes and Spicy Notes; base notes are Vanilla, Sandalwood, Chocolate, Patchouli and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36386.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Gardenia",
+      "Jasmine",
+      "Citruses",
+      "Bergamot",
+      "Ylang-Ylang",
+      "Blueberry"
+    ],
+    "heartNotes": [
+      "Lotus",
+      "Black Orchid",
+      "Fruity Notes",
+      "Spicy Notes"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood",
+      "Chocolate",
+      "Patchouli",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hermès Terre d'Hermes Eau Tres Fraiche"
+    },
+    {
+      "name": "Parfums de Marly Delina Exclusif"
+    },
+    {
+      "name": "Avon Honey Bee"
+    },
+    {
+      "name": "Nusuk Al Mukhtalif Signature"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '76"
+    },
+    {
+      "name": "Le Labo Gaiac 10 Tokyo"
+    },
+    {
+      "name": "The Dua Brand Dua Boy"
+    },
+    {
+      "name": "Coty Emeraude"
+    },
+    {
+      "name": "Byredo Black Saffron"
+    },
+    {
+      "name": "Atyab Al Marshoud Marshoud 4 White"
+    },
+    {
+      "name": "Avon Christian Lacroix Rouge"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

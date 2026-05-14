@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Game, Set & Match NOMKAMO",
+  "brand": "NOMKAMO",
+  "description": "Game, Set & Match by NOMKAMO is a Citrus Aromatic fragrance for women and men. This is a new fragrance. Game, Set & Match was launched in 2024. Top notes are Green Grass, Lime and Bergamot; middle note is Watermelon; base note is White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93636.jpg",
+  "rating": 4.5,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Green Grass",
+      "Lime",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Watermelon"
+    ],
+    "baseNotes": [
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Francis Kurkdjian Oud Satin Mood"
+    },
+    {
+      "name": "LR Pseudonym"
+    },
+    {
+      "name": "Elie Saab Le Parfum Royal"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum Reserve Privée"
+    },
+    {
+      "name": "Miguel Matos Electric Dreams"
+    },
+    {
+      "name": "Prada Luna Rossa Black"
+    },
+    {
+      "name": "Initio Parfums Prives Musk Therapy"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Lush Time of the Season"
+    },
+    {
+      "name": "Parfums de Marly Cassili"
+    },
+    {
+      "name": "Theodoros Kalotinis Coffee Addict"
+    },
+    {
+      "name": "Xerjoff P.33"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vacation mood",
+      "brand": "NOMKAMO"
+    },
+    {
+      "name": "Femme fatale",
+      "brand": "NOMKAMO"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 60.0,
+    "summer": 80.0,
+    "fall": 60.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

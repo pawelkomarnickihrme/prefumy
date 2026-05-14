@@ -1,0 +1,199 @@
+{
+  "perfumeName": "110 Degrees Emper",
+  "brand": "Emper",
+  "description": "110 Degrees by Emper is a Aromatic Fougere fragrance for men. Top notes are Peppermint, Mint, Lemon, Mandarin Orange and Cardamom; middle notes are Geranium, Nutmeg, Lavender and Sea Notes; base notes are Vetiver and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22156.jpg",
+  "rating": 3.79,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Peppermint",
+      "Mint",
+      "Lemon",
+      "Mandarin Orange",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Nutmeg",
+      "Lavender",
+      "Sea Notes"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Dior Homme Intense 2011"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Vanilla Dunes"
+    },
+    {
+      "name": "Mugler Womanity"
+    },
+    {
+      "name": "Gucci Guilty Pour Homme"
+    },
+    {
+      "name": "Mugler Angel Nova"
+    },
+    {
+      "name": "Lattafa Perfumes Opulent Dubai"
+    },
+    {
+      "name": "Ariana Grande Cloud"
+    },
+    {
+      "name": "El Ganso Bravo Monsieur"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion Intense"
+    },
+    {
+      "name": "Clive Christian Timeless"
+    },
+    {
+      "name": "Overose White Cashew"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Touch for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Lalique White",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Silver Shade",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Encre Noire Sport",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Encre Noire A L'Extreme",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Royal Blend Vintage",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Guess 1981 Los Angeles Men",
+      "brand": "Guess"
+    },
+    {
+      "name": "K by Dolce & Gabbana Eau de Parfum",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Royal Blend Bourbon",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Maahir Black Edition",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Tabac",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Eternal Oud",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Exclusif Tabac",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "The One for Men Eau de Parfum",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Afro Leather",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Masa",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Vintage Radio",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "La Collection d'antiquités 1505",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Maahir Legacy",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 6,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 28.5714,
+    "spring": 100.0,
+    "summer": 57.1429,
+    "fall": 14.2857,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 28.5714,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 10,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

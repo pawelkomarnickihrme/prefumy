@@ -1,0 +1,143 @@
+{
+  "perfumeName": "John Pocket Parfum",
+  "brand": "Pocket Parfum",
+  "description": "John by Pocket Parfum is a Woody fragrance for men. John was launched in 2020. Top notes are Spicy Notes, Lavender, Green Notes, Grapefruit and Bergamot; middle notes are Ginger, Gardenia, Violet and Sage; base notes are Labdanum, Sandalwood, Musk, Guaiac Wood, Vetiver and Incense.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79612.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Spicy Notes",
+      "Lavender",
+      "Green Notes",
+      "Grapefruit",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Ginger",
+      "Gardenia",
+      "Violet",
+      "Sage"
+    ],
+    "baseNotes": [
+      "Labdanum",
+      "Sandalwood",
+      "Musk",
+      "Guaiac Wood",
+      "Vetiver",
+      "Incense"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Memo Paris Shams Oud"
+    },
+    {
+      "name": "Fugazzi Fugazzi Parfum 1"
+    },
+    {
+      "name": "Gissah La Luna"
+    },
+    {
+      "name": "Burberry Goddess Intense"
+    },
+    {
+      "name": "For Me by Gold Apple Mesmerize Me"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighra'a"
+    },
+    {
+      "name": "By Kilian Love Don't Be Shy"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighraa"
+    },
+    {
+      "name": "Aurora Scents Atmosphere"
+    },
+    {
+      "name": "Davidoff Cool Water Reborn for Her"
+    },
+    {
+      "name": "Atkinsons Gold Fair In Mayfair"
+    },
+    {
+      "name": "Le Monde Gourmand Chai Épicé"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Blue Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Zaad",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Arbo",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Lemon Vanilla & Wood",
+      "brand": "In The Box"
+    },
+    {
+      "name": "Hadi",
+      "brand": "Pocket Parfum"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 75.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

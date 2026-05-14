@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Signature X Western Valley Avenue London",
+  "brand": "Western Valley Avenue London",
+  "description": "Signature X by Western Valley Avenue London is a Oriental Fougere fragrance for men. Top notes are Bergamot, Pink Pepper, Lemon and Nutmeg; middle notes are Cardamom, Juniper and Saffron; base notes are Amber, Cedar, Incense, Leather, Oakmoss, Musk, Myrrh, Agarwood (Oud), Patchouli, Sandalwood, Tonka Bean and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.40048.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Pink Pepper",
+      "Lemon",
+      "Nutmeg"
+    ],
+    "heartNotes": [
+      "Cardamom",
+      "Juniper",
+      "Saffron"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Cedar",
+      "Incense",
+      "Leather",
+      "Oakmoss",
+      "Musk",
+      "Myrrh",
+      "Agarwood (Oud)",
+      "Patchouli",
+      "Sandalwood",
+      "Tonka Bean",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Atelier des Ors Villa Primerose"
+    },
+    {
+      "name": "Guerlain Cuir Intense"
+    },
+    {
+      "name": "Xerjoff Deified Tony Iommi Parfum"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Montana Montana Black Edition"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Creed Delphinus"
+    },
+    {
+      "name": "Guerlain Insolence Eau de Parfum"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

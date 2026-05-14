@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Wave Givago",
+  "brand": "Givago",
+  "description": "Wave by Givago is a Aromatic Fougere fragrance for women and men. Wave was launched in 2021. Top note is Bergamot; middle notes are Lavender, Sichuan Pepper, Star Anise and Nutmeg; base notes are Ambroxan and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77115.jpg",
+  "rating": 3.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Sichuan Pepper",
+      "Star Anise",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Viktor&Rolf Flowerbomb Nectar"
+    },
+    {
+      "name": "Al Haramain Perfumes Amber Oud Aqua Dubai"
+    },
+    {
+      "name": "BellaVita Goat Man"
+    },
+    {
+      "name": "Cartier Santos de Cartier"
+    },
+    {
+      "name": "Ellis Brooklyn Myth"
+    },
+    {
+      "name": "Armaf Hunter Men"
+    },
+    {
+      "name": "Versace Crystal Noir"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Diptyque Orphéon Eau de Parfum"
+    },
+    {
+      "name": "Cave Sunset Caramel"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Sauvage Eau de Parfum",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

@@ -1,0 +1,112 @@
+{
+  "perfumeName": "BKE Sport Limited Edition Green Tru Western",
+  "brand": "Tru Western",
+  "description": "BKE Sport Limited Edition Green by Tru Western is a Aromatic Fougere fragrance for men. BKE Sport Limited Edition Green was launched in 2013. Top notes are Lime, Lavender and Pear; middle notes are Sage, Green Notes, Black Pepper and Water Notes; base notes are Cedar, Leather and Cypress.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21079.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Lavender",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Sage",
+      "Green Notes",
+      "Black Pepper",
+      "Water Notes"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Leather",
+      "Cypress"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hugo Boss Boss Bottled Beyond"
+    },
+    {
+      "name": "Diptyque Opsis"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Me Espresso"
+    },
+    {
+      "name": "Zara Incense Sunset"
+    },
+    {
+      "name": "Guerlain Rose Nacree du Desert"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "Jacomo Jacomo de Jacomo"
+    },
+    {
+      "name": "Adam Levine Adam Levine for Women"
+    },
+    {
+      "name": "Oud Factory Katana"
+    },
+    {
+      "name": "Initio Parfums Prives Musk Therapy"
+    },
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    },
+    {
+      "name": "Maison Crivelli Patchouli Magnetik"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Pivoine Galimard",
+  "brand": "Galimard",
+  "description": "Pivoine by Galimard is a Floral fragrance for women. Pivoine was launched in 2017. Top notes are May Rose, Black Currant and Peony; middle notes are Freesia, Jasmine and Geranium; base notes are Amber, Musk and Lily-of-the-Valley.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46846.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "May Rose",
+      "Black Currant",
+      "Peony"
+    ],
+    "heartNotes": [
+      "Freesia",
+      "Jasmine",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk",
+      "Lily-of-the-Valley"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "FZOTIC Five Squared"
+    },
+    {
+      "name": "To Define 寓义 Limerence 迷途不知返"
+    },
+    {
+      "name": "Imaginary Authors Slow Explosions"
+    },
+    {
+      "name": "Paris Hilton Electrify"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "FZOTIC Lampblack"
+    },
+    {
+      "name": "Bentley Bentley For Men Absolute"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "FZOTIC Room 237"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Night Vision Eau de Toilette"
+    },
+    {
+      "name": "Tabac Tabac Wild Ride"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Rosa Nobile",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Pivoine",
+      "brand": "Le Blanc"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,141 @@
+{
+  "perfumeName": "Giza Of Arabia Le Chameau",
+  "brand": "Le Chameau",
+  "description": "Giza Of Arabia by Le Chameau is a Oriental Woody fragrance for women and men. Giza Of Arabia was launched in 2021. Top notes are Rose and Fruits; middle notes are Vanilla, Vetiver, Patchouli and Guaiac Wood; base notes are Oakmoss, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83589.jpg",
+  "rating": 3.5,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Fruits"
+    ],
+    "heartNotes": [
+      "Vanilla",
+      "Vetiver",
+      "Patchouli",
+      "Guaiac Wood"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Akro Smoke"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '40"
+    },
+    {
+      "name": "The 7 Virtues Cherry Ambition"
+    },
+    {
+      "name": "By / Rosie Jane Leila Lou"
+    },
+    {
+      "name": "Maison Alhambra Kismet Magic"
+    },
+    {
+      "name": "BDK Parfums Vanille Caviar"
+    },
+    {
+      "name": "By Kilian Apple Brandy on the Rocks"
+    },
+    {
+      "name": "Versace Versace Pour Femme Dylan Blue"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Nusuk Raheeq"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Quartz Addiction",
+      "brand": "Molyneux"
+    },
+    {
+      "name": "Colors Man Black",
+      "brand": "Benetton"
+    },
+    {
+      "name": "Sand Desert At Sunset",
+      "brand": "Zara"
+    },
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Mashrabya",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "La Panthere",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Eau du Soir",
+      "brand": "Sisley"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 20.0,
+    "summer": 20.0,
+    "fall": 60.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 20.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

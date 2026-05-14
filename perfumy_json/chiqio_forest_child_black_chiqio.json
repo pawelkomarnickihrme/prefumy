@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Forest Child Black Chiqio",
+  "brand": "Chiqio",
+  "description": "Forest Child Black by Chiqio is a Woody Chypre fragrance for women and men. Forest Child Black was launched in 2020. Top notes are Black Pepper and Orange; middle notes are Ylang-Ylang, Juniper and Violet; base notes are Sandalwood, Ambroxan, Vetiver and Tobacco. Inspired by an image of a pure young boy by a mountain stream. For people who pursue life with perception and art.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98027.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Black Pepper",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Juniper",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Ambroxan",
+      "Vetiver",
+      "Tobacco"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Zimaya Abadi Opulent"
+    },
+    {
+      "name": "Jean Paul Gaultier Scandal Pour Homme Intense"
+    },
+    {
+      "name": "Comme des Garcons Odeur 10"
+    },
+    {
+      "name": "Juliette Has A Gun Madeleine Impériale"
+    },
+    {
+      "name": "Amouage Purpose 50"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Marlou Carnicure"
+    },
+    {
+      "name": "Renier Perfumes Havana Rain"
+    },
+    {
+      "name": "Argos Charon's Vail"
+    },
+    {
+      "name": "Azzaro The Most Wanted"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Cap d Antibes",
+      "brand": "Veronique Gabai"
+    },
+    {
+      "name": "Orpheon Eau de Parfum",
+      "brand": "Diptyque"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

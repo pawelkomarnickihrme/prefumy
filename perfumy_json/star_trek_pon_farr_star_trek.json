@@ -1,0 +1,213 @@
+{
+  "perfumeName": "Pon Farr Star Trek",
+  "brand": "Star Trek",
+  "description": "Pon Farr by Star Trek is a Floral Fruity Gourmand fragrance for women. Top notes are Orchid, Nectarine and White Violet; middle notes are Mirabelle, Vanilla and Egyptian Jasmine; base notes are Sandalwood, Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28076.jpg",
+  "rating": 3.65,
+  "ratingCount": 34,
+  "notes": {
+    "topNotes": [
+      "Orchid",
+      "Nectarine",
+      "White Violet"
+    ],
+    "heartNotes": [
+      "Mirabelle",
+      "Vanilla",
+      "Egyptian Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    },
+    {
+      "name": "Givenchy Irresistible Givenchy"
+    },
+    {
+      "name": "Michael Malul London Zest+Vetiver"
+    },
+    {
+      "name": "Rare Beauty Rare"
+    },
+    {
+      "name": "Le Chameau Arabia Al Oud"
+    },
+    {
+      "name": "Jaguar Jaguar For Men Oud"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba"
+    },
+    {
+      "name": "Scents of Wood Mycelium in Chestnut"
+    },
+    {
+      "name": "Bond No 9 Saks Fifth Avenue for Her"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "L de Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Coco Noir",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Viva la Juicy Gold Couture",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    },
+    {
+      "name": "Alien Eau Extraordinaire",
+      "brand": "Mugler"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "J adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Ghost Deep Night",
+      "brand": "Ghost"
+    },
+    {
+      "name": "Couture",
+      "brand": "Kylie Minogue"
+    },
+    {
+      "name": "Nomade",
+      "brand": "Chloe"
+    },
+    {
+      "name": "Christopher DiCas Le Parfum",
+      "brand": "Christopher DiCas"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 8,
+    "longLasting": 5,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 21.4286,
+    "spring": 92.8571,
+    "summer": 78.5714,
+    "fall": 21.4286,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 21.4286,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 15,
+    "strong": 1,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

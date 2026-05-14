@@ -1,0 +1,209 @@
+{
+  "perfumeName": "Yamuna River Steve Martin Paris",
+  "brand": "Steve Martin Paris",
+  "description": "Yamuna River by Steve Martin Paris is a fragrance for women and men. Yamuna River was launched in 2021. Top notes are Toffee, Bergamot, Lemon, Orange, Plum, Amber and Mandarin Orange; middle notes are Sandalwood, Bulgarian Rose, White Wood, Patchouli, Jasmine Sambac, Ylang-Ylang, Cardamom, Clove and Guaiac Wood; base notes are Ambroxan, Vanilla, Musk, Orris and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.57425.jpg",
+  "rating": 4.08,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Toffee",
+      "Bergamot",
+      "Lemon",
+      "Orange",
+      "Plum",
+      "Amber",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Sandalwood",
+      "Bulgarian Rose",
+      "White Wood",
+      "Patchouli",
+      "Jasmine Sambac",
+      "Ylang-Ylang",
+      "Cardamom",
+      "Clove",
+      "Guaiac Wood"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Vanilla",
+      "Musk",
+      "Orris",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Creed Delphinus"
+    },
+    {
+      "name": "Lanvin Éclat de Nuit"
+    },
+    {
+      "name": "Borsalino Black Iris"
+    },
+    {
+      "name": "Armaf Odyssey Marshmallow"
+    },
+    {
+      "name": "English Laundry Riviera"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud Tonka"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes-Benz Woman"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Tom Ford Fleur de Portofino"
+    },
+    {
+      "name": "Versace Versace Man Eau Fraiche"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Baccarat Rouge 540 Extrait de Parfum",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Angélique Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "04 Petrana",
+      "brand": "Odin"
+    },
+    {
+      "name": "34 Boulevard Saint Germain",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Coromandel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Zenne",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Orange Bitters",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Chanel No 5 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Parco Palladiano V: Lauro",
+      "brand": "Bottega Veneta"
+    },
+    {
+      "name": "Valentino Uomo Intense",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "My Burberry Black",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Oajan",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Alexandria II",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Amyris Homme",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "I Love New York for All",
+      "brand": "Bond No 9"
+    },
+    {
+      "name": "Aqua Celestia",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Bvlgari Man In Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Ombré Leather (2018)",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Giorgio",
+      "brand": "Giorgio Beverly Hills"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 4,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 3,
+    "unisex": 5,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 5,
+    "overpriced": 2,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

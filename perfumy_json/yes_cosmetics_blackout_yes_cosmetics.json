@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Blackout Yes! Cosmetics",
+  "brand": "Yes! Cosmetics",
+  "description": "Blackout by Yes! Cosmetics is a Oriental Fougere fragrance for men. Blackout was launched in 2019. Top notes are Bergamot, Pepper and Sage; middle notes are Sandalwood, Cedar, Orchid, Clove and Patchouli; base notes are Tobacco, Chocolate, Musk, Coumarin and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68824.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Pepper",
+      "Sage"
+    ],
+    "heartNotes": [
+      "Sandalwood",
+      "Cedar",
+      "Orchid",
+      "Clove",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Tobacco",
+      "Chocolate",
+      "Musk",
+      "Coumarin",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Mango Jugoso"
+    },
+    {
+      "name": "Twist Red Velvet No.4"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Cobalt Parfum Electrique"
+    },
+    {
+      "name": "Maison Crivelli Oud Cadenza"
+    },
+    {
+      "name": "Maison Francis Kurkdjian L'Homme À la Rose"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent Private Accord"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Tous"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Uomo"
+    },
+    {
+      "name": "Khadlaj Perfumes Lé Prestige Royal"
+    },
+    {
+      "name": "Novellista Spiced Blossom"
+    },
+    {
+      "name": "Creed Virgin Island Water 2007"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

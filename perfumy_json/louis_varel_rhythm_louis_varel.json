@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Rhythm Louis Varel",
+  "brand": "Louis Varel",
+  "description": "Rhythm by Louis Varel is a Oriental Spicy fragrance for men. Rhythm was launched in 2019. Top notes are Rum, Spices and Tobacco; middle notes are Iris, Tuberose and Leather; base notes are Tonka Bean, Benzoin and Guaiac Wood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.58247.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Rum",
+      "Spices",
+      "Tobacco"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Tuberose",
+      "Leather"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Benzoin",
+      "Guaiac Wood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Narciso Rodriguez All Of Me"
+    },
+    {
+      "name": "Atyab Al Marshoud Khisla Violet Hair Mist"
+    },
+    {
+      "name": "Lattafa Perfumes Ajwad Pink to Pink"
+    },
+    {
+      "name": "Giardini Di Toscana Blu Indaco"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Eau de Parfum Radiante"
+    },
+    {
+      "name": "Serge Lutens Chene"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez For Her Intense"
+    },
+    {
+      "name": "Grandiflora Madagascan Jasmine"
+    },
+    {
+      "name": "Creed Royal Oud"
+    },
+    {
+      "name": "Filippo Sorcinelli But Not Today"
+    },
+    {
+      "name": "Al Haramain Perfumes Amber Oud Private Edition"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Guess Uomo",
+      "brand": "Guess"
+    },
+    {
+      "name": "Bvlgari Man In Black",
+      "brand": "Bvlgari"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

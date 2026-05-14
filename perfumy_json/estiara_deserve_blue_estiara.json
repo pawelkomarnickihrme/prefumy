@@ -1,0 +1,106 @@
+{
+  "perfumeName": "Deserve Blue Estiara",
+  "brand": "Estiara",
+  "description": "Deserve Blue by Estiara is a Woody Floral Musk fragrance for men. Top notes are Litchi, Lotus, Bergamot and Orange Blossom; middle notes are Water Notes, Rose and Woody Notes; base notes are Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27776.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Litchi",
+      "Lotus",
+      "Bergamot",
+      "Orange Blossom"
+    ],
+    "heartNotes": [
+      "Water Notes",
+      "Rose",
+      "Woody Notes"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nasomatto Fantomas"
+    },
+    {
+      "name": "Jean Paul Gaultier Scandal Pour Homme Absolu"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Loewe Agua Drop"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Bourbon"
+    },
+    {
+      "name": "Armaf Odyssey Aqua Edition"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Superz. Flamingo Fizz"
+    },
+    {
+      "name": "Versace Eros Energy"
+    },
+    {
+      "name": "Dossier Lost Americana"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Desire Blue",
+      "brand": "Alfred Dunhill"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

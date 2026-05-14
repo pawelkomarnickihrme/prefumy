@@ -1,0 +1,163 @@
+{
+  "perfumeName": "Lucky 13 Vioris",
+  "brand": "Vioris",
+  "description": "Lucky 13 by Vioris is a Floral fragrance for women. Top notes are Lavender, Rose and Iris; middle notes are Lily of the Valley, Blackcurrant and Jasmine; base notes are Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99587.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Rose",
+      "Iris"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Blackcurrant",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Martin Margiela Beach Walk"
+    },
+    {
+      "name": "Lalique Encre Noire"
+    },
+    {
+      "name": "Van Cleef & Arpels Tsar 2025"
+    },
+    {
+      "name": "Xerjoff Don"
+    },
+    {
+      "name": "Commodity Magnolia"
+    },
+    {
+      "name": "Lattafa Perfumes Liam"
+    },
+    {
+      "name": "Vera Wang Love Eau de Parfum"
+    },
+    {
+      "name": "Dolce&Gabbana Velvet Zafferano"
+    },
+    {
+      "name": "Juliette Has A Gun Not A Perfume Superdose"
+    },
+    {
+      "name": "Skylar Vanilla Sky"
+    },
+    {
+      "name": "Juliette Has A Gun Ode To Dullness"
+    },
+    {
+      "name": "Commodity Vetiver"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Celebrate Woman",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Lady Like",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Remember When",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Shine",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Encre Noire A L'Extreme",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Female",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Miss You",
+      "brand": "Vioris"
+    },
+    {
+      "name": "My Vioris 13",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Paradise",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Proud",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Starlight",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Celebrate Man",
+      "brand": "Vioris"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

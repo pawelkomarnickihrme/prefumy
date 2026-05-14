@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Some Like It Hot Persifleur",
+  "brand": "Persifleur",
+  "description": "Some Like It Hot by Persifleur is a Oriental Woody fragrance for women. Some Like It Hot was launched in 2017. Top notes are Rose and Pink Pepper; middle notes are Peach, Jasmine and Coconut; base notes are Musk, Amber and Sandalwood. \"An imaginative, happy and passionate fragrance centered around jasmine, rose and coconut notes. This scent plays with our emotion and brings you in an extraordinary journey!\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48489.jpg",
+  "rating": 2.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Peach",
+      "Jasmine",
+      "Coconut"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "PersifleurReves De Papillons"
+    },
+    {
+      "name": "PersifleurBlack Taboo"
+    },
+    {
+      "name": "PersifleurVents Du Desert"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

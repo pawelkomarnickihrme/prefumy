@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Amal Faberlic",
+  "brand": "Faberlic",
+  "description": "Amal by Faberlic is a fragrance for women. Amal was launched in 2022. Top notes are Cardamom, Marigold, Davana, Geranium, Peach and Bergamot; middle notes are Cinnamon, Orange Blossom, Mimosa, Rose, Osmanthus and Freesia; base notes are Vanilla, Tonka Bean, Musk, Heliotrope and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78525.jpg",
+  "rating": 4.1,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Marigold",
+      "Davana",
+      "Geranium",
+      "Peach",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Orange Blossom",
+      "Mimosa",
+      "Rose",
+      "Osmanthus",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Musk",
+      "Heliotrope",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "BDK Parfums Pas Сe Soir"
+    },
+    {
+      "name": "Aedes de Venustas Copal Azur"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Indecent Cherry"
+    },
+    {
+      "name": "Lush Scooby Snacks"
+    },
+    {
+      "name": "Chris Collins Lust Oud Delice"
+    },
+    {
+      "name": "Amouage Honour Man"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Intense"
+    },
+    {
+      "name": "Dior J'adore"
+    },
+    {
+      "name": "Versace Versace Pour Homme Dylan Blue"
+    },
+    {
+      "name": "Estée Lauder Azurée"
+    },
+    {
+      "name": "Hugo Boss Hugo Dark Blue"
+    },
+    {
+      "name": "Zoologist Perfumes Nightingale"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Renata",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Noor",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Urban Legend For Her",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Chateaux de la Loire",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Queenship Femme Powerment",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Renata Secret",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Faberlic by Valentin Yudashkin Gold",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Galbi",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Chanel No 5 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "O'Feerique Mademoiselle",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Donna Felice",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "O Feerique Sensuelle",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Zahrat El Sahraa",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "El Hazna",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Pour Toujours",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Queenship Absolute She",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Mur Mur",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Valkyrie",
+      "brand": "Faberlic"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 4,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 83.3333,
+    "summer": 0.0,
+    "fall": 83.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

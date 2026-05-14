@@ -1,0 +1,213 @@
+{
+  "perfumeName": "Scent From Hell Bruno Banani",
+  "brand": "Bruno Banani",
+  "description": "Scent From Hell by Bruno Banani is a Floral Fruity fragrance for women. Scent From Hell was launched in 2003. Top notes are Fig, Black Currant and Ivy; middle notes are Paprika, Tangerine, Peach and Floral Notes; base notes are Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.6918.jpg",
+  "rating": 3.94,
+  "ratingCount": 50,
+  "notes": {
+    "topNotes": [
+      "Fig",
+      "Black Currant",
+      "Ivy"
+    ],
+    "heartNotes": [
+      "Paprika",
+      "Tangerine",
+      "Peach",
+      "Floral Notes"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "AXE Skateboard & Fresh Roses"
+    },
+    {
+      "name": "Amouage Purpose 50"
+    },
+    {
+      "name": "French Avenue Iris Patchouli"
+    },
+    {
+      "name": "Kayali Fragrances Vanilla | 28"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Atralia Sensual Vanilla"
+    },
+    {
+      "name": "Dior Bois Talisman"
+    },
+    {
+      "name": "Khadlaj Perfumes Shiyaaka Shadow"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Dark Florum"
+    },
+    {
+      "name": "Louis Vuitton Rain Tea"
+    },
+    {
+      "name": "PERDRISÂT Nightstand"
+    },
+    {
+      "name": "Le Labo Another 13"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Deep Red",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Pure Purple",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Boss Orange",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Naomi Campbell",
+      "brand": "Naomi Campbell"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Bruno Banani Woman",
+      "brand": "Bruno Banani"
+    },
+    {
+      "name": "Naomagic",
+      "brand": "Naomi Campbell"
+    },
+    {
+      "name": "Ultraviolet",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Midnight Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Emporio Armani Lei",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Laura",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Nina",
+      "brand": "Nina Ricci"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fight Fight Fight Cologne for Men",
+      "brand": "President Trump"
+    },
+    {
+      "name": "Victory 45 47 for Women",
+      "brand": "President Trump"
+    },
+    {
+      "name": "Victory 45 47",
+      "brand": "President Trump"
+    },
+    {
+      "name": "VF Virginia Fonseca Aqua",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Mito Jair Bolsonaro",
+      "brand": "Agustin Fernandez"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 4,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 62.5,
+    "summer": 37.5,
+    "fall": 56.25,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 81.25,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 4,
+    "strong": 7,
+    "enormous": 4,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

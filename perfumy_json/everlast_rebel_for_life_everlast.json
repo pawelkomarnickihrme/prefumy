@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Rebel For Life Everlast",
+  "brand": "Everlast",
+  "description": "Rebel For Life by Everlast is a Aromatic fragrance for men. Rebel For Life was launched in 2016. Top notes are Grapefruit, Bergamot and Lemon; middle notes are Lily of the Valley, Jasmine and Plum; base notes are Amber, Tonka Bean and Tobacco.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.85133.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Jasmine",
+      "Plum"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Tonka Bean",
+      "Tobacco"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jo Malone London Sandalwood & Spiced Apricot"
+    },
+    {
+      "name": "Issey Miyake Le Sel D'Issey Eau de Parfum"
+    },
+    {
+      "name": "Theodoros Kalotinis Gingerbread Dough"
+    },
+    {
+      "name": "Rabanne Phantom"
+    },
+    {
+      "name": "Chanel Egoiste Platinum"
+    },
+    {
+      "name": "City Rhythm Barcelona"
+    },
+    {
+      "name": "Phlur Missing Person"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Maison Martin Margiela By the Fireplace"
+    },
+    {
+      "name": "Amouage Outlands"
+    },
+    {
+      "name": "Dark Tales Black Pearl"
+    },
+    {
+      "name": "Theodoros Kalotinis Apple Pie"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

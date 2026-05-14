@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Osara Henry Jacques",
+  "brand": "Henry Jacques",
+  "description": "Osara by Henry Jacques is a Floral Fruity Gourmand fragrance for women. Osara was launched in 2010. Top notes are Aldehydes, Honeysuckle and Mandarin Orange; middle notes are Ylang-Ylang, Orange Blossom and Mirabelle Plum; base notes are Iris, White Musk and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.43773.jpg",
+  "rating": 4.33,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Aldehydes",
+      "Honeysuckle",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Orange Blossom",
+      "Mirabelle Plum"
+    ],
+    "baseNotes": [
+      "Iris",
+      "White Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Imaginary Authors Slow Explosions"
+    },
+    {
+      "name": "Paris Hilton Electrify"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "FZOTIC Lampblack"
+    },
+    {
+      "name": "Bentley Bentley For Men Absolute"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "FZOTIC Room 237"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Night Vision Eau de Toilette"
+    },
+    {
+      "name": "Tabac Tabac Wild Ride"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Vyrao Witchy Woo"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Quelques Fleurs l'Original",
+      "brand": "Houbigant"
+    },
+    {
+      "name": "Shalini",
+      "brand": "Shalini"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Kavianca",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Eau du Soir",
+      "brand": "Sisley"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "24 Faubourg",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Quintelline",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Rose Bulgare Composee",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Elixir Charnel Gourmand Coquin",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Yasminale No. 1",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Montaigne",
+      "brand": "Caron"
+    },
+    {
+      "name": "Temporaline",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Myosotis",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "La Selection Parfum Sacre",
+      "brand": "Caron"
+    },
+    {
+      "name": "Ubar",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Pierre de Velay No. 1",
+      "brand": "Roja Dove"
+    },
+    {
+      "name": "Shem - el- Nessim",
+      "brand": "Grossmith"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Gala",
+      "brand": "Loewe"
+    },
+    {
+      "name": "Cornubia",
+      "brand": "Penhaligon s"
+    },
+    {
+      "name": "Boucheron",
+      "brand": "Boucheron"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

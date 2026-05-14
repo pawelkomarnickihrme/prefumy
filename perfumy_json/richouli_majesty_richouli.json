@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Majesty Richouli",
+  "brand": "Richouli",
+  "description": "Majesty by Richouli is a fragrance for women and men. Majesty was launched in 2022. Top notes are Galbanum and Incense; middle notes are Angelica, Cedar and Cashmere Wood; base notes are Vetiver, oak moss, White Musk and Amber. Majesty : Presented in the most exquisite bottle is Majesty, a truly special fragrance, enchanting and deep notes, mixing rare and luxurious ingredients to create this captivating perfume, worthy of its name. Opening on the woody and spicy scent of incense contrasting with the freshness of Galbanum. The heart is woody, with the combined scents of Angelic, Cedarwood and the noble and suave Cashmere wood, oozing with warmth and opulence. The conclusion is magnified by the precious white musk, mixed with the deep notes of Oriental and Vetiver, to create a long lasting scent that lingers on the skin, creating an unforgettable experience .Notes Top : Incense, Galbanum Middle : Angelic, Cedar. Cashmere Wood Base: White Musk, Oriental Vetiver, Oak Moss",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79297.jpg",
+  "rating": 4.0,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Galbanum",
+      "Incense"
+    ],
+    "heartNotes": [
+      "Angelica",
+      "Cedar",
+      "Cashmere Wood"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "oak moss",
+      "White Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ellis Brooklyn Myth"
+    },
+    {
+      "name": "Armaf Hunter Men"
+    },
+    {
+      "name": "Versace Crystal Noir"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Diptyque Orphéon Eau de Parfum"
+    },
+    {
+      "name": "Cave Sunset Caramel"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '59"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Bouquet | 27 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Royal Oud",
+      "brand": "Creed"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Beau De Jour Eau de Parfum",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Vetiver",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Pour Monsieur",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Luna Rossa",
+      "brand": "Prada"
+    },
+    {
+      "name": "Viking",
+      "brand": "Creed"
+    },
+    {
+      "name": "Gucci Guilty Absolute",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Grey Vetiver",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Scent Two: Laurel",
+      "brand": "Comme des Garcons"
+    },
+    {
+      "name": "Encre Noire A L'Extreme",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Prada L'Homme L'Eau",
+      "brand": "Prada"
+    },
+    {
+      "name": "Dior Homme 2020",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eau Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Narciso Rodriguez for Him",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Colonia Club",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Bleu de Chanel Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Eau de Minthé",
+      "brand": "Diptyque"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "French Lover",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Royal Oud",
+      "brand": "Creed"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 4,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 2,
+    "male": 6,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 77.7778,
+    "spring": 66.6667,
+    "summer": 22.2222,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 44.4444,
+    "night": 55.5556,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 3,
+    "enormous": 3,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

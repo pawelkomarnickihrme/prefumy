@@ -1,0 +1,229 @@
+{
+  "perfumeName": "Sunday Mood El Ganso",
+  "brand": "El Ganso",
+  "description": "Sunday Mood by El Ganso is a Aromatic Fougere fragrance for men. Sunday Mood was launched in 2023. Top notes are Lemon, Bergamot and Pear; middle notes are Wildflowers, Mint and Geranium; base notes are Sandal, Vetiver and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82464.jpg",
+  "rating": 3.6,
+  "ratingCount": 55,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Bergamot",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Wildflowers",
+      "Mint",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Sandal",
+      "Vetiver",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "Lattafa Perfumes Her Confession"
+    },
+    {
+      "name": "Lattafa Perfumes Yara"
+    },
+    {
+      "name": "Nishane Hundred Silent Ways"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Black Sea"
+    },
+    {
+      "name": "PARIS CORNER Taskeen Caramel Cascade"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba"
+    },
+    {
+      "name": "Mancera Cedrat Boise"
+    },
+    {
+      "name": "Nishane Nefs"
+    },
+    {
+      "name": "PARIS CORNER Voux Elegante"
+    },
+    {
+      "name": "Amouage Opus XIV – Royal Tobacco"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bravo Monsieur",
+      "brand": "El Ganso"
+    },
+    {
+      "name": "After Game",
+      "brand": "El Ganso"
+    },
+    {
+      "name": "Boss Bottled Elixir",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Vibrant Leather Eau de Parfum",
+      "brand": "Zara"
+    },
+    {
+      "name": "Sunrise On The Red Sand Dunes",
+      "brand": "Zara"
+    },
+    {
+      "name": "Encre Noire Sport",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Eros Flame",
+      "brand": "Versace"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Light Blue pour Homme Italian Love",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Kenzo Homme Eau de Toilette Intense",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Declaration d'Un Soir",
+      "brand": "Cartier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Girl",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Eau de Cedrat",
+      "brand": "L Occitane en Provence"
+    },
+    {
+      "name": "Tous Man",
+      "brand": "Tous"
+    },
+    {
+      "name": "Kalos Sport",
+      "brand": "Esika"
+    },
+    {
+      "name": "Eternity For Men",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Silver Mountain Water",
+      "brand": "Creed"
+    },
+    {
+      "name": "Royal Water",
+      "brand": "Creed"
+    },
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "1872 For Men",
+      "brand": "Clive Christian"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 17,
+    "moderate": 19,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 23,
+    "moreMale": 10,
+    "male": 6,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 1,
+    "fair": 12,
+    "goodQuality": 18,
+    "excellentQuality": 5,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 13.5135,
+    "spring": 67.5676,
+    "summer": 100.0,
+    "fall": 27.027,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 83.7838,
+    "night": 18.9189,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 22,
+    "moderate": 15,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

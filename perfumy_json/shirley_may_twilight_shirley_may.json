@@ -1,0 +1,218 @@
+{
+  "perfumeName": "Twilight Shirley May",
+  "brand": "Shirley May",
+  "description": "Twilight by Shirley May is a Floral fragrance for women. Top notes are Bergamot and Mandarin Orange; middle notes are Black Rose and Patchouli; base notes are Amber and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25624.jpg",
+  "rating": 4.36,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Black Rose",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Van Cleef & Arpels Orchidée Vanille"
+    },
+    {
+      "name": "Aquolina Pink Sugar Red Velvet"
+    },
+    {
+      "name": "Ledda 20 Bourbon Brûlée"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    },
+    {
+      "name": "Givenchy Irresistible Givenchy"
+    },
+    {
+      "name": "Michael Malul London Zest+Vetiver"
+    },
+    {
+      "name": "Rare Beauty Rare"
+    },
+    {
+      "name": "Le Chameau Arabia Al Oud"
+    },
+    {
+      "name": "Jaguar Jaguar For Men Oud"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Black XS for Her",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Cheap & Chic I Love Love",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Royal Marina Diamond",
+      "brand": "Princesse Marina De Bourbon"
+    },
+    {
+      "name": "Capricho Rock",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Índia Misteriosa",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Midnight Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Accordes Harmonia",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Lady Million Eau My Gold!",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Uma Tarde na Toscana",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Reve d'Escapade",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Cupcake Me Caramelo Divertido",
+      "brand": "L'acqua Di Fiori"
+    },
+    {
+      "name": "Far Away Infinity",
+      "brand": "Avon"
+    },
+    {
+      "name": "212 Sexy",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Crazy Feelings",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Midnight Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Python Flowers",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Satyr",
+      "brand": "Seven Gates"
+    },
+    {
+      "name": "Semazen",
+      "brand": "Seven Gates"
+    },
+    {
+      "name": "B U Trendy",
+      "brand": "Sarantis"
+    },
+    {
+      "name": "Oud Ispahan",
+      "brand": "Dior"
+    },
+    {
+      "name": "Oud Touch",
+      "brand": "Franck Olivier"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 5,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 60.0,
+    "summer": 80.0,
+    "fall": 60.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 80.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 4,
+    "strong": 5,
+    "enormous": 4,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,188 @@
+{
+  "perfumeName": "Sunset Blvd Boots",
+  "brand": "Boots",
+  "description": "Sunset Blvd by Boots is a Floral Fruity fragrance for women. Sunset Blvd was launched in 2020. Top notes are Watermelon and Jasmine; middle notes are Watery Notes and Melon; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68278.jpg",
+  "rating": 3.83,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Watermelon",
+      "Jasmine"
+    ],
+    "heartNotes": [
+      "Watery Notes",
+      "Melon"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Serge Lutens Écrin de Fumée"
+    },
+    {
+      "name": "Tiziana Terenzi Orion"
+    },
+    {
+      "name": "The Perfumist Ici ParisXL Summer siesta"
+    },
+    {
+      "name": "Demeter Fragrance Fuzzy Sweater"
+    },
+    {
+      "name": "PARIS CORNER Emir Frenetic Delicieuse"
+    },
+    {
+      "name": "Dior Hypnotic Poison"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Candy"
+    },
+    {
+      "name": "Patek Maison Prismé Vert"
+    },
+    {
+      "name": "Bill Blass Nude"
+    },
+    {
+      "name": "Dior J'adore"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Eau de Parfum"
+    },
+    {
+      "name": "Gallagher Fragrances Bergamust"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fleur de Murier",
+      "brand": "Karl Lagerfeld"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Idôle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Instant Crush",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Dark Cherry & Amber",
+      "brand": "Banana Republic"
+    },
+    {
+      "name": "Pure XS For Her",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Versace Pour Femme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Cheirosa '40",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Promise",
+      "brand": "Jennifer Lopez"
+    },
+    {
+      "name": "Good Girl Suprême",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Ibiza Dreams",
+      "brand": "So...?"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Idôle Aura",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Rêve de Hanami",
+      "brand": "Rituals"
+    },
+    {
+      "name": "Flora Gorgeous Gardenia",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Gardenia",
+      "brand": "Zara"
+    },
+    {
+      "name": "Midnight Bloom",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Fame",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Fantasy Naked",
+      "brand": "Britney Spears"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

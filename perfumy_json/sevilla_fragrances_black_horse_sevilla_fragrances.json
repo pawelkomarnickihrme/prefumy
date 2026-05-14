@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Black Horse Sevilla Fragrances",
+  "brand": "Sevilla Fragrances",
+  "description": "Black Horse by Sevilla Fragrances is a Woody Spicy fragrance for women and men. Black Horse was launched in 2021. Top notes are Cinnamon and Pepper; middle notes are Tobacco Leaf, Labdanum and Incense; base notes are Vanilla, Cedar, Musk and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68032.jpg",
+  "rating": 3.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Cinnamon",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Tobacco Leaf",
+      "Labdanum",
+      "Incense"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Cedar",
+      "Musk",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Serge Lutens Écrin de Fumée"
+    },
+    {
+      "name": "Tiziana Terenzi Orion"
+    },
+    {
+      "name": "The Perfumist Ici ParisXL Summer siesta"
+    },
+    {
+      "name": "Demeter Fragrance Fuzzy Sweater"
+    },
+    {
+      "name": "PARIS CORNER Emir Frenetic Delicieuse"
+    },
+    {
+      "name": "Dior Hypnotic Poison"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Candy"
+    },
+    {
+      "name": "Patek Maison Prismé Vert"
+    },
+    {
+      "name": "Bill Blass Nude"
+    },
+    {
+      "name": "Dior J'adore"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Eau de Parfum"
+    },
+    {
+      "name": "Gallagher Fragrances Bergamust"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Herod",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Jazz Club",
+      "brand": "Maison Martin Margiela"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

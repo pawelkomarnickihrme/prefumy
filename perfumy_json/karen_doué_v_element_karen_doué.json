@@ -1,0 +1,120 @@
+{
+  "perfumeName": "V Element Karen Doué",
+  "brand": "Karen Doué",
+  "description": "V Element by Karen Doué is a Woody Chypre fragrance for men. V Element was launched in 2017. The nose behind this fragrance is Anna Shevchuk. Top notes are Rain Notes, Woody Notes, Ozonic notes, Green Leaves and Grass; middle notes are Black Currant, Resins, Pine needles, Amber and Crystal Amber; base notes are Musk, Cinnamon and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.57580.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Rain Notes",
+      "Woody Notes",
+      "Ozonic notes",
+      "Green Leaves",
+      "Grass"
+    ],
+    "heartNotes": [
+      "Black Currant",
+      "Resins",
+      "Pine needles",
+      "Amber",
+      "Crystal Amber"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cinnamon",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Kayali Fragrances Eden Sparkling Lychee | 39 Eau de Parfum"
+    },
+    {
+      "name": "Theodoros Kalotinis Tiramisu"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Avon Casbah"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Oud for Glory"
+    },
+    {
+      "name": "Parfums de Marly Carlisle"
+    },
+    {
+      "name": "Zara Gleam Of The Moon (Into The Gourmand)"
+    },
+    {
+      "name": "Malin+Goetz Strawberry"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "Ibraheem AlQurashi Blue Diamond Aqua"
+    },
+    {
+      "name": "Aromatic Families Grey"
+    },
+    {
+      "name": "Hiram Green Slowdive"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Pacific Rock Moss",
+      "brand": "Goldfield Banks Australia"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

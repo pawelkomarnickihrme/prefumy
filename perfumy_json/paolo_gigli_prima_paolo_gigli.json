@@ -1,0 +1,195 @@
+{
+  "perfumeName": "Prima Paolo Gigli",
+  "brand": "Paolo Gigli",
+  "description": "Prima by Paolo Gigli is a Oriental fragrance for women and men. Top notes are Cinnamon, Labdanum and Bergamot; middle notes are Cypriol Oil or Nagarmotha, Styrax and Saffron; base notes are Amber, Tonka Bean, Sandalwood, Patchouli, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35634.jpg",
+  "rating": 3.88,
+  "ratingCount": 24,
+  "notes": {
+    "topNotes": [
+      "Cinnamon",
+      "Labdanum",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Cypriol Oil or Nagarmotha",
+      "Styrax",
+      "Saffron"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Tonka Bean",
+      "Sandalwood",
+      "Patchouli",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Diptyque Lilyphéa"
+    },
+    {
+      "name": "Vilhelm Parfumerie Chimilka"
+    },
+    {
+      "name": "Hermès Un Jardin Sur Le Nil"
+    },
+    {
+      "name": "Mugler Angel Nova"
+    },
+    {
+      "name": "John Varvatos John Varvatos XX"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum Boisée"
+    },
+    {
+      "name": "D’ORSAY Holy Berry"
+    },
+    {
+      "name": "Dior J'adore L'Or (2023)"
+    },
+    {
+      "name": "Diptyque Orphéon Eau de Parfum"
+    },
+    {
+      "name": "Le Labo The Noir 29"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Kayali Fragrances Oudgasm Milky Musk Oud | 30"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Magnifique",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "John Galliano",
+      "brand": "John Galliano"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Datura Noir",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Zen",
+      "brand": "Shiseido"
+    },
+    {
+      "name": "Coromandel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Apple Brandy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Enygma",
+      "brand": "Onyrico"
+    },
+    {
+      "name": "Memoir Woman",
+      "brand": "Amouage"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 6,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 11,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 7,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 87.5,
+    "summer": 12.5,
+    "fall": 87.5,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 6,
+    "strong": 4,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

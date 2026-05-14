@@ -1,0 +1,199 @@
+{
+  "perfumeName": "Eau de Verveine Molinard",
+  "brand": "Molinard",
+  "description": "Eau de Verveine by Molinard is a fragrance for men. Eau de Verveine was launched in 2005. Top notes are Basil, Cedar, Verbena and Mandarin Orange; middle notes are Cypress and Orange; base notes are Vetiver, Palisander Rosewood and Honey.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25570.jpg",
+  "rating": 4.33,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Basil",
+      "Cedar",
+      "Verbena",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Cypress",
+      "Orange"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Palisander Rosewood",
+      "Honey"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    },
+    {
+      "name": "Givenchy Irresistible Givenchy"
+    },
+    {
+      "name": "Michael Malul London Zest+Vetiver"
+    },
+    {
+      "name": "Rare Beauty Rare"
+    },
+    {
+      "name": "Le Chameau Arabia Al Oud"
+    },
+    {
+      "name": "Jaguar Jaguar For Men Oud"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba"
+    },
+    {
+      "name": "Scents of Wood Mycelium in Chestnut"
+    },
+    {
+      "name": "Bond No 9 Saks Fifth Avenue for Her"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dolcelisir",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Sweet Oriental Dream",
+      "brand": "Montale"
+    },
+    {
+      "name": "Infusion d'Iris",
+      "brand": "Prada"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Orange Sanguine",
+      "brand": "Atelier Cologne"
+    },
+    {
+      "name": "Cruz del Sur II",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Parfait de Rôses",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Traversee du Bosphore",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Cardamom Coffee",
+      "brand": "Lush"
+    },
+    {
+      "name": "Lust",
+      "brand": "Lush"
+    },
+    {
+      "name": "Tropical Aura",
+      "brand": "Alexandria Fragrances"
+    },
+    {
+      "name": "Amir",
+      "brand": "Tonatto Profumi"
+    },
+    {
+      "name": "Notturno Fiorentino",
+      "brand": "Bois 1920"
+    },
+    {
+      "name": "Bouquet Ideale",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Lettre de Pushkar",
+      "brand": "Ella K Parfums"
+    },
+    {
+      "name": "Back to Black",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "White Suede",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Choco Violette",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Sweet Redemption",
+      "brand": "By Kilian"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Verveine",
+      "brand": "L Occitane en Provence"
+    },
+    {
+      "name": "O de Lancome",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

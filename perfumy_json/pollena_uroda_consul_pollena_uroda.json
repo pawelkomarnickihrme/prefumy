@@ -1,0 +1,198 @@
+{
+  "perfumeName": "Consul Pollena Uroda",
+  "brand": "Pollena Uroda",
+  "description": "Consul by Pollena Uroda is a Aromatic Green fragrance for men. Consul was launched during the 1980's. Top notes are Bergamot and Lemon; middle notes are Floral Notes and Vetiver; base notes are Woody Notes and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89997.jpg",
+  "rating": 4.44,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Burberry My Burberry Black"
+    },
+    {
+      "name": "Lattafa Perfumes Art of Arabia III"
+    },
+    {
+      "name": "Perfumer H Dust"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Tiger Lily"
+    },
+    {
+      "name": "Roja Dove Oceania"
+    },
+    {
+      "name": "Ard Al Zaafaran Al Batal"
+    },
+    {
+      "name": "Zara A Mochi Atelier In Tokyo"
+    },
+    {
+      "name": "Bohoboco Polish Potatoes"
+    },
+    {
+      "name": "PARIS CORNER Qissa Pink"
+    },
+    {
+      "name": "Lattafa Perfumes Dynasty"
+    },
+    {
+      "name": "Imaginary Authors A Whiff of Wafflecone"
+    },
+    {
+      "name": "PARIS CORNER Voux Elegante"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Aramis",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Brutal Classic Intense",
+      "brand": "Miraculum"
+    },
+    {
+      "name": "Ekipāža (The Crew)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Rīdzinieks (Рижанин)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Океан (Ocean)",
+      "brand": "Северное сияние"
+    },
+    {
+      "name": "Лiсова Казка - Forest Fairytale",
+      "brand": "Lviv Perfume Factory - Львівська парфумерна фабрика"
+    },
+    {
+      "name": "Vinogas (Виноград)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Neaizmirsti (Не Забывай)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Līgo (Ligo)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Эллада (Hellas) Eau de Cologne",
+      "brand": "Северное сияние"
+    },
+    {
+      "name": "Šiprs (Шипр)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Миша (Misha)",
+      "brand": "Северное сияние"
+    },
+    {
+      "name": "Ринг (Ring)",
+      "brand": "Северное сияние"
+    },
+    {
+      "name": "Stylish Man",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Ekspresis",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Brutal Classic",
+      "brand": "Miraculum"
+    },
+    {
+      "name": "Эллада (Hellas)",
+      "brand": "Северное сияние"
+    },
+    {
+      "name": "Кремль (Kremlin)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Алые Паруса - Alye Parusa",
+      "brand": "Алые Паруса (Alye Parusa)"
+    },
+    {
+      "name": "Подарочные (Podarochnye) (Gift)",
+      "brand": "Новая Заря (The New Dawn)"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "L Eau Neuve",
+      "brand": "Lubin"
+    },
+    {
+      "name": "Dnepr",
+      "brand": "Alye Parusa Alye Parusa"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 7,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 6,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 6,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 40.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 60.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 4,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

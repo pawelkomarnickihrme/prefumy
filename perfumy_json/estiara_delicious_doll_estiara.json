@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Delicious Doll Estiara",
+  "brand": "Estiara",
+  "description": "Delicious Doll by Estiara is a Floral Fruity fragrance for women. Top notes are Passionfruit, Peach, Freesia, Mandarin Orange and Apple; middle notes are Lily-of-the-Valley, Tuberose and Jasmine; base notes are Musk, Vanilla, Sandalwood and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27733.jpg",
+  "rating": 4.5,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Passionfruit",
+      "Peach",
+      "Freesia",
+      "Mandarin Orange",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Tuberose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Sandalwood",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Une Nuit Nomade Fleur des Fleurs"
+    },
+    {
+      "name": "Initio Parfums Prives Can't Get Enough"
+    },
+    {
+      "name": "Roja Dove Diaghilev"
+    },
+    {
+      "name": "Calvin Klein My Euphoria"
+    },
+    {
+      "name": "Commodity Milk +"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Revlon Charlie Red"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Sisley Eau du Soir"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "A*Men Pure Malt",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Red Vanilla",
+      "brand": "Zara"
+    },
+    {
+      "name": "Valentino Uomo Intense",
+      "brand": "Valentino"
+    },
+    {
+      "name": "CH Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "A*Men Pure Tonka",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Bogart Pour Homme",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Pour Un Homme de Caron",
+      "brand": "Caron"
+    },
+    {
+      "name": "Encre Noire A L'Extreme",
+      "brand": "Lalique"
+    },
+    {
+      "name": "The One for Men Eau de Parfum",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Dark Rebel",
+      "brand": "John Varvatos"
+    },
+    {
+      "name": "Zara Deep Vanilla",
+      "brand": "Zara"
+    },
+    {
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "A*Men Pure Havane",
+      "brand": "Mugler"
+    },
+    {
+      "name": "L’Homme Idéal Cologne",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Spicebomb Extreme",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Acqua di Giò Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Polo Red Extreme",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Black XS L'Exces for Him",
+      "brand": "Rabanne"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor Rolf"
+    },
+    {
+      "name": "Viva la Juicy",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Sexy Little Things Noir Tease",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "Juicy Couture",
+      "brand": "Juicy Couture"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 5,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

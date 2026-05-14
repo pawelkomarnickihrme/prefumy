@@ -1,0 +1,127 @@
+{
+  "perfumeName": "Exotica Maison Du Sage",
+  "brand": "Maison Du Sage",
+  "description": "Exotica by Maison Du Sage is a Floral Fruity fragrance for women and men. Exotica was launched in 2017. Top notes are Raspberry, Bergamot, Pear, Strawberry and Black Currant; middle notes are Jasmine Sambac, Peony, Osmanthus, Orange Blossom, Saffron and Agarwood (Oud); base notes are Patchouli, Amber, Musk and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.44393.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Bergamot",
+      "Pear",
+      "Strawberry",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Jasmine Sambac",
+      "Peony",
+      "Osmanthus",
+      "Orange Blossom",
+      "Saffron",
+      "Agarwood (Oud)"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amber",
+      "Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sorce Stuck on You"
+    },
+    {
+      "name": "Clean Whipped Cherry"
+    },
+    {
+      "name": "Serge Lutens La Fille Tour De Fer"
+    },
+    {
+      "name": "Issey Miyake L'Eau Majeure d'Issey"
+    },
+    {
+      "name": "Maison Mataha Escapade Gourmande"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Sorce Witchery"
+    },
+    {
+      "name": "Marc Jacobs Daisy Eau So Fresh"
+    },
+    {
+      "name": "Lancôme La Nuit Trésor Nude"
+    },
+    {
+      "name": "Alvarez Gómez Agua de Colonia Concentrada Eau Fraîche"
+    },
+    {
+      "name": "Bath & Body Works Rain"
+    },
+    {
+      "name": "MAISON ASRAR Wadi"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Fleur de Peau Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Crazy In Love",
+      "brand": "Montale"
+    },
+    {
+      "name": "Miss Dior Essence",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

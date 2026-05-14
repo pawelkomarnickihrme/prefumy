@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Saodat (Саодат) Dzintars",
+  "brand": "Dzintars",
+  "description": "Saodat (Саодат) by Dzintars is a Floral Fruity fragrance for women. Saodat (Саодат) was launched in 1994. Top notes are Lemon, Peach, Black Currant and Ozonic notes; middle notes are Rose, Jasmine, Magnolia and Iris; base notes are Civet, Benzoin and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81474.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Peach",
+      "Black Currant",
+      "Ozonic notes"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Magnolia",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Civet",
+      "Benzoin",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Crivelli Oud Maracujá"
+    },
+    {
+      "name": "Xerjoff Alexandria II"
+    },
+    {
+      "name": "Juliette Has A Gun Ex Vetiver"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Yves Saint Laurent Y Eau de Parfum"
+    },
+    {
+      "name": "Rogue Perfumery Chypre-Siam"
+    },
+    {
+      "name": "Jo Malone London Peony & Blush Suede"
+    },
+    {
+      "name": "Mind Games En Prise"
+    },
+    {
+      "name": "Pacifica Island Vanilla"
+    },
+    {
+      "name": "Maison Martin Margiela Sailing Day"
+    },
+    {
+      "name": "Narciso Rodriguez Musc Noir Rose For Her"
+    },
+    {
+      "name": "Hiram Green Hyde"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

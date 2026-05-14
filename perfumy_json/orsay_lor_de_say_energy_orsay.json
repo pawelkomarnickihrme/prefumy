@@ -1,0 +1,118 @@
+{
+  "perfumeName": "L'Or De Say Energy Orsay",
+  "brand": "Orsay",
+  "description": "L'Or De Say Energy by Orsay is a Floral Woody Musk fragrance for women. L'Or De Say Energy was launched in 2018. Top notes are Bergamot, Mandarin Orange and Grapefruit; middle notes are Jasmine, Rose and Ylang-Ylang; base notes are Iris, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52952.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Mandarin Orange",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Rose",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Iris",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jacques Bogart Riviera Nights"
+    },
+    {
+      "name": "Gulf Orchid Cookie Bite"
+    },
+    {
+      "name": "Penhaligon's The Bewitching Yasmine"
+    },
+    {
+      "name": "Xerjoff Tony Iommi Monkey Special"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Cobalt Elixir"
+    },
+    {
+      "name": "Nishane Hacivat X"
+    },
+    {
+      "name": "Chanel 1957 Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Atheeri"
+    },
+    {
+      "name": "Rayhaan Corium"
+    },
+    {
+      "name": "Lattafa Perfumes Mallow Maddnes"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Mandarin Green Tea",
+      "brand": "Acca Kappa"
+    },
+    {
+      "name": "Gabrielle",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

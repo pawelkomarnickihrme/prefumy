@@ -1,0 +1,125 @@
+{
+  "perfumeName": "My Baby We Pink",
+  "brand": "We Pink",
+  "description": "My Baby by We Pink is a Aromatic fragrance for women and men. My Baby was launched in 2022.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76725.jpg",
+  "rating": 3.0,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rituals Maharaja d'Or"
+    },
+    {
+      "name": "Valentino Valentino Donna Born in Roma Green Stravaganza"
+    },
+    {
+      "name": "Tiziana Terenzi Kirke Overdose"
+    },
+    {
+      "name": "M. Micallef Ylang in Gold"
+    },
+    {
+      "name": "Jo Malone London Ginger Biscuit Cologne (2023)"
+    },
+    {
+      "name": "Akro Dark"
+    },
+    {
+      "name": "D’ORSAY Holy Berry"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Coach Coach Wild Rose"
+    },
+    {
+      "name": "Ralph Lauren Polo 67 Eau de Parfum"
+    },
+    {
+      "name": "Pantheon Roma Z"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes-Benz Select Night"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Perfect Pear",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Floratta Red",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "One Touch",
+      "brand": "We Pink"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Ciclo Mini Baby QueQue",
+      "brand": "Ciclo Cosmeticos"
+    },
+    {
+      "name": "Baby",
+      "brand": "Fiorucci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

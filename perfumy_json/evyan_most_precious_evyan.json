@@ -1,0 +1,218 @@
+{
+  "perfumeName": "Most Precious Evyan",
+  "brand": "Evyan",
+  "description": "Most Precious by Evyan is a Floral fragrance for women. Most Precious was launched in 1951. Top notes are Honeysuckle, Narcissus, Lily-of-the-Valley and Fruity Notes; middle notes are Jasmine, Tuberose, Gardenia, Carnation and Orange Blossom; base note is Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.58138.jpg",
+  "rating": 4.53,
+  "ratingCount": 32,
+  "notes": {
+    "topNotes": [
+      "Honeysuckle",
+      "Narcissus",
+      "Lily-of-the-Valley",
+      "Fruity Notes"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Tuberose",
+      "Gardenia",
+      "Carnation",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Royal Oud"
+    },
+    {
+      "name": "Filippo Sorcinelli But Not Today"
+    },
+    {
+      "name": "Al Haramain Perfumes Amber Oud Private Edition"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Ard Al Zaafaran Saheb Intense"
+    },
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "Creed Bois du Portugal"
+    },
+    {
+      "name": "PARIS CORNER Minya Coco Lush"
+    },
+    {
+      "name": "Kenzo Kenzo Homme Marine"
+    },
+    {
+      "name": "Reyane Tradition Acqua Di Parisis Essenza Intensa Arabian Roses"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle L'Eau de Parfum Intense"
+    },
+    {
+      "name": "Siordia Parfums Night Horse (Ночная Кобыла)"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "White Shoulders",
+      "brand": "Evyan"
+    },
+    {
+      "name": "Youth-Dew",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Joy",
+      "brand": "Jean Patou"
+    },
+    {
+      "name": "Tabu",
+      "brand": "Dana"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Oscar",
+      "brand": "Oscar de la Renta"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Safari",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Fracas",
+      "brand": "Robert Piguet"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Halston Classic",
+      "brand": "Halston"
+    },
+    {
+      "name": "Chanel N°22",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Je Reviens Eau de Toilette",
+      "brand": "Worth"
+    },
+    {
+      "name": "Chantilly",
+      "brand": "Houbigant"
+    },
+    {
+      "name": "White Linen",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Jolie Madame",
+      "brand": "Pierre Balmain"
+    },
+    {
+      "name": "Ciara",
+      "brand": "Revlon"
+    },
+    {
+      "name": "Giorgio",
+      "brand": "Giorgio Beverly Hills"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "White Shoulders",
+      "brand": "Evyan"
+    },
+    {
+      "name": "Chinatown",
+      "brand": "Bond No 9"
+    },
+    {
+      "name": "Design",
+      "brand": "Paul Sebastian"
+    },
+    {
+      "name": "So Scandal",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Anse Turqouise",
+      "brand": "Manuel Canovas"
+    },
+    {
+      "name": "The Most Wanted Intense",
+      "brand": "Azzaro"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 8,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 10,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 4,
+    "goodQuality": 2,
+    "excellentQuality": 3,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 80.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 90.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 6,
+    "strong": 5,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

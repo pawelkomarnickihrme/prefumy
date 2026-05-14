@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Sphera JAFRA",
+  "brand": "JAFRA",
+  "description": "Sphera by JAFRA is a Floral Fruity fragrance for women. Sphera was launched in 2022. Top note is Lemon; middle note is Geranium; base note is Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82258.jpg",
+  "rating": 3.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Estée Lauder Beautiful Belle Love"
+    },
+    {
+      "name": "Eudora Eudora H Energy"
+    },
+    {
+      "name": "Chanel Pour Monsieur Eau de Parfum"
+    },
+    {
+      "name": "Memoirs Of A Perfume Collector Tales from Zanzibar"
+    },
+    {
+      "name": "Zoologist Perfumes Rhinoceros Edition 2020"
+    },
+    {
+      "name": "Lattafa Perfumes Maahir Black Edition"
+    },
+    {
+      "name": "Ariana Grande Pink Woods"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Rituals Ritual of Karma"
+    },
+    {
+      "name": "Natura Essencial Atrai"
+    },
+    {
+      "name": "Xerjoff Nio"
+    },
+    {
+      "name": "L'Occitane en Provence Eau des Baux"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Jean Nate",
+      "brand": "Revlon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 25.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 25.0,
+    "night": 75.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

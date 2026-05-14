@@ -1,0 +1,248 @@
+{
+  "perfumeName": "Perpetuum Brocard",
+  "brand": "Brocard",
+  "description": "Perpetuum by Brocard is a Floral Fruity fragrance for women. Top notes are Watermelon, Pear, Pineapple and Mandarin Orange; middle notes are Lily-of-the-Valley, Jasmine, Heliotrope and Violet Leaf; base notes are Musk, Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27444.jpg",
+  "rating": 3.64,
+  "ratingCount": 99,
+  "notes": {
+    "topNotes": [
+      "Watermelon",
+      "Pear",
+      "Pineapple",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Jasmine",
+      "Heliotrope",
+      "Violet Leaf"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Giardini Di Toscana Borabora"
+    },
+    {
+      "name": "Amouage Reflection 45 Man"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "French Avenue Grecia Rosa Extrait"
+    },
+    {
+      "name": "Coach Coach Blue"
+    },
+    {
+      "name": "Ramon Monegal Next To Me"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "d'Annam Pomelo Oolong"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Kayali Fragrances Fleur Majesty Rose Royale | 31"
+    },
+    {
+      "name": "Parfum d'Empire Un Bel Amour D’été"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "1881",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "La Belle de Russie",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Only You",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Today",
+      "brand": "Avon"
+    },
+    {
+      "name": "Черная смородина и мята - Black currant and Mint",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Pleasures",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Dali Parfum de Toilette",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "L eau d Issey",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Incandessence Summer Glow",
+      "brand": "Avon"
+    },
+    {
+      "name": "Dalistyle",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Belara",
+      "brand": "Mary Kay"
+    },
+    {
+      "name": "Elvie",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Forbidden Games",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Fresh Couture",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Sexy Girl",
+      "brand": "French Attitude"
+    },
+    {
+      "name": "Moro Di Venezia",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Larimar",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Boum Rainbow",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "Sky",
+      "brand": "Anna Sui"
+    },
+    {
+      "name": "Coach the Fragrance Eau de Toilette",
+      "brand": "Coach"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 18,
+    "moderate": 20,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 33,
+    "moreFemale": 3,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 1,
+    "fair": 7,
+    "goodQuality": 12,
+    "excellentQuality": 20,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 12,
+    "moderate": 25,
+    "strong": 13,
+    "enormous": 8,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "It's beautiful! So pure, sonorous, delicate, fresh! \"Weightless\" is the right definition for it! It is exactly that \"perfume composition\" - I can't single out any obvious note. Something elusive and elusive, like a light gust of wind on a May day, which brought a fresh pleasant fragrance and immediately flew away.... Many people may be scared off by comments that this is a fragrance from the 90's, but for me it is not like that at all. This is a luxury level fragrance. Good enough on technical characteristics. Persistence and plume are average. The price is a song! The bottle is interesting again! ) Holds well in one pore, does not leave a nasty base on the skin. In short, it's a sin not to try it for such a price!",
+    "Bought this for myself for spring/summer. My favorite notes are watermelon and pear on a light violet leaf. Thank you so much to those who commented that it is similar to Sexy Girl and Sexy Lips. Very similar, but those fragrances were very strong, and Perpetum is light and weightless, as I love from Brocard. I wear it calmly without fear of choking anyone. It is not very similar to Kenzo Lepar and Issey Miake, there is a strong aquatic note, but in principle in the same direction. I can feel it on me for a few hours, like a fleur, not suffocating, although very sweet notes. I refresh periodically throughout the day. If you need the loudness of Chanel and persistence for a few days, it's definitely not for Perpetum. I can't stand loud fragrances, Brocard is my salvation. And Perpetum also takes me back to my youth of the 90s)))) I took on Beautydepo very budget, with a discount cost 500 rubles. I recommend it if you are looking for a light, sweet, uplifting fragrance for summer.",
+    "A fragrance from the 90s. It's very cloying, and the staying power is normal. I don't hear lily of the valley in it, and that's good. Watermelon watery, pineapple. And some painfully familiar flavor. Just what I've been looking for. Now I'm craving aquatics and fruit like the '90s. Modern kirche-schmirche and fleur-drugs bored to death. Completing the review. Persistence is very good, the trail too, although from the road has not yet stood. Similar to the sweet aquatics Ming shu. But there is a vanilla-musky base, musk fleshy, reminds me of a perfumed synthetic blouse from the 90s. Overall, something very familiar sounds in the fragrance. Familiar and yet unsettling at the same time. I think it's perfect for spring, just as Ming shu was once perfect for spring.",
+    "It's a copy of Sexy Girl, which was all over the school discos of the late 90s! Gods, how I watered myself with it.... It was completely unexpected to hear this characteristic water-musk chord, which was called watermelon, melon, and which unites Sexy Girl with the more mature Escape, Sunflowers, L'eau Miyake, Fleur Interdit and blue Jovial. Also heard are lily of the valley, jasmine, cyclamen..... Its 600 rubles more than pays for itself, and the time transfer is priceless in general.",
+    "Fruity-floral-acquatic. For its price category (I took something about 5 c.u. for 50 ml) is quite wearable. I distinctly feel watermelon, pineapple and jasmine. The combination of pineapple and jasmine is ambiguous: it seems to me that it is because of them that it can be chemically unpleasant, but it is on the verge of some barely perceptible aspects, it does not cause rejection in me. There is no alcoholic perfume, as in many \"works\" of Dilis from the same price category, which for me puts this perfume on an order of magnitude higher. It subsides without harsh and unpleasant notes. Yesterday during a walk I came across the first forest violets, I specifically looked to see how the violet leaf smells (no flowers yet). Perhaps, yes, such notes are also present here. They don't even stick to my clothes at all, so they won't fall into the \"love\" category, but I'll probably repeat if they don't raise the price. For more, I'll get something brighter and more long-lasting. Here's an interesting thing, in the 2014 review this perfume is long lasting. Maybe it has changed over the years?",
+    "It's beautiful! It is spring and tenderness in a bottle! White-floral-musky fragrance of purity and gentle soft femininity! Very similar to RASASI EMOTION, which is a clone of HUGO BOSS WOMAN (filmed) and reminded me a little of 5th Avenue Elizabeth Arden (but more delicate and softer). I bought 50 ml and immediately ordered 100 ml....",
+    "It's not, it's not, it's not... But as it seems, the squeaky voce is peace with the fact that the squeaky voce is flushed out with this juicy voce. It is not aggressive, it is not heavy, it is a special myrrh for the wives of women, for those who are afraid of more aggressive myrrh. It is certainly not interesting in our times, when we are all in search of something non-national, distant, \"different\", but not necessarily favourable to the environment and, in fact, to ourselves. Budući da se uvijek susretnem s njime u ovo chladno vrijeme nie znam jak bi bi ponašao na vysokim temperaturama (vjerujem da bi sasvim fin). Durability and aura solidni,naturali s weatherom weaken i drži se blizu skórę.",
+    "Very delicate, pleasant fragrance.I bought in 30-degree heat, to my surprise, except for this fragrance in the heat could not wear anything on myself.Accidentally stumbled upon a store with perfume from the Soviet manufacturer and former Soviet republics, there then I and discovered this light, delicate fragrance. Excellent budget fragrance.",
+    "The most favorite, probably, the fragrance from Brocard. Light, sweet, because of the pear is not cloying, it is sweet and pleasant, sounds great on the skin, on clothes it is more sweet and then you can already feel the ambergris in the base. Very interesting fragrance, feminine, to me, for spring and fall on the day, in the very first notes a little bit still feel pineapple and jasmine, but not cloying jasmine, again, and fresh. A good bouquet, interesting, not all luxury brands have such a bouquet.",
+    "Surprisingly pleasant perfume. I tried it after a successful experience with other Brocard perfumes. It is an interesting perfume, it opens not immediately. It behaves very well in cool weather, not to say that it warms, but it sounds very soft and sonorous. It behaves well on the skin and on clothes, after five hours on myself I still felt it. I can't describe the notes, but I can clearly hear pear and jasmine. A very worthy fragrance that will definitely come in handy someday"
+  ]
+}

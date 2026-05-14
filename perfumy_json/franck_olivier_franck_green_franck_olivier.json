@@ -1,0 +1,228 @@
+{
+  "perfumeName": "Franck Green Franck Olivier",
+  "brand": "Franck Olivier",
+  "description": "Franck Green by Franck Olivier is a Woody fragrance for men. Franck Green was launched in 2017. Top note is Grapefruit; middle note is Cedar; base notes are Amber and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.47163.jpg",
+  "rating": 4.02,
+  "ratingCount": 41,
+  "notes": {
+    "topNotes": [
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Goutal Encens Flamboyant"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Eau de Toilette"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Renaissance"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "BDK Parfums Vanille Caviar"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Dirty Rice"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Jorum Studio Healing Berry"
+    },
+    {
+      "name": "Pierre Guillaume Paris L'Eau Guerriere 20"
+    },
+    {
+      "name": "Chanel Allure Homme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Hawas for Him",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Encre Noire A L'Extreme",
+      "brand": "Lalique"
+    },
+    {
+      "name": "CK One Shock For Him",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Acqua di Giò Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Eternity Aqua for Men",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Bentley For Men Black Edition",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Eros Flame",
+      "brand": "Versace"
+    },
+    {
+      "name": "Sun Java for Men",
+      "brand": "Franck Olivier"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Acqua Essenziale Blu",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "Hunter Intense",
+      "brand": "Armaf"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Invictus Intense",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Invictus Legend",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Hawas for Him",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Valentino Uomo Born in Roma",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Greenley",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Kenzo Homme Eau de Parfum",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Invictus Aqua",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "El Cielo Pour Homme",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 4,
+    "moderate": 14,
+    "longLasting": 19,
+    "eternal": 5,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 9,
+    "male": 13,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 3,
+    "goodQuality": 12,
+    "excellentQuality": 6,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 35.0,
+    "spring": 100.0,
+    "summer": 95.0,
+    "fall": 85.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 90.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 23,
+    "strong": 15,
+    "enormous": 8,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

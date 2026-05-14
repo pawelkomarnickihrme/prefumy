@@ -1,0 +1,105 @@
+{
+  "perfumeName": "Topiary Royal Apothic",
+  "brand": "Royal Apothic",
+  "description": "Topiary by Royal Apothic is a fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16722.jpg",
+  "rating": 4.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hugo Boss Boss Number One"
+    },
+    {
+      "name": "Diptyque Opsis"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man Limited Edition Parfum"
+    },
+    {
+      "name": "Rituals Bois Royal"
+    },
+    {
+      "name": "Le Labo Gaiac 10 Tokyo"
+    },
+    {
+      "name": "Maison Martin Margiela Autumn Vibes"
+    },
+    {
+      "name": "Jean Paul Gaultier Classique"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Parfum"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Amber"
+    },
+    {
+      "name": "ESSNCE Orange Blossom"
+    },
+    {
+      "name": "Guerlain L’Homme Idéal Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Romantica",
+      "brand": "Anna Sui"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "I usually dislike overly feminine smells like toxic love, but this one is super fresh and yummy. This perfume makes me want to have more plants."
+  ]
+}

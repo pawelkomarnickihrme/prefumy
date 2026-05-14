@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Gold Digger Make Up Store",
+  "brand": "Make Up Store",
+  "description": "Gold Digger by Make Up Store is a fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26428.jpg",
+  "rating": 4.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Falconé Perfumes Symphony Melody"
+    },
+    {
+      "name": "Natura Essencial Atrai"
+    },
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Armaf Odyssey Mandarin Sky"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 God of Fire"
+    },
+    {
+      "name": "Amouage Opus V – Woods Symphony"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "Louis Vuitton Les Sables Roses"
+    },
+    {
+      "name": "Sorce Strings of Light in the Forest"
+    },
+    {
+      "name": "Aesop Above Us, Steorra"
+    },
+    {
+      "name": "Philosophy Amazing Grace Snow Globe"
+    },
+    {
+      "name": "Natalie Noor LAIL"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Bon Viveur",
+      "brand": "Naughton Wilson"
+    },
+    {
+      "name": "Chypre Fulminare",
+      "brand": "Naughton Wilson"
+    },
+    {
+      "name": "Gravitas Pour Homme",
+      "brand": "Naughton Wilson"
+    },
+    {
+      "name": "Gravitas Essentia",
+      "brand": "Naughton Wilson"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Sweet, rosy and a hint of citrus at first. After a while a orientalic touch with a heavy smell of honey. Reminds very much of Thierry Muglers Angel. Love it!"
+  ]
+}

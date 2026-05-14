@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Jardin Indigo Plantes & Parfums",
+  "brand": "Plantes & Parfums",
+  "description": "Jardin Indigo by Plantes & Parfums is a Floral Fruity fragrance for women and men. Top notes are Bergamot, Orange and Freesia; middle notes are Coconut Nectar, Water Jasmine and Sandalwood; base notes are Vanilla, Musk and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65195.jpg",
+  "rating": 4.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Orange",
+      "Freesia"
+    ],
+    "heartNotes": [
+      "Coconut Nectar",
+      "Water Jasmine",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Glossier You Doux"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Absolutely"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Flowers & Flames"
+    },
+    {
+      "name": "Jo Malone London Lime Basil & Mandarin"
+    },
+    {
+      "name": "Clue Perfumery Warm Bulb"
+    },
+    {
+      "name": "Tom Ford Neroli Portofino"
+    },
+    {
+      "name": "Glossier You Rêve"
+    },
+    {
+      "name": "L'Erbolario Accordo Arancio"
+    },
+    {
+      "name": "Narciso Rodriguez Musc Noir For Her"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Ruby Orchid"
+    },
+    {
+      "name": "Diptyque Oyedo Eau de Toilette"
+    },
+    {
+      "name": "Snif Tart Deco"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bohemian Oud",
+      "brand": "Zara"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 25.0,
+    "summer": 100.0,
+    "fall": 25.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Mystère de Paris Fiorucci",
+  "brand": "Fiorucci",
+  "description": "Mystère de Paris by Fiorucci is a Floral Fruity fragrance for women. Mystère de Paris was launched in 2020. Top notes are Mayflower, Blackcurrant, Raspberry, Apricot, Almond and Tangerine; middle notes are Orange Blossom, Jasmine, Gardenia, Violet and Rose; base notes are White Musk, Sandalwood, Caramel, Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97334.jpg",
+  "rating": 4.0,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Mayflower",
+      "Blackcurrant",
+      "Raspberry",
+      "Apricot",
+      "Almond",
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Jasmine",
+      "Gardenia",
+      "Violet",
+      "Rose"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Sandalwood",
+      "Caramel",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Loewe Loewe Pour Homme"
+    },
+    {
+      "name": "Dolce&Gabbana The Only One"
+    },
+    {
+      "name": "Byredo Blanche"
+    },
+    {
+      "name": "Lolita Lempicka LolitaLand"
+    },
+    {
+      "name": "Initio Parfums Prives Atomic Rose"
+    },
+    {
+      "name": "Mabelle O'Rama Lunar Dust"
+    },
+    {
+      "name": "Le Labo The Matcha 26"
+    },
+    {
+      "name": "Zara Sunkissed Banana"
+    },
+    {
+      "name": "French Connection UK Friction for Her"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "Demeter Fragrance This Is Not A Pipe"
+    },
+    {
+      "name": "Orientica Premium Melodie de Orientica"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Hello Hello by Nah Cardoso",
+      "brand": "Ciclo Cosméticos"
+    },
+    {
+      "name": "Jasmim Sambac",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Ange ou Demon",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "212 VIP",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Essencial Exclusivo",
+      "brand": "Natura"
+    },
+    {
+      "name": "La Vie Est Belle Intensément",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "My Way",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Lady Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Hot Couture",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Femme.com",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "My Burberry",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Frescor de Açaí",
+      "brand": "Natura"
+    },
+    {
+      "name": "Mamãe e Bebê",
+      "brand": "Natura"
+    },
+    {
+      "name": "Goldea",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Essencial Exclusivo Floral",
+      "brand": "Natura"
+    },
+    {
+      "name": "Grace Midnight",
+      "brand": "Hinode"
+    },
+    {
+      "name": "214 Peônia & Apricot",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Floratta Red",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Woman by Ralph Lauren",
+      "brand": "Ralph Lauren"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 62.5,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

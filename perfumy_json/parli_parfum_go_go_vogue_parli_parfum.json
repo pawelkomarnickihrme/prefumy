@@ -1,0 +1,198 @@
+{
+  "perfumeName": "Go Go Vogue Parli Parfum",
+  "brand": "Parli Parfum",
+  "description": "Go Go Vogue by Parli Parfum is a fragrance for women. Go Go Vogue was launched in 2017. Top notes are Blackberry, Red Apple and Spicy Notes; middle notes are Macarons, Cotton Candy and Lily-of-the-Valley; base notes are Cashmere Wood, Musk, Patchouli and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50512.jpg",
+  "rating": 4.12,
+  "ratingCount": 16,
+  "notes": {
+    "topNotes": [
+      "Blackberry",
+      "Red Apple",
+      "Spicy Notes"
+    ],
+    "heartNotes": [
+      "Macarons",
+      "Cotton Candy",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Cashmere Wood",
+      "Musk",
+      "Patchouli",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Anfar London Midnight Homme Intense"
+    },
+    {
+      "name": "Elizabeth Taylor White Diamonds"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Saint Honoré"
+    },
+    {
+      "name": "Lush Turmeric Latte Perfume"
+    },
+    {
+      "name": "Etat Libre d'Orange The Ghost In The Shell"
+    },
+    {
+      "name": "Etat Libre d'Orange Secretions Magnifiques"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Khadlaj Perfumes Fursan White"
+    },
+    {
+      "name": "Valentino Valentino Uomo Born In Roma Intense"
+    },
+    {
+      "name": "Lush Snow Fairy"
+    },
+    {
+      "name": "Nasomatto Baraonda"
+    },
+    {
+      "name": "Pierre Guillaume Paris Arabian Horse 3.1"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Nina",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Emporio Armani Because It’s You",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Avon Luck for Her",
+      "brand": "Avon"
+    },
+    {
+      "name": "Choco Musk",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Trésor Midnight Rose",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Taj Sunset",
+      "brand": "Escada"
+    },
+    {
+      "name": "Marry Me",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Black XS for Her",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Tendre Jasmin",
+      "brand": "Yves Rocher"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Eau de Lacoste L 12 12 Pour Elle Sparkling",
+      "brand": "Lacoste Fragrances"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 66.6667,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 83.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 3,
+    "enormous": 2,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

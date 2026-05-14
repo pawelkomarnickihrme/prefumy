@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Coccoloso Bottega Verde",
+  "brand": "Bottega Verde",
+  "description": "Coccoloso by Bottega Verde is a fragrance for women. Coccoloso was launched in 2015. Top notes are Walnut, Almond and Hazelnut; middle notes are Chocolate, Toffee and Coconut; base notes are Vanilla, Heliotrope and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76556.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Walnut",
+      "Almond",
+      "Hazelnut"
+    ],
+    "heartNotes": [
+      "Chocolate",
+      "Toffee",
+      "Coconut"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Heliotrope",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Elie Saab Le Parfum Lumière"
+    },
+    {
+      "name": "Yves Saint Laurent Y Elixir"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Floral Street Chypre Sublime"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Marshmallow"
+    },
+    {
+      "name": "Dark Tales Floating Candles"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle"
+    },
+    {
+      "name": "Memo Paris Ithaque"
+    },
+    {
+      "name": "Tom Ford Tuscan Leather"
+    },
+    {
+      "name": "Riiffs Perfumes Privè Platinum Silver"
+    },
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

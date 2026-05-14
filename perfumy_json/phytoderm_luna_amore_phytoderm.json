@@ -1,0 +1,207 @@
+{
+  "perfumeName": "Luna Amore Phytoderm",
+  "brand": "Phytoderm",
+  "description": "Luna Amore by Phytoderm is a Floral Fruity Gourmand fragrance for women. Luna Amore was launched in 2018. Top notes are Pear and Bergamot; middle notes are Litchi and White Flowers; base notes are Sour Cherry, Patchouli and Rose.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71498.jpg",
+  "rating": 4.5,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Litchi",
+      "White Flowers"
+    ],
+    "baseNotes": [
+      "Sour Cherry",
+      "Patchouli",
+      "Rose"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Atralia Amora Lumiere"
+    },
+    {
+      "name": "Chanel Les Exclusifs de Chanel 1932"
+    },
+    {
+      "name": "Armaf Club de Nuit Sillage"
+    },
+    {
+      "name": "By Kilian Old Fashioned"
+    },
+    {
+      "name": "Trussardi My Name"
+    },
+    {
+      "name": "Eudora Club 6"
+    },
+    {
+      "name": "Ard Al Zaafaran Liwan"
+    },
+    {
+      "name": "Nishane Suede et Safran"
+    },
+    {
+      "name": "Initio Parfums Prives Narcotic Delight"
+    },
+    {
+      "name": "Nishane EGE / ΑΙΓΑΙΟ"
+    },
+    {
+      "name": "Chanel Comète"
+    },
+    {
+      "name": "Vilhelm Parfumerie Mango Skin"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hello Hello by Nah Cardoso",
+      "brand": "Ciclo Cosméticos"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Egeo Dolce",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Luna Dolce",
+      "brand": "Phytoderm"
+    },
+    {
+      "name": "Unicorn Mystic Line Pink",
+      "brand": "Fiorucci"
+    },
+    {
+      "name": "Kriska Shock",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Exclusivo",
+      "brand": "Natura"
+    },
+    {
+      "name": "La Vida",
+      "brand": "Ciclo Cosméticos"
+    },
+    {
+      "name": "Billion Woman Love",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Pur Blanca My Essence",
+      "brand": "Avon"
+    },
+    {
+      "name": "Ciclo Mini Raposete",
+      "brand": "Ciclo Cosméticos"
+    },
+    {
+      "name": "Ciclo Mini Baby Beé",
+      "brand": "Ciclo Cosméticos"
+    },
+    {
+      "name": "Kriska Delírio",
+      "brand": "Natura"
+    },
+    {
+      "name": "La Victorie Intense",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Rare Flowers Solar Narcissus",
+      "brand": "Avon"
+    },
+    {
+      "name": "Scandal",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Olympea Blossom",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Frescor de Moça",
+      "brand": "Natura"
+    },
+    {
+      "name": "Paris La Nuit",
+      "brand": "Fiorucci"
+    },
+    {
+      "name": "Scandal By Night",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "La Vie Est Belle Intensement",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Dazzle",
+      "brand": "Paris Hilton"
+    },
+    {
+      "name": "Orb Of Night",
+      "brand": "Ghost"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 75.0,
+    "summer": 25.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 25.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

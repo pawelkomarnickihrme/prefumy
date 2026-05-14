@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Nuage Fruity Evaflor",
+  "brand": "Evaflor",
+  "description": "Nuage Fruity by Evaflor is a Floral Fruity Gourmand fragrance for women. Top notes are Big Strawberry, Mandarin Orange and Green Notes; middle notes are Jasmine, Orange Blossom and Raspberry; base notes are Caramel, Patchouli and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22262.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Big Strawberry",
+      "Mandarin Orange",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Orange Blossom",
+      "Raspberry"
+    ],
+    "baseNotes": [
+      "Caramel",
+      "Patchouli",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Parfums de Marly Valero"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Tocca Stella"
+    },
+    {
+      "name": "Aaron Terence Hughes Supernova"
+    },
+    {
+      "name": "Massimo Dutti Black Evening"
+    },
+    {
+      "name": "BDK Parfums Oud Abramad"
+    },
+    {
+      "name": "Naomi Goodsir Iris Cendre"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium Over Red"
+    },
+    {
+      "name": "Liz Claiborne Mambo for Men"
+    },
+    {
+      "name": "d'Annam Strawberry Mochi"
+    },
+    {
+      "name": "Atralia Elixir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

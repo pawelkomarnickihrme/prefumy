@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Gambler Jovan",
+  "brand": "Jovan",
+  "description": "Gambler by Jovan is a fragrance for men. Gambler was launched in 1983. Top notes are Laurels, Juniper, Artemisia, Lemon and Bergamot; middle notes are Vetiver, Jasmine, Carnation, Patchouli, Galbanum and Pine Tree; base notes are Musk, Oakmoss, Castoreum, Myrrh, Cinnamon, Olibanum and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.47590.jpg",
+  "rating": 4.27,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [
+      "Laurels",
+      "Juniper",
+      "Artemisia",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Vetiver",
+      "Jasmine",
+      "Carnation",
+      "Patchouli",
+      "Galbanum",
+      "Pine Tree"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Oakmoss",
+      "Castoreum",
+      "Myrrh",
+      "Cinnamon",
+      "Olibanum",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Maison Alhambra Minérale"
+    },
+    {
+      "name": "Tauer Perfumes 05 Incense Extreme"
+    },
+    {
+      "name": "Gulf Orchid Sweet Heaven Ice"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Bath & Body Works Midnight Addiction"
+    },
+    {
+      "name": "Matiere Premiere Santal Austral"
+    },
+    {
+      "name": "Ajmal Jewel Of Kimberly"
+    },
+    {
+      "name": "BDK Parfums 312 Saint-Honoré"
+    },
+    {
+      "name": "Grimoire Parfums Nephilim"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Qaed Al Fursan"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Antaeus",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Halston Z14",
+      "brand": "Halston"
+    },
+    {
+      "name": "Gucci Pour Homme (1976)",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Jaguar For Men",
+      "brand": "Jaguar"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Burberrys for Men (1981)",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Yatagan",
+      "brand": "Caron"
+    },
+    {
+      "name": "Bogart",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Halston 1-12",
+      "brand": "Halston"
+    },
+    {
+      "name": "Fendi Uomo",
+      "brand": "Fendi"
+    },
+    {
+      "name": "New York Intense",
+      "brand": "Nicolai Parfumeur Createur"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Paco Rabanne Pour Homme",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Equipage",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Bel Ami",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Oscar de la Renta Pour Lui",
+      "brand": "Oscar de la Renta"
+    },
+    {
+      "name": "Quorum",
+      "brand": "Antonio Puig"
+    },
+    {
+      "name": "Aramis Devin",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Gentleman (1974)",
+      "brand": "Givenchy"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Burberrys for Men 1981",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Wall Street",
+      "brand": "Victor"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 87.5,
+    "spring": 62.5,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 7,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,107 @@
+{
+  "perfumeName": "Batool Otoori",
+  "brand": "Otoori",
+  "description": "Batool by Otoori is a Citrus Gourmand fragrance for women and men. Top notes are Musk, Vanilla and Orange; middle note is Fruity Notes; base note is Citruses.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37079.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Musk",
+      "Vanilla",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Fruity Notes"
+    ],
+    "baseNotes": [
+      "Citruses"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dr. Squatch Fireside Bourbon Cologne"
+    },
+    {
+      "name": "Azzaro Azzaro Sport Eau de Toilette"
+    },
+    {
+      "name": "Phlur Golden Rule"
+    },
+    {
+      "name": "Ralph Lauren Polo Red Extreme"
+    },
+    {
+      "name": "Trussardi Light Him"
+    },
+    {
+      "name": "Hugo Boss Boss Number One"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "BDK Parfums Pas Сe Soir"
+    },
+    {
+      "name": "DedCool Xtra Milk"
+    },
+    {
+      "name": "Burberry London"
+    },
+    {
+      "name": "Brown Girl Jane Casino"
+    },
+    {
+      "name": "Mauboussin Star For Men"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

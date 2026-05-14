@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Green Tea Victor",
+  "brand": "Victor",
+  "description": "Green Tea by Victor is a Aromatic fragrance for women and men. Green Tea was launched in 1996. Top notes are Lemon, Bergamot and Thyme; middle notes are Lemon Verbena, Freesia and Jasmine; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.32002.jpg",
+  "rating": 4.12,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Bergamot",
+      "Thyme"
+    ],
+    "heartNotes": [
+      "Lemon Verbena",
+      "Freesia",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "BDK Parfums 312 Saint-Honoré"
+    },
+    {
+      "name": "Grimoire Parfums Nephilim"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Qaed Al Fursan"
+    },
+    {
+      "name": "Thomas Kosmala Nº4 Neon"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '87"
+    },
+    {
+      "name": "Une Nuit Nomade Fleur des Fleurs"
+    },
+    {
+      "name": "Initio Parfums Prives Can't Get Enough"
+    },
+    {
+      "name": "Roja Dove Diaghilev"
+    },
+    {
+      "name": "Calvin Klein My Euphoria"
+    },
+    {
+      "name": "Commodity Milk +"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vol de Nuit",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Youth-Dew",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Aromatics Elixir",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Lucky Number 6 for Men",
+      "brand": "Liz Claiborne"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Oxygene",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Cinnabar",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Black Cashmere",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "L'Instant de Guerlain pour Homme Eau Extreme",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Obsession for Men",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Michael for Men",
+      "brand": "Michael Kors"
+    },
+    {
+      "name": "Eau Parfumée au Thé Rouge",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Tommy Bahama Men",
+      "brand": "Tommy Bahama"
+    },
+    {
+      "name": "Royal Mayfair",
+      "brand": "Creed"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Tom Ford for Men Extreme",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dunhill Icon Absolute",
+      "brand": "Alfred Dunhill"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Valentino Donna Rosa Verde",
+      "brand": "Valentino"
+    },
+    {
+      "name": "4711 Ice Blue Cool Dab On",
+      "brand": "4711"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 60.0,
+    "summer": 60.0,
+    "fall": 20.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Smells of fresh lemon. It is not lasting long enough on my skin so I will spray my shirt. My mom passed and left this on the dresser. I like it but it is not my go to smell."
+  ]
+}

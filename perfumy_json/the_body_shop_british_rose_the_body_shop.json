@@ -1,0 +1,207 @@
+{
+  "perfumeName": "British Rose The Body Shop",
+  "brand": "The Body Shop",
+  "description": "British Rose by The Body Shop is a Floral fragrance for women and men. British Rose was launched in 2014. Top notes are Bergamot and Tangerine; middle notes are Rose Water, Water Lily and Peony; base notes are Musk and Peach.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67824.jpg",
+  "rating": 4.15,
+  "ratingCount": 33,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Rose Water",
+      "Water Lily",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Peach"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Prada Prada Candy"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Honor & Glory"
+    },
+    {
+      "name": "Hugo Boss Hugo Man"
+    },
+    {
+      "name": "Molton Brown Dark Leather Eau de Parfum"
+    },
+    {
+      "name": "Armaf Club de Nuit Milestone"
+    },
+    {
+      "name": "Kayali Fragrances Oudgasm Chocolate Oud | 11"
+    },
+    {
+      "name": "The 7 Virtues Buttercream Haze"
+    },
+    {
+      "name": "Bath & Body Works Waikiki Beach Coconut"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Zaharoff Sun-Kissed Island"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Vilhelm Parfumerie A Lilac a Day"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "British Rose",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "Idôle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Miss Dior Eau de Parfum (2021)",
+      "brand": "Dior"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Light Blue Eau Intense",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Moringa",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "Bubble Bath",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Cheirosa '62",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Irresistible Givenchy",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Delina La Rosée",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Miss Dior Blooming Bouquet",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mandarino di Amalfi",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "British Rose",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "Full Rose",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "Miss Dior Blooming Bouquet",
+      "brand": "Dior"
+    },
+    {
+      "name": "Luna",
+      "brand": "Penhaligon s"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 6,
+    "moderate": 8,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 9,
+    "moreFemale": 5,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 5,
+    "goodQuality": 5,
+    "excellentQuality": 5,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 29.4118,
+    "spring": 94.1176,
+    "summer": 64.7059,
+    "fall": 64.7059,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 29.4118,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 8,
+    "moderate": 8,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

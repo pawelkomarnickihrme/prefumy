@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Rodrigo Faro Infinity Jequiti",
+  "brand": "Jequiti",
+  "description": "Rodrigo Faro Infinity by Jequiti is a Woody fragrance for women and men. Rodrigo Faro Infinity was launched in 2016. Top notes are Bergamot, Orange and Green Leaves; middle notes are Lavender, Apple and Orange Blossom; base notes are Cedar, Tonka Bean and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75370.jpg",
+  "rating": 3.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Orange",
+      "Green Leaves"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Apple",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Tonka Bean",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Pound Cake"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Voyage"
+    },
+    {
+      "name": "d'Annam Pomelo Oolong"
+    },
+    {
+      "name": "Banana Republic Dark Cherry & Amber"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Moschino Toy Boy 2"
+    },
+    {
+      "name": "Christian Audigier Ed Hardy Villain for Women"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Absolu"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "d'Annam Chinese Calligraphy"
+    },
+    {
+      "name": "Dior Sauvage Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

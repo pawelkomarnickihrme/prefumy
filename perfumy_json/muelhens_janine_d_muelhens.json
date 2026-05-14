@@ -1,0 +1,223 @@
+{
+  "perfumeName": "Janine D. Muelhens",
+  "brand": "Muelhens",
+  "description": "Janine D. by Muelhens is a Floral Green fragrance for women. Janine D. was launched in 1976. Top notes are Galbanum, Bergamot, Hyacinth and Raspberry; middle notes are Lilac, Lily-of-the-Valley, Iris, Rose, Jasmine and Carnation; base notes are Oakmoss, Musk, Sandalwood, Amber and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45139.jpg",
+  "rating": 4.47,
+  "ratingCount": 47,
+  "notes": {
+    "topNotes": [
+      "Galbanum",
+      "Bergamot",
+      "Hyacinth",
+      "Raspberry"
+    ],
+    "heartNotes": [
+      "Lilac",
+      "Lily-of-the-Valley",
+      "Iris",
+      "Rose",
+      "Jasmine",
+      "Carnation"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Musk",
+      "Sandalwood",
+      "Amber",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tabac Tabac Wild Ride"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Vyrao Witchy Woo"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Bjork and Berries White Forest"
+    },
+    {
+      "name": "Etat Libre d'Orange Frustration"
+    },
+    {
+      "name": "Matiere Premiere Neroli Oranger"
+    },
+    {
+      "name": "Jo Levin OdeJo"
+    },
+    {
+      "name": "Badar Oriental Rida"
+    },
+    {
+      "name": "Lattafa Perfumes Al Nashama Caprice"
+    },
+    {
+      "name": "Parfum d'Empire Mal-Aimé"
+    },
+    {
+      "name": "Creed Absolu Aventus 2025"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Ysatis",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Rive Gauche",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Aromatics Elixir",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Dali Parfum de Toilette",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "White Linen",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Fidji Eau de Toilette",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Anais Anais",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Eau du Soir",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Coriandre",
+      "brand": "Jean Couturier"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chanel N°19",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Knowing",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Pleasures",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Cabotine",
+      "brand": "Grès"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Chanel N019",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Fidji Eau de Toilette",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Aliage",
+      "brand": "Estee Lauder"
+    },
+    {
+      "name": "Envy",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Let It Rock",
+      "brand": "Vivienne Westwood"
+    },
+    {
+      "name": "Jontue",
+      "brand": "Revlon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 6,
+    "longLasting": 6,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 12,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 5,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 46.6667,
+    "spring": 86.6667,
+    "summer": 86.6667,
+    "fall": 60.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 46.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 10,
+    "strong": 4,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

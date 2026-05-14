@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Oceano Lumi Cosméticos",
+  "brand": "Lumi Cosméticos",
+  "description": "Oceano by Lumi Cosméticos is a Aromatic Aquatic fragrance for women. Oceano was launched in 2014.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63521.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Carthusia Tuberosa"
+    },
+    {
+      "name": "Federico Cantelli Exclusive Collection Gourmand Power"
+    },
+    {
+      "name": "Vivamor Parfums Ultimate Aphrodisiac"
+    },
+    {
+      "name": "Third Eye Fragrance Co. Red Rum"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Dossier Sage & Black Tea Renew"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Le Labo Vanille 44 Paris"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "La Martina La Martina Hombre"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Light Blue",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Ferrari Light Essence",
+      "brand": "Ferrari"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

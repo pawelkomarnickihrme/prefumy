@@ -1,0 +1,230 @@
+{
+  "perfumeName": "Ame Toscane Renaissance ID Parfums",
+  "brand": "ID Parfums",
+  "description": "Ame Toscane Renaissance by ID Parfums is a Floral Fruity fragrance for women. Top note is Peach; middle notes are Tuscan Iris and Magnolia; base notes are Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.23914.jpg",
+  "rating": 3.93,
+  "ratingCount": 124,
+  "notes": {
+    "topNotes": [
+      "Peach"
+    ],
+    "heartNotes": [
+      "Tuscan Iris",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hermès Jour d'Hermes Absolu"
+    },
+    {
+      "name": "Guerlain La Petite Robe Noire"
+    },
+    {
+      "name": "English Laundry Oxford Bleu"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Absolutely"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "French Avenue Pinnace Noir"
+    },
+    {
+      "name": "Ariana Grande Wicked For Good – Elphaba Enchanted"
+    },
+    {
+      "name": "Toouch Creamy Tide"
+    },
+    {
+      "name": "Guerlain Shalimar Eau de Parfum"
+    },
+    {
+      "name": "Memo Paris African Leather"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Trussardi Primo"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ame Toscane",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Vanille Noire",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Voile d'Ambre",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "So Elixir Purple Eau de Parfum",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Secret d'Essences Neroli",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Ilaya",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Naturelle",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Siam Flamboyant",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "So Elixir",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Vertige",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Moment de Bonheur",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Eclat Eternel",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Rose Absolue",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Tendre Jasmin",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Iris Noir",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Flowerparty by Night",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "So Elixir Bois Sensuel",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Rose Fraiche",
+      "brand": "Yves Rocher"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Ame Toscane",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Burberry Women",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Ame Toscane Intense",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Angel Schlesser Femme Adorable",
+      "brand": "Angel Schlesser"
+    },
+    {
+      "name": "Sultane",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "Magnetic for Her",
+      "brand": "Mexx"
+    },
+    {
+      "name": "Boss Orange",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Burberry London Special Edition for Women",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Aristocrat for Her",
+      "brand": "Ajmal"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 5,
+    "moderate": 23,
+    "longLasting": 6,
+    "eternal": 6,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 15,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 7,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 61.5385,
+    "spring": 87.1795,
+    "summer": 41.0256,
+    "fall": 89.7436,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 48.7179,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 11,
+    "moderate": 21,
+    "strong": 9,
+    "enormous": 6,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Peach is dominating it all, a little acid in the beginning, softer in the day. I don't regret getting it with a good voucher code :) But I think I'll mix it with Isabel Deroisne's Siam Flamboyant to have a softer scent, more vanilla (because here, there is no vanilla at all on my skin)",
+    "From what I understand, the fragrance has two versions. One is as aged as the first edition of the classic fragrance. The box is a light lilac color, painted with silver embossed flowers. Inside is an embossed stand made of velvety covered plastic, also lilac. The bottle itself is white frosted glass and is fixed in this stand. A classic in a bronze box of exactly the same design style, if anything. The second version is a bright purple bottle. I was not interested in the box as I did not purchase this version. So, I have the first version from 2006. Very close to the classic soul of tuscany. The fragrance is not classic school, of course, but for a modern perfume it is beautiful. Very cloying and persistent, the smell is quite loud. For this it deserves its \"bravo!\". It sounds great in cool air and it is one of those fragrances that need an open space to become an intoxicating symphony. Fairly simple composition, but not cheap or primitive, rather the same simplicity as in Japanese fragrances, the same clean and graceful lines. It's very intelligent. It sounds so beautiful and natural..... Feminine, very feminine, but not provocative, it doesn't have any vulgar undertones. It cannot be called cute and girlish, it is not so primitive and compote-syrupy. It can't be called ladies', it doesn't have any heaviness, classicism. It is rather suitable for the rather natural beauty of a young woman who keeps simple and calm. Or for an innocent romantic image. There can be an office style, but makeup in the style of nude and without officialism in the treatment. Perfect for a long evening stroll. Long won my heart, and I'm a lover of vintage and classic :)",
+    "Received it as a gift when ordering. Very similar to the classic Soul of Tuscany, but louder and more intense, lasts longer. Iris comes to the fore here, peach is a bit quieter, but together they give birth to a surprisingly harmonious and beautiful fragrance. It sounds much more interesting than the classic version. Sweet and floral, but not cloying. Delicate, just a little bit powdery, but not retro. I liked it very much, I will wear it with pleasure.",
+    "The fragrance pyramid is not listed correctly here. Here is from the official website: TOP NOTES: Peach BASE NOTES: Tuscan Iris, Cedar BOTTOM NOTES: Sandalwood, Vanilla The fragrance is one and the same with the classic Toscania, which you can also see on the official website. From the very beginning it was stated in the advertising mailing that this is the same fragrance, only in a collector's bottle, so all the talk about the fact that this version somehow smells differently is nothing more than self-delusion))) And, by the way, the pyramid of classic Toscani on this site is the same as it was many years ago, the last years in the pyramid only half of what it was. It's a pity, the flavor was magical!"
+  ]
+}

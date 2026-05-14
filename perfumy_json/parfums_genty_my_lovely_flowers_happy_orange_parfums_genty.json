@@ -1,0 +1,115 @@
+{
+  "perfumeName": "My Lovely Flowers Happy Orange Parfums Genty",
+  "brand": "Parfums Genty",
+  "description": "My Lovely Flowers Happy Orange by Parfums Genty is a Floral Fruity fragrance for women. Top notes are Neroli, Lemon and Raspberry; middle notes are Jasmine, Gardenia and Orange Blossom; base notes are Amber and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51112.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Neroli",
+      "Lemon",
+      "Raspberry"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Gardenia",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Bath & Body Works Cereal Milk Soft Serve"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Bath & Body Works Winter Candy Apple"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Vanilla Dunes"
+    },
+    {
+      "name": "Lush Milky Bath"
+    },
+    {
+      "name": "Ard Al Zaafaran Midnight Oud"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir Absolu"
+    },
+    {
+      "name": "Clive Christian Iconic Feminine"
+    },
+    {
+      "name": "The 7 Virtues Santal Vanille"
+    },
+    {
+      "name": "Vince Camuto Divina"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Lady Million",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

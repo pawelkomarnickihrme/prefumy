@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Viva Paris Charrier Parfums",
+  "brand": "Charrier Parfums",
+  "description": "Viva Paris by Charrier Parfums is a Floral Aldehyde fragrance for women. Top notes are Lemon, Orange Blossom and Aldehydes; middle notes are Jasmine, Rose and Ylang-Ylang; base notes are Orris, Musk, Sandalwood and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63305.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Orange Blossom",
+      "Aldehydes"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Rose",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Orris",
+      "Musk",
+      "Sandalwood",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Al Haramain Perfumes Belle Rouge"
+    },
+    {
+      "name": "Loewe Loewe 7 Cobalt"
+    },
+    {
+      "name": "Al-Rehab French Coffee"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Extreme 2025"
+    },
+    {
+      "name": "Al Haramain Perfumes Belle"
+    },
+    {
+      "name": "Squishmallows Pink Possibilities"
+    },
+    {
+      "name": "By Kilian Apple Brandy on the Rocks"
+    },
+    {
+      "name": "Initio Parfums Prives Rehab"
+    },
+    {
+      "name": "PARIS CORNER Prodigy"
+    },
+    {
+      "name": "Orientica Premium Velvet Gold"
+    },
+    {
+      "name": "Bois 1920 Classic Paradise"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Pure Musc For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Lovely French",
+      "brand": "Charrier Parfums"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

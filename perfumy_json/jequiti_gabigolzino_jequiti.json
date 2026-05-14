@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Gabigolzino Jequiti",
+  "brand": "Jequiti",
+  "description": "Gabigolzino by Jequiti is a Citrus Aromatic fragrance for men. Gabigolzino was launched in 2021. The nose behind this fragrance is Hernan Fígoli. Top notes are Lavender and Lemon; middle notes are Apple juice and Cedar; base notes are Precious Woods and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75755.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Apple juice",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Precious Woods",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Aromatix X French Avenue Magnetiq"
+    },
+    {
+      "name": "Givenchy Ysatis"
+    },
+    {
+      "name": "Essential Parfums Velvet Iris"
+    },
+    {
+      "name": "Tubbees Cookies & Cream"
+    },
+    {
+      "name": "Tom Ford White Suede"
+    },
+    {
+      "name": "Mango Oud Organza"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    },
+    {
+      "name": "Parfums de Rue Mr Blue"
+    },
+    {
+      "name": "Marc-Antoine Barrois Ganymede"
+    },
+    {
+      "name": "Mango Suede Cream"
+    },
+    {
+      "name": "Tubbees Chocolate Fudge"
+    },
+    {
+      "name": "Creed Aventus"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Spectral Doorway",
+      "brand": "DS Durga"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

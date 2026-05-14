@@ -1,0 +1,496 @@
+{
+  "perfumeName": "Dot Marc Jacobs",
+  "brand": "Marc Jacobs",
+  "description": "Dot by Marc Jacobs is a Floral Fruity fragrance for women. Dot was launched in 2012. Dot was created by Annie Buzantian and Ann Gottlieb. Top notes are Red Berries, Pitahaya and Honeysuckle; middle notes are Coconut, Jasmine and Orange Blossom; base notes are Driftwood, Musk and Vanilla. Marc Jacobs is launching Marc Jacobs Dot. The new fragrance continues the cheerful game of petals decorated by modern and characteristic flacons of the Jacobs collection. Polka dots embellish red petals and a ball on the cap, which looks like ladybug in the heart of a flower.The fragrance is introduced in March 2012, available in 30, 50 and 100ml EDP flacons, along with perfumed body care products. The composition has been announced as floral-fruity, surrounded with exotic notes of coconut and wrapped in soft vanilla embrace.Top notes of the new fragrance DOT incorporate red berries combined with pitaya fruit, known also as dragon fruit. The juicy and exciting opening is followed by a floral trio composed of honeysuckle, jasmine and orange blossom, while a base closes with a trail of coconut water, vanilla, driftwood and sensual musk. The flacon is made of red glass and decorated with flowers and golden plate with inscribed name of the fragrance and of the brand",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.14781.jpg",
+  "rating": 3.64,
+  "ratingCount": 3533,
+  "notes": {
+    "topNotes": [
+      "Red Berries",
+      "Pitahaya",
+      "Honeysuckle"
+    ],
+    "heartNotes": [
+      "Coconut",
+      "Jasmine",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Driftwood",
+      "Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zadig & Voltaire This is Her"
+    },
+    {
+      "name": "Youssoful Seychelles"
+    },
+    {
+      "name": "Antonio Banderas Her Secret Desire"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Sugar Kisses"
+    },
+    {
+      "name": "Orebella Blooming Fire"
+    },
+    {
+      "name": "Lorenzo Villoresi Teint de Neige"
+    },
+    {
+      "name": "Mind Games Kingside"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir Collector Edition"
+    },
+    {
+      "name": "Police To Be Super (Pure)"
+    },
+    {
+      "name": "Xerjoff Torino25"
+    },
+    {
+      "name": "Briix Fragrances Marshmallow Bliss"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Daisy",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Daisy Eau So Fresh",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "DKNY Be Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Honey",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Viva la Juicy",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "DKNY Red Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Coach Poppy",
+      "brand": "Coach"
+    },
+    {
+      "name": "Ralph Cool",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Cherie",
+      "brand": "Kate Spade"
+    },
+    {
+      "name": "Honey",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Juicy Couture Oui",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Joyful",
+      "brand": "Escada"
+    },
+    {
+      "name": "French Lavender Honey",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Nude",
+      "brand": "Jasper Conran"
+    },
+    {
+      "name": "Fly High Woman",
+      "brand": "Mexx"
+    },
+    {
+      "name": "Fruit du Dragon",
+      "brand": "Le Monde Gourmand"
+    },
+    {
+      "name": "Fresh Rose Peach",
+      "brand": "Love2Love"
+    },
+    {
+      "name": "Roberto Cavalli Acqua",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Sunrise in Cadaques",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Pink Bouquet",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Haiku Reflection",
+      "brand": "Avon"
+    },
+    {
+      "name": "La Bomba",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "La Perla Signature",
+      "brand": "La Perla"
+    },
+    {
+      "name": "Bluebell Wild Strawberry",
+      "brand": "Molton Brown"
+    },
+    {
+      "name": "Modern Muse Le Rouge",
+      "brand": "Estee Lauder"
+    }
+  ],
+  "pros": [
+    "Bottle design is eye-catching",
+    "Great for those who prefer fruity scents",
+    "Good for warm seasons",
+    "Feminine and charismatic",
+    "Has a sweet, fruity depth"
+  ],
+  "cons": [
+    "May disappoint those who expect tropical fruit notes",
+    "May not be long-lasting",
+    "May not appeal to those who prefer patchouli-based scents",
+    "Not suitable for those who dislike watery scents",
+    "Lacks depth and focal point"
+  ],
+  "longevity": {
+    "veryWeak": 156,
+    "weak": 294,
+    "moderate": 513,
+    "longLasting": 125,
+    "eternal": 51,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 449,
+    "moreFemale": 67,
+    "unisex": 17,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 28,
+    "overpriced": 68,
+    "fair": 211,
+    "goodQuality": 137,
+    "excellentQuality": 21,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 11.703,
+    "spring": 74.092,
+    "summer": 82.3245,
+    "fall": 22.1146,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 13.7207,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 516,
+    "moderate": 483,
+    "strong": 127,
+    "enormous": 81,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "Have one I’m selling, new in box, bought it for myself and then a few months later tested it in a store - not really me. UK based. Message me if interested. I have a “selling” shelf.",
+    "This is a very cute, fruity scent. Appropriate for a teenage girl-- this is what I wore as a teenager, as well as tommy girl. Very safe generic fruit, the pitahaya keeps it light and inoffensive. Light florals as well. I don't get much coconut at all.",
+    "This is a very pretty, fruity scent. It lasts a couple of hours on me and is just a lovely smell to be around. It’s a like and not a love for me so I’ve gifted it to a friend.",
+    "Very fruity, cute smell. I layered it with Bath & Body Works Vampire Blood. It turns into a skin scent after it stops Projecting. Very very good smell. I love this Marc Jacob perfume. Do me a favor and mix it with any BABW with red berries and... Ooohh wee.",
+    "After someone at my workplace suddenly quit in the middle of the day, I was suddenly promoted into a job I was in no way qualified for. Left behind were all her belongings shoved in the desk, including this fragrance. I sprayed it around all the time — on myself, in the air. A generic fruity floral that I can definitely never wear again, it’s too connected to that specific year of my life.",
+    "I just added this to my collection and I have to say, it’s pretty; albeit, a bit sharp or tart in the opening. It’s definitely a bit generic in your typical fruity floral category. Nothing stands out to me in this from other fragrances in this genre, luckily it was inexpensive. I was hoping to pick up a bit coconut but I honestly don’t get it at all. It’s a good fragrance for around the house or running errands so you can save your expensive scents for going out.",
+    "I always loved eau so fresh, but it doesn’t last more than an hour on me. Having Dot, even though notes aren’t similar at all, they smell very similar to me. Eau so fresh being slightly more sweet & fruity, but I can layer them and get a lasting fragrance I love.",
+    "Not tropical at all. Kind of reminds me of a dry baby wipe. Extremely cheap-smelling and slightly bitter.",
+    "I got this as a gift, and I really wish I had returned it. At first whiff, I had no idea what was in this. After looking at the list of notes, I think dragonfruit is definitely the only note I can pick out, and it's the predominant one, which is strange to say because dragonfruit is a fruit with a very, very light scent and flavor. There's something sort of chemical-y about it as well, I don't know why. It has almost no lasting power or throw. I don't know what I'm going to do with the full bottle, because there's no way I'm ever going to be able to use it up.",
+    "Hated this so much that I washed it off my arm. There is something in here that I utterly despise.",
+    "The scent of my high school years. I bought another bottle 13 years later but I was quite disappointed by the transformation of the bottle. The old design was so beautiful. As for the scent, I'm not sure if the formulation has changed but it seems to have a bit less longevity. Still, it's a fruity, sweet, lovely perfume that makes me feel good with my memories. It's quite suitable for spring and summer.",
+    "I was gifted this in the original bottle design several years ago and thought I’d try review it now after rediscovering it at the back of my wardrobe ... I always thought the bottle was kinda crazy in a good way, gaudy but cute! Unfortunately some time ago I knocked it onto the floor and the lid (which has most of the compositional flare) completely broke :’( The fragrance is sweet generic fruity with a hint of florals, a tad bit synthetic but not unpleasant, seems like a nice spring or summer scent if you’re going for something kinda fresh basic and fruity.. it’s alright just not something I’m into currently",
+    "I came here because I just saw this in a new Lifetime movie (my favourite movies in the world) The movie name is “Lies My Babysitter Told” 2024 and the lady is such a great actress and very well put together. I’m going to buy this !!!",
+    "A playful and cute scent, it’s very fruity but it’s balanced out with the white florals in the opening. The white florals keep it from being too juvenile and sweet. It’s almost headache inducing with the white florals at first (I don’t like white florals) but as it dries down the white floral notes disappear and this smells like a bright, bubbly, sparkling fruity fragrance. Very clean and fresh, almost shampoo like. Same vibes as Chanel Fraiche and Chance Eau Tendre",
+    "It's got a new bottle design now which is mildly better but still looks very off. The perfume itself is a fruity fresh summer scent that doesn't lean too sweet for those who prefer that. However, as someone who only wears gourmands, it's not for me 😅",
+    "Quite possibly the worst bottle design I have ever seen.",
+    "Recieved this as a gift, It's quite generic, but definitely lives up to the notes described. It's quite musky in general but also has a freshness to it when first sprayed. I'm no layering expert but I've recieved the most compliments when pairing with Carolina Herrera 'Very good girl'. Although I'm unsure whether that would be mainly because of this perfume or the other.",
+    "Just bought this for the bottle design however they changed the bottle and I got a clear coloured bottle with just a tiny butterfly on the lid. How horrible. Other than that the perfume is very generic. I have the honey one too and that is much better and elegant. This is just some teenager fruit tart.",
+    "Prob got about 5 bottles of this 🤭 it's so NICE. I don't like the bottle which has the tiny ball on it. I only like the bottle with the big over the top lady bird dot thing. Lasts ages and looks nice in the display cabinet",
+    "Intrigued by the bottle design, I tried this in store and liked it. It opens with a cacophony of bright berries, followed very closely by honeysuckle - a note that I am particularly fond of, and which works well in this perfume. It then opens out with the florals to the fore. It's not a love, as it's longevity and sillage are very poor. However, it seems to permanently be on offer at my local store, so regularly topping up is an option, but I don't think I love it enough to buy.",
+    "Screechy, fruity, synthetic",
+    "Rewriting my review on this. I had resprayed this a few days ago and realized why I loved it so much in the past. First spray is sweet, tangy, delicate and very berry like. Following up with dry off is the floral notes, but still blending in with berry and a tad of coconut. Very inoffensive and subtle. However, I agree in my last review that the longevity is awful in this. I would wear this so, so much more if this lasted longer. I wouldn't consider this a perfume at all, more like a toilette. It's one of the more unique perfumes I've encountered for sure.",
+    "A pretty, sweet, bright, happy, and fresh fruity floral fragrance. Such a cute and sweet scent that’s perfect for spring and summer. On me the most prominent notes are the red berries, dragon fruit, honeysuckle, orange blossom, and jasmine. I do get a subtle scent of vanilla, musk, and driftwood that helps to round out the fragrance , and they become more prominent during the dry down. I don’t pick up on the coconut at all. This one isn’t a top favorite of mine, but it’s also still a really nice and pleasant fragrance that I don’t have any complaints about. This is a nice inoffensive and wearable scent that I think would work well for the office and any casual daytime activities, especially during the warmer weather. The bottle is just absolutely adorable with its polka dot lady bugs! Just for reference, some of my favorite fruity florals include Ralph Lauren Beyond Romance, Marc Jacobs Daisy Love Eau So Sweet, VS Dream Angels Forever, VS Dream Angels Heavenly Stardust, VS Dream Angels Forever, VS Tease Temptation, Coach Poppy, and Coach Dreams Sunset I get really good performance with Dot. The longevity on me is great, it lasts nicely throughout the day. The projection is nice too, it radiates out about an arm’s length from me.",
+    "Would be a nice inoffensive work scent if it had any longevity to it. Very disappointed that it fades so quickly",
+    "Inoffensive and kind of generic. This is my second Marc Jacobs perfume after Daisy Dream and these both have some kind of underlying Herbal Essences shampoo smell. The notes of honeysuckle, jasmine, and musk are definitely present but I wish the fruits would make a stronger appearance. The longevity and sillage leave a lot to be desired, in fact I'm surprised that this isn't an EDT. Compared to Juicy Coture Oui, which is more fruity and fresh and youthful, this is a bit more mature and muted like that one cousin you only see at holidays who you never really talk to but you know has their life together. The accompanying Dot shower gel has better performance overall.",
+    "This is one of two fragrances that I have ever rebought in my life. Don’t get me wrong, this is nothing special but i still enjoy it a lot. It’s nostalgic to me! A basic floral fruity scent and not that sweet, a ”clean girl\" fragrance. The lasting power of this (and Honey too) is very weak though. And I HATE the big cap!",
+    "Fresh, smells like lime and pears on me which is odd given the notes have no mention of it",
+    "This perfume is quite strong but it has a really fresh smell and I really like how it smells clean in a way. It is long-lasting but if you spray too much then it us really overpowering and may give some a headache",
+    "While I generally enjoy most of Marc Jacobs' fragrances, this one is a hard no for me. There is something screetchy and synthetic about it and I couldn't get the smell out of my nostrils all day. Nope.",
+    "I quite like wearing this as an everyday scent for work. It’s clean, sweet, inoffensive, quite casual. Daytime scent for sure. Edit: now that it’s springtime I’m really enjoying it more and more! Very easy reach and uplifting.",
+    "I usually go for woody, vanilla, oriental kind of scents I stay away from floral scents since they give me headaches but for some reason I like this. It’s nothing special it’s your basic floral fruity scent, I have nothing like this in my collection and it doesn’t give me a headache. I wear it time to time when I want to smell girly and it’s great for a summer scent as well. I also get pretty good staying power, stays on me all day.",
+    "I enjoy this. Marc Jacob fragrances always seem to agree with me and this is no different. It smells sweet and tropical, but not too tropical. The fruit scent reminds me of watermelon but it is probably the dragon fruit type scent I am getting. It opens very fruity before drying down with sweet floral notes. This sits close the skin. The disappointment is that it doesn't last extremely long on skin, if you want this to last longer, it definitely does when sprayed on clothes.",
+    "fresh berries with dragon fruit, then light vanilla with sweet white florals; lasts about 3-4 hrs and sillage is slightly moderate, overall a fresh fruity everyday scent",
+    "this smells really sweet and fruity! it doesn't last of project much though, but the smell is so amazing, so it makes me saadddd. but it's nice just to smell and spray to freshen up, not to go out though.",
+    "I have both this fragrance (Dot) and Honey. I was told they were similar but I don't think so. Dot reminds me more of Daisy than Honey does. I like Dot and Daisy, I do not like Honey. So, if you (like me) didn't like Honey you might want to give Dot a try.",
+    "I typically love floral/fruity scents, but this is not something that I was wowed by. It’s smells very sweet and I feel like you could find a scent similar to this at bath & body works. I really wanted to love this, but it just wasn’t for me.",
+    "Smells very sweet, fruity and floral. I like the scent but this like other Marc Jacobs fragrances doesn’t last an hour on me. It’s also very close to the skin and doesn’t project at all. I have to overspray and layer with an oil inspired by Perfect by MJ that I got from a third party and Beautiful Day by B&BW in order to get more than an hour out of this. I expected way better performance from a designer fragrance. Glad I only got a 1 oz bottle of this. Can’t wait to finish it off and declutter.",
+    "i can see the appeal of this, but on top of the scent not wowing me, the performance would be pathetic for a $19.99 EDT much less a designer EDP. i got it on clearance at burlington and still feel cheated lmao. i'm not really a white floral fan but can appreciate that it's smells like white florals dipped in a tropical fruit juice, which elevates the florals and brings a maturity to the fruitiness. i'd much rather have my immature fruits but if you love white florals i imagine it would be great! just .. be aware it will last for like 30 mins max and even then it's a skin scent. also for some reason my bottle is the one that's....just the most sad plain bottle with the butterfly pearl thing on the cap? honestly that's more disappointing than the fragrance itself!! i thought that was only for the smaller sizes but i got the 100ml expecting the cute kitschy bottle, and instead have essentially a naked bottle with a cap that a child was able to hot glue shit to. boooooooooooo 🍅🍅🍅",
+    "I wanted to love this, since I bought it from FB Marketplace as a blind buy. There's a note in it I can't place, but I don't like it at all. I got the 4ml splash top bottles, and they're oh so cute, but the splash top makes application a lot more difficult. It doesn't last long at all, and it's hard to add to clothes due to the bottle.",
+    "this fragrance sort of reminds me of gingham by bath and body works. the florals are very prominent here with a hinge of sweetness. it's pleasant and nice, but not particularly original. it's inoffensive and professional without being TOO professional. definitely great for everyday wear, too!",
+    "On my skin it projects super sweet red fruits and a tropical vibe. I think I would have enjoyed this in my teens or 20’s but it’s too sweet and linear for my tastes now. It definitely shares the Marc jacobs sweet shampoo dna. If you enjoy sweet red fruits you may enjoy this.",
+    "A very fruity and aquatic perfume, perfect for the summer/spring, non headache inducing, if you’re a fan of juicy red fruits, it’s definitely for you, to me it smells like a fruit smoothie. The sillage is at best arms length, but only for maybe the first 3 hours, after that it dwindles but the scent lasts for a decent amount of time, is say about 6/7 hours. The scent becomes very slightly sweeter on skin with time, probably the vanilla and musk coming in to play, but on clothes it stays mostly fruit on me. Sillage- 4.5 Longevity- 6 Scent- 7",
+    "I absolutely love this perfume! I got is as an Easter gift and it’s on my top list of perfumes! It’s fruity but floral and a little bit of a powdery scent, great for everyday wear!!!",
+    "This is only my second time wearing Dot so I can't fully speak on things like longevity yet. But I will say the initial spray / within the first 30 mins it smells like a combination of pencil shavings and the inside of a Lululemon store. And I'm here for it. Update: it really keeps reminding me of Glossier You (which Iv owned a lot of bottles of) but it's strange bcos it's also nothing like",
+    "Light, slightly generic fruity honeysuckle. Sweet and juicy. A springtime scent. The pithaya is really nice! This is exactly what you want someone standing next to you to smell like.",
+    "Starts off amazing with a gorgeous coconut honeysuckle musk with the light driftwood, has me mesmerized… I was thinking why oh why did I wait so long to buy this? It’s a dream come true! Then it meshes with my chemistry and pulls red fruits and berries and turns very linear and generic with no base or middle notes. All a red fruit mash up and not a perfume or a dream come true 😞. Maybe summer heat will change how this works on me? I’ll try again in different seasons and if I get that dream vacay to stay stay I’ll update then ☺️",
+    "Polka-Dot DRAGONFRUIT & HONEYSUCKLE. This gorgeous understated scent, signed by perfumers Ann Gottlieb (5th Avenue Elizabeth Arden), and Annie Buzantian (Splendour Elizabeth Arden) is the perfect counterbalance for wearing polka-dots or overdressing. Opens with a burst of honeysuckle & faintly red fruit, with nods to Honey Marc Jacobs, that deepens into a bread-y white floral & dragonfruit heart with coconut & clean nuances, all resting on a musky vanilla-wood base. On the skin I get red fruit, honey and a faint pencil shavings note, while in the air I get a barely-rouge honeysuckle with a bread-like quality (probably pitahaya/dragonfruit). The longer it's on the skin,the more the red fruit comes out. Ultra-light & sheer wearing experience with average performance, and a small scent bubble. Contrast to Honey Marc Jacobs: These are different, but there are some similarities with honeysuckle and they share a similar DNA. Dot leans more to red fruit and has the bread-like quality. Honey is a little sweeter. Roughly equivalent performance, or maybe slightly better performance with Honey. Contrast to Juicy Couture Oui: These are different but there is a similar vibe with light fruity florals. Juicy Couture Oui leans greener. Performance is roughly equivalent. Contrast to Tahitian Orchid Calgon: These are different but there is a similar vibe with light fruity florals. Tahitian Orchid leans more aquatic, and doesn't have the honeysuckle or red fruit but dries down sweeter. TO has above average performance for a body spray, and projection is roughly equivalent but Dot has better longevity. Contrast to Daisy Dream Marc Jacobs: These are different, but again a similar vibe with light fruity florals. Daisy Dream has a rosier vibe that dries down sweeter & more shampoo-like. DD has superior performance. Contrast to Reaction Kenneth Cole: These are different, while again a similar light fruity floral vibe. The dry downs are similar here, although Reaction doesn't have the bread-like quality I smell in Dot. Performance is a little stronger in Reaction. Overall: Beautiful, understated scent profile, and an average performance for a light summer wearing experience, this is the perfect scent for when you're slightly overdressed or when you want to fly under the radar. I'm a longtime fan of Honey Marc Jacobs, so it's a love for me. Enjoy!",
+    "You'll be disappointed if you were expecting the main fruity notes, it smells mostly fresh to my nose. It's a decent work environment scent, not my favorite scent and its not a scent I typically reach for. smells like straight pencil shavings in the dry down 😭",
+    "I haven’t smelled the bottle. My review is based on the fragrance lotion: It adds a girly and soft tropical feel. You definitely have to love white florals though because it’s not as fruity as I thought. I think I can smell the dragon fruit. Dragon fruit has a sweet floral aroma so the fruit notes here are very subtle. It reminds me of white florals and natural red berry juice. And the dry down is soft and sweet. It’s fun for the spring and summer.",
+    "I have no problem with the scent - I love sweet and fruity perfumes so I feel so good wearing it. Too bad the bottle is so tacky!",
+    "I bought those for $30.00 and I returned it. I smell nothing after 30 minutes… I loved this when I was 12, but now I’m 20 and really dislike this",
+    "Dewy, soft, and sweet…. its reminds me of smelling a sweet Berry garden after a rainy day. It has moderate projection and longevity… I have to go in with 6 sprays for it to last. I’ve gotten a few compliments on this. It’s inoffensive…so good for work. You can usually get this discounted… I wouldn’t pay full price because of the performance. Also the bottle is so cute 🐞❤️",
+    "I wanted to like this. I've given it many chances and I just can't. I literally end up having to wash it off I dislike it so much. It's sweet, floral and fruity in all the wrong ways. This doesn't mean other are wrong in liking it, it just means for me, it 100% is a fail.",
+    "I smelt this in the office, somebody I work with was wearing it. The scent was not overpowering or inappropriate for the office environment. It was inoffensive, fresh and clean. The sweetness and light florals were really prominent. Really pleasant, nothing too exciting",
+    "This smells good. It reminds me of DKNY Green Apple 🍏. I had to reapply after 3 hours. I like it but not quite love it because it reminds me of dkny which I used to wear for 10 years and i think i sometimes get board with that scent.",
+    "I can smell the pitahaya mixed with the white florals and also the berries its really girly and pretty, fresh, floral, and sweet scent.",
+    "It’s a nice fragrance for warm weather! There is a lot going on here. A delicate, fruity, white floral [that I would almost describe as aquatic or ozonic] drying down into a soft vanilla musk. There’s a hint of coconut in the middle notes you can catch, and it flows well with the fruit and flowers (does not overpower). Lasts about 3-4 hours.",
+    "Simple, inoffensive, clean, lightly fruity, fresh, appropriate for any age. 6/10",
+    "If you want to smell clean and exactly like a bottle of shampoo… then this is the perfume for you! Not a complex scent and really not worth the Marc Jacobs price tag, if you ask me.",
+    "Where’s the fruit?! This is a white floral perfume bomb. It stinks. And it’s powerful. The fruit, vanilla and musk are completely nonexistent. Unless you love mature white florals, especially jasmine, and perfume heavy, masculine driftwood you need to look past the cute bottle and leave it. It’s a waste of money. It’s so overblended and muddy. Awful. I understand now why I found this at TJ Maxx, nobody wanted it",
+    "I will die on the Dot by Marc Jacobs hill. This scent was the first perfume I ever had that didn't make me feel like a grandma. It was the first time I realized that not all scents are all rose and powder. It smells youthful, the perfect amount of sweet and fruity, and just gives off \"living my best life\". My current bottle is ancient as I am scared to finish it, as I can't seem to find this fragrance anywhere that isn't marked up. With that said it still has the same scent and the color has not changed at all, as I am very protective of my fragrances and store them well. However, I do remember that it didn't last incredibly long. This is more of an everyday perfume you wear for yourself. It doesn't permeate the air but you do catch the sweet berry scent every now and then. I don't mind reapplying, and it was never so strong that I felt it would choke out anyone in the bathroom. This may not be everyone's cup of tea, but I do believe that it is an amazing first perfume for high school girls and even if you just like a subtle berry perfume.",
+    "I don’t really like it, it’s smells kind of soapy and kind of generic like what you would expect from a drug store perfume. I’ve tried to like it but it’s not great",
+    "Not impressed. Entirely too sharp and boring. I got it on sale for $30, so for the price, I suppose this could be likable. Go with Honey instead. Much more unique.",
+    "Marc Jacobs - Dot A fragrance that is full of fruity notes that I am obsessed with. From the first spray onto my skin the smell reminds me of so many happy memories and the connection between a fragrance and a memory still to this day shocks me. If you like something sweet and fruity this is perfect! The only down fall I find for this perfume is the longevity on my skin, unfortunately not lasting longer that an hour or two which is disappointing but I will still keep buying and wearing due to the instant memories as soon as its sprayed. I do know that everyone is different and so what may not work on my skin may work on others!",
+    "What a generic fragrance let alone the hideous bottle.",
+    "For me personally. Nothing to wow me but nothing to hate. It's fruity floral with not a huge amount of depth. Sweet, fun, floral. Definitely for spring or summer. Not my cup of tea but definitely a safe buy for a teen or very young adult.",
+    "This is the best Marc Jacobs fragrance and I'm tired of pretending it's not! This used to be my signature scent for about 4 years when I was in my late teens. First fragrance I absolutely fell in love with. So I might be a bit biased here since dot reminds me of happy moments. Very fruity fresh perfume. It has a bit of spice to it on top. It's true it's pretty simple, but so good for summer. Sweet red berries, no coconut at all. Nothing more, nothing less. Doesn't last very long, but more than most mj perfumes. Not a fan of the big bottle tbh, but the 30ml bottle was the cutest thing ever. Definitely a bit underrated.",
+    "It's meh. Floral with a touch of citrus. Lasted like 6 hours on me though. It isn't bad, it's like one of those perfumes that makes you think of shampoo though. I agree it's like a good nonoffensive office perfume. I don't get orange blossom at all in this though.",
+    "Yesterday, while waiting in the queue to pay for my shopping, there were 3 perfume testers next to me, one of them was Dot. Even if the childish bottle is not in the slightest appealing (to me), I tried it, of boredom if not of interest. Expecting a sickly candy sweet perfume for little girls, based on the bottle, I was surprised to find out that Dot is quite pleasant. Fresh, clean, honeysuckle and orange blossom are dominating the scene. Coconut is very faint, almost imperceptible, even the red fruits are pleasant in combination with the white flowers and the musk. Carefree and summery, nothing memorable but appropriate for the office, shopping or gym. Perfumes are not “age appropriate” in my opinion, if you like Poison and you’re 15 or Candy even if you’re 50, go for it (just don’t bathe in it, perhaps…) as perfume is a personal experience, not for the people around you. Anyway, in this case I would say Dot might be more appealing to the younger generation, especially because of the bottle design. I wouldn’t see myself having this ladybug bottle on my nightstand 😂 The longevity seems to be good, I kept the tester strip and it smells quite strong even after 24 hours. However, this is common with tester strips, on skin it’s a different story, depending very much on the skin ph and other factors but I think sprayed on clothes it will have a good longevity.",
+    "My wife got a bottle at a discount store, tried it a few times across a few seasons. Neither of us liked it that much. Ended up giving it away. It’s not bad, just nothing special. I think, Daisy, Daisy love, and Perfect all smell a lot better from the same brand.",
+    "my friend received this as a christmas present and after smelling it i'm thinking of purchasing a bottle for myself. very crisp and clean-- i'd say this is a safe blind buy or gift because it's not too strong or polarizing. a good everyday office scent for the summer time. nothing to write home about but very inoffensive. it's quite a youthful and girly scent so i can picture a girl in university wearing this. overall definitely quite decent and enjoyable :)",
+    "Received a bottle of dot as a gift for my birthday. The bottle is beautiful, don’t think I’ve ever owned such a pretty bottle of perfume. The scent isn’t something I’d usually go for, very fresh, floral, I don’t really get any fruity notes except for maybe melon but it’s still nice for every day. I didn’t think it would have a very good longevity but I applied some this morning and I’m still getting whiffs of it 6 hours later. It’s quite understated but nice, a casual smell for wearing shopping during the day or running errands. I prefer something with more depth, more spicy, smoky for evening or special occasions so wouldn’t wear it on a night out or if wanting to make an impression. My Lou Lou or pure poison is for when I want to stand out but dot is something I’d wear when I want to smell nice but not strong. I must admit from the bottle I was expecting to be wowed. When you see a gorgeous bottle like this you expect the contents to be special, but when you spray this it’s kind of underwhelming. I still haven’t worked out what it reminds me of, it’s cute but not something I’m going to get through fast. I know I love a perfume when I can’t stop smelling my wrist, when it’s addicting and I can smell it in the air and on my clothes. Sadly I can’t say that I love dot. But it looks pretty on my dressing table and will be used on days when I don’t want to wear a heady perfume",
+    "I have been eyeing this perfume for so long and I finally pulled the trigger only to be completely disappointed. All I get is a blast of white flowers it has no depth and the lasting power is a joke. The bottle is cute but it is cumbersome and it takes up a lot of space. Overall, not a safe Blind buy.",
+    "In late high school, I remember the girl with the locker beside mine having an array of Marc Jacobs perfumes that she would cycle through. She had (seemingly) effortless confidence and somehow my teenage mind associated this confidence with the red and black bottle that she would often spray. I wanted that confidence, I wanted Marc Jacobs Dot. I saved up carefully and eventually went to purchase the ladybird themed bottle with the butterflies. I sprayed it onto the tester and... it smelled like chemicals and something sickly sweet. I thought maybe something wasn't right, so I sprayed it on my wrist in the hope that it would improve, but alas, it did not (and the headache wasn't worth it). Over the years I've been tempted many a time to try different Marc Jacobs perfumes. The kitschy (perhaps tacky) bottles appeal to my inner child. Over time I've realised that's all they are though, pretty trinkets with nothing special inside. The juice (Dot especially) leaves me feeling hollow, slightly nauseated, and questioning where the mistranslation happened between the magical exterior and average at best contents of the bottle.",
+    "It’s surprisingly peppery and a bit sharp on the nose when you first spray it. It dies down but the longevity isn’t great",
+    "In late high school I used to spray this on my clothes--bikini underneath--on hot, humid summer afternoons before hopping in a car full of friends, windows down, ready to go to party. This smells like carefree, playful happiness in a bottle. Don't try and wear it in cooler seasons. Spray it on before a summer adventure and let go!",
+    "Разменям/продавам",
+    "This is a decent perfume. It's certainly a safe blind buy and I don't particularly dislike anything about it. Fruity, floral, and reminiscent of fabric softener. I really like this for an everyday work scent. This is a simple, inoffensive, and clean scent that isn't overbearing. The fruit notes are pretty faint, so I'd say this is more floral than anything Having said that, it really isn't anything special. The most unique thing about this perfume is the beautiful bottle. I picked up a 100ml bottle for $40 at TJ Maxx and at that price value I am satisfied. It's also really easy to pair with lotions and layer with other perfumes.",
+    "Ok so this is one of my FAVE Marc Jacobs perfumes (love this one as well as Daisy Love) so I was kinda shocked to see so many “meh” reviews on here 😅 I will say it’s definitely a safe blind buy in the sense that it has a generic likability. But I think the honeysuckle and fruitiness mixed with the warm vanilla/woods is sooooo yummy! I’ve had this since senior year of high school and I always try to find it and repurchase it when I run out. The bottle is amazing and I think it’s a super well balanced fragrance for everyday wear. I guess if I HAD to complain it’d be that the lasting power is only moderate. And some may find it “generic” due to its lack of uniqueness. But for me it’s perf! Like a more recent reviewer said, I will DIE on the Dot Marc Jacobs hill!",
+    "For me, this fragrance has a seasonality, it is great for the summer, but at other times of the season I cannot wear it.",
+    "Even though this scent is very summery, this scent reminds me of halloween. Jasmine is a little strong on my skin but it's still pleasant.",
+    "Разменям или продавам за България.",
+    "I Love the Bottle it Beautiful.. But the scent don't smell nothing like the notes I get this clean. Fresh melon like cucumbers fused water smell ..it. Might be better layer d with. Others fragrance ... It's like cheap soap Jergens",
+    "more fresh like laundry detergent than fruity sweet to my nose. smells good if you like that clean scent. don't get any coconut or tropical notes like it describes? mostly i pick up on the jasmine, honeysuckle, musk, and vanilla.",
+    "A scent is adorable.",
+    "I like Daisy ~eau so fresh&a few others by MJ,just that this is a boring unlikeable...1 for me,its just blah idk why....but this is another black cherry koolaid scent for me...not a good smell at all,i like others by MJ,just not this one& also its a very close to the skin scent with no kick....love bottle♡ only lasts 30mins skin scent if that□",
+    "After wearing half a day, I've been less than impressed. It's pleasant, and inoffensive, but it's a basic fruity floral without much personality. The bottle is insanely adorable, but the scent isn't anything special, although I'd call it a very safe blind buy. It doesn't last very long, and sillage is low. Within 20-30 minutes, it was a skin scent on me, and I sprayed generously. After six hours, I can smell it if I put my nose directly on my arm, but as I said, the scent is very basic and generic, so it isn't one I want to keep sniffing anyway. The best I can say is that it's inoffensive, and the bottle is fantastic, so you'll at least enjoy seeing it on your shelf.",
+    "A scent as adorable as its packaging. Youthful, exuberant and lovely. I wore it as a freshman at university. It's a true girl's girl fragrance.",
+    "Es muy buen regalo, tiene un aroma suave y dulce. Es muy básico pero no le quita que es un perfume muy bonito tanto en empaque como en notas y aromas. Siempre te dan cumplidos al usarlo ✌🏽 Es muy femenino, así que tomen eso en cuenta.",
+    "Sweet, easy to wear and very likable. The bottle is the real show stopper here, let's be honest. My mum got the 50ml version for Christmas and I couldn't resist a sniff. The box and presentation are absolutely delightful. The perfume itself is warm, sweet and definitely a crowd pleaser. I really like the fruity berry opening, although I swear I can detect a hint of apples. I also get a thin thread of creamy coconut, light vanilla and some non-descriptive florals in the dry down. Maybe Jasmine? Definitely not the defining note though. I haven't really got much to say about this one to be honest. It's a safe blind buy and great for casual days, offices or if you want to smell nice and feminine without thinking too much about what perfume you want to wear. Something I'd call an \"easy grabber.\" I'd be happy to receive this a a gift, but I wouldn't purchase Dot for myself.",
+    "There’s really nothing to write home about this fragrance. It’s as generic as it can get. I’m only keeping it for the beautiful bottle...",
+    "Finally found a box of this new for under $100 - I've seen retailers and individual sellers pricing it at roughly $200 and it really isn't worth that much. It's a fresh, slightly generic summer fragrance. It's in the same vein as so many other perfumes I've smelt before like Fresh by Moschino or Trini Girl by Nicki Minaj. I think the avant-garde bottle saves it and grants it with a collectability status and I hate being a sucker for that lmao. I totally agree with what other people have said, it could pass as a body spray. Its lasting power is weak but I'd say the scent itself perfectly captures the summer/spring vibe. This review carries extremely mixed feelings which sucks because I wanted to love this so much. I really hope I come around to it but just like the name, its first impression left nothing but a dot. Rating: 3 out of 5",
+    "Soft, airy, clean, and subtly sweet. Nothing offensive about this perfume except the pricetag! For what it is, it's probably not worth the money for most people. It's a nice spring scent for sure but it seems like a body spray in it's composition and longevity. The bottle does give it bonus points though!",
+    "I've had this this for awhile, it's ok, easy spritz and go, but you'll get more from a body spray. I wore it once and since then it's been sitting pretty on my dresser. If they had made the notes more pronounced, maybe it would've been a good fragrance for the summer.- too bad, but then again, I really just bought it for the cute bottle because it reminded me of a lady bug. It's ridiculous how much folks are wanting to charge for this now.",
+    "A soft, clean floral, creamy, sweet, so unexciting. There is certainly no musk or driftwood to rough it up a bit. Not sweet enough to feel like one of those young sweet bombs that you might expect from the bottle, not fresh enough to really be a \"fresh\" perfume. Just a bunch of florals so soft that they are almost creamy. I get jasmine, but it is a very stripped down, one dimensional jasmine. I see now from the notes that the creamy is supposed to be some kind of coconut, but I don't get that specifically. Just soft, perfectly pleasant, meh.",
+    "I did the same as the reviewer below. I found a 1.7oz partial for 20 bucks and thought, \"why not?\" That bottle is adorable! Very dragon fruit forward, green, soft projection, generally pleasant and totally forgettable. It's a great, casual spritz-and-go for errands or events with colleagues. I don't think current prices are reasonable for the juice but for a collector, that may not be a big deal. Reminds me a lot of Versace's Dylan Blue, actually. I'd be hard-pressed to tell them apart for the first hour or so.",
+    "Meh",
+    "I got my bottle today. It is a very generic fresh perfume, nothing special at all, similar to all MJ perfumes I tried to date. I bought it for collection because of the bottle. It is discontinued and costs a lot now, but without bottle I would not spend a cent on this.",
+    "Marc Jacobs Dot and Elizabeth Arden's 5th Avenue were both created by Ann Gottlieb. The similarity is unmistakable. Dot is lighter and less artificial 90s smelling. Nice perfume very nice but am disappointed they didn't work hard to come up with something completely new.",
+    "Aha!That forgotten sample was a pleasant surprise..Fresh, playful and lively.Of course it is feminine. Not very good longevity, but it is ok. Thumbs up! 7.5/10",
+    "Note to self: I get watermelon from this. Something about it keeps bringing me back to smell. 🤔 I won't purchase it though. Pass.",
+    "I recall when working at Dillard’s the majority hated the fragrance but they loved the bottle. It really wasn’t for me or my style . The bottle is cute I will give it that much . I think I liked honey more but I can’t remember it’s neen long . These didn’t last long they got pulled not long after due to lackluster sales and performances . Everyone seems to like daisy and I can get the appeal but I do think is has more depth and personality . I recall it being more on the floral side then fruity . I never tried it on so I can’t say if it liked my chemistry or not .",
+    "let me start out by saying I bought this when I was 8 simply because of the bottle. The bottle was so cute that as my birthday present I wanted this. I got it, but I didn’t wear it often because I didn’t like the scent back then and it wasn’t really for an 8 year old. However, things have changed. I adore tropical notes so my opinion quickly changed. First it hit me with those red berries and then with dragonfruit. It kind of gets hard to tell notes from another, but the dry down is just less fruity than the opening notes. It’s a bit fresh spicy yet warm, but still has some fruity sweetness as it quiets down. The longevity was okay, sillage meh. I’ve had samples of other Marc Jacob perfumes that had longevity and sillage greater than this one. But I’m not going to say that it destroys the perfume. Because I just used up this old bottle, I miss it,,, although it hasn’t even been a day. It brings back a lot of memories.",
+    "Very disappointed I don't know what this is suppose to smell like but it's definitely not the notes listed",
+    "Hands down the best Marc Jacobs perfume (up until this point in my limited experience, that is)!!! Fight me. *** Kitty rating: 10/10! ~Compliment Counter~: 1 compliment 😁",
+    "I like this for spring and summer as it isn't too heavy, it has quite a cold smell and it's really fun! The dragon fruit note is actually what makes this special.",
+    "I first smelled this fragrance on a colleague and I thought it was really lovely. It is fresh, fruity and woody. Recently I received this fragrance as a gift and I love it. I find it very up lifting, fresh and ideal for warm weather. I don't find it immature as some of the reviews have stated. My opinion is that any age group can wear this perfume it is just so refreshing and fairly long lasting. It does not hide away on your skin as so many other fragrances do in summer months. A perfume for summer with a tropical vibe.",
+    "I have a long -and not always successful-history of blind buying perfumes just because I like the bottle...Considering that my shelves are currently quite crowded, in this case I decided to try a sample first. Unfortunately, my fears were confirmed: the bottle is cute - though a little childish- but the juice inside is not something memorable. It's not horrible, but it's something tropical and sweet, very soft, close to the skin (at least in my experience). I get the flowers in the dry down, but they smell somewhat artificial (reminds me of one of those Avon perfumes for kids).No vanilla to be found. Conclusion: not my cup of tea, probably aimed to much younger women/girls. Summery, inoffensive and girly, not great sillage or longevity. Too little to offer for the price, I'm not impressed.",
+    "We need a button that says \"Love the package, hate the fragrance\".",
+    "The bottle for this one definitely stands out among the other perfume bottler. This one sits very close to the skin on me and has clean, fruity sort of smell which I did enjoy.",
+    "Cause of the thin structure, clean fruity aroma and the bottle, looks like been made for kids consumers. It's cute, non-offensive, non-lasting.",
+    "Very pretty and summery but super light. I cant believe this is a EDP. When it dries down it reminds me of one of the Coach Poppy perfumes only at about 1/4th of the strength & lasting power. Its nice but not nice enough for me to rebuy it.",
+    "I finally own this one. The bottle is too cute really. I was wondering on which perfume it reminds me.. and when I was driving on a bus in a second i figured out.. Its Britney Hidden Fantasy. Dot is really beautiful fruity-flower scent. Its non offensive and its for young ladies. Its nice and it really suitable for daytime in office. Its not complicated, like it:)",
+    "The bottle is super cute, and it makes an amazing gift. The scent itself is not particularly offensive, I think any young woman won't mind it. I'm not a fan of coconut in perfumes, unless it's very fresh and raw, but I can totally stand it. So Dot doesn't bother me, even though it's a tiny bit sweet. I'd say it's even a little immature. But overall not bad.",
+    "This is one of those that gets a bad consensus in the reviews, but which I really like! There are a few like that. Sexy Ruby is another one. But what is pitahaya? Some tropical fruit, or something? Maybe it's that that gives this its distinction - which it does have ... and to me at least an intriguing & pleasant one. It's no powerhouse this - but it is solid & steady. Ah! So it's in Beyonce's Midnight Heat as well! That's one of my favourite ... purse-friendly ones. Obviously, there's something about the pitahaya note that appeals to me, then.",
+    "When I first spray it on, I get a whiff of strong fruity florals, very clean and refreshing, a bit strong and heavy at first. Then about 30 minutes in, I start smelling Jasmine with hints of Coconut/Vanilla and about 2 hours later my skin has a lovely scent of Woodiness with a Vanilla Musk note. I would rate it a solid 7/10. It lasts about 6 hours on me and 1-2 days on my clothes.",
+    "ok so i had to chuckle at the reviews lol.........i agree with just about everyone its just an ok scent......nothing memorable or wow its just there & ok (yes i still have it & still wear it - its that scent i wear to the gym or dance class - very safe lol ) but the bottle kicks butt though lol.......so my review is all about the bottle lol super cute.....looks adorable on your shelf or dresser - great bottle concept - just too bad they didnt put as much thought into the scent lol so marc jacobs your daisy line still rules for me :):)",
+    "This kinda of reminds me of your typical tropical fruity celebrity fragrance but with better longevity and silage. It smells good. I only have a mini version that I keep in my purse and I won't be repurchasing it. But I will enjoy it while I have it!",
+    "Meh. I wish there was an \"ok\" option, because that is how I feel about this. I bought a 1 oz. Bottle at tjmaxx this summer & wore it almost everyday throughout summer. The weird thing is, I can't even remember the exact scent of it despite how much I wore it over the past summer. The perfume is easily forgettable! I remember it being fruity, but that is about it. It is not a bad scent by any means. It is inoffensive and smells nice, but it is just too generic to remember. It is a shame because the memories attached to scents is what I love about perfume. I want to wear something I won't forget & that will being back memories.",
+    "Such a cute bottle, but the juice inside is leaving me a lot to be desired! All I get from this is some REALLY watery, nondescript fruits, some nondescript florals, and something peppery but also hard to pinpoint. Boring, boring, boring. A lot of perfumes I owned were left at the house my ex and I shared after our split, and I’m certainly not missing this one.",
+    "I agree that this is a very generic scent. It is a fruity floral, leaning more towards the floral and slightly woodsy side on the drydown. Though it is nothing special, it is well-balanced, and a versatile scent to transition between day and night -- the woodsy element adds something that makes it perfect for getting a couple drinks or a late dinner after work. Unfortunately, it only lasts about 3-4 hours on me. If you love the bottle design and find it at a discounted price, it's worth a try, but at its full price, don't bother. As for the age range, I imagine that this is for someone 20s-mid 30s, although of course you can wear any scent at any age. I definitely wouldn't blind buy this for a teen, though, since it is slightly cloying and heavy. The bottle makes it seem like a younger scent than it is.",
+    "I guess this just doesn't mesh well with my body chemistry, because it smells like a funeral home on me.",
+    "Om my skin, at first spritz this fragance smells like cucumber and musk. Maybe it's the pitahaya. After 5 minutes it softens and it's only perceptible at close distance. The smell is fresh, calm, feminine and fruity but doesnt last too long on me, such a shame.",
+    "I smell ginger and flowers in this, which doesn't make any sense. I'm using the 4 ml dabber, and I don't think it's been tampered with because it was sealed in a blister pack that I had to cut open. I don't smell fruit at all until well after the drydown, by which point it's a skin scent only. I'm sooo glad I got the mini off Ebay instead of paying $$ for the 1 oz bottle at Ross.",
+    "Just got this on sale on target.com for $33! It's not worth the full price since it's a very generic scent, but for a clearance price of $33 (I think they're discontinuing it) I couldn't resist. I had wanted it since I was in High School (that was 7 years ago), but back then I didn't have the funding to make this purchase. When I did start making money, my taste changed. But I got it for my collection now! It's a light, slightly sweet, but fresh, scent that you could wear to the office. It makes me feel giddy inside, like I'm reliving High School (the good parts of it; it was definitely a nightmare at times) the way I wanted it to be remembered. I feel like a youthful child with no burdens of crippling university and graduate school debt, with no bills, or rent to make. For a split second, I am free. Then reality hits you like a back of bricks, but that's okay, this scent will always be there for me to escape to my fantasy. I recommend getting it! Especially for the new clearance price! If you don't like it, it could end up being a very overpriced, but cute ornament for your bedside table.",
+    "Hints of coconut and jasmine on my skin. Beautiful fragrance. Longevity and sillage are fabulous. On my list for a full size bottle.",
+    "I blind-bought this perfume off someone online, unfortunately, someone else picked it up for me (as I don't have a car), so I didn't get the chance to test it.. I was so excited to try it when it arrived, but to my dismay, IT DIDN'T HAVE A SPRAYER!! :( If anyone has an empty bottle and they would be willing to send me the little sprayer cap thingy, I would be overjoyed!!! Please PM me if you can help a sister out! THANKS! P.S. I'll come back and review it properly once I can actually spray it lol",
+    "Sweet sugar water is all i'm getting. Very generic, smells just like 'oh Lola' and every other Marc Jacobs perfume (with the exception of Decadence perhaps). I just do not get the hype around Marc Jacobs fragrances?? what am i missing?? Only the bottles are appealing in my opinion but I'm more concerned with the juice so wouldn't pay the asking prices just for the bottle alone. Very safe fragrance couldn't possibly offend anyone.",
+    "I'll be honest - I bought this mostly for the bottle :) With regards to the scent I am at a bit of a loss trying to describe it. It smells quite... generic I guess. Not in a bad way as it is a pleasant perfume and not a cheap knock off but it smells like the lingering remnants of a perfume that once filled the room. Almost as though you just missed it or the person wearing it. Or you enter a perfume shop and a bit of everything floats in the air. It is a fairly safe buy, it's a fruity floral and quite soft and mainstream. I feel the same way about Marc Jacobs Honey - I can't really smell much at all with that one. Perhaps it is my nose. Sorry for the vague descriptives but this is the best way I can describe it. It is funny how watery some of Marc Jacobs fragrances are. Perhaps the Dream version of Daisy (the blue bottle) being the biggest offender. I know a lot of people love it but after two minutes the smell is gone essentially, as though I have smelt a cloud or a ghost wearing perfume. Marc Jacobs seems to enjoy making these fragrances. I wonder why - is it so people keep respraying and buy another one so soon? is it to appeal to parents searching for a 'first perfume' for their daughters and it fitting the bill of being nice but not attention seeking? In a nutshell I would say Dot is a soft fruity floral (I don't think it smells even remotely like Victoria's Secret Very Sexy which is a strong pepper/pimento/spicy floral) and it's a safe choice with a cute bottle to boot.",
+    "Pretty but really, really soft. My husband bought me a small sampler, as a really sweet surprise but I can barely smell it. It just smells kind of sweet and soft. It reminds me (and I'm aging myself) of the Disney store perfumes from the 1990s that were at the mall. It smells like the Snow white one.",
+    "Although not a gender-bender, I sometimes prefer sweeter or more candy-ish scents that simply aren't available in the men's department. I sampled Dot today at the local outlet mall, on paper AND skin, and I have to say the marketing for this was all wrong! The notes listed include red berries and dragonfruit (pitahaya), but Dot is a heavy floral! I can't even discern any fruit at all. Don't get me wrong, I have learned to appreciate a good floral, but this one AIN'T good, ha, and certainly not what I expected from the \"cutesy\" packaging. I would NEVER buy a full bottle of this.",
+    "I think this smells too woodsy to work with the fruity notes. I love fruity perfumes but this one falls short. I get a yummy, sweet berry but its overpowered by the florals which are headache inducing. Then the woodsy note is too strong and happens too early so it smells like a damp cardboard box--less fruity fresh and more pulpy. I really wanted to like this but can't wear it. Its best quality is that it could be for an older crowd thanks to the floral heart, which is rare for fruity scents. Too cloying for the summer so perhaps best in the spring. The bottle like all Mark Jacobs creations is absolutely adorable.",
+    "I have a sample of this and sprayed it one day before going to classes on my neck and wrists. Sometime during the day I kept getting whiffs of what reminded me of my boyfriend whom I’m in a long distance relationship with (I hadn’t seen him in a few months which is why it was particularly odd to smell it). It smelled similar to his cologne or freshly washed hair. I realized it was coming from me. Conclusion: this perfume smells like a man on me. The initial spray is fresh and fruity, I can smell the dragon fruit and coconut, and shortly after it ventures into playful juicy white florals that do feel cheerfully feminine. But it dries down into a cool fresh aquatic scent to me. And there’s almost something kind of smokey about it, woodsy but smokey too. I guess that’s the drift wood? Or the musk? Someone described it as being like pencil shavings and I get that. Either way, I’m not really a fan. I like very gourmand sweet feminine smells and on my skin this feels a lot fresher and more unisex. I believe this could actually work for a man to wear, at least the dry down.",
+    "The bottle is beautiful. All I smell in the perfume is a juicy watermelon, I know watermelon isn't one of the notes. It smells nice and fresh but doesn't last long.",
+    "the florals in this scent overwhelm me a bit an make me sneeze but I still love it and LOVE it some more. The fruit can be STRONG but in a fun way. a very happy and uplifting scent perfect if you need a reminder not to take life too seriously. i borrowed it from a friend a few years ago and fell in love with it, finally got around to getting a bottle myself - never looked back. i did get it on sale at a half price though, probably wouldn't have paid full price. here in Australia, it retails at $160 for a 100ml bottle - brought it for $76 on a special Marc Jacobs sale.",
+    "Happy, carefree, pretty, casual, delightful. Red berries & honeysuckle.. I do not get the vanilla or the jasmine.. maybe some hint of the coconut. For some reason I get a slight “male fragrance vibe”, but just slightly.. it´s definitely a girly girl fragrance. Appropiate for pretty much any situation, except for formal occasions. Wearable in summer, spring, autumm, winter… outdoors, indoors, for teens, young adults, even mature woman who are looking for a morning carefree easy to wear scent. Super versatile! You will not inspire sex appeal, power or romance. This will portrait you as a fun pretty girl with a free spirit. Projection: Good on the first hour or so.. then it just sits closer to the skin. I`ve had this scent for over a year and only once I received a compliment at work. Longevity: Around 7 hours.. not so good for an Eau de Parfum, but then.. it´s fruity, almost no woods in the base, so you can´t expect much more. Bottle: one the most gorgeous bottles in my collection… a keeper for display. In summary, I do enjoy this fragrance, but for the price you pay you can get better. I don´t think I will repurchase, I´d rather move on and try something else.",
+    "I don't know guys, this one is kind of boring. I received a sample and really want to like it, but Dot is too safe and unoriginal. It's fun, I guess, but not a lot new here... Berry sweet with pencil shaving woods, and florals that are just sorta there. Very Bath and Bodyworks or Victoria's Secret. Not my thing, but also not terrible.",
+    "Fruity, floral and woody with a hint of musk. I like it! The fruits are not too sweet. The wood has a dry scent to it and the musk is subtile enough. The notes are well balanced! I can smell light traces of coconut and vanilla after a while. These traces become more noticeable after a few hours. It’s not a heavy or deep perfume. It’s a nice scent for casual use.",
+    "To me, this smells like watermelons and cucumbers sprinkled with black pepper and pencil shavings. It's sweet, but a weird sweet, bordering on masculine. Much different than I was expecting. From the reviews I was expecting a sugary, fruity, boring melon scent but it's more interesting than that. I think the silage is pleasant when someone walks by wearing it. Smells better on other people than if you smell yourself.",
+    "Despite the fact that Dot is obviously mass-marketed to a young, mid-market demographic I really, really love this! And this is coming from a 50+ financial professional that generally prefers companies that target a more discerning crowd (Creed, Prada, Balenciaga, Armani, Chanel) but I am always up for a new scentsational adventure and DOT is it! Right after the the initial spritz, I detected the dragon fruit, coconut,litchi and vanilla. Not too sweet or cloying, it reminded me of a juicy cocktail at a summer resort. But after awhile, the driftwood and the musk mingle with the honeysuckle and orange flower-I have progressed from the beach bar to the shore and I can breathe in the waves, the seaside flora and the earthy scent of sandy driftwood. I know that this won't be for everybody due to individual chemistry and Marc Jacobs should stop the assembly line for a short minute ( I won't ever forgive him for Decadence-EVER! Bleccch!). However, please get past the frivolous looking bottle (doesn't pack well, sadly) and give this a shot-or a spritz. You might be pleasantly surprised, too. In short,this is my new summer scent! It lasts a long time, carries well without being overbearing AND I have received a compliment every day that I have worn this. I just wish it was named something else than Dot, it really has a lot more substance and depth than the name and bottle convey.",
+    "Cross the Inside of a pencil case. , the beach and a slice of dragon fruit. ....and here is Dot perfume. Odd? yep. Master stroke? definitely! Great for days your tired of sweetie or flower smells yet has the staying power of a stronger perfume.",
+    "Dot is sensual, intoxicating and reasonably sweet. I would totally recommend this to a friend and I'm not sure why it is so low on the loves. The packaging is amazing like Marc Jacob's Honey.",
+    "This was my first Marc Jacobs fragrance... I love anything Marc Jacobs. So going back to the perfume, I personally wear this at night, has a very strong lasting effect and hints of vanilla makes it very warm. Just two sprays is enough. This is a very sophisticated scent.",
+    "This scent is definitely fruity but I can smell a hint of vanilla and musk as well. I love the fruity notes but not to fond of the sweetness/powdery smell it it leaves.",
+    "this literally smells like a ladybug! love it",
+    "People tend to slate this fragrance compared to Marc Jacob's others and I don't know why! It is by far my FAVOURITE of his collection -different from the rest. Extremely fresh, lovely for every day wear. I get notes of dragon fruit and sandal wood on my skin, settling down to a clean, fresh perfumey scent. Plus the bottle is gorgeous and sits lovely on my dressing table!",
+    "Nothing special. It smells like the scent of over chewed bubble gum, on paper. Very light and delicate. Good for a child's perfume.",
+    "Wow, now this is a memorable scent. I got Dot as an early birthday gift (about two weeks since I first got it) and I have been wearing it all day ever since then. Like it says, it's a very fruity and energetic scent- sort of reminds me of cheerleaders from back when I was in high school or of the picnics I used to have with my friends. After some time, you can smell a hint of the coconut, but at first you get a whiff of sweet berries with floral splashes. I tend to wear this to my classes at the university and am often complimented on it. It doesn't last more than four hours on me, but I will go ahead to purchase the rollerball to take with me to school. It may be a pricey and decent lasting perfume, but I believe that this is worth the price. My mom purchased the 1.7oz for $50 at Costco, so if you look at the right places, I bet that you can find a price that is reasonable enough for you. The bottle itself is also kind of cute. I have it on display on my nightstand. If you want a young, wild, fruity/floral perfume, this will def work for you and catch the noses of others.",
+    "Finally caved and decided to try one of the \"Cool Girl\" Marc Jacobs' fragrances. Maybe it's because I'm easily impressed that I expected to like this more, but I find myself agreeing with so many of the reviews here. Dot is watery and bland and vaguely sweet/fruity. Nothing is distinguishable beyond some muddled red berries. I have no idea how it managed to be so popular when it feels like it's barely even a fragrance. I understand that at 25 I'm older than the targeted demographic but I don't think I would buy this for a young girl, either. It has zero personality and nothing interesting to say.",
+    "The bottle is gorgeous, I love the colour red and so this goes perfectly with me and it is the most stunning bottle on my vanity and it is up against some stiff competition! Onto the scent, the red berries and the pitahaya mix together to create this enchanting summery smell that I can't get enough of!",
+    "Dot is an inoffensive and very typical fragrance. It doesn't smell bad, and I did wear it for a couple of months. It's a decent Winter and Spring scent that just adds a little bit to your outfit without making any statement whatsoever.",
+    "Overall not a bad scent, fruity, sweet, I think it's suitable for the younger generation though (13-17) as it's cheap and a bit bubble-gum smelling (and if I'm rude slightly toilet-spray-esque.) Selling this on. I have 100+ niche samples for swap within Europe - updated spreadsheet of samples on my profile, get in touch!",
+    "I like this alot!!! Unusual and pretty, and GREAT bottle!",
+    "Super cute bottle. Unfortunately smells like bug spray with my skin chemistry :( Glad I only bought the mini. Up for swap if anyone wants it. UPDATE: Funny how smell changes! 2 years later I found this still full mini, tested it on my skin, and no longer detect the bug spray note. Instead smells fruity and a little spicy. I wouldn't mind a big bottle of this!",
+    "I wish I had this one!!",
+    "I also enjoy Marc J. Daisy. I am careful to apply less of Daisy because some swear they detect a hint of banana in the notes. So, I have switched to the very similar Chance Eau Tendre by Chanel, (which I love). I still wear Daisy on casual days. NOW ON TO Dot: Dot has a familiar department store fragrance base that comes through in the dry down. Many expensive design house fragrances have this base (Michael Kors, Early Calvin K. fragrances, etc,) You will smell clean and fresh with Dot because it is a safe, high end fragrance. However, even the safest fragrances become cloying when too much is applied. This fragrance, though clean, will smell like soap or fruity bubble bath if you wear too much.",
+    "Though in general I like Marc Jacob's perfumes I have a really big problem with how expensive his fragrances are as their longevity isn't that great. I got a small tester from a friend and I have absolutely enjoyed the Dot but to think I would have to spend so much money for something that doesn't have a great projection and doesn't last long?! I don't know maybe if you really really like it, why not but I am not gonna do that. Anyway Dot is very safe perfume to wear, tropical fruity, and on me is more warm than fresh so I would say is more appropriate for the winter time than summer, but I guess it all comes down to your skin chemistry.",
+    "I thought this was going to be a love but it is \"only\" a like. I have always found dragonfruit to lack a bit in taste, so I cannot really detect that note in this perfume. It is not overly sweet, the coconut is not in your face, the white flowers somehow take center stage to my nose and the rest of the notes are the supporting cast. It's nice and pleasing, but I was hoping for more.",
+    "It's a cross between Coach Poppy and Very Sexy by Victoria's Secret. If you like those two, you'll like this one. Great for fall/winter. The bottle is really cute, but the lid is BIG...so make sure you have plenty of room on your dresser for it!",
+    "Fragrance Review For Dot Marc Jacobs Top Notes Honeysuckle Pitaya Red Berries Middle Notes Jasmine Orange Blossom Coconut Base Notes Drift Wood Vanilla Musk I do like the unusual bottle. It looks like a hybrid insect like a cross between a lady bug and a butterfly. My 4 year old niece loves the bottle and is waiting for me to finish up the fragrance because she wants the bottle. She's only 5 and enjoys collecting perfume bottles. This a berry scent, nothing impressive or complex but I've gone into a 360 direction and have gone from wearing amazing complex fragrances like Yves Saint Laurent Opium to sweeter fruity florals. This is a fruity floral vanilla plain and simple. But it does have some rather unique scents: pitaya. It's a berry scent I'm mostly getting it at the opening. There is a little touch of honeysuckle. The floral aspects of the fragrance is mostly jasmine. The coconut mixed with honeysuckle give it a sweet sticky and watery sweetness that I like. Finally the sweetness dries down and becomes musk and vanilla. It has a moderate longevity and on me it was on for 5 or 6 hours. I like my fragrances to last much longer than that in fact all day but this is a party perfume. I think it's very appropriate to wear not as an every day scent but as a fragrance to get people to wonder what is that honeysuckle I'm smelling type of scent on you. Very sweet, floral and vanillic. It has a festive air and innocence to it. Check it out ladies.",
+    "While im completely in love with the bottle, the sent is just not for me.",
+    "the scent was too sharp i couldn't bare it",
+    "This is a nice perfume. I think it is a perfume that you can where just as an everyday, not doing anything really special that day kind of perfume. I don't know about anyone else but it reminds me of Coach Poppy. It is girly and sweet. I also think the bottle is really cute. It doesn't last super long on me but I still like it.",
+    "I am generally a fan of Marc Jacobs fragrances, and this is no exception. It is a very sweet scent on me. I do get much of the fruit notes, and it reminds me of fruit punch. A secondary note is definitely floral, as I get those too. I don't get any vanilla at all. I wish I could see the bottle, but I bought a decant. I would pick up a bottle of this if discounted, but likely wouldn't pay full price.",
+    "On me this perfume smells like dirt... very damp dirt :(",
+    "This perfume is in my top for sure , i get the most compliments when wearing it. in my opinion i believe that if people do a little research as to how to make a scent last longer or how to layer perfume then they wont have to be cryin over the fragrant disappearing, because wit or without layering it lasts so long, and when i say layer i dont mean spray the whole bottle on yourself, nor do i mean to buy the shower gel and lotion, (even though you should because its awesome) a few sprays at the right areas goes a long way for hours. or face it your body chemistry might just not work it as said by reviewer below me.",
+    "Delicious, this is the perfect mix of floral and gourmand. I get the lychee strongly, but also violets, and it is edible and sweet, but not in a candy way like pink sugar. This is young and girly, the bottle is a big clue to that, fun and fruity, but sensible enough to not overdo it. This is great for spring and summer, longevity isn't super, ideally it would be more inexpensive.",
+    "I ordered Dot by Marc jacobs from Scent bird as a 15 $ sample. Im glad i didnt spend my hard earned money on this. Dont get me wrong, it smells wonderful, it just smells a little too much like coach Poppy, which happens to smell like Pink Sugar sensual, while that smells like Fantasy. What is up with all these perfume companies using the same scent over and over again. yes its a wonderful scent but there has to be more out there. I was hoping for something original. I might buy this again just because i like that Poppy/pink sugar sensual/fantasy smell. but i dont really need to buy this. since i already have the others. Oh well, maybe Honey by Marc jacobs will be different.",
+    "buy it for me!!!:)",
+    "i looooooooove this perfume!!!!!!!!!! i wanted it so bad for christmas..but i didnt get it..:(.. so now i make trips to sephora and get samples..hehe..it smells amaZING!!it smells unique and fresh and has like a tiny hint of mystery.. sigggh.. i feel like i can do anything if i have on my dot.. and uh yeah..the bottle is ADORABLE all u haters..:P..lol",
+    "I received this perfume as a christmas present and it didn't take me long to realize it was that kind of fragrance I have been looking for so long! Yet it got so many bad reviews... Personally I think the bottle is cute, funny and it spreads joy standing on my night table. When I sniff it I get fresh, berry, fruity and sweet notes all at the same time without smelling synthetic, overly sweet or like a fragrance for a 10 year old. It is just gorgeous! I get it.. it is not the \"I-never-smelled-something-like-this-before type of perfume\". But it makes me feel young, classy and irresistible at the same time.. and my boyfriend love it as well ;-)",
+    "I have a mini of this. The bottle is super cute - clear with a small plastic lady bug on the lid. I prefer this style bottle to the larger ones, they seem so clunky to me and aren't the most user friendly. The scent is nondescript. Smells like sharp, cold melons and clean laundry. Low to average lasting power [2-4 hours], weak throw. I consider this to be a good 'first perfume' for a young girl, or a nice perfume to wear in an office where you either aren't supposed to wear perfume/ are afraid to offend anyone. I personally like to dab on a small amount before bed, it is nice and fresh. A good scent for when you just want to 'smell nice'.",
+    "This was the first \"expensive\" perfume that I ever had, and I still love it. It introduced me to Marc Jacobs scents, which make up a large majority of my favorite perfumes (daisy and it's variations are lovely). I got a smaller, less frou frou bottle, I believe it's the 1.7 oz. The scent is wonderful if you like florals, but it doesn't last at all. Within an hour of spraying it, not only can no one else smell it, even I can't smell it. That's the only real flaw, though.",
+    "I think I need to give it another try since I like the listed notes but didn't find it special at all while I tried it.",
+    "Not a distinguishable scent to me. Longevity only 2 hours. Sillage close to skin. Not impressed, Mr. Jacobs... Happy smelling! :)",
+    "DO NOT BUY THIS! I CAN SPRAY 30-50 SPRAYS AND 3 MINS LATER NO ONE CAN SMELL IT ON ME",
+    "smells good and teenage BUT so cheap.it's not the unique fragrance to pay for I meann you can find it's smell in deodrants.",
+    "The bottle is hideous... It doesn't fit the aesthetic of the other bottles on my vanity. However, I find the scent strangely appealing: light & refreshingly fruity with an energetic watermelon note. I enjoy wearing it mostly on the weekends at casual events. I've gotten many compliments on this scent. Good sillage for a light fruity, floral scent. A full size was bottle was gifted to me, and thankfully, it's almost empty. I refuse to spend good money on a bottle that makes me cringe every time I see it. However, since I've enjoyed the scent, I may settle for the rollerball version, which looks actually kind of cute with all those little red dots.",
+    "Am I impressed? hmmmm its not to overpowering. . not generic either. The coconut is mild . it really is fruity and fresh. perfect for everyday use. reminds me of spring or on a hot summer day. would I repurchase ? yes. Im very loyal to the marc jacobs brand so yeah",
+    "I finished this perfume the quickest out of all of my collection, I got addicted to it! I get a blast of juicy fruits and coconut water on initial application and then it dries down to a slightly more floral fragrance. I do have to be careful not to spray too much as it can be a bit strong and headache inducing.",
+    "A cheerful, dainty scent that is sweet, floral-fruity, aquatic and very youthful. My only complaint due to the propylene glycol, which I actually taste on my tongue with every inhalation. The sweetness can also be attributed to the floral bouquet of honeysuckle and water lilies. The dry-down smells of musky white-florals, exotic fruit, cool coconut and a hint of jasmine. A quirky, free-spirited scent for any perfume lover.",
+    "Floral, fruity, juicy scent for everyone /maybe :)/ Nothing special, longevity is weak :( *Ovocná, kvetinová a trochu šťavnatá vôňa, ktorá nikoho neurazí. (možno :) Nič extra, výdrž vône je slabá.",
+    "Will be listing this one on eBay early September as well, even though I loved it, it gave me a headache:(",
+    "Blind bought because I love the lady bug bottle motif and I got a 1.7 oz bottle for a great price. The initial spray on my body is HIDEOUS - very chemical, artificial scent however after an hour I get a nice fruity scent that further dries to a light clean coconut with a hint of fruit. I don't hate it but don't love it either. I'll enjoy using it during the rest of the summer. (My co-worker later told me that it gave her a headache so I won't wear it to work anymore).",
+    "Smells like a punch of melon to the nose, covered in sticky honey over a non-descript musky floral base. Very generic and a bit off putting. Do not blind buy! I feel like they are pushing these more exotic-sounding notes to distract their consumers from what a bland and commonplace fragrance it really is. My advice is to try L'Eau d'Issey Absolue or Kenzo Mirror, which have a similar vibe but are much more smoothly blended, before spending money on this one.",
+    "Another of MJ's perfumes which I blind bought because I loved the bottle. So cute, I couldn't resist. Sadly it wasn't as successful as honey or daisy on me. Either I can't smell fruity or they just get totally absorbed within minutes. It's not the first time this has happened with fruits so I think it's me. But that's OK as my daughter liked it and I'll get the bottle back when empty. Marc Jacobs is the master of pretty bottles and I'll keep buying his creations for that reason alone.",
+    "I got a rollerball for $8 at TJ Maxx. Ive been wanting this for a while now, but now that I have it I'm so glad I didn't pay full price. It smells similar to alot of other fragrances that are available at lower prices. It is nice, reminds me of honeysuckles but not overly sweet. Anyone can wear this, it's very light and slightly sweet without feeling like I just stuffed my face in a bag of jolly ranchers. I cant really pick out any of the notes they blend nicely together.",
+    "I dont find this too fruity or too sweet and think its suitable for all ages. Dont know why fragrances need an age limit. I find this kinda fruity but mostly fresh.",
+    "too fruity, too sweet and annoying. If you're 10, the scent MIGHT be suitable for you.",
+    "I tried this from a sample. It reminded me of talcum powder. So-light and powdery. It was ok but nothing special in my opinion. I would say white floral over the red berries for me although I cant place what the scent is exactly plus it is blended so this is probablu the idea. I know everyone experiences scents differently. I was quite surprised that a friend liked it as she is generally more in to stronger scents.",
+    "Your typical candy fruity floral, not original by any means, lots of drugstore scents are similar, but it performs well in hot weather with decent sillage and longevity which is more you can say about a lot of other summery scents.",
+    "unlike what I expected, the long lasting power is good( at least much better than honey or some other Marc Jacobs perfume). the perfume itself is funny and cute. At the first sniff I thought I smelt litchi and fresh fruits.no litchi? ok, maybe dragon fruit smells like litchi as well. actually, it reminds of Burberry Brit Sheer, only better than that as it lack the sour smell of brit sheer and instead is sweet and fruity. as a fruity/white floral fan, I think it lacks some depth.(maybe patchouli?), however it smells nice, not an extraordinary one, but cool and funny, just like the bottle.",
+    "Got this as a gift. Didn't know what to expect, I detect berries. It's soft feminine and not too harsh. Can definitely smell the musk. Over all it's not too bad. Kinda has a spicy smell to it. The bottle itself is cute. But the cap takes up so much space on my vanity. Lol Besides that, pretty girly. Bottle design : 7/10 Sent:7/10 Lasting power:8/10 about 4hrs",
+    "Very youthful in my opinion! Very fresh and floral, slightly peppery yet sweet. On me at least the scent it more white floral than fruity. You can still detect the fruitiness of the scent but it's not the main thing. Lasting power is not that great and I can barely smell the base notes but the top and middle notes do it for me. It's just so beautiful from the bottle to the liquid. Sillage is O.K./not that great, either as it's very soft. I still love it a lot for some reason. It's got the balance of sweet, fruity and (white) floral just right. Glad I got this instead of Honey.",
+    "I found this a clean refreshing summer scent. I get slightly more lovely light white floral than the berries. The fruit is there. But one doesn't over power the other notes. The notes all blend well together. And really all together at one time. But no way I see it as a typical fruity floral. It has a keen combination that flows and mixes into a quite enjoyable fragrance. I also get a slight tropical vibe with the coconut. It does develops a very very minimal musk feel. Quite a lovely fresh clean not over powering spring/summer perfume. I did not find this as a really overly sweet perfume as other mentioned. Great for many casual occasions. Moderate in silage and longevity.",
+    "Not for me. I got a gift tester 0,04oz bottle so I had a chance to spray it on myself a few times and I hate it with all my heart. At first it strikes you with this disgusting fruity smell (suposed to be red berries?) with a background of vanilla, after a moment it changes to mothballs-like jasmine and ends with a strange fruity-woody notes, leaving me with just a headache.",
+    "A blind buy, I wanted the bottle. Marc Jacobs has the cutest bottles and this one does not disappoint. The perfume, however, does. The opening gets off to a bad start on me: kind of a scorched grass and chemical smell. After a while a cotton candy sweetness kicks in. The heart and drydown are soft and gentle, sweet and creamy. A coconut and hot sugar smell. I don't smell anything fruity/floral in this. Poor sillage but fairly good longevity. Pretty generic, many perfumes have this type of smell. Most have the words, \"cotton candy\" in the name and most cost a lot less than \"Dot\". Unless you collect cute bottles, buy one of those.",
+    "Very fruity and quite sweet, but with a delicate floral kick to it. A little strong going on, but its dry-down is lovely.",
+    "Dot is a perfect summer fragrance. It smells like juice. The fruit notes that stand out the most is the red berries & dragon fruit. It's very fruity. The next most prominent notes to me are the coconut and honeysuckle. Dot is just a very summery scent. Very fruity, fresh, juicy, and sweet.",
+    "I tested a sample today, I was a little on the fence at first but after wearing for about an hour I am loving this little treat of fragrance. I seem to smell peppery watermelon...sillage seems good as I put it on the top of my hand and can catch whiffs of it as I am moving around the house doing chores. Along with Honey, I think these two will be good summer scents. I worry that my youngest will want to play with the bottles, they look like cute toys, lol.",
+    "SMDH! STOP VOTING FOR THINGS THAT ARE'NT OUT YET!!",
+    "So if all of the reviewers below are looking forward to trying this, who has been voting on which notes are strongest and how do they know if they like or love it???",
+    "I wore this every single day of my travels on Semester at Sea, and it is the absolute perfect scent for me. I know a lot of people are very disappointed with this fragrance, but I have never smelled anything like it, and there is no perfume that fits me better. This perfume embodies everything about the woman I want to be. Vivacious, free-spirited, unique, gentle, feminine, adventurous, and charismatic. I imagine this to be worn by a carefree, seasoned traveler who is happiest when exploring far away lands and immersing themselves in other cultures, which is who I am and who I want to be. (Which granted, I may associate this with traveling and adventures because I mainly wore it while I was traveling the world) Though this strikes me primarily as a \"day\" scent, I do wear it both day and night. It is light and invigorating, yet still noticeable. This is my absolute favorite. I cannot say that enough. I have almost used up my first bottle (I have about one more wear and then it's gone), the one that traveled the world with me. I was practically devastated and went on a buying spree trying to find something to replace it, and while I love everything I have gotten recently, nothing but Dot can satisfy me. I finally went and ordered myself a full size bottle on ebay. I couldn't be happier knowing that my baby is on its way. I think I've now made this my ACTUAL signature. I will mourn the day I have to go without this in my collection. The ONLY bad things I have to say about this are that it does not last as long as I would like, it's pretty pricey, and it's pretty breakable. I have managed to break the black wing off the big cap and the little butterfly wing off the 1oz cap.....I've glued them back together, but you know... But, I'm willing to overlook all 3 of these things (though I may end up buying the 1 oz, and then using that and transferring the lid to whichever one I'm using, after it is gone, of course) because I LOVE the scent so very very much. It's what my soul smells like. I guess it must be obvious to absolutely EVERYONE that Dot an I were made for one another, because EVERY. SINGLE. TIME. I go shopping for perfume in a store, since the first day this came out, when I tell the people at the perfume counter my preferences and what I am looking for (a sparkling, light, tropical, fresh, fruity floral, they always, always, ALWAYS point me to Dot, and every time I take a perfume selector test (which they have, idk what they are called), it ALWAYS suggests I try Dot. I guess it was just a match made in perfume Heaven. I can honestly say that this is the first (and if I'm really, truly honest, only) perfume I've ever really, truly fallen in love with. There are many that I love, but none like Dot. Also, as far as similarities go, I do think that this is somewhat similar to Marc Jacobs Honey. That being said, I've seen a few people who are really angry about this comparison, perhaps because they don't quite understand that similar does not mean the same. They are very different fragrances in a lot of ways, but I think that you can smell the two and know that they are related. They are at the very least cousins, maybe even sisters. Though they have very different notes, I think they give off a similar happy, sunny, carefree vibe. I do prefer Dot, because I feel like it has an exotic/adventurous side that Honey doesn't. Dot is the more adventurous sister, the traveler, bolder, perhaps with darker coloration and more exotic features. (Which again, may be because I associate this scent with my travels around the world, and May or may not have anything to do with the scent, but I must have had some reason to choose this scent for that purpose, right?) Honey is the sister baby sister who is still young enough to play games in the back yard and drink Hawaiian Punch and Tang. It smells like a child, to me. So, the two do have some similarities, but they are very different scents and Dot is much, much more mature. I also think this is \"similar\" to Katy Perry Purr. The two do NOT smell exactly the same, by any means, but I feel like they are natural counterparts. Dot is the lighter, fresher, gentler, more daytime one and Purr is a bit darker, more dramatic, abrasive and suited for nights and winter. They are very different fragrances with a very similar feel. I think if you love one, you'll love the other. Also, sorry this post is SO long. I just love it so much and I have a lot of words to express this.",
+    "Oh I know it's ridiculously fruity and the bottle is over the top, but IMO it is incrediby unique, and I just HAD to have this the moment I got a whiff from a paper strip. Seriously, I was hounding my local stores about why the didn't have it in yet. My favorite of all the Jacobs to have come out in the past 5-ish years. It's got a depth not present in the Lola's, and a sweetness not found in the Daisies. The orange blossom bursts forth on me, and it's like my blood is a cherry / orange creamsicle. I have never seen nor smelt a real Pitahaya, but I may just have to scout one out now that I see it as a note. This stuff is straight dope on me, 40-something be damned. You can pour the austere stuff on me when I'm dead!",
+    "tropic sugar - femininity is not defined by a fondness for cutesy objects and a dislike of patchouli-based scents. I'm glad you're looking forward to trying the Dot fragrance, but please don't stereotype. Preferring different types of fragrances does not make anyone here less feminine than you.",
+    "This is pretty characteristic of Marc Jacobs' fragrances - it's sweet, watery, and light, with no particular focal point. I generally find MJ's fragrances to be quite bland, so I didn't have high expectations of this one. Nonetheless, I came across a bottle of this today and decided to try it out. As a side note, the placement of the \"petals\" on the sides of the spherical bottle made it quite awkward to hold and spray. There isn't a great deal to say about this fragrance. Basically, it's like a nice-smelling shampoo in a cute and colourful bottle. I found the same thing with the Daisy and Lola ranges. It's almost impossible to pick out any distinctive notes, rather, there is a general sweet, vague \"fruits and flowers\" scent. I would characterize it as a watery red berry scent, but by no means is there anything that smells like natural berries here. Typically, coconut and vanilla notes add some warmth and creaminess to fragrances, but I don't smell either here. The way Dot smells a few minutes in is pretty much how it smells several hours later, although it largely disappeared from my skin within about 3 hours. Marc Jacobs certainly does seem to have his formula worked out. His fragrance bottles are cute, animated, even pretty at times....but they tend to house fragrances that are generic and definitely over-priced.",
+    "I tried this in Boots today and it is so disappointing. I'm not really impressed with any Marc Jacobs perfumes, and this is nothing special. Yes, the bottle is pretty magnificent and looks even better in real life. But the perfume smells cheap and really nothing special. I was looking forward to smelling an array of tropical fruits, but all I got was garish, artificial notes of something. Just something. To me, it wasn't fruit. The dry down is sickly, it tends to linger and it dries down to an artificial floral scent. I was really looking forward to trying this, glad I did, but I am so disappointed. I just hope one day Jacobs puts as much effort into the actual fragrance as he does with his bottles.",
+    "We need a button that says \"Love the package, hate the fragrance\".",
+    "I don't understand Marc Jacob's perfumes. the first ones smelled just nice, nothing special but interesting. Daisy is still ok. Then, as usual for designer fragrances, they took a downslope into the banal-messy-cheaper quality. Maybe a designer whose clothes are not affordable for many people tries hard to pull younger crowds with sweet happy uncomplicated smells. Dot has a funny amusing bottle and that's it. The scent... the usual mess of chemicals named with natural stuff names. It's a mess in the beginning and never settles on both paper and my skin, but I can see how it may change on different chemistries. No honeysuckle, no jasmine, no orange blossom. Maybe only pitahaya and driftwood (sic), just because I don't know how they smell like and a hint of nice musk and vanillic notes. It's not too disturbing, not really a safe one, but tamed enough so that if someone wears it in reasonable amounts it won't choke you. This is a bottle I would give to a teeneager with a taste for nice bottles and attracted to generic sweet smelling perfumes. It should put her at ease, rather than wearing big complicated classics and if nothing else at least she will have a nice bottle to show or compliment her room.",
+    "In late high school, I remember the girl with the locker beside mine having an array of Marc Jacobs perfumes that she would cycle through. She had (seemingly) effortless confidence and somehow my teenage mind associated this confidence with the red and black bottle that she would often spray. I wanted that confidence, I wanted Marc Jacobs Dot. I saved up carefully and eventually went to purchase the ladybird themed bottle with the butterflies. I sprayed it onto the tester and... it smelled like chemicals and something sickly sweet. I thought maybe something wasn't right, so I sprayed it on my wrist in the hope that it would improve, but alas, it did not (and the headache wasn't worth it). Over the years I've been tempted many a time to try different Marc Jacobs perfumes. The kitschy (perhaps tacky) bottles appeal to my inner child. Over time I've realised that's all they are though, pretty trinkets with nothing special inside. The juice (Dot especially) leaves me feeling hollow, slightly nauseated, and questioning where the mistranslation happened between the magical exterior and average at best contents of the bottle."
+  ]
+}

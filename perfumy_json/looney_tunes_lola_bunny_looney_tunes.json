@@ -1,0 +1,162 @@
+{
+  "perfumeName": "Lola Bunny Looney Tunes",
+  "brand": "Looney Tunes",
+  "description": "Lola Bunny by Looney Tunes is a Floral Fruity fragrance for women. Top notes are Tangerine, Pink Pepper and White Pear; middle notes are Freesia, Water Lily and Pink Jasmine; base notes are Vanilla Flower, Amber, White Woods and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28330.jpg",
+  "rating": 3.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Tangerine",
+      "Pink Pepper",
+      "White Pear"
+    ],
+    "heartNotes": [
+      "Freesia",
+      "Water Lily",
+      "Pink Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla Flower",
+      "Amber",
+      "White Woods",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    },
+    {
+      "name": "Givenchy Irresistible Givenchy"
+    },
+    {
+      "name": "Michael Malul London Zest+Vetiver"
+    },
+    {
+      "name": "Rare Beauty Rare"
+    },
+    {
+      "name": "Le Chameau Arabia Al Oud"
+    },
+    {
+      "name": "Jaguar Jaguar For Men Oud"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba"
+    },
+    {
+      "name": "Scents of Wood Mycelium in Chestnut"
+    },
+    {
+      "name": "Bond No 9 Saks Fifth Avenue for Her"
+    },
+    {
+      "name": "Pepe Jeans London Addictive Indulgence For Her"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eau de Lacoste L.12.12 Pour Elle Magnetic",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Laura",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Black XS for Her",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Angel Eau de Toilette",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Taz",
+      "brand": "Looney Tunes"
+    },
+    {
+      "name": "Road Runner",
+      "brand": "Looney Tunes"
+    },
+    {
+      "name": "L'Acquarossa Elixir",
+      "brand": "Fendi"
+    },
+    {
+      "name": "Private Show",
+      "brand": "Britney Spears"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Divine Love",
+      "brand": "Samy Andraus Fragrances"
+    },
+    {
+      "name": "Le Male Pride Edition",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Girlfriend",
+      "brand": "Justin Bieber"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 75.0,
+    "summer": 75.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

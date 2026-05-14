@@ -1,0 +1,103 @@
+{
+  "perfumeName": "Scherma Tuttotondo",
+  "brand": "Tuttotondo",
+  "description": "Scherma by Tuttotondo is a Oriental fragrance for women and men. Scherma was launched in 2017. Top notes are Saffron, Nutmeg and Geranium; middle note is Ylang-Ylang; base notes are Leather and Woody Notes. \"An elegant and mysterious fragrance, evoking the fascinating moment when the fencer is about to perform his winning thrust. Nutmeg, Black Saffron and Geranium come together in a distinct essence of Ylang Ylang, to surrender to the deep scents of leather and wood.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.47140.jpg",
+  "rating": 3.75,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Nutmeg",
+      "Geranium"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "TuttotondoRiso"
+    },
+    {
+      "name": "TuttotondoTiramisù"
+    },
+    {
+      "name": "TuttotondoSpritz Veneziano"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Rien Intense Incense",
+      "brand": "Etat Libre d'Orange"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

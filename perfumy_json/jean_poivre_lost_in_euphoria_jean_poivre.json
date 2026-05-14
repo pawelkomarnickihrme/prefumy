@@ -1,0 +1,128 @@
+{
+  "perfumeName": "Lost In Euphoria Jean Poivre",
+  "brand": "Jean Poivre",
+  "description": "Lost In Euphoria by Jean Poivre is a fragrance for women and men. Top notes are Pear, Lemon and Pepper; middle notes are Raspberry, Turkish Rose, Black Currant and Jasmine; base notes are White Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74997.jpg",
+  "rating": 3.67,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Lemon",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Raspberry",
+      "Turkish Rose",
+      "Black Currant",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Roja Dove Elysium Noir"
+    },
+    {
+      "name": "Molton Brown Rose Dunes"
+    },
+    {
+      "name": "Azman Naked Forest"
+    },
+    {
+      "name": "Kerosene Winter of '99"
+    },
+    {
+      "name": "J-Scent On A Cloud"
+    },
+    {
+      "name": "Athena Fragrances Smokey Plum"
+    },
+    {
+      "name": "d'Annam White Rice"
+    },
+    {
+      "name": "Mancera Sand Aoud"
+    },
+    {
+      "name": "Theodoros Kalotinis Gingerbread Dough"
+    },
+    {
+      "name": "Molton Brown Re-charge Black Pepper Eau de Parfum"
+    },
+    {
+      "name": "Maison Violet Compliment"
+    },
+    {
+      "name": "Lush Yog Nog"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Idole",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Baby Doll Magic",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Absolue 1001 Roses",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Narciso Rodriguez For Her Fleur Musc Eau De Toilette Florale",
+      "brand": "Narciso Rodriguez"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 75.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

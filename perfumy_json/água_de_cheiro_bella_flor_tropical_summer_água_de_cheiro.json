@@ -1,0 +1,125 @@
+{
+  "perfumeName": "Bella Flor Tropical Summer Água de Cheiro",
+  "brand": "Água de Cheiro",
+  "description": "Bella Flor Tropical Summer by Água de Cheiro is a Chypre fragrance for women. Bella Flor Tropical Summer was launched in 2019. Top notes are Green Orange, Grapefruit, Mandarin Orange and Red Fruits; middle notes are Jasmine Sambac, Lily-of-the-Valley, Freesia and Violet; base notes are Patchouli, Amberwood, Musk, Cedar and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71025.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Green Orange",
+      "Grapefruit",
+      "Mandarin Orange",
+      "Red Fruits"
+    ],
+    "heartNotes": [
+      "Jasmine Sambac",
+      "Lily-of-the-Valley",
+      "Freesia",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amberwood",
+      "Musk",
+      "Cedar",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mancera Red Tobacco Intense"
+    },
+    {
+      "name": "Ariana Grande Mod Blush"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Lancôme La Vie est Belle L'Elixir"
+    },
+    {
+      "name": "Giorgio Armani Armani Mania"
+    },
+    {
+      "name": "Rasasi Hawas Kobra"
+    },
+    {
+      "name": "Billie Eilish Eilish"
+    },
+    {
+      "name": "Guerlain Mon Guerlain"
+    },
+    {
+      "name": "Malbrum Parfums Paradiso Super"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Giorgio Armani Si"
+    },
+    {
+      "name": "Creed Absolu Aventus 2025"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bitter Flower",
+      "brand": "Mahogany"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "VIP Private Show",
+      "brand": "Britney Spears"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 33.3333,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

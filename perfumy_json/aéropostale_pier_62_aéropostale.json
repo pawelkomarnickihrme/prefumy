@@ -1,0 +1,137 @@
+{
+  "perfumeName": "Pier 62 Aéropostale",
+  "brand": "Aéropostale",
+  "description": "Pier 62 by Aéropostale is a fragrance for men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.40430.jpg",
+  "rating": 4.33,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Roja Dove Qatar"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Oud Candy"
+    },
+    {
+      "name": "Victoria's Secret Pure Seduction"
+    },
+    {
+      "name": "Tom Ford Oud Wood Parfum"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '62"
+    },
+    {
+      "name": "Givenchy Noctambule"
+    },
+    {
+      "name": "Maison Crivelli Oud Cadenza"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Maison Crivelli Patchouli Magnetik"
+    },
+    {
+      "name": "d'Annam Monsoon Tea"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Nettare di Sole"
+    },
+    {
+      "name": "Courrèges Slogan"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Acqua di Giò Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Chrome",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Spicebomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "CH Men Prive",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "L'Homme Ultime",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Desire Blue",
+      "brand": "Alfred Dunhill"
+    },
+    {
+      "name": "Fierce",
+      "brand": "Abercrombie Fitch"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 4,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 40.0,
+    "summer": 100.0,
+    "fall": 80.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

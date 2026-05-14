@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Merine Moudon",
+  "brand": "Moudon",
+  "description": "Merine by Moudon is a fragrance for women and men. This is a new fragrance. Merine was launched in 2024. Top notes are Orange and Lemon; middle notes are Woody Notes, Rose and Saffron; base notes are Ambroxan, Sea Notes and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94764.jpg",
+  "rating": 4.5,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Woody Notes",
+      "Rose",
+      "Saffron"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Sea Notes",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Mon Guerlain"
+    },
+    {
+      "name": "Maison Martin Margiela Jazz Club"
+    },
+    {
+      "name": "French Avenue Spectre Wraith"
+    },
+    {
+      "name": "Byredo Bal d'Afrique Absolu"
+    },
+    {
+      "name": "L'Erbolario Frangipani"
+    },
+    {
+      "name": "Billie Eilish Your Turn II"
+    },
+    {
+      "name": "Tom Ford Oud Wood Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Nebras Elixir"
+    },
+    {
+      "name": "Pigmentarium Oratorio"
+    },
+    {
+      "name": "Tommy Bahama Martinique"
+    },
+    {
+      "name": "Bvlgari Pour Homme Eau De Parfum"
+    },
+    {
+      "name": "French Avenue Veneno"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Irish Leather",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Layton",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Torino21",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Gris Charnel Extrait",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Instant Crush",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Kalan",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Gris Charnel",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Greenley",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Crab Apple Blossom",
+      "brand": "Clive Christian"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Haltane",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Tony Iommi Monkey Special",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Percival",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Vibrato",
+      "brand": "Sospiro Perfumes"
+    },
+    {
+      "name": "Torino22",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "GNTONIC",
+      "brand": "M. Micallef"
+    },
+    {
+      "name": "Wulong Cha X",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Town & Country",
+      "brand": "Clive Christian"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Megamare",
+      "brand": "Orto Parisi"
+    },
+    {
+      "name": "Chaos",
+      "brand": "Vertus"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 5,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 6,
+    "male": 3,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 6,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 12.5,
+    "spring": 87.5,
+    "summer": 87.5,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 5,
+    "strong": 3,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

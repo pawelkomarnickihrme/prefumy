@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Tauro Empatheia",
+  "brand": "Empatheia",
+  "description": "Tauro by Empatheia is a Oriental Vanilla fragrance for women and men. This is a new fragrance. Tauro was launched in 2024. Tauro was created by Andrée Pons and César Mijangos. Top notes are Tobacco and Spicy Notes; middle notes are Cacao, Tonka Bean and Vanilla; base notes are Sandalwood and Dried Fruits.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97541.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Tobacco",
+      "Spicy Notes"
+    ],
+    "heartNotes": [
+      "Cacao",
+      "Tonka Bean",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Dried Fruits"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Memo Paris Ithaque"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Maison Martin Margiela When the Rain Stops"
+    },
+    {
+      "name": "Chopard Nuit des Rois"
+    },
+    {
+      "name": "Lush Lust"
+    },
+    {
+      "name": "Xerjoff Hayat"
+    },
+    {
+      "name": "Rasasi Shuhrah Pour Homme"
+    },
+    {
+      "name": "Ariana Grande Sweet Like Candy"
+    },
+    {
+      "name": "Clean H2Eau Waterfall"
+    },
+    {
+      "name": "Gucci Gucci Bloom Profumo Di Fiori"
+    },
+    {
+      "name": "Laboratorio Olfattivo Tonkade"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Leo",
+      "brand": "Empatheia"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Arabesque",
+      "brand": "The Merchant of Venice"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

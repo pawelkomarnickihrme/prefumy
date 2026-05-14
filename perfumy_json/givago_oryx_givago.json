@@ -1,0 +1,105 @@
+{
+  "perfumeName": "Oryx Givago",
+  "brand": "Givago",
+  "description": "Oryx by Givago is a Chypre Floral fragrance for women and men. Oryx was launched in 2022. Top notes are Ginger, Bergamot and White Wine; middle notes are Tobacco, Cedar, Orris and Nutmeg; base notes are Peru Balsam and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77136.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Ginger",
+      "Bergamot",
+      "White Wine"
+    ],
+    "heartNotes": [
+      "Tobacco",
+      "Cedar",
+      "Orris",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Peru Balsam",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior J'adore"
+    },
+    {
+      "name": "Mugler Alien Goddess"
+    },
+    {
+      "name": "Versace Versace Pour Homme Dylan Blue"
+    },
+    {
+      "name": "Estée Lauder Azurée"
+    },
+    {
+      "name": "Hugo Boss Hugo Dark Blue"
+    },
+    {
+      "name": "Zoologist Perfumes Nightingale"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Sora Dora Mallow"
+    },
+    {
+      "name": "Zaharoff Sun-Kissed Island"
+    },
+    {
+      "name": "Carven Carven Le Parfum"
+    },
+    {
+      "name": "Clinique Aromatics Elixir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Tobacco Absolute Eau de Parfum",
+      "brand": "Molton Brown"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

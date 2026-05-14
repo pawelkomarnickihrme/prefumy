@@ -1,0 +1,239 @@
+{
+  "perfumeName": "Zara 9:00 PM Friday Night Zara",
+  "brand": "Zara",
+  "description": "Zara 9:00 PM Friday Night by Zara is a Oriental Floral fragrance for women. Zara 9:00 PM Friday Night was launched in 2016. Top note is Orange Blossom; middle notes are Heliotrope and Magnolia Petals; base notes are Tonka Bean, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36212.jpg",
+  "rating": 4.24,
+  "ratingCount": 33,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom"
+    ],
+    "heartNotes": [
+      "Heliotrope",
+      "Magnolia Petals"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Les Liquides Imaginaires Fortis"
+    },
+    {
+      "name": "Atralia Absolute Chill"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Risala Elite Aroosat Al Arab"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "BDK Parfums Tubereuse Imperiale"
+    },
+    {
+      "name": "Philosophy Snow Angel"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Jimmy Choo",
+      "brand": "Jimmy Choo"
+    },
+    {
+      "name": "Eau des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Omnia Crystalline",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Le Parfum",
+      "brand": "Elie Saab"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "Versense",
+      "brand": "Versace"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Roberto Cavalli Eau de Parfum",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Stone For Her",
+      "brand": "Replay"
+    },
+    {
+      "name": "Sweet On The Outside",
+      "brand": "Fine ry"
+    },
+    {
+      "name": "Dama da Noite Estrelada",
+      "brand": "L Occitane Au Bresil"
+    },
+    {
+      "name": "Midnight Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Innocent Rock",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Jaguar Classic Gold",
+      "brand": "Jaguar"
+    },
+    {
+      "name": "Club For Her",
+      "brand": "Sergio Tacchini"
+    },
+    {
+      "name": "Deep Red",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Modern Muse Nuit",
+      "brand": "Estee Lauder"
+    },
+    {
+      "name": "Poison Girl Eau De Toilette",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 3,
+    "moderate": 7,
+    "longLasting": 9,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 21.4286,
+    "summer": 14.2857,
+    "fall": 64.2857,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 11,
+    "strong": 8,
+    "enormous": 6,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Yes. I agree with the other members. It is a Hypnotic Poison dupe, which I own. I still bought the Zara version because it was half price (July 2016)at this time so an extremely good alternative.",
+    "This is the best alternative for hypnotic poison. If it had almond or plum, It would be a dupe . On my skin, tonka bean and heliotrope stands out. If you're looking for something compatible to hypnotic, this is definitely it. Also, it Kinda reminds me of hypnotic and suntan lotion...",
+    "Really a Hypnotic Poison dupe BUT a soulless one. Some essencial part is missing. Similar for the nose but it can't substitute the real one. Otherwise I would buy it for a daily perfume.",
+    "Yes. I agree with the other members. It is a Hypnotic Poison dupe, which I own. I still bought the Zara version because it was half price (July 2016)at this time so an extremely good alternative."
+  ]
+}

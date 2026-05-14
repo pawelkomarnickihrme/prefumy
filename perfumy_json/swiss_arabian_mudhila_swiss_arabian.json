@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Mudhila Swiss Arabian",
+  "brand": "Swiss Arabian",
+  "description": "Mudhila by Swiss Arabian is a fragrance for women and men. Top notes are Cumin, Heliotrope and Bergamot; middle notes are Jasmine, Bitter Almond and Lavender; base notes are Amber, Vanilla and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.54147.jpg",
+  "rating": 4.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Cumin",
+      "Heliotrope",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Bitter Almond",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    },
+    {
+      "name": "FZOTIC Five Squared"
+    },
+    {
+      "name": "To Define 寓义 Limerence 迷途不知返"
+    },
+    {
+      "name": "Imaginary Authors Slow Explosions"
+    },
+    {
+      "name": "Paris Hilton Electrify"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "FZOTIC Lampblack"
+    },
+    {
+      "name": "Bentley Bentley For Men Absolute"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "FZOTIC Room 237"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Night Vision Eau de Toilette"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Pegasus",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Side Effect",
+      "brand": "Initio Parfums Prives"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 0.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

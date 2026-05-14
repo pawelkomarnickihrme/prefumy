@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Privee No9 Flavia",
+  "brand": "Flavia",
+  "description": "Privee No9 by Flavia is a fragrance for women and men. This is a new fragrance. Privee No9 was launched in 2024. Top notes are Incense, Saffron and Raspberry; middle notes are Geranium and Rose; base notes are Benzoin, Amberwood and Agarwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91323.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Incense",
+      "Saffron",
+      "Raspberry"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Benzoin",
+      "Amberwood",
+      "Agarwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Pierre Guillaume Paris Aqaysos Glass Bottle"
+    },
+    {
+      "name": "PARIS CORNER Khair Confection"
+    },
+    {
+      "name": "Orlov Paris Flame of Gold"
+    },
+    {
+      "name": "Gucci Gucci Rush"
+    },
+    {
+      "name": "Frederic Malle Carnal Flower"
+    },
+    {
+      "name": "Better World Fragrance House Summer Mink"
+    },
+    {
+      "name": "Khadlaj Perfumes La Fede Aura Manga Splash"
+    },
+    {
+      "name": "Chris Collins African Rooibos"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Asdaaf Ameerat Al Arab Prive Rose"
+    },
+    {
+      "name": "ŌURTE HEY BITCH!"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Eau de Fleur de Soie Yves de Sistelle",
+  "brand": "Yves de Sistelle",
+  "description": "Eau de Fleur de Soie by Yves de Sistelle is a Floral Fruity fragrance for women. Top notes are Pear, Bergamot and Mandarin Orange; middle notes are Peony, Lotus, Violet and Rose; base notes are Musk, Heliotrope and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19701.jpg",
+  "rating": 3.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Peony",
+      "Lotus",
+      "Violet",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Heliotrope",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Initio Parfums Prives Magnetic Blend 7"
+    },
+    {
+      "name": "Tabac Tabac Craftsman"
+    },
+    {
+      "name": "Maison Alhambra Cassius"
+    },
+    {
+      "name": "Khadlaj Perfumes Cream Velvet"
+    },
+    {
+      "name": "Prin Mriga"
+    },
+    {
+      "name": "Jovan Black Musk"
+    },
+    {
+      "name": "Chanel Gabrielle"
+    },
+    {
+      "name": "Incense Parfums Molecule Perfume 50"
+    },
+    {
+      "name": "Incense Parfums Lavender Pepper Perfume 26"
+    },
+    {
+      "name": "Yves Saint Laurent Gold Supreme Bouquet"
+    },
+    {
+      "name": "Versace Versace Man Eau Fraiche"
+    },
+    {
+      "name": "Dior Hypnotic Poison Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Rosa Nobile",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Les Creations de Monsieur Dior Forever and Ever",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Any review ? Your thoughts are welcome."
+  ]
+}

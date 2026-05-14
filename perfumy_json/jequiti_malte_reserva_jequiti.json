@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Malte Reserva Jequiti",
+  "brand": "Jequiti",
+  "description": "Malte Reserva by Jequiti is a Woody fragrance for men. Malte Reserva was launched in 2022. The nose behind this fragrance is Symrise. Top notes are Grapefruit, Lemon and Cardamom; middle notes are Whiskey, elemi, Black Pepper, Juniper and Violet Leaf; base notes are Vanilla, Amber, Oakmoss and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76974.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Lemon",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Whiskey",
+      "elemi",
+      "Black Pepper",
+      "Juniper",
+      "Violet Leaf"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Oakmoss",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Clinique Aromatics Elixir"
+    },
+    {
+      "name": "Escentric Molecules Molecule 01"
+    },
+    {
+      "name": "Le Couvent Maison de Parfum Heliaca"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue pour Homme"
+    },
+    {
+      "name": "Courrèges Rose de Courreges"
+    },
+    {
+      "name": "Rituals Maharaja d'Or"
+    },
+    {
+      "name": "Valentino Valentino Donna Born in Roma Green Stravaganza"
+    },
+    {
+      "name": "Tiziana Terenzi Kirke Overdose"
+    },
+    {
+      "name": "M. Micallef Ylang in Gold"
+    },
+    {
+      "name": "Jo Malone London Ginger Biscuit Cologne (2023)"
+    },
+    {
+      "name": "Akro Dark"
+    },
+    {
+      "name": "D’ORSAY Holy Berry"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Bronze",
+      "brand": "Phebo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 40.0,
+    "summer": 60.0,
+    "fall": 80.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 20.0,
+    "night": 80.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Shakespeare in Padù Padù",
+  "brand": "Padù",
+  "description": "Shakespeare in Padù by Padù is a fragrance for women and men. Shakespeare in Padù was launched during the 2020's. Top notes are Saffron and Amber; middle notes are Rose and Oud; base notes are Vanilla and Caramel.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92355.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Amber"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Oud"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Caramel"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Khair Confection"
+    },
+    {
+      "name": "Jean Jacques Vivier Signature"
+    },
+    {
+      "name": "Shmeem Elegant"
+    },
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Lattafa Perfumes Mayar"
+    },
+    {
+      "name": "Chambre52 Contre Ta Peau"
+    },
+    {
+      "name": "Le Monde Gourmand Fraise Fouettée"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "Baruti Chai"
+    },
+    {
+      "name": "Byredo Tobacco Mandarin"
+    },
+    {
+      "name": "Nasomatto Sadonaso"
+    },
+    {
+      "name": "Lattafa Perfumes Tharwah Silver"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

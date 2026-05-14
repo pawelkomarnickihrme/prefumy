@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Grey Franca Ferretti",
+  "brand": "Franca Ferretti",
+  "description": "Grey by Franca Ferretti is a fragrance for men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62688.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Gisada Ambassador Men"
+    },
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Guerlain Patchouli Paris"
+    },
+    {
+      "name": "Mancera Black Gold"
+    },
+    {
+      "name": "BDK Parfums Crème de Cuir"
+    },
+    {
+      "name": "Vilhelm Parfumerie Dear Polly"
+    },
+    {
+      "name": "Boadicea the Victorious Ardent"
+    },
+    {
+      "name": "Charli D'Amelio Born Dreamer"
+    },
+    {
+      "name": "Toskovat' Amaretto In The Melting Room"
+    },
+    {
+      "name": "By Kilian Incense Oud"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Allure Homme Sport Eau Extreme",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

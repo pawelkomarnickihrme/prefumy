@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Rebel Brandalised",
+  "brand": "Brandalised",
+  "description": "Rebel by Brandalised is a Floral Fruity Gourmand fragrance for women. Rebel was launched in 2021. Top notes are Pink Pepper, Orange Blossom and Pear; middle notes are Licorice, Coffee, Jasmine and Almond; base notes are Patchouli, Cashmere Wood, Vanilla and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66865.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Orange Blossom",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Licorice",
+      "Coffee",
+      "Jasmine",
+      "Almond"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Cashmere Wood",
+      "Vanilla",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Tharwah Gold"
+    },
+    {
+      "name": "Le Labo The Matcha 26"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Burberry Hero Parfum Intense"
+    },
+    {
+      "name": "Etat Libre d'Orange Divin'Enfant"
+    },
+    {
+      "name": "Rituals Rêve de Hanami"
+    },
+    {
+      "name": "Penhaligon's The Tragedy of Lord George"
+    },
+    {
+      "name": "Zirh Ikon"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Eau Intense Pour Homme"
+    },
+    {
+      "name": "Carolina Herrera Cedar Chic"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 66.6667,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

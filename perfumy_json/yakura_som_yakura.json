@@ -1,0 +1,130 @@
+{
+  "perfumeName": "Som Yakura",
+  "brand": "Yakura",
+  "description": "Som by Yakura is a Oriental fragrance for women and men. Som was launched in 2020. Top notes are Jasmine and Saffron; middle notes are Benzoin and Musk; base notes are Amber and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62594.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Jasmine",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Benzoin",
+      "Musk"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "d'Annam The Silk Road"
+    },
+    {
+      "name": "Amouage Love Tuberose"
+    },
+    {
+      "name": "Mugler Alien Goddess"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium"
+    },
+    {
+      "name": "Lalique Lalique White in Black"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    },
+    {
+      "name": "Holy Oud Holy Oud Expression"
+    },
+    {
+      "name": "In The Box Colônia Aventhis"
+    },
+    {
+      "name": "Argos Sacred Flame"
+    },
+    {
+      "name": "Mugler A*Men Fantasm"
+    },
+    {
+      "name": "Zadig & Voltaire This is Her"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "L'Eau par Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Alanguva",
+      "brand": "Yakura"
+    },
+    {
+      "name": "Koru",
+      "brand": "Yakura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "New York Amber",
+      "brand": "Bond No 9"
+    },
+    {
+      "name": "Suede de Suede",
+      "brand": "Mona di Orio"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

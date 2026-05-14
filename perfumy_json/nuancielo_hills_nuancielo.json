@@ -1,0 +1,221 @@
+{
+  "perfumeName": "Hills Nuancielo",
+  "brand": "Nuancielo",
+  "description": "Hills by Nuancielo is a Woody Spicy fragrance for men. Hills was launched in 2018. Top notes are Grapefruit, Basil and Coriander; middle notes are Cardamom, Ginger and Orange Blossom; base notes are Amber, Tobacco and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61581.jpg",
+  "rating": 4.29,
+  "ratingCount": 102,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Basil",
+      "Coriander"
+    ],
+    "heartNotes": [
+      "Cardamom",
+      "Ginger",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Tobacco",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Tocca Colette"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    },
+    {
+      "name": "Al Haramain Perfumes Amber Oud Tobacco Edition"
+    },
+    {
+      "name": "By Kilian Imperial Tea (2024)"
+    },
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    },
+    {
+      "name": "Al-Rehab French Coffee"
+    },
+    {
+      "name": "By Kilian Angel's Share On The Rocks"
+    },
+    {
+      "name": "Portals Parfums The Contortionist"
+    },
+    {
+      "name": "Maison Alhambra Lovely Chèrie"
+    },
+    {
+      "name": "Xerjoff Torino25"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Jocker",
+      "brand": "Nuancielo"
+    },
+    {
+      "name": "The One for Men Eau de Parfum",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Homem Essence",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Lemon Vanilla & Wood",
+      "brand": "In The Box"
+    },
+    {
+      "name": "Malbec Noir",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Alpha",
+      "brand": "Nuancielo"
+    },
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Homem Sagaz",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kaiak Aero",
+      "brand": "Natura"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Quasar Brave",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "1 Million Parfum",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Armani Code",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "K Max",
+      "brand": "Natura"
+    },
+    {
+      "name": "Lord Town",
+      "brand": "In The Box"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "The One for Men Eau de Parfum",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "The One for Men",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Laos",
+      "brand": "Thera Cosmeticos"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Black Essential Hot",
+      "brand": "Avon"
+    },
+    {
+      "name": "Origine Un",
+      "brand": "In The Box"
+    },
+    {
+      "name": "The One Luminous Night",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 7,
+    "moderate": 32,
+    "longLasting": 35,
+    "eternal": 6,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 5,
+    "moreMale": 34,
+    "male": 39,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 3,
+    "fair": 14,
+    "goodQuality": 33,
+    "excellentQuality": 20,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 86.8421,
+    "spring": 63.1579,
+    "summer": 7.89474,
+    "fall": 96.0526,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 34.2105,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 14,
+    "moderate": 54,
+    "strong": 14,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

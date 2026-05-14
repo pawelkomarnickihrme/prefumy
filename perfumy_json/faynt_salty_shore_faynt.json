@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Salty Shore Faynt",
+  "brand": "Faynt",
+  "description": "Salty Shore by Faynt is a fragrance for women and men. Top notes are Bergamot, Dried Fruits and Sweet Orange; middle notes are Sea Salt, Clary Sage and Sea Notes; base notes are Guaiac Wood and Driftwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89585.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Dried Fruits",
+      "Sweet Orange"
+    ],
+    "heartNotes": [
+      "Sea Salt",
+      "Clary Sage",
+      "Sea Notes"
+    ],
+    "baseNotes": [
+      "Guaiac Wood",
+      "Driftwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "John Varvatos Artisan Pure"
+    },
+    {
+      "name": "Billie Eilish Eilish"
+    },
+    {
+      "name": "BDK Parfums Vanille Leather"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum Reserve Privée"
+    },
+    {
+      "name": "Calvin Klein CK One Shock For Him"
+    },
+    {
+      "name": "Dior Dior Homme Parfum 2025"
+    },
+    {
+      "name": "Maison Crivelli Iris Malikhân"
+    },
+    {
+      "name": "Theodoros Kalotinis Pistachio Latte"
+    },
+    {
+      "name": "Bentley Bentley for Men"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    },
+    {
+      "name": "Ralph Lauren Polo Blue"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

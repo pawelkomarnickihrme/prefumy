@@ -1,0 +1,100 @@
+{
+  "perfumeName": "Hello Kitty Sanrio",
+  "brand": "Sanrio",
+  "description": "Hello Kitty by Sanrio is a Oriental Floral fragrance for women. Hello Kitty was launched in 2011. Top notes are Lemon, Cassis, Apple and Passionfruit; middle notes are Rose, Jasmine, Lily-of-the-Valley and Dianthus; base notes are Sandalwood, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71771.jpg",
+  "rating": 4.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Cassis",
+      "Apple",
+      "Passionfruit"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Lily-of-the-Valley",
+      "Dianthus"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [],
+  "recommendedPerfumes": [
+    {
+      "name": "Womanity",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Miss Dior Cherie",
+      "brand": "Dior"
+    },
+    {
+      "name": "Clinique Happy",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Poppy & Barley",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Trussardi Eau de Parfum",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Daisy",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Coconut Passion",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Reveal",
+      "brand": "Halle Berry"
+    },
+    {
+      "name": "Madly Kenzo!",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "So Sweet",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Libre Le Parfum",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {},
+  "gender": {},
+  "valueForMoney": {},
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {},
+  "review": []
+}

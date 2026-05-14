@@ -1,0 +1,132 @@
+{
+  "perfumeName": "Sultane Pink Jeanne Arthes",
+  "brand": "Jeanne Arthes",
+  "description": "Sultane Pink by Jeanne Arthes is a Floral Fruity fragrance for women. Sultane Pink was launched in 2007. Top notes are Violet, Mandarin Orange, Bergamot and Green Notes; middle notes are Raspberry, Passionfruit, Lily-of-the-Valley and Rose; base notes are Patchouli and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20383.jpg",
+  "rating": 3.0,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Violet",
+      "Mandarin Orange",
+      "Bergamot",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Raspberry",
+      "Passionfruit",
+      "Lily-of-the-Valley",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Narciso Rodriguez Narciso Poudree"
+    },
+    {
+      "name": "Phlur Heavy Cream"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Sorce Moon Magic"
+    },
+    {
+      "name": "Phlur Golden Rule"
+    },
+    {
+      "name": "Amouage Jubilation 25 Woman"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Louis Vuitton City Of Stars"
+    },
+    {
+      "name": "Xerjoff La Capitale"
+    },
+    {
+      "name": "Henry Rose Dave"
+    },
+    {
+      "name": "Michael Jordan Jordan Power"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Marina De Bourbon",
+      "brand": "Princesse Marina De Bourbon"
+    },
+    {
+      "name": "Boss Orange",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "L’Extase",
+      "brand": "Nina Ricci"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Parisienne",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Nuit de l Himalaya",
+      "brand": "Rituals"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

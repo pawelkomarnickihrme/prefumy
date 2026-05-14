@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Whisky Royal Pocket Parfum",
+  "brand": "Pocket Parfum",
+  "description": "Whisky Royal by Pocket Parfum is a Oriental Vanilla fragrance for women and men. Whisky Royal was launched in 2021.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68428.jpg",
+  "rating": 2.88,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Valentino Valentino Uomo Born in Roma Ivory"
+    },
+    {
+      "name": "Lush Snow Fairy"
+    },
+    {
+      "name": "Moschino Cheap & Chic"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle Vanille Nude"
+    },
+    {
+      "name": "LR LR Classics Singapore"
+    },
+    {
+      "name": "LR LR Classics Marbella"
+    },
+    {
+      "name": "LR Harem"
+    },
+    {
+      "name": "Ahmed Al Maghribi Joud"
+    },
+    {
+      "name": "LR Femme Noblesse"
+    },
+    {
+      "name": "LR Beauty Queen"
+    },
+    {
+      "name": "Rosendo Mateu Olfactive Expressions 1970"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Essencial Palo Santo",
+      "brand": "Natura"
+    },
+    {
+      "name": "Origine Un",
+      "brand": "In The Box"
+    },
+    {
+      "name": "Oud Royal",
+      "brand": "Pocket Parfum"
+    },
+    {
+      "name": "Maxximus IX",
+      "brand": "In The Box"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "A Men Pure Malt",
+      "brand": "Mugler"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 4,
+    "overpriced": 2,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 40.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 20.0,
+    "night": 80.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 4,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

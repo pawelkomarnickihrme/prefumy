@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Vintage Just Jack",
+  "brand": "Just Jack",
+  "description": "Vintage by Just Jack is a fragrance for women and men. Vintage was launched in 2023. Top notes are Black Tea and Cardamom; middle note is Spicy Notes; base notes are Sandalwood, Vetiver and Tonka.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82828.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Black Tea",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Spicy Notes"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vetiver",
+      "Tonka"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Versace Crystal Noir Eau de Toilette"
+    },
+    {
+      "name": "Rabanne Invictus Legend"
+    },
+    {
+      "name": "Montblanc Vetiver Glacier"
+    },
+    {
+      "name": "Versace Crystal Noir"
+    },
+    {
+      "name": "Jo Malone London Scarlet Poppy Intense"
+    },
+    {
+      "name": "Matiere Premiere Vanilla Powder"
+    },
+    {
+      "name": "Montblanc Extreme Leather"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Extreme 2025"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Montblanc Patchouli Ink"
+    },
+    {
+      "name": "Lattafa Perfumes Ajwaa"
+    },
+    {
+      "name": "Juliette Has A Gun Miami Shake"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Gris Charnel",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "The Dark",
+      "brand": "Just Jack"
+    },
+    {
+      "name": "Liam",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 33.3333,
+    "summer": 0.0,
+    "fall": 33.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

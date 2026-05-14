@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Sweet Leather Odetu",
+  "brand": "Odetu",
+  "description": "Sweet Leather by Odetu is a Leather fragrance for women and men. Sweet Leather was launched in 2020. The nose behind this fragrance is Andrey Chibisov. Top notes are Cinnamon, Plum, Lemon and Bergamot; middle notes are Suede, Osmanthus, Patchouli and Peach; base notes are Leather, Saffron, Civet, Musk and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65483.jpg",
+  "rating": 3.0,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Cinnamon",
+      "Plum",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Suede",
+      "Osmanthus",
+      "Patchouli",
+      "Peach"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Saffron",
+      "Civet",
+      "Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Swiss Arabian Shaghaf Oud Tonka"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes-Benz Woman"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Tom Ford Fleur de Portofino"
+    },
+    {
+      "name": "Versace Versace Man Eau Fraiche"
+    },
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Jean Marc Paris Sexy Secret Pour Homme"
+    },
+    {
+      "name": "Maison Crivelli Hibiscus Mahajád"
+    },
+    {
+      "name": "Penhaligon's Liquid Love"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme"
+    },
+    {
+      "name": "Issey Miyake Le Sel d’Issey"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Molecule",
+      "brand": "Angeline"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

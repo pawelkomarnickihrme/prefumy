@@ -1,0 +1,117 @@
+{
+  "perfumeName": "San Babila Mazzolari",
+  "brand": "Mazzolari",
+  "description": "San Babila by Mazzolari is a fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79011.jpg",
+  "rating": 5.0,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Amouage The Library Collection Opus XI"
+    },
+    {
+      "name": "Emper Legend"
+    },
+    {
+      "name": "Lattafa Perfumes Fakhar Black"
+    },
+    {
+      "name": "Dior Miss Dior Parfum (2024)"
+    },
+    {
+      "name": "Ligne St. Barth Vanille West Indies"
+    },
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Diptyque Eau Rose Eau De Parfum"
+    },
+    {
+      "name": "Calvin Klein CK One Essence"
+    },
+    {
+      "name": "Yves Saint Laurent 6 place Saint Sulpice"
+    },
+    {
+      "name": "Jacques Bogart Furyo"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Heretic Parfum Poltergeist"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Patchouli Nobile",
+      "brand": "Nobile 1942"
+    },
+    {
+      "name": "Ambra Nobile",
+      "brand": "Nobile 1942"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Oud Ispahan",
+      "brand": "Dior"
+    },
+    {
+      "name": "Oud Hypnotique",
+      "brand": "Mes Bisous"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 4,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 75.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 25.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 3,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

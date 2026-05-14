@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Fior Essence de Roumanie",
+  "brand": "Essence de Roumanie",
+  "description": "Fior by Essence de Roumanie is a Floral fragrance for women and men. Fior was launched in 2020. Top notes are Honey, Walnut Milk and Hyacinth; middle notes are Rose, Tobacco Blossom and Leather; base notes are Pine tar, dark woodsy notes and Black locust.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77221.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Honey",
+      "Walnut Milk",
+      "Hyacinth"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Tobacco Blossom",
+      "Leather"
+    ],
+    "baseNotes": [
+      "Pine tar",
+      "dark woodsy notes",
+      "Black locust"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Juliette Has A Gun Not A Perfume"
+    },
+    {
+      "name": "Yves Saint Laurent Babycat"
+    },
+    {
+      "name": "Mauboussin Mauboussin Homme"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Hellenist À l’Ombre d'Artémis"
+    },
+    {
+      "name": "Salle Privée Le Temps Perdu"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Maison Alhambra Jean Lowe Azure"
+    },
+    {
+      "name": "Van Cleef & Arpels Gardenia Petale"
+    },
+    {
+      "name": "French Connection UK 3 Him"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Sorce A Witch's Valentine"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

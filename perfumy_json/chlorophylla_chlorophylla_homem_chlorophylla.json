@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Chlorophylla Homem Chlorophylla",
+  "brand": "Chlorophylla",
+  "description": "Chlorophylla Homem by Chlorophylla is a Aromatic Fougere fragrance for men. Chlorophylla Homem was launched in 2015. Top notes are Nutmeg, Pink Pepper, Mint, Lemon, Orange and Grapefruit; middle notes are Jasmine, Cedar, Vetiver, Ginger and Neroli; base notes are Patchouli, Sandalwood, Cedar, Oakmoss and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.41203.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Nutmeg",
+      "Pink Pepper",
+      "Mint",
+      "Lemon",
+      "Orange",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Cedar",
+      "Vetiver",
+      "Ginger",
+      "Neroli"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Sandalwood",
+      "Cedar",
+      "Oakmoss",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Courrèges Slogan"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Parfums de Marly Valaya"
+    },
+    {
+      "name": "Afnan Rare Reef"
+    },
+    {
+      "name": "Areej Le Doré Oud Luwak II"
+    },
+    {
+      "name": "Juliette Has A Gun Juliette"
+    },
+    {
+      "name": "Le Labo Aldehyde 44 Dallas"
+    },
+    {
+      "name": "Jo Malone London Blackberry & Bay"
+    },
+    {
+      "name": "Maison Martin Margiela By the Fireplace"
+    },
+    {
+      "name": "Pierre Guillaume Paris Le Musc & La Peau 4.1"
+    },
+    {
+      "name": "Parfums de Marly Delina"
+    },
+    {
+      "name": "Guerlain Cherry Oud"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "212 VIP Men",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

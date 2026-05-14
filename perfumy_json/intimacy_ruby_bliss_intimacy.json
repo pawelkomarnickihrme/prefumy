@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Ruby Bliss Intimacy",
+  "brand": "Intimacy",
+  "description": "Ruby Bliss by Intimacy is a Floral Fruity fragrance for women. This is a new fragrance. Ruby Bliss was launched in 2024. Top notes are Cassis, Strawberry, Bergamot and Lemon; middle notes are Orange Blossom, Jasmine and Peony; base notes are Patchouli, Musk, Cedar and Vanilla. \"INTIMACY RUBY BLISS, a limited edition fruity-floral fragrance celebrating the brightness and energy of the summer season. A voluptuous fragrance that delivers a sense of sensory fulfillment, capturing the essence and scent of the color coral.\" -Brand info.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99601.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Cassis",
+      "Strawberry",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Jasmine",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Musk",
+      "Cedar",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Azzaro The Most Wanted"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "Benefit My place or yours Gina"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Montale Infinity"
+    },
+    {
+      "name": "Lush Shade"
+    },
+    {
+      "name": "Barbie Barbie Sirena"
+    },
+    {
+      "name": "ZARKOPERFUME MOLéCULE 234.38"
+    },
+    {
+      "name": "Yves Rocher Pur Desir de Rose"
+    },
+    {
+      "name": "Room 1015 Wavechild"
+    },
+    {
+      "name": "Yves Rocher Pivoine"
+    },
+    {
+      "name": "Patek Maison Luminous Ghost"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,174 @@
+{
+  "perfumeName": "Prince The Royal Perfume",
+  "brand": "The Royal Perfume",
+  "description": "Prince by The Royal Perfume is a Oriental Spicy fragrance for men. Prince was launched in 2014. Top notes are Mint, Mandarin Orange and Grapefruit; middle notes are Cinnamon, Rose and Spices; base notes are Leather, White Wood, Patchouli and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36647.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Mint",
+      "Mandarin Orange",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Rose",
+      "Spices"
+    ],
+    "baseNotes": [
+      "Leather",
+      "White Wood",
+      "Patchouli",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "By Kilian Rolling in Love"
+    },
+    {
+      "name": "Hanae Mori HiM"
+    },
+    {
+      "name": "Maison Martin Margiela Sailing Day"
+    },
+    {
+      "name": "Miu Miu Miutine"
+    },
+    {
+      "name": "Maison Martin Margiela Jazz Club"
+    },
+    {
+      "name": "Aromatix X French Avenue X Xandal"
+    },
+    {
+      "name": "Tom Ford Black Orchid Reserve"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    },
+    {
+      "name": "Louis Vuitton L’Immensité"
+    },
+    {
+      "name": "Maison Martin Margiela Coffee Break"
+    },
+    {
+      "name": "Arabiyat Prestige Mahd Al Dhahab"
+    },
+    {
+      "name": "Britney Spears Electric Fantasy"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hypnôse Homme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Potion",
+      "brand": "DSQUARED²"
+    },
+    {
+      "name": "Armani Eau de Nuit",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    },
+    {
+      "name": "The One for Men",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Emporio Armani Diamonds for Men",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Luna Rossa",
+      "brand": "Prada"
+    },
+    {
+      "name": "My Land",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Ambre Pimente",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Amarcord",
+      "brand": "Atelier Flou"
+    },
+    {
+      "name": "Blackpepper",
+      "brand": "Comme des Garcons"
+    },
+    {
+      "name": "Eau Sauvage Parfum 2017",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Club de Nuit Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Hero",
+      "brand": "Prince Matchabelli"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

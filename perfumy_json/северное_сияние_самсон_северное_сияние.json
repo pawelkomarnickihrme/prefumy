@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Самсон Северное сияние",
+  "brand": "Северное сияние",
+  "description": "Самсон by Северное сияние is a Woody Chypre fragrance for women and men. Самсон was launched in 1961. The nose behind this fragrance is Bella Goutzeit. Top notes are Lily of the Valley, Herbal Notes and Jasmine; middle notes are Floral Notes, Rose and Iris; base notes are Musk, Sandalwood, Vetiver and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83693.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lily of the Valley",
+      "Herbal Notes",
+      "Jasmine"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Rose",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Vetiver",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Matiere Premiere Crystal Saffron"
+    },
+    {
+      "name": "Victoria's Secret Bare Vanilla"
+    },
+    {
+      "name": "Montblanc Black Meisterstuck"
+    },
+    {
+      "name": "Montblanc Explorer Platinum"
+    },
+    {
+      "name": "Dolce&Gabbana The One Gold"
+    },
+    {
+      "name": "Versace Crystal Noir Eau de Toilette"
+    },
+    {
+      "name": "Rabanne Invictus Legend"
+    },
+    {
+      "name": "Montblanc Vetiver Glacier"
+    },
+    {
+      "name": "Versace Crystal Noir"
+    },
+    {
+      "name": "Jo Malone London Scarlet Poppy Intense"
+    },
+    {
+      "name": "Matiere Premiere Vanilla Powder"
+    },
+    {
+      "name": "Montblanc Extreme Leather"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Severnyj Severny",
+      "brand": "Novaa Zara The New Dawn"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

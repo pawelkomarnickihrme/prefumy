@@ -1,0 +1,152 @@
+{
+  "perfumeName": "Thessenza Culti",
+  "brand": "Culti",
+  "description": "Thessenza by Culti is a Woody Aromatic fragrance for women and men. Top note is Bergamot; middle note is Green Tea; base notes are Guaiac Wood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24292.jpg",
+  "rating": 4.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Green Tea"
+    ],
+    "baseNotes": [
+      "Guaiac Wood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Viktor&Rolf Spicebomb"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Issey Miyake L'eau d'Issey"
+    },
+    {
+      "name": "Henry Rose Boys of Summer"
+    },
+    {
+      "name": "Nemat International Amber Fragrance Oil"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Unlimited"
+    },
+    {
+      "name": "Maison IRFÉ Marshmallow Musk"
+    },
+    {
+      "name": "Parfums de Marly Athalia"
+    },
+    {
+      "name": "Noyz Sh**ty Day"
+    },
+    {
+      "name": "DedCool Mochi Milk"
+    },
+    {
+      "name": "Lush Vanillary"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hermessence Osmanthe Yunnan",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Tendre Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eau d'Hadrien",
+      "brand": "Goutal"
+    },
+    {
+      "name": "Mure et Musc",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Acqua di Sicilia",
+      "brand": "Santa Maria Novella"
+    },
+    {
+      "name": "Chance Eau Fraiche",
+      "brand": "Chanel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Mandarin Green Tea",
+      "brand": "Acca Kappa"
+    },
+    {
+      "name": "Tea Rock n Roll",
+      "brand": "Voyages Imaginaires"
+    },
+    {
+      "name": "Imperial Tea 2024",
+      "brand": "By Kilian"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 75.0,
+    "summer": 100.0,
+    "fall": 75.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

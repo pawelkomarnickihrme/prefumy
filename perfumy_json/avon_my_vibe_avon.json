@@ -1,0 +1,205 @@
+{
+  "perfumeName": "My Vibe Avon",
+  "brand": "Avon",
+  "description": "My Vibe by Avon is a Aromatic Fruity fragrance for men. My Vibe was launched in 2011. Top notes are Melon, Cardamom and Mandarin Orange; middle notes are Basil, Sage and Lily-of-the-Valley; base notes are Cedar, Patchouli and Ambergris.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18626.jpg",
+  "rating": 3.53,
+  "ratingCount": 60,
+  "notes": {
+    "topNotes": [
+      "Melon",
+      "Cardamom",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Basil",
+      "Sage",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli",
+      "Ambergris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "FOMO Fraglover's Tea"
+    },
+    {
+      "name": "Nikos Sculpture Homme"
+    },
+    {
+      "name": "Sucreabeille Cup of Ambition"
+    },
+    {
+      "name": "Glossier You"
+    },
+    {
+      "name": "BDK Parfums Rouge Smoking Extrait"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "AMD Perfumes Royal Sapphire"
+    },
+    {
+      "name": "Jaguar Jaguar Classic Black"
+    },
+    {
+      "name": "Frederic Malle En Passant"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Parfum"
+    },
+    {
+      "name": "Diptyque L'Eau Papier"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Full Speed",
+      "brand": "Avon"
+    },
+    {
+      "name": "Black Suede Touch",
+      "brand": "Avon"
+    },
+    {
+      "name": "Tomorrow for Men",
+      "brand": "Avon"
+    },
+    {
+      "name": "Incandessence",
+      "brand": "Avon"
+    },
+    {
+      "name": "Just Play for Him",
+      "brand": "Avon"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Premiere Luxe Oud",
+      "brand": "Avon"
+    },
+    {
+      "name": "Elite Gentleman",
+      "brand": "Avon"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Mesmerize",
+      "brand": "Avon"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Pure O2 For Him",
+      "brand": "Avon"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Jaipur Homme",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Centre Action",
+      "brand": "Avon"
+    },
+    {
+      "name": "Roma Uomo",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Joop! Homme",
+      "brand": "Joop!"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "1707 Blue",
+      "brand": "M Micallef"
+    },
+    {
+      "name": "My Vibe Graffiti",
+      "brand": "Avon"
+    },
+    {
+      "name": "Givenchy Play Eau de Toilette",
+      "brand": "Givenchy"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 6,
+    "weak": 15,
+    "moderate": 14,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 6,
+    "male": 7,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 5,
+    "goodQuality": 5,
+    "excellentQuality": 4,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 10.3448,
+    "spring": 75.8621,
+    "summer": 79.3103,
+    "fall": 27.5862,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 3.44828,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 20,
+    "moderate": 17,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,130 @@
+{
+  "perfumeName": "Justice League Green Lantern Marmol & Son",
+  "brand": "Marmol & Son",
+  "description": "Justice League Green Lantern by Marmol & Son is a Aromatic Spicy fragrance for women and men. Top notes are Apple, Lemon Zest, Bergamot and Green Notes; middle notes are Lavender, Coriander and Black Pepper; base notes are Sandalwood, Seaweed, White Amber and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46349.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Lemon Zest",
+      "Bergamot",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Coriander",
+      "Black Pepper"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Seaweed",
+      "White Amber",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nusuk Raheeq"
+    },
+    {
+      "name": "Perry Ellis 360° White for Men"
+    },
+    {
+      "name": "Memo Paris Palais Bourbon"
+    },
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Chanel Allure Homme Edition Blanche"
+    },
+    {
+      "name": "Kayali Fragrances Musk 12"
+    },
+    {
+      "name": "Issey Miyake L'eau d'Issey"
+    },
+    {
+      "name": "Yves Saint Laurent Y Eau de Parfum"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Dior Dior Homme Sport 2021"
+    },
+    {
+      "name": "Serge Lutens Nuit de Cellophane"
+    },
+    {
+      "name": "Amouage Lustre"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Fierce",
+      "brand": "Abercrombie Fitch"
+    },
+    {
+      "name": "Les Sorbets de Luna",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Dark Rebel",
+      "brand": "John Varvatos"
+    },
+    {
+      "name": "Andres Croxatto Man",
+      "brand": "Andres Croxatto"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

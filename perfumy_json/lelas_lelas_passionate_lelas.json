@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Lelas Passionate LELAS",
+  "brand": "LELAS",
+  "description": "Lelas Passionate by LELAS is a Citrus Aromatic fragrance for women and men. Lelas Passionate was launched in 2018. Top notes are Bergamot and Mandarin Orange; middle notes are Green Tea and Black Currant; base notes are Galbanum, Musk, Sandalowood and Petitgrain.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62248.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Green Tea",
+      "Black Currant"
+    ],
+    "baseNotes": [
+      "Galbanum",
+      "Musk",
+      "Sandalowood",
+      "Petitgrain"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Crivelli Hibiscus Mahajád"
+    },
+    {
+      "name": "Sorce English Major"
+    },
+    {
+      "name": "Britney Spears Curious"
+    },
+    {
+      "name": "Les Liquides Imaginaires Blanche Bête"
+    },
+    {
+      "name": "Aquolina Pink Sugar"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Parfum"
+    },
+    {
+      "name": "Gulf Orchid Exotic Oud"
+    },
+    {
+      "name": "Bon Parfumeur 502 Iris Cartagena"
+    },
+    {
+      "name": "Dossier Woody Chestnut"
+    },
+    {
+      "name": "Louis Vuitton Fantasmagory"
+    },
+    {
+      "name": "Floris White Rose"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Silver Mountain Water",
+      "brand": "Creed"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

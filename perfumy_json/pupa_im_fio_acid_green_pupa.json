@@ -1,0 +1,136 @@
+{
+  "perfumeName": "I'm Fio Acid Green Pupa",
+  "brand": "Pupa",
+  "description": "I'm Fio Acid Green by Pupa is a Floral Woody Musk fragrance for women. I'm Fio Acid Green was launched in 2013. Top notes are Mandarin Orange, Citron and Iris; middle notes are Freesia, Cyclamen and Neroli; base notes are Australian Sandalwood, Vetiver and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22869.jpg",
+  "rating": 4.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Citron",
+      "Iris"
+    ],
+    "heartNotes": [
+      "Freesia",
+      "Cyclamen",
+      "Neroli"
+    ],
+    "baseNotes": [
+      "Australian Sandalwood",
+      "Vetiver",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfums de Marly Althaïr"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Infinite"
+    },
+    {
+      "name": "VÛRV Royce Black"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Salvador Dali Dali Parfum de Toilette"
+    },
+    {
+      "name": "Fragrance World Barakkat Satin Oud"
+    },
+    {
+      "name": "Afnan Supremacy Not Only Intense"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Toilette"
+    },
+    {
+      "name": "French Avenue Spectre Wraith"
+    },
+    {
+      "name": "Snif Hot Cakes"
+    },
+    {
+      "name": "Initio Parfums Prives Paragon"
+    },
+    {
+      "name": "Initio Parfums Prives Side Effect"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Frescor de Pitanga Preta",
+      "brand": "Natura"
+    },
+    {
+      "name": "United Dreams Live Free",
+      "brand": "Benetton"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "DKNY Be Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Mademoiselle",
+      "brand": "Azzaro"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

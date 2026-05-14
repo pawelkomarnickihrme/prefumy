@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Sur Oud Maison Wolf Parfumeur",
+  "brand": "Maison Wolf Parfumeur",
+  "description": "Sur Oud by Maison Wolf Parfumeur is a Woody Spicy fragrance for women and men. Sur Oud was launched in 2023. Top notes are Incense, Birch and Rose; middle notes are Sandalwood, Geranium and Amber; base notes are Blackberry, Saffron and Oud.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83782.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Incense",
+      "Birch",
+      "Rose"
+    ],
+    "heartNotes": [
+      "Sandalwood",
+      "Geranium",
+      "Amber"
+    ],
+    "baseNotes": [
+      "Blackberry",
+      "Saffron",
+      "Oud"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Afnan 9pm"
+    },
+    {
+      "name": "d'Annam Phu Quoc"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Profumo"
+    },
+    {
+      "name": "Burberry London for Men"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Macaron Bourbon"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Initio Parfums Prives Paragon"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud Aswad"
+    },
+    {
+      "name": "Cacharel Yes I Am"
+    },
+    {
+      "name": "O Boticário Malbec"
+    },
+    {
+      "name": "Juicy Couture Bye Bye Blues"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

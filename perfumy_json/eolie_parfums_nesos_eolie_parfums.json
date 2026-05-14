@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Nesos Eolie Parfums",
+  "brand": "Eolie Parfums",
+  "description": "Nesos by Eolie Parfums is a fragrance for women and men. Nesos was launched during the 2020's. Top notes are Star Anise, Eucalyptus and Thyme; middle notes are Geranium and Iris; base notes are White Musk, Patchouli, Vanilla and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96792.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Star Anise",
+      "Eucalyptus",
+      "Thyme"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Iris"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Patchouli",
+      "Vanilla",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "L'Artisan Parfumeur Couleur Vanille"
+    },
+    {
+      "name": "Afnan 9 PM Rebel"
+    },
+    {
+      "name": "Santa Eulalia Obscuro"
+    },
+    {
+      "name": "Amouage Interlude Black Iris"
+    },
+    {
+      "name": "Givenchy Pi Neo"
+    },
+    {
+      "name": "Rabanne 1 Million"
+    },
+    {
+      "name": "Omanluxury Royal Incense"
+    },
+    {
+      "name": "Maison Martin Margiela Whispers in the Library"
+    },
+    {
+      "name": "Hamidi Divine Cherry"
+    },
+    {
+      "name": "Valentino Valentino Donna Born in Roma Ivory"
+    },
+    {
+      "name": "Novellista Citrus Affair"
+    },
+    {
+      "name": "Olfattology Pizzuta"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

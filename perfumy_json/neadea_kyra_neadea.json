@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Kyra Neadea",
+  "brand": "Neadea",
+  "description": "Kyra by Neadea is a Woody Floral Musk fragrance for women. Kyra was launched in 2020. Top notes are Guatemalan Cardamom, Indian Saffron, Sicilian Lemon, Red Berries and Italian Mandarin; middle notes are Turkish Rose, Indonesian Patchouli Leaf, French Violet, Texas Cedar, Egyptian Jasmine and Sandalwood; base notes are Agarwood (Oud), Woody Notes, Madagascar Vanilla, Amber and White Musk. \"The sparkling citric accord of top notes combined with exotic and sensual spicy notes, enchants senses from the beginning. The aphrodisiac floral heart revelation, dominated by the shining white bud petals of Jasmine, is then invigorated by the vibrant notes of Patchouli and warm woods. The sweet and slightly animal base notes blend with the rich and opulent Oud to develop an attractive bouquet evoking the myth of 'Goddess of Light'. A floral-amber and woody-oriental fragrance with mysterious hints for a declaration of outstanding character.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61266.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Guatemalan Cardamom",
+      "Indian Saffron",
+      "Sicilian Lemon",
+      "Red Berries",
+      "Italian Mandarin"
+    ],
+    "heartNotes": [
+      "Turkish Rose",
+      "Indonesian Patchouli Leaf",
+      "French Violet",
+      "Texas Cedar",
+      "Egyptian Jasmine",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Woody Notes",
+      "Madagascar Vanilla",
+      "Amber",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Metallique"
+    },
+    {
+      "name": "Odette Parfum Co Coup de Cœur"
+    },
+    {
+      "name": "Dossier Milky White"
+    },
+    {
+      "name": "Bath & Body Works Glazed Pumpkin"
+    },
+    {
+      "name": "Amouage Interlude Black Iris"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Toskovat' Things We Never Shared"
+    },
+    {
+      "name": "Mercedes-Benz Le Parfum"
+    },
+    {
+      "name": "The Merchant of Venice My Pearls"
+    },
+    {
+      "name": "Strangers Parfumerie Sombre"
+    },
+    {
+      "name": "Sol de Janeiro Sundays in Rio"
+    },
+    {
+      "name": "Versace Crystal Noir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

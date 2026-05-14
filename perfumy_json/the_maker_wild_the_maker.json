@@ -1,0 +1,229 @@
+{
+  "perfumeName": "Wild The Maker",
+  "brand": "The Maker",
+  "description": "Wild by The Maker is a Floral fragrance for women and men. Wild was launched in 2021. Top notes are Yuzu, Peach and Sicilian Bergamot; middle notes are Water Lily, Tuberose and Spanish Jasmine; base notes are Cedar, Indonesian Patchouli Leaf and White Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72548.jpg",
+  "rating": 3.73,
+  "ratingCount": 150,
+  "notes": {
+    "topNotes": [
+      "Yuzu",
+      "Peach",
+      "Sicilian Bergamot"
+    ],
+    "heartNotes": [
+      "Water Lily",
+      "Tuberose",
+      "Spanish Jasmine"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Indonesian Patchouli Leaf",
+      "White Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Hypnotic Poison"
+    },
+    {
+      "name": "Jacques Bogart Bogart"
+    },
+    {
+      "name": "Rabanne 1 Million Lucky"
+    },
+    {
+      "name": "The Dua Brand Aoud Intense Bleu"
+    },
+    {
+      "name": "Michela Mezzetti Parfums Lick Me"
+    },
+    {
+      "name": "Mancera Velvet Vanilla"
+    },
+    {
+      "name": "Lattafa Perfumes Al Azal"
+    },
+    {
+      "name": "Diptyque Eau Capitale Eau de Parfum"
+    },
+    {
+      "name": "English Laundry Crown"
+    },
+    {
+      "name": "Atelier des Ors Lune Feline"
+    },
+    {
+      "name": "Nobile 1942 Il Colore del Vento"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium Over Red"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Paradiso",
+      "brand": "The Maker"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Libertine",
+      "brand": "The Maker"
+    },
+    {
+      "name": "Dear Polly",
+      "brand": "Vilhelm Parfumerie"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Poets of Berlin",
+      "brand": "Vilhelm Parfumerie"
+    },
+    {
+      "name": "Lover",
+      "brand": "The Maker"
+    },
+    {
+      "name": "You",
+      "brand": "Glossier"
+    },
+    {
+      "name": "Naked",
+      "brand": "The Maker"
+    },
+    {
+      "name": "Gris Charnel",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Gentle Fluidity Gold",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Stag",
+      "brand": "The Maker"
+    },
+    {
+      "name": "Debaser",
+      "brand": "DS&Durga"
+    },
+    {
+      "name": "L'Eau Papier",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Indigo",
+      "brand": "Nest"
+    },
+    {
+      "name": "The Noir 29",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Dream",
+      "brand": "The Maker"
+    },
+    {
+      "name": "Mojave Ghost",
+      "brand": "Byredo"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Daisy Wild Eau So Intense",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Neon Rose",
+      "brand": "Floral Street"
+    },
+    {
+      "name": "Real",
+      "brand": "American Eagle"
+    },
+    {
+      "name": "Porcelain Pulse",
+      "brand": "ROAN"
+    },
+    {
+      "name": "Eau de Lacoste L 12 12 Blanc Limited Edition",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Hundred Silent Ways",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Flaming Creature",
+      "brand": "Marissa Zappas"
+    },
+    {
+      "name": "Paradiso",
+      "brand": "The Maker"
+    },
+    {
+      "name": "La Chasse aux Papillons",
+      "brand": "L Artisan Parfumeur"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 13,
+    "moderate": 34,
+    "longLasting": 6,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 16,
+    "moreFemale": 29,
+    "unisex": 22,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 5,
+    "overpriced": 19,
+    "fair": 26,
+    "goodQuality": 6,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 16.129,
+    "spring": 100.0,
+    "summer": 82.2581,
+    "fall": 27.4194,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 79.0323,
+    "night": 19.3548,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 21,
+    "moderate": 32,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

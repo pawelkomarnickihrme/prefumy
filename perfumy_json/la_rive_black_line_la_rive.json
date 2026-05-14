@@ -1,0 +1,232 @@
+{
+  "perfumeName": "Black Line La Rive",
+  "brand": "La Rive",
+  "description": "Black Line by La Rive is a Aromatic Spicy fragrance for men. Top notes are Bitter Orange and Coriander; middle notes are Saffron and Patchouli; base notes are Amber and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33279.jpg",
+  "rating": 4.17,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Bitter Orange",
+      "Coriander"
+    ],
+    "heartNotes": [
+      "Saffron",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Arabiyat Prestige Nyla"
+    },
+    {
+      "name": "Atelier des Ors Novae Vanilla"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba Wood Intense"
+    },
+    {
+      "name": "Memo Paris Abu Dhabi"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Maison Alhambra Sceptre Malachite"
+    },
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Kayali Fragrances Eden Sparkling Lychee | 39 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "40 Knots",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Toy Boy",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Cardamom - Gender Neutral",
+      "brand": "Zara"
+    },
+    {
+      "name": "L'Homme Idéal L'Intense",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Sauvage Eau de Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Red Line",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Cedar Essence",
+      "brand": "Ferrari"
+    },
+    {
+      "name": "Fahrenheit Le Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dior Homme Eau for Men",
+      "brand": "Dior"
+    },
+    {
+      "name": "Aqua Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Boss Bottled Night",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Emporio Armani Lui",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Ferre for Men",
+      "brand": "Gianfranco Ferre"
+    },
+    {
+      "name": "Solarissimo Marettimo",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Momentum Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Hitfire",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Cabana",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Athletic Man",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Ab Spirit Millionaire Oud Gourmand",
+      "brand": "Lomani"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Boss Soul",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Perry Ellis Eau de Toilette For Men",
+      "brand": "Perry Ellis"
+    },
+    {
+      "name": "The One for Men",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Secret Mission",
+      "brand": "Baldessarini"
+    },
+    {
+      "name": "Solo Loewe",
+      "brand": "Loewe"
+    },
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Man",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 4,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "citrusy fragrance with a bit of amber, lady at the counter said it is a copy of Dior Sauvage"
+  ]
+}

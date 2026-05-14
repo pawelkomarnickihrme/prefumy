@@ -1,0 +1,106 @@
+{
+  "perfumeName": "Blue Flames Panthenol EXTRA",
+  "brand": "Panthenol EXTRA",
+  "description": "Blue Flames by Panthenol EXTRA is a Oriental Spicy fragrance for men. Top note is Orange; middle note is Cinnamon; base notes are Amber and Woodsy Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75540.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Orange"
+    ],
+    "heartNotes": [
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Woodsy Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Aqua Allegoria Forte Mandarine Basilic"
+    },
+    {
+      "name": "Lattafa Perfumes Qaed Al Fursan"
+    },
+    {
+      "name": "Dior Hypnotic Poison"
+    },
+    {
+      "name": "Comme des Garcons Odeur 53"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Le Monde Gourmand Chai Épicé"
+    },
+    {
+      "name": "Mind Games Double Attack"
+    },
+    {
+      "name": "Imaginary Authors Untamable"
+    },
+    {
+      "name": "Toskovat' Amaretto In The Melting Room"
+    },
+    {
+      "name": "Monotheme Venezia Lime"
+    },
+    {
+      "name": "Maison Martin Margiela Autumn Vibes"
+    },
+    {
+      "name": "Strangers Parfumerie Cherry Amaretto"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

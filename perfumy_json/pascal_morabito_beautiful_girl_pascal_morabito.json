@@ -1,0 +1,231 @@
+{
+  "perfumeName": "Beautiful Girl Pascal Morabito",
+  "brand": "Pascal Morabito",
+  "description": "Beautiful Girl by Pascal Morabito is a Floral Fruity fragrance for women. Top notes are Orange, Mandarin Orange and Basil; middle notes are Red Fruits and Blackberry; base notes are White Musk and Oakmoss. \"Beautiful Girl is a veritable olfactory symphony, a fresh start around sparkling citrus fruits. The fruity heart gives off a musky, enveloping and tenacious sweetness where blackberry lingers. Beautiful Girl becomes a fruity pleasure, for the most intrepid with a taste for daring!\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62794.jpg",
+  "rating": 4.07,
+  "ratingCount": 28,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Mandarin Orange",
+      "Basil"
+    ],
+    "heartNotes": [
+      "Red Fruits",
+      "Blackberry"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Khadlaj Perfumes Karus Secret Musk"
+    },
+    {
+      "name": "Chanel Chanel No 5 L'Eau"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "Toskovat' F2"
+    },
+    {
+      "name": "Ugo Charron Umema"
+    },
+    {
+      "name": "Parfums de Marly Delina"
+    },
+    {
+      "name": "Glossier You"
+    },
+    {
+      "name": "Miller Harris Rêverie de Bergamote"
+    },
+    {
+      "name": "Dark Tales NSFRTÅ"
+    },
+    {
+      "name": "Carolina Herrera Good Girl"
+    },
+    {
+      "name": "Prada Infusion d'Iris Cèdre"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Jimmy Choo Fever",
+      "brand": "Jimmy Choo"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Girl of Now Shine",
+      "brand": "Elie Saab"
+    },
+    {
+      "name": "Cheirosa '40",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Cheirosa '68",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Cheirosa '59",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Joop! Le Bain",
+      "brand": "Joop!"
+    },
+    {
+      "name": "Yes I Am",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Versace Pour Femme Dylan Purple",
+      "brand": "Versace"
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Flora Gorgeous Orchid",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Guess Seductive Noir Women",
+      "brand": "Guess"
+    },
+    {
+      "name": "Devotion",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Cheap & Chic I Love Love",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Signorina Misteriosa",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "Fancy",
+      "brand": "Jessica Simpson"
+    },
+    {
+      "name": "Viva la Juicy",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Cheirosa '62",
+      "brand": "Sol de Janeiro"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Coach the Fragrance",
+      "brand": "Coach"
+    },
+    {
+      "name": "Fiesta Carioca",
+      "brand": "Escada"
+    },
+    {
+      "name": "Flor del Sol",
+      "brand": "Escada"
+    },
+    {
+      "name": "Very Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Angel Nova Eau de Toilette",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Amethyst",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Wonderstruck",
+      "brand": "Taylor Swift"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 3,
+    "moderate": 9,
+    "longLasting": 5,
+    "eternal": 4,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 21,
+    "moreFemale": 3,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 11,
+    "excellentQuality": 6,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 23.5294,
+    "spring": 88.2353,
+    "summer": 70.5882,
+    "fall": 58.8235,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 35.2941,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 14,
+    "strong": 7,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Another fragrance that I like a lot from Pascal Morabito. Their fruity fragrances are made so well. This one is sweet and smells of berries mixed with honey (although honey is not listed, maybe it's the moss), it does have a fruity lollipop vibe but in a good way. It reminds me a lot of Marc Jacobs Daisy Eau so Intense, so if you don't like these type of fun sweet fruity fragrances, you might not like this one.",
+    "It is a sweet perfume. I got the EDP but the longevity is terrible! It comes off as a VS body mist but they last longer. Such a waste. Good perfume for a kid. Please don’t buy it if you want something long lasting and with adequate silage.",
+    "A lush red and purple fruit explosion with thick honey and musk. Gloriously unapologetically fruity - really lush and moreish in winter.",
+    "Since discovering Pascal Morabito and his wonderful scents...I have indulged in this beautiful and exotic brand. However I found myself out of sorts with this somewhat annoyingly sweet - too sweet. In fact, sickly sweet BG. I suppose I didn't expect it to be as sugary. I'm guessing the berries and the red fruits are responsible for the cloying candy. Only in the dry down do you get respite but by that time you've been overdosed.",
+    "A lush red and purple fruit explosion with thick honey and musk. Gloriously unapologetically fruity - really lush and moreish in winter.",
+    "Another fragrance that I like a lot from Pascal Morabito. Their fruity fragrances are made so well. This one is sweet and smells of berries mixed with honey (although honey is not listed, maybe it's the moss), it does have a fruity lollipop vibe but in a good way. It reminds me a lot of Marc Jacobs Daisy Eau so Intense, so if you don't like these type of fun sweet fruity fragrances, you might not like this one.",
+    "It is a sweet perfume. I got the EDP but the longevity is terrible! It comes off as a VS body mist but they last longer. Such a waste. Good perfume for a kid. Please don’t buy it if you want something long lasting and with adequate silage."
+  ]
+}

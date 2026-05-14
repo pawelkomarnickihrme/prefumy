@@ -1,0 +1,223 @@
+{
+  "perfumeName": "Iris Tenue L'Erbolario",
+  "brand": "L'Erbolario",
+  "description": "Iris Tenue by L'Erbolario is a Floral fragrance for women. Top notes are Ylang-Ylang and Bergamot; middle notes are Iris and Hawthorn; base notes are Musk, Vanilla and Tobacco.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.31462.jpg",
+  "rating": 3.92,
+  "ratingCount": 50,
+  "notes": {
+    "topNotes": [
+      "Ylang-Ylang",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Hawthorn"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Tobacco"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Juicy Couture Couture La La"
+    },
+    {
+      "name": "Fine'ry. Not Another Cherry"
+    },
+    {
+      "name": "Guess Guess Dare"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Givenchy Hot Couture"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Issey Miyake L'eau d'Issey"
+    },
+    {
+      "name": "Henry Rose Boys of Summer"
+    },
+    {
+      "name": "Nemat International Amber Fragrance Oil"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Unlimited"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Iris",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dolcelisir",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Teint de Neige",
+      "brand": "Lorenzo Villoresi"
+    },
+    {
+      "name": "Allure Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Meharées",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "L'Heure Bleue Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Mandorla",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Iris",
+      "brand": "L Erbolario"
+    },
+    {
+      "name": "Teint de Neige",
+      "brand": "Lorenzo Villoresi"
+    },
+    {
+      "name": "Pino Silvestre Soffio di Talco",
+      "brand": "Pino Silvestre"
+    },
+    {
+      "name": "150 Parfum",
+      "brand": "Profumi del Forte"
+    },
+    {
+      "name": "Imperial Poudre",
+      "brand": "Jehanne Rigaud Parfums"
+    },
+    {
+      "name": "Bois Intense",
+      "brand": "LPDO"
+    },
+    {
+      "name": "Twilly d Hermes Eau Ginger",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Petits et Mamans",
+      "brand": "Bvlgari"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 5,
+    "longLasting": 8,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 4,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 35.7143,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 85.7143,
+    "night": 21.4286,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 9,
+    "strong": 7,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

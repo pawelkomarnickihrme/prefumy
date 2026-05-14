@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Diecinueve MARIA CHER.",
+  "brand": "MARIA CHER.",
+  "description": "Diecinueve by MARIA CHER. is a Floral Fruity fragrance for women. Diecinueve was launched in 2017. Top notes are Pomelo, Lemon and Apple; middle notes are Apricot, Peach and Rose; base notes are Caramel, Patchouli and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87446.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Pomelo",
+      "Lemon",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Apricot",
+      "Peach",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Caramel",
+      "Patchouli",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bvlgari Amunae"
+    },
+    {
+      "name": "d'Annam Tokyo Nights"
+    },
+    {
+      "name": "Al Haramain Perfumes Zahara Ajwa Dubai"
+    },
+    {
+      "name": "Rabanne Phantom"
+    },
+    {
+      "name": "Dior La Collection Couturier Parfumeur Mitzah"
+    },
+    {
+      "name": "4711 4711 Jasmine Eau de Cologne"
+    },
+    {
+      "name": "Les EAUX Primordiales Couleur Primaire"
+    },
+    {
+      "name": "By Kilian Straight to Heaven"
+    },
+    {
+      "name": "Diptyque Eau Rose"
+    },
+    {
+      "name": "Jo Malone London Velvet Rose & Oud"
+    },
+    {
+      "name": "Victoria's Secret Bare Vanilla"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Hello Gorgeous",
+      "brand": "Fabyoulous"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

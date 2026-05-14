@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Zaffiro Paolo Gigli",
+  "brand": "Paolo Gigli",
+  "description": "Zaffiro by Paolo Gigli is a Citrus Aromatic fragrance for women and men. Top notes are Lily-of-the-Valley, Mandarin Orange, Gardenia, Rose, Mint, Orange and Hyacinth; middle notes are Seaweed and Plum; base notes are Amber, White Musk and Violet.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.15686.jpg",
+  "rating": 4.0,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Lily-of-the-Valley",
+      "Mandarin Orange",
+      "Gardenia",
+      "Rose",
+      "Mint",
+      "Orange",
+      "Hyacinth"
+    ],
+    "heartNotes": [
+      "Seaweed",
+      "Plum"
+    ],
+    "baseNotes": [
+      "Amber",
+      "White Musk",
+      "Violet"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rubini Odenaturae"
+    },
+    {
+      "name": "Maison Alhambra Jean Lowe Azure"
+    },
+    {
+      "name": "Room 1015 Wavechild"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Nasomatto Fantomas"
+    },
+    {
+      "name": "Ex Nihilo Spiky Muse"
+    },
+    {
+      "name": "ELOREA | 향수 HEAVEN (건)"
+    },
+    {
+      "name": "Dior Dior Homme Parfum 2025"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Vesuviuur"
+    },
+    {
+      "name": "Nopalera Flor de Madera"
+    },
+    {
+      "name": "Naseem Purple Blue"
+    },
+    {
+      "name": "Chris Collins Forbidden Apple Croque Moi"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Back to Black",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Heliotrope",
+      "brand": "Etro"
+    },
+    {
+      "name": "Memoir Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "The Library Collection Opus V",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Balahe",
+      "brand": "Leonard"
+    },
+    {
+      "name": "Tubereuse",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "L'Eau du Navigateur",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Feminité du Bois",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Iris 39",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Aoud Safran",
+      "brand": "Montale"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Oudh Osmanthus",
+      "brand": "Mona di Orio"
+    },
+    {
+      "name": "Luscious Roses",
+      "brand": "JoAnne Bassett"
+    },
+    {
+      "name": "Aoud Blossom",
+      "brand": "Montale"
+    },
+    {
+      "name": "Fatal Charme",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Ivory Route",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Herod",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Oajan",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Antaeus",
+      "brand": "Chanel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Inflorescence",
+      "brand": "Byredo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

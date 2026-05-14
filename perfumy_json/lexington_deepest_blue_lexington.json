@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Deepest Blue Lexington",
+  "brand": "Lexington",
+  "description": "Deepest Blue by Lexington is a Aromatic Spicy fragrance for men. Top notes are Ginger, Bergamot and Lemon; middle notes are Pink Pepper, Black Pepper, Violet Leaf and Mint; base notes are Tonka Bean, Vetiver and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46674.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Ginger",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Pink Pepper",
+      "Black Pepper",
+      "Violet Leaf",
+      "Mint"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vetiver",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "Maison Martin Margiela When the Rain Stops"
+    },
+    {
+      "name": "Hermès H24"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Amouage Figment Man"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    },
+    {
+      "name": "Zadig & Voltaire This is Her"
+    },
+    {
+      "name": "Maison Martin Margiela Ideal One"
+    },
+    {
+      "name": "Phlur Not Your Baby"
+    },
+    {
+      "name": "Blomb 27 Tranquil"
+    },
+    {
+      "name": "Bortnikoff L'Heure Exquise"
+    },
+    {
+      "name": "Rasasi Hawas Tropical"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

@@ -1,0 +1,125 @@
+{
+  "perfumeName": "Fiori di Zaffiro L'Amande",
+  "brand": "L'Amande",
+  "description": "Fiori di Zaffiro by L'Amande is a fragrance for women. Fiori di Zaffiro was launched in 2022. Top notes are Bergamot, Coconut and Almond; middle notes are Orange Blossom, Ylang-Ylang and Caramel; base notes are Tonka Bean, Patchouli, Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83076.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Coconut",
+      "Almond"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Ylang-Ylang",
+      "Caramel"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Patchouli",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Noir Extreme"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Parfum"
+    },
+    {
+      "name": "Chanel 1957 Eau de Parfum"
+    },
+    {
+      "name": "CZAR Trend X Antoine Cotton"
+    },
+    {
+      "name": "Profumo di Firenze Matelda"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Salvatore Ferragamo Ferragamo Red Leather"
+    },
+    {
+      "name": "Maison Crivelli Oud Maracujá"
+    },
+    {
+      "name": "Frederic Malle Carnal Flower"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Eau D'Italie Paestum Rose"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Acqua di Nabeel",
+      "brand": "Nabeel"
+    },
+    {
+      "name": "Byzance 2019",
+      "brand": "Rochas"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 75.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

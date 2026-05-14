@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Amber Arabian Dévier",
+  "brand": "Dévier",
+  "description": "Amber Arabian by Dévier is a Woody fragrance for women and men. Top notes are Saffron, Raspberry, Bergamot and Pink Pepper; middle notes are Bulgarian Rose, Jasmine, Gurjan balsam and Gaiac Wood; base notes are Amber, Cedar and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96411.jpg",
+  "rating": 3.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Raspberry",
+      "Bergamot",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Bulgarian Rose",
+      "Jasmine",
+      "Gurjan balsam",
+      "Gaiac Wood"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Cedar",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Fugazzi Orange Crush"
+    },
+    {
+      "name": "Gissah Imperial Valley"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "French Avenue Vulcan Sable"
+    },
+    {
+      "name": "Moschino Uomo?"
+    },
+    {
+      "name": "Bond No 9 Oud Supreme"
+    },
+    {
+      "name": "NEYDO Wood Haze 01.11"
+    },
+    {
+      "name": "Bond No 9 Good Oud"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Amber"
+    },
+    {
+      "name": "Tom Ford Oud Wood Intense"
+    },
+    {
+      "name": "Bath & Body Works Country Apple"
+    },
+    {
+      "name": "Phlur Vanilla Skin"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Starry Nights",
+      "brand": "Montale"
+    },
+    {
+      "name": "Dubai Amber",
+      "brand": "Bond No 9"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 3,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 25.0,
+    "summer": 25.0,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 25.0,
+    "night": 75.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

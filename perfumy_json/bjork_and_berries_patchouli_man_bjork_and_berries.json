@@ -1,0 +1,106 @@
+{
+  "perfumeName": "Patchouli Man Bjork and Berries",
+  "brand": "Bjork and Berries",
+  "description": "Patchouli Man by Bjork and Berries is a Woody Aromatic fragrance for men. Top notes are Patchouli and Bergamot; middle note is Vetiver; base note is Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.15047.jpg",
+  "rating": 2.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Patchouli",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Michael Malul London Sangria+Embers"
+    },
+    {
+      "name": "Arabiyat Prestige Hypnotic Amber"
+    },
+    {
+      "name": "Laverne Dare 7:00 AM"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion Pour Homme Parfum"
+    },
+    {
+      "name": "Fragrance Du Bois Sirène Privée"
+    },
+    {
+      "name": "Dame Perfumery Soliflore Rose De Mai"
+    },
+    {
+      "name": "Milton Lloyd The Man Silver"
+    },
+    {
+      "name": "Guerlain Insolence Eau de Toilette"
+    },
+    {
+      "name": "Fragrance One Office For Men"
+    },
+    {
+      "name": "Imaginary Authors The Soft Lawn"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Absolue Pour Le Soir 2024"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,251 @@
+{
+  "perfumeName": "Pure Cali Hollister",
+  "brand": "Hollister",
+  "description": "Pure Cali by Hollister is a Floral Fruity fragrance for women. Top note is Pineapple; middle note is Water Lily; base note is Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39488.jpg",
+  "rating": 4.02,
+  "ratingCount": 48,
+  "notes": {
+    "topNotes": [
+      "Pineapple"
+    ],
+    "heartNotes": [
+      "Water Lily"
+    ],
+    "baseNotes": [
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zimaya Zahir Gold"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Afnan 9am pour Femme"
+    },
+    {
+      "name": "Lush Lord of Misrule Body Spray"
+    },
+    {
+      "name": "Clive Christian Matsukita"
+    },
+    {
+      "name": "Victoria's Secret Body by Victoria 2002"
+    },
+    {
+      "name": "Omnia Profumi Platino"
+    },
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    },
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Viva la Juicy",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Princess",
+      "brand": "Vera Wang"
+    },
+    {
+      "name": "At the Beach",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Love Spell",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Viva La Juicy Sucre",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Cheirosa '62",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Sweet Like Candy",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Tommy Girl",
+      "brand": "Tommy Hilfiger"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Idôle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Jimmy Choo L'Eau",
+      "brand": "Jimmy Choo"
+    },
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "Thank U, Next",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Juicy Couture Oui",
+      "brand": "Juicy Couture"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Taj Sunset",
+      "brand": "Escada"
+    },
+    {
+      "name": "Blue Roan",
+      "brand": "KKW Fragrance"
+    },
+    {
+      "name": "Daisy Love",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Pacific Paradise",
+      "brand": "Escada"
+    },
+    {
+      "name": "SJP NYC",
+      "brand": "Sarah Jessica Parker"
+    },
+    {
+      "name": "Ed Hardy Hearts Daggers for Her",
+      "brand": "Christian Audigier"
+    },
+    {
+      "name": "Big Pony 2 for Women",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Ed Hardy Love Is",
+      "brand": "Christian Audigier"
+    },
+    {
+      "name": "From Zara With Love Summer Edition",
+      "brand": "Zara"
+    },
+    {
+      "name": "Romantica Exotica",
+      "brand": "Anna Sui"
+    },
+    {
+      "name": "SJP NYC Eau de Parfum",
+      "brand": "Sarah Jessica Parker"
+    },
+    {
+      "name": "Island Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Miami Blossom",
+      "brand": "Escada"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 15,
+    "moderate": 5,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 20,
+    "moreFemale": 5,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 7,
+    "goodQuality": 10,
+    "excellentQuality": 5,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 24.0,
+    "spring": 68.0,
+    "summer": 100.0,
+    "fall": 20.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 84.0,
+    "night": 12.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 7,
+    "moderate": 13,
+    "strong": 3,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "I will always Love Pure Cali & SoCal. I always get compliments when wearing either of these.",
+    "Sweet pineapple shampoo. One of that cheap scents that stand next to check out. Good for 10 years old girls, but even for my daughter I’d buy something less chemical",
+    "Just a little review to share that PURE CALI by Hollister is extremely similar, in my opinion, to ED HARDY HEARTS and DAGGERS. They both smell like a tropical fruity drink with a burst of sweet pineapple and strawberry soda with a bubbly base. PURE CALI also reminds me of the following fragrances: - SJP NYC by Sarah Jessica Parker - ED HARDY LOVE IS If you enjoy fragrances that smell like a tropical fruit punch on a bubbly base, then I think you will enjoy PURE CALI!",
+    "I got this at the mall when it was on sale. Fell in love with it because I never had a perfume with a pineapple note before. Refreshing scent. You can definitely smell the pineapple in this perfume. When I have to go to my anatomy lab at the college, I wear this because it is not overbearing since we all sit very close to each other. I do not want to disturb others with such a strong perfume. Overall, nice soft pineapple scent for the summer.",
+    "Not bad at all. Simple, unpretentious. Clean pineapple. It's ok. Pineapple is most prominent but soft not sharp.",
+    "If you miss any of the fruity Escada releases from the mid-2000s (Pacific Paradise, Sunset Heat, etc), or some of the lighter/fruity-er Juicy Couture releases, you'll love this. It's soft, fruity, sweet, feminine, and nostalgic. This smells like the 2000s \"it girl\" perfume - some preppy/popular girl that you'd smell walking past you in your high school hallway on the way to class, wishing you could be as cool as she was. The pineapple and waterlily notes were actually so well-blended that my first thought when sniffing was \"fruity-fresh shampoo\", and it even tricked my nose into thinking it might have been a fruity-violet blend. To me it's comforting, but definitely sweet so I can't spray much - so if that's not your thing, maybe try it in one of Hollister's stores first to check how you tolerate it. I think it's perfect for spring - girly, flirty, carefree. Projects well, longevity is surprisingly great - it's been about 5 hours since spraying and it smells almost as strong as when I first sprayed. For $30, this is a high performer!",
+    "Too sweet for me, but it is nice and summery. I would wear it to the beach, put it on after a shower or use it as room spray. Can't see myself wearing it to work or to a party. It does have that Hollistery smell so if you are into that then you will love it!",
+    "this is one of my all-time favorite perfumes. if i could, i'd bathe in it. this takes me back to when i was younger and had no worries. it's perfect for any time of day. close your eyes and picture yourself relaxing on a beach, the sun kissing your skin. the breeze blowing through your hair. this is where this perfume takes me. very feminine, but bold. i don't like wearing it out, because people always ask me what i'm wearing and i don't like telling them. i like to feel as though this is my little secret. i absolutely love love love this perfume.",
+    "If you miss any of the fruity Escada releases from the mid-2000s (Pacific Paradise, Sunset Heat, etc), or some of the lighter/fruity-er Juicy Couture releases, you'll love this. It's soft, fruity, sweet, feminine, and nostalgic. This smells like the 2000s \"it girl\" perfume - some preppy/popular girl that you'd smell walking past you in your high school hallway on the way to class, wishing you could be as cool as she was. The pineapple and waterlily notes were actually so well-blended that my first thought when sniffing was \"fruity-fresh shampoo\", and it even tricked my nose into thinking it might have been a fruity-violet blend. To me it's comforting, but definitely sweet so I can't spray much - so if that's not your thing, maybe try it in one of Hollister's stores first to check how you tolerate it. I think it's perfect for spring - girly, flirty, carefree. Projects well, longevity is surprisingly great - it's been about 5 hours since spraying and it smells almost as strong as when I first sprayed. For $30, this is a high performer!",
+    "Too sweet for me, but it is nice and summery. I would wear it to the beach, put it on after a shower or use it as room spray. Can't see myself wearing it to work or to a party. It does have that Hollistery smell so if you are into that then you will love it!",
+    "I got this at the mall when it was on sale. Fell in love with it because I never had a perfume with a pineapple note before. Refreshing scent. You can definitely smell the pineapple in this perfume. When I have to go to my anatomy lab at the college, I wear this because it is not overbearing since we all sit very close to each other. I do not want to disturb others with such a strong perfume. Overall, nice soft pineapple scent for the summer."
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "perfumeName": "Ryk Iris My Perfumes Select",
+  "brand": "My Perfumes Select",
+  "description": "Ryk Iris by My Perfumes Select is a Oriental Floral fragrance for women and men. Ryk Iris was launched in 2021. The nose behind this fragrance is Mustafa Firoz. Top notes are Orange Blossom, Raspberry and Rose; middle notes are Lily of the Valley, Jasmine and Iris; base notes are Sandalwood, Leather, Amber and Musk. Ryk Iris by My Perfumes Select is a unisex fragrance launched in 2021. This scent combines floral and woody notes, reflecting the diverse aromas of the United Arab Emirates.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92801.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Raspberry",
+      "Rose"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Jasmine",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Leather",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sorce Vampire Husband"
+    },
+    {
+      "name": "Bvlgari Kobraa"
+    },
+    {
+      "name": "Zara Mr C'est Sublime Living An Epic Change"
+    },
+    {
+      "name": "Lattafa Perfumes Ana Abiyedh Rouge"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 2022 Generation Homme"
+    },
+    {
+      "name": "PARIS CORNER Mawj Appletini"
+    },
+    {
+      "name": "Juliette Has A Gun Lust for Sun"
+    },
+    {
+      "name": "Michael Malul London Sea+Zephyr"
+    },
+    {
+      "name": "Maison d'ETTO Verdades"
+    },
+    {
+      "name": "Theodoros Kalotinis Cinnamon Rolls"
+    },
+    {
+      "name": "Nemat International Amber Fragrance Oil"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Ryk Iris",
+      "brand": "My Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Les Exclusifs de Chanel Misia",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Berlinetta",
+      "brand": "Maison Alhambra"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

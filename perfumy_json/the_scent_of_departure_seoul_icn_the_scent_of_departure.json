@@ -1,0 +1,203 @@
+{
+  "perfumeName": "Seoul ICN The Scent of Departure",
+  "brand": "The Scent of Departure",
+  "description": "Seoul ICN by The Scent of Departure is a Floral fragrance for women and men. Seoul ICN was launched in 2012. Top notes are Fig Leaf, Grass, Violet Leaf and Lemon; middle notes are Lotus, Lilac and Jasmine; base notes are Musk, Woodsy Notes, Resins and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16400.jpg",
+  "rating": 3.85,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Fig Leaf",
+      "Grass",
+      "Violet Leaf",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Lotus",
+      "Lilac",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Woodsy Notes",
+      "Resins",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Solstice Scents Sawmill"
+    },
+    {
+      "name": "Burberry Hero Eau de Parfum"
+    },
+    {
+      "name": "TSU LANGE YOR TLY 5755"
+    },
+    {
+      "name": "Afnan 9am Dive"
+    },
+    {
+      "name": "Rabanne Invictus Victory Absolu"
+    },
+    {
+      "name": "Roja Dove Harry Potter Burlington 1819 Limited Edition"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Black Sea"
+    },
+    {
+      "name": "Etat Libre d'Orange The Afternoon of a Faun"
+    },
+    {
+      "name": "By Kilian Sacred Wood"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "La Fille de Berlin",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Un Jardin Sur La Lagune",
+      "brand": "Hermès"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Venezia 2011",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Mure et Musc",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Christina Aguilera by Night",
+      "brand": "Christina Aguilera"
+    },
+    {
+      "name": "Vanille Noire",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Royal Desire",
+      "brand": "Christina Aguilera"
+    },
+    {
+      "name": "Dior Homme 2005",
+      "brand": "Dior"
+    },
+    {
+      "name": "Rebelle",
+      "brand": "Rihanna"
+    },
+    {
+      "name": "Passage d'Enfer",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Venezia",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "John Galliano",
+      "brand": "John Galliano"
+    },
+    {
+      "name": "Eternity Aqua for Women",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Miami Glow",
+      "brand": "Jennifer Lopez"
+    },
+    {
+      "name": "Oxygene",
+      "brand": "Lanvin"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Rain",
+      "brand": "Commodity"
+    },
+    {
+      "name": "My Fifth Avenue",
+      "brand": "Elizabeth Arden"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

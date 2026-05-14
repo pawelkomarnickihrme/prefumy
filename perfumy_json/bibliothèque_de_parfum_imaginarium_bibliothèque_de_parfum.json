@@ -1,0 +1,106 @@
+{
+  "perfumeName": "Imaginarium Bibliothèque de Parfum",
+  "brand": "Bibliothèque de Parfum",
+  "description": "Imaginarium by Bibliothèque de Parfum is a Oriental Spicy fragrance for women and men. Top note is Cardamom; middle notes are Cinnamon and Nutmeg; base note is Coffee. Imaginarium by Bibliothèque de Parfum is a fragrance designed for both women and men. It features a distinctive blend of cardamom, cinnamon, nutmeg, and coffee notes, creating a warm and inviting scent.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99424.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Coffee"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Barbie Barbie Sirena"
+    },
+    {
+      "name": "ZARKOPERFUME MOLéCULE 234.38"
+    },
+    {
+      "name": "Yves Rocher Pur Desir de Rose"
+    },
+    {
+      "name": "Room 1015 Wavechild"
+    },
+    {
+      "name": "Yves Rocher Pivoine"
+    },
+    {
+      "name": "Patek Maison Luminous Ghost"
+    },
+    {
+      "name": "Essential Parfums The Musc"
+    },
+    {
+      "name": "Zara Pistachio Butter"
+    },
+    {
+      "name": "L'Occitane en Provence Eau de Miel"
+    },
+    {
+      "name": "Aroma Concepts Ginger Babe"
+    },
+    {
+      "name": "Place des Lices Safran Gourmand"
+    },
+    {
+      "name": "Bon Parfumeur 107 Nappa Tuberosa"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

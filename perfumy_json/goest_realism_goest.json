@@ -1,0 +1,141 @@
+{
+  "perfumeName": "Realism Goest",
+  "brand": "Goest",
+  "description": "Realism by Goest is a Aromatic Green fragrance for women and men. Realism was launched in 2014. Top notes are Grass, Herbal Notes, Floral Notes and Solar Notes; middle notes are Green Notes, Soil Tincture and Flower Petals; base notes are Hay and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55661.jpg",
+  "rating": 2.89,
+  "ratingCount": 18,
+  "notes": {
+    "topNotes": [
+      "Grass",
+      "Herbal Notes",
+      "Floral Notes",
+      "Solar Notes"
+    ],
+    "heartNotes": [
+      "Green Notes",
+      "Soil Tincture",
+      "Flower Petals"
+    ],
+    "baseNotes": [
+      "Hay",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "GoestDauphine"
+    },
+    {
+      "name": "GoestSilent Films"
+    },
+    {
+      "name": "GoestJackal"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Anabasis",
+      "brand": "Apoteker Tepe"
+    },
+    {
+      "name": "Tempo Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "After the Flood",
+      "brand": "Apoteker Tepe"
+    },
+    {
+      "name": "Silent Films",
+      "brand": "Goest"
+    },
+    {
+      "name": "Dauphine",
+      "brand": "Goest"
+    },
+    {
+      "name": "Jackal",
+      "brand": "Goest"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Mr Hulot s Holiday",
+      "brand": "CB I Hate Perfume"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 6,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 62.5,
+    "summer": 87.5,
+    "fall": 37.5,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 12.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

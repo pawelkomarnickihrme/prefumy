@@ -1,0 +1,211 @@
+{
+  "perfumeName": "Choice Chris Adams",
+  "brand": "Chris Adams",
+  "description": "Choice by Chris Adams is a Floral fragrance for women. Top notes are Cloves and Lemon; middle notes are Lily-of-the-Valley, Ylang-Ylang, Water Violet, Rose, Water Heliotrope, Jasmine, Water Lily and Watery Notes; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33061.jpg",
+  "rating": 3.71,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Cloves",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Ylang-Ylang",
+      "Water Violet",
+      "Rose",
+      "Water Heliotrope",
+      "Jasmine",
+      "Water Lily",
+      "Watery Notes"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "d'Annam Pomelo Oolong"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Kayali Fragrances Fleur Majesty Rose Royale | 31"
+    },
+    {
+      "name": "Parfum d'Empire Un Bel Amour D’été"
+    },
+    {
+      "name": "Bath & Body Works Milk Bar Birthday Cake"
+    },
+    {
+      "name": "PARIS CORNER Khair Pistachio"
+    },
+    {
+      "name": "Hiram Green Slowdive"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "ÄRIÂZ Rizz"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Aqua Celestia Cologne Forte"
+    },
+    {
+      "name": "Elizabeth Arden White Tea Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Inflorescence",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Gucci by Gucci Eau de Parfum",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Sultane",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Gypsy Water",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Franck Olivier",
+      "brand": "Franck Olivier"
+    },
+    {
+      "name": "Far Away Infinity",
+      "brand": "Avon"
+    },
+    {
+      "name": "Aroosah",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Raghba",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Choco Musk",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Golden",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Elena",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Golden Sand",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Bakhour",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Intimity",
+      "brand": "Pacoma"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Love Moments",
+      "brand": "Tous"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Verona",
+      "brand": "Yves de Sistelle"
+    },
+    {
+      "name": "Bye Bye Blues",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Roberto Cavalli Acqua",
+      "brand": "Roberto Cavalli"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 25.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

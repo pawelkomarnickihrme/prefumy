@@ -1,0 +1,207 @@
+{
+  "perfumeName": "Gardenia Reale Bottega Verde",
+  "brand": "Bottega Verde",
+  "description": "Gardenia Reale by Bottega Verde is a Floral fragrance for women and men. Top notes are Apple, Lemon and Apple Blossom; middle notes are Caramel and Iris; base notes are Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34602.jpg",
+  "rating": 3.88,
+  "ratingCount": 34,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Lemon",
+      "Apple Blossom"
+    ],
+    "heartNotes": [
+      "Caramel",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Issey Miyake L'Eau Majeure d'Issey"
+    },
+    {
+      "name": "Maison Mataha Escapade Gourmande"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Sorce Witchery"
+    },
+    {
+      "name": "Marc Jacobs Daisy Eau So Fresh"
+    },
+    {
+      "name": "Lancôme La Nuit Trésor Nude"
+    },
+    {
+      "name": "Alvarez Gómez Agua de Colonia Concentrada Eau Fraîche"
+    },
+    {
+      "name": "Bath & Body Works Rain"
+    },
+    {
+      "name": "MAISON ASRAR Wadi"
+    },
+    {
+      "name": "Amouage Interlude 53 Man"
+    },
+    {
+      "name": "Le Couvent Maison de Parfum Kythnos"
+    },
+    {
+      "name": "Zimaya Sharaf Blend"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vaniglia Nera",
+      "brand": "Bottega Verde"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Vaniglia e Zenzero del Madagascar",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "White Musk",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Tiare",
+      "brand": "Bottega Verde"
+    },
+    {
+      "name": "Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Allure Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Indaco",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Malizia Bon Bons Pesca Pop",
+      "brand": "Malizia"
+    },
+    {
+      "name": "Iris Bianco",
+      "brand": "Bottega Verde"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Iris",
+      "brand": "Bottega Verde"
+    },
+    {
+      "name": "Giardini Toscani - Fontana delle Muse",
+      "brand": "Bottega Verde"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Narciso Rodriguez Fleur Musc for Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Mia",
+      "brand": "Intimissimi"
+    },
+    {
+      "name": "Applejuice",
+      "brand": "Zara"
+    },
+    {
+      "name": "DKNY Be Delicious Fresh Blossom",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "DKNY Be Delicious Fresh Blossom Eau so Intense",
+      "brand": "Donna Karan"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 4,
+    "moderate": 10,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 8,
+    "moreFemale": 3,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 3,
+    "goodQuality": 5,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 30.0,
+    "spring": 100.0,
+    "summer": 70.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 90.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 14,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

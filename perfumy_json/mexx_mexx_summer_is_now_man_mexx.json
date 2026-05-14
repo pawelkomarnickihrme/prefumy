@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Mexx Summer is Now Man Mexx",
+  "brand": "Mexx",
+  "description": "Mexx Summer is Now Man by Mexx is a Woody Aromatic fragrance for men. Mexx Summer is Now Man was launched in 2016. Top notes are Cardamom and Pepper; middle notes are Apple and Cedar; base notes are Patchouli and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35844.jpg",
+  "rating": 3.5,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Apple",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Acqua di Parma Acqua di Parma Blu Mediterraneo - Mandorlo di Sicilia"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir Absolu"
+    },
+    {
+      "name": "Roja Dove Champagne At BG"
+    },
+    {
+      "name": "PARIS CORNER Ophidian Black Cherry"
+    },
+    {
+      "name": "Nemat International Vanilla Musk Eau de Parfum"
+    },
+    {
+      "name": "Yardley English Lavender Contemporary Edition"
+    },
+    {
+      "name": "Zara Ebony Wood"
+    },
+    {
+      "name": "Parfums de Marly Greenley"
+    },
+    {
+      "name": "BDK Parfums Wood Jasmin"
+    },
+    {
+      "name": "Commodity Milk"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Dark Leather"
+    },
+    {
+      "name": "Le Falconé Perfumes Symphony Melody"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Paco",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Essential",
+      "brand": "Lacoste Fragrances"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 42.8571,
+    "summer": 85.7143,
+    "fall": 57.1429,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 28.5714,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "This one is not good. It smells like melted mentos with a lot of alcohol. On the beginning it also has a strange stinky smell. later on it is nicer and softer, but then you can not smell almost anaything anymore."
+  ]
+}

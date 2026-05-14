@@ -1,0 +1,137 @@
+{
+  "perfumeName": "My Desire Louis Varel",
+  "brand": "Louis Varel",
+  "description": "My Desire by Louis Varel is a Floral Fruity fragrance for women. My Desire was launched in 2019. Top notes are Apple, Orange, Peach, Caramel, Bergamot and Red Fruits; middle notes are Orange Blossom, Violet Leaf, Marigold and Sandalwood; base notes are Musk, Moss, Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.58264.jpg",
+  "rating": 3.43,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Orange",
+      "Peach",
+      "Caramel",
+      "Bergamot",
+      "Red Fruits"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Violet Leaf",
+      "Marigold",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Moss",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ajmal Soul Of Amir"
+    },
+    {
+      "name": "Solstice Scents Rose Mallow Cream"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Nasomatto Absinth"
+    },
+    {
+      "name": "Elizabeth Taylor Gardenia"
+    },
+    {
+      "name": "Solstice Scents Blossom Jam Tea Cakes"
+    },
+    {
+      "name": "Malin+Goetz Strawberry"
+    },
+    {
+      "name": "Malin+Goetz Leather"
+    },
+    {
+      "name": "Aaron Terence Hughes Tabac"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Rasasi Fattan"
+    },
+    {
+      "name": "Guerlain Fève Gourmande"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Sun Light",
+      "brand": "Cosmogony"
+    },
+    {
+      "name": "Matin Blanc",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Reyna",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Nevermore",
+      "brand": "Frapin"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

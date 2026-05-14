@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Memory of Nobody Lydeen",
+  "brand": "Lydeen",
+  "description": "Memory of Nobody by Lydeen is a Woody Aromatic fragrance for women and men. Memory of Nobody was launched in 2024. Top notes are Walnut, Juniper Berries and Aldehydes; middle notes are Frankincense, Cypress and Pine; base notes are Driftwood, Mahogany, Musk and Ambergris. \"The fire burns low and the lamp flickers softly, Spreading a warm, gentle glow that dances across the cottage wall.\"",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101077.jpg",
+  "rating": 3.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Walnut",
+      "Juniper Berries",
+      "Aldehydes"
+    ],
+    "heartNotes": [
+      "Frankincense",
+      "Cypress",
+      "Pine"
+    ],
+    "baseNotes": [
+      "Driftwood",
+      "Mahogany",
+      "Musk",
+      "Ambergris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Pistachio Butter"
+    },
+    {
+      "name": "L'Occitane en Provence Eau de Miel"
+    },
+    {
+      "name": "Aroma Concepts Ginger Babe"
+    },
+    {
+      "name": "Place des Lices Safran Gourmand"
+    },
+    {
+      "name": "Bon Parfumeur 107 Nappa Tuberosa"
+    },
+    {
+      "name": "Estée Lauder Beyond Paradise"
+    },
+    {
+      "name": "Roja Dove Slytherin"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum"
+    },
+    {
+      "name": "Jul et Mad Paris Stilettos on Lex"
+    },
+    {
+      "name": "Pierre Guillaume Paris Musc Maori 04"
+    },
+    {
+      "name": "Maison Alhambra Jubilant Noir"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Amyris Homme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Splendor Solis",
+      "brand": "Lydeen"
+    },
+    {
+      "name": "Aube Lumineuse",
+      "brand": "Reserve En Afrique 1934"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

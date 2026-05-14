@@ -1,0 +1,211 @@
+{
+  "perfumeName": "Poem Parfums Genty",
+  "brand": "Parfums Genty",
+  "description": "Poem by Parfums Genty is a Floral Fruity fragrance for women. Poem was launched in 2016. Top notes are Green Notes, Orange, Peach and Coconut; middle notes are Violet, Lily-of-the-Valley, Rice and Rose; base notes are Musk, Almond and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42861.jpg",
+  "rating": 3.49,
+  "ratingCount": 49,
+  "notes": {
+    "topNotes": [
+      "Green Notes",
+      "Orange",
+      "Peach",
+      "Coconut"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Lily-of-the-Valley",
+      "Rice",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Almond",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rayhaan Tropical Vibe"
+    },
+    {
+      "name": "Jo Malone London Green Almond & Redcurrant Cologne (2023)"
+    },
+    {
+      "name": "Giorgio Armani Sì Parfum"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Elixir"
+    },
+    {
+      "name": "Creed Tabarome"
+    },
+    {
+      "name": "Tiziana Terenzi Borea"
+    },
+    {
+      "name": "James Heeley Bubblegum Chic"
+    },
+    {
+      "name": "Hermès Jour d'Hermes Absolu"
+    },
+    {
+      "name": "Guerlain La Petite Robe Noire"
+    },
+    {
+      "name": "English Laundry Oxford Bleu"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Absolutely"
+    },
+    {
+      "name": "Versace Eros Flame"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Patchouli d'Or",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Mystere",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Only You",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "La Belle de Russie",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Satine",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "This is Her",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "Dali Parfum de Toilette",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Renommee",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Narciso Poudree",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Laguna",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Jasmin Noir",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Vanderbilt",
+      "brand": "Gloria Vanderbilt"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Woman",
+      "brand": "GianMarco Venturi"
+    },
+    {
+      "name": "Rumeur 2 Rose",
+      "brand": "Lanvin"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Queen of Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Gabrielle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Viva la Vita",
+      "brand": "Avon"
+    },
+    {
+      "name": "Sentimento",
+      "brand": "Bamotte"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 10,
+    "moderate": 13,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 7,
+    "moreFemale": 5,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 3,
+    "excellentQuality": 8,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 100.0,
+    "summer": 65.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 90.0,
+    "night": 10.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 12,
+    "moderate": 12,
+    "strong": 5,
+    "enormous": 6,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

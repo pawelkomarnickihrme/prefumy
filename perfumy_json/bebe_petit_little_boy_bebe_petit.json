@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Little Boy Bebe Petit",
+  "brand": "Bebe Petit",
+  "description": "Little Boy by Bebe Petit is a Floral Woody Musk fragrance for men. This is a new fragrance. Little Boy was launched in 2024. Top notes are Lime, Anise, Neroli and Bergamot; middle notes are Lavender, Jasmine, Tuberose and Freesia; base notes are Musk, Sandal, Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97083.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Anise",
+      "Neroli",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Jasmine",
+      "Tuberose",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandal",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Gucci Vanilla Firenze"
+    },
+    {
+      "name": "Bath & Body Works Autumn Drive"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "Frederic Malle French Lover"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Cobalt Elixir"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Banoffi"
+    },
+    {
+      "name": "Escentric Molecules Escentric 05"
+    },
+    {
+      "name": "Xerjoff Torino25"
+    },
+    {
+      "name": "Areej Le Doré War and Peace III"
+    },
+    {
+      "name": "Amouage Interlude Man"
+    },
+    {
+      "name": "Maison Crivelli Oud Maracujá"
+    },
+    {
+      "name": "Lush Cherryish"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,127 @@
+{
+  "perfumeName": "Poppy Diamond Yardley",
+  "brand": "Yardley",
+  "description": "Poppy Diamond by Yardley is a Floral Fruity Gourmand fragrance for women. Top notes are Pear, Bergamot and Honey; middle notes are Rose, Peony and Lily-of-the-Valley; base notes are Cedar, Sandalwood and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65090.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Bergamot",
+      "Honey"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Peony",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Sandalwood",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "YardleyEnglish Lavender"
+    },
+    {
+      "name": "YardleyEnglish Rose"
+    },
+    {
+      "name": "YardleyLily of the Valley"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "The Dreamer",
+      "brand": "Versace"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Enduring Glow",
+      "brand": "Jennifer Lopez"
+    },
+    {
+      "name": "Diane",
+      "brand": "Diane von Furstenberg"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 75.0,
+    "fall": 25.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "Eau de cologne strength in cool weather. A warm scent with the bergamot and honey opening but quickly drifts to a peony/rose finish. Romantic and relaxing. This scent performs best on a humid summer day, becoming thicker and longer lasting. The honey note stands out in the drydown. Smells so much like Jlo's enduring Glow. I have both and I can barely tell the difference."
+  ]
+}

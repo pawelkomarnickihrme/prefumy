@@ -1,0 +1,256 @@
+{
+  "perfumeName": "Sugar Fresh",
+  "brand": "Fresh",
+  "description": "Sugar by Fresh is a Citrus Gourmand fragrance for women and men. Sugar was launched in 2004. Top notes are Bergamot and Orange; middle notes are White Lily and Heliotrope; base notes are Vanilla and Caramel.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18059.jpg",
+  "rating": 4.03,
+  "ratingCount": 118,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Orange"
+    ],
+    "heartNotes": [
+      "White Lily",
+      "Heliotrope"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Caramel"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "Nishane EGE / ΑΙΓΑΙΟ"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Zimaya Sharaf Divine"
+    },
+    {
+      "name": "Couteau de Poche Metal Redux"
+    },
+    {
+      "name": "Arcana Wildcraft Unicorn Horn"
+    },
+    {
+      "name": "Dolce&Gabbana Dolce Garden"
+    },
+    {
+      "name": "Mancera Red Tobacco Intense"
+    },
+    {
+      "name": "Versace Eros Najim"
+    },
+    {
+      "name": "Louis Vuitton Fleur du Désert"
+    },
+    {
+      "name": "Valentino Valentino Uomo Edition Noire"
+    },
+    {
+      "name": "Khadlaj Perfumes Titan"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Orange Sanguine",
+      "brand": "Atelier Cologne"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "Angel Muse",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Clinique Happy",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Not A Perfume",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "Blackberry & Bay",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Brown Sugar",
+      "brand": "Fresh"
+    },
+    {
+      "name": "Siesta Drive",
+      "brand": "Navitus Parfums"
+    },
+    {
+      "name": "Lemon Velvet",
+      "brand": "Avon"
+    },
+    {
+      "name": "22 Shades of Dolce Solaris",
+      "brand": "The Dua Brand"
+    },
+    {
+      "name": "Sculpture Voyage en Orient",
+      "brand": "Nikos"
+    },
+    {
+      "name": "Unknown Pleasures",
+      "brand": "Kerosene"
+    },
+    {
+      "name": "Sunshine",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "Cheirosa 59",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Miel Citron Honey Lemon",
+      "brand": "L Occitane en Provence"
+    },
+    {
+      "name": "Soft",
+      "brand": "Al Rehab"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 6,
+    "weak": 10,
+    "moderate": 10,
+    "longLasting": 6,
+    "eternal": 3,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 11,
+    "moreFemale": 3,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 1,
+    "fair": 8,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 36.6667,
+    "spring": 60.0,
+    "summer": 96.6667,
+    "fall": 40.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 23.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 12,
+    "moderate": 21,
+    "strong": 4,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "I had to make an account to make this review. Busted the tester out that I got from Sephora and oh my GOD. This smells like if I was drinking a negroni while drenched in Off bug spray. I can't.",
+    "it's really fresh but not very sweet. it's for summer time",
+    "I’m so sad that this has been discontinued. Sugar has been my mum’s signature fragrance since it came out.",
+    "Loved the old version....my signature. Despise the new. Only their deodorant and soap smell the same as the old....so that is all I can buy :(",
+    "I have no idea why I have never HATED a perfume this much... there’s something VERY floral or cloying about it.. oh my goddd try before you buy It might have to do with the citrus combined with caramel",
+    "Citrus opening overload. But then it dries down into a soft lemony vanilla skin scent. It’s OK, but not full bottle worthy for me.",
+    "A lovely sugary citrus perfume with a hint of cream. At first it came too citrusy strong, but after it dried down, I love it!",
+    "A burst of lemon, which dries down to a vanilla with a hint of caramel. This one smells more like lemon to me than the one called Sugar Lemon, I get more fizz/yuzu/lychee from that one. I still want something that is fresh lemon from start to finish, but when I'm in the mood for some citrus with vanilla, this is very nice. It's what I hoped Demeter Lemon Meringue would be, actually. This is pricey at Sephora ($50 for 1 ounce), you can find it cheaper online.",
+    "This scent always makes me happy. The citrus is zesty, the vanilla is sweet and light but also a tiny bit boozy. There's a hint of ginger. It's not super sweet which is awesome because so often the sweet perfumes are cloying and thick. This is light and sparkling, like a nice glass of dry sweet chilled champaign, or like the first bite of a great key lime tart- - a little surprised at the tart citrus and then your moth waters and it is satisfied with creamy light sweetness. I'm wearing it over the brown sugar shower gel right now and it's delightful. Sometimes we don't need niche fanciness and complexity, just something simple and to the point is nice and comforting.",
+    "I find this perfume to be very feminine, soft and sweet, and have a hard time imagining it on a man--although I bet he would smell delicious! I definitely get the overly-lemony complaint that some people have about the opening, and I almost scrubbed it off for that reason, but after the first 15 minutes or so, it has settled into a beautiful sugar-vanilla-lemon-floral combination that I was pleasantly surprised to like, as some vanillas are overwhelming for me. This one sits very close to my skin and does not make me feel like a giant cookie, so I count that as a success. :)",
+    "The initial spray is very sharp and citrusy, pure sweet and lemon. Wait until it settles before judging because it is the middle accords that sells me on this fragrance. The caramel blends so well with the vanilla and the eventual drydown is so sweet and soft with barely any citrus remaining. Good for spring and summer!",
+    "Too lemony. I love Fresh products, but their perfumes leave a lot to be desired because they are sooo intensely sugary lemon.",
+    "I asked my DH to smell this and his immediate response was \"sour lemon drops\". I think he is pretty spot on. It's artificial, singular and sharp. After about 20 minutes or so you you can smell wafts of the vanilla, which is also very plastic and artificial. I love all FRESH skincare products but this was definitely a return for me!",
+    "The original Sugar is a palate-cleanser. After time spent sniffing other new and either exciting or off-putting, complex perfumes, Sugar is the scent to clear the head. The balance of sharp, fresh lemon peel and light sweetness is nothing more than the sum of it's parts - netiher too candy nor too sharp, neither gourmand nor industrial cleanser. Sugar is both refreshing and relaxing, uncomplicated and inoffensive. Sometimes simple is not just desired, but necessary; Sugar is just this and very welcome for it.",
+    "This is a nice, fresh scent, and a very good choice for summer. The scent is a light lemony one, with just the slightest hint of sweetness. It's not nearly as sweet as I anticipated, and that's a really good thing. I'd call this a fresh, rather than a foody scent. The scent is subtle, but very beautiful.",
+    "Have you ever gone to the fair and gotten a Lemon shakeup at a booth? Freshly squeezed lemons, sugar, water, and ice, all shaken together. On a hot August day it is heaven. Fresh Sugar smells exactly like that memory. On me it is sweet, sweet, sweet, with a lemon that is never sharp. I love it, my husband hates it and thinks it smells like furniture polish. I wear it anyway.",
+    "My favorite scent was KL now discontinued..it was quite spicy and for years I couldn't wear anything else. and then I smelled Sugar, and I just fell in love with it despite it's being completely different... it is very much a scent one can wear in the daytime without overwhelming people. s.I love wearing this but the scent seems to fade, maybe I just can't smell it on myself? I have had men tell me how wonderful I smell, even when I just use the Sugar soap...... but it is NOT to be confused with the other Sugar offshoots. I just like the \"plain\" SUGAR, not the others.",
+    "This is one I will always have in my collection because it's so yummy and delightfully easy to wear. I had a male friend tell me I smelled delicious and expensive. There are worse things, right? Many gourmand scents venture a bit too far into cupcake-land for my taste, but this is not the case with Sugar. The citrus and floral notes balance out the vanilla/caramel perfectly. So well blended and beautiful! I love almost anything by Fresh, but this one is truly to die for.",
+    "This is one I will always have in my collection because it's so yummy and delightfully easy to wear. I had a male friend tell me I smelled delicious and expensive. There are worse things, right? Many gourmand scents venture a bit too far into cupcake-land for my taste, but this is not the case with Sugar. The citrus and floral notes balance out the vanilla/caramel perfectly. So well blended and beautiful! I love almost anything by Fresh, but this one is truly to die for.",
+    "Have you ever gone to the fair and gotten a Lemon shakeup at a booth? Freshly squeezed lemons, sugar, water, and ice, all shaken together. On a hot August day it is heaven. Fresh Sugar smells exactly like that memory. On me it is sweet, sweet, sweet, with a lemon that is never sharp. I love it, my husband hates it and thinks it smells like furniture polish. I wear it anyway.",
+    "This scent always makes me happy. The citrus is zesty, the vanilla is sweet and light but also a tiny bit boozy. There's a hint of ginger. It's not super sweet which is awesome because so often the sweet perfumes are cloying and thick. This is light and sparkling, like a nice glass of dry sweet chilled champaign, or like the first bite of a great key lime tart- - a little surprised at the tart citrus and then your moth waters and it is satisfied with creamy light sweetness. I'm wearing it over the brown sugar shower gel right now and it's delightful. Sometimes we don't need niche fanciness and complexity, just something simple and to the point is nice and comforting.",
+    "The initial spray is very sharp and citrusy, pure sweet and lemon. Wait until it settles before judging because it is the middle accords that sells me on this fragrance. The caramel blends so well with the vanilla and the eventual drydown is so sweet and soft with barely any citrus remaining. Good for spring and summer!",
+    "Loved the old version....my signature. Despise the new. Only their deodorant and soap smell the same as the old....so that is all I can buy :(",
+    "I have no idea why I have never HATED a perfume this much... there’s something VERY floral or cloying about it.. oh my goddd try before you buy It might have to do with the citrus combined with caramel",
+    "I had to make an account to make this review. Busted the tester out that I got from Sephora and oh my GOD. This smells like if I was drinking a negroni while drenched in Off bug spray. I can't."
+  ]
+}

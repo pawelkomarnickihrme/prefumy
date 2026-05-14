@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Golden Challenge Limited Omerta",
+  "brand": "Omerta",
+  "description": "Golden Challenge Limited by Omerta is a Floral fragrance for men. Golden Challenge Limited was launched in 2016. Top notes are Orange Blossom and Woodsy Notes; middle notes are Raspberry, Heliotrope and Vanilla; base notes are Hazelnut cocoa spread, Patchouli and Honey.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62293.jpg",
+  "rating": 3.0,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Woodsy Notes"
+    ],
+    "heartNotes": [
+      "Raspberry",
+      "Heliotrope",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Hazelnut cocoa spread",
+      "Patchouli",
+      "Honey"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bath & Body Works Vanilla Bean Noel"
+    },
+    {
+      "name": "Rabanne Million Gold"
+    },
+    {
+      "name": "Zara Whipped Coffee"
+    },
+    {
+      "name": "Guy Laroche Drakkar Noir"
+    },
+    {
+      "name": "Mancera Black Noir"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Guerlain La Petite Robe Noire"
+    },
+    {
+      "name": "Maison Crivelli Hibiscus Mahajád"
+    },
+    {
+      "name": "Sorce English Major"
+    },
+    {
+      "name": "Britney Spears Curious"
+    },
+    {
+      "name": "Les Liquides Imaginaires Blanche Bête"
+    },
+    {
+      "name": "Aquolina Pink Sugar"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Valentino Uomo",
+      "brand": "Valentino"
+    },
+    {
+      "name": "1 Million Prive",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

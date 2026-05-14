@@ -1,0 +1,207 @@
+{
+  "perfumeName": "Grêmio Jequiti",
+  "brand": "Jequiti",
+  "description": "Grêmio by Jequiti is a Leather fragrance for men. Grêmio was launched in 2020. Top notes are Bergamot, Basil and Grapefruit; middle notes are Cardamom, Lavender, Orange Blossom and Ginger; base notes are Leather, Amber, Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72757.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Basil",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Cardamom",
+      "Lavender",
+      "Orange Blossom",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Amber",
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Montblanc Legend"
+    },
+    {
+      "name": "Lattafa Perfumes Ajwaa"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "One Direction Our Moment"
+    },
+    {
+      "name": "MAISON ASRAR Muharib"
+    },
+    {
+      "name": "Alexandria Fragrances Hafez's Cigar"
+    },
+    {
+      "name": "Armaf Dubai Nights Umbra"
+    },
+    {
+      "name": "Henry Rose Jake's House"
+    },
+    {
+      "name": "Armaf Odyssey Go Mango"
+    },
+    {
+      "name": "Diptyque L'Ombre Dans L'Eau Eau de Toilette"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Paco Rabanne Pour Homme",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Arbo",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Connexion",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Portinari",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Avon Luck for Him",
+      "brand": "Avon"
+    },
+    {
+      "name": "Humor 2",
+      "brand": "Natura"
+    },
+    {
+      "name": "Humor 6 Paz e Humor",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kaiak Urbe",
+      "brand": "Natura"
+    },
+    {
+      "name": "300 Km/h Pole Position",
+      "brand": "Avon"
+    },
+    {
+      "name": "Quasar Surf",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Exclusive in Black",
+      "brand": "Avon"
+    },
+    {
+      "name": "Malbec X",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Malbec Ultra Bleu",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Surreal Garden",
+      "brand": "Avon"
+    },
+    {
+      "name": "Zaad",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Animale for Men",
+      "brand": "Animale"
+    },
+    {
+      "name": "Insensatez",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Euphoria Men",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Spectral Doorway",
+      "brand": "DS Durga"
+    },
+    {
+      "name": "Homem Nitro",
+      "brand": "Natura"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 100.0,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,197 @@
+{
+  "perfumeName": "28 The Fragrance Kitchen",
+  "brand": "The Fragrance Kitchen",
+  "description": "28 by The Fragrance Kitchen is a Floral Fruity fragrance for women. Top notes are Mandarin Orange, Grapefruit and Orange; middle notes are Jasmine, Anise and Rose; base notes are Musk, Vanilla and Woodsy Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16813.jpg",
+  "rating": 3.8,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Grapefruit",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Anise",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Woodsy Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves de Sistelle Ivanhoe"
+    },
+    {
+      "name": "Asdaaf Ameerat Al Arab Prive Rose"
+    },
+    {
+      "name": "Jessica McClintock Jess"
+    },
+    {
+      "name": "Kayali Fragrances Yum Pistachio Gelato | 33"
+    },
+    {
+      "name": "Lattafa Perfumes Mayar Cherry Intense"
+    },
+    {
+      "name": "Antonio Banderas The Icon"
+    },
+    {
+      "name": "Louis Vuitton eLVes"
+    },
+    {
+      "name": "Birkholz Tales of Torino"
+    },
+    {
+      "name": "Serge Lutens Serge Noire"
+    },
+    {
+      "name": "Parfums de Marly Habdan"
+    },
+    {
+      "name": "Prada Prada Candy Kiss"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Donna"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "L'Eau Froide",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Tilleul",
+      "brand": "D’ORSAY"
+    },
+    {
+      "name": "Reflection Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Fun Things Always Happen After Sunset",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Clinique Happy",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "London for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Memoir Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Honour Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Santal Blush",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Une Nuit a Doha",
+      "brand": "Stéphane Humbert Lucas 777"
+    },
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Ubar",
+      "brand": "Amouage"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 3,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 42.8571,
+    "spring": 57.1429,
+    "summer": 100.0,
+    "fall": 85.7143,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 71.4286,
+    "night": 28.5714,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 3,
+    "strong": 3,
+    "enormous": 3,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

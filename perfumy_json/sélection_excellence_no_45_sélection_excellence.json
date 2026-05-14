@@ -1,0 +1,201 @@
+{
+  "perfumeName": "No. 45 Sélection Excellence",
+  "brand": "Sélection Excellence",
+  "description": "No. 45 by Sélection Excellence is a Citrus Aromatic fragrance for men. Top notes are Grapefruit, Orange, Orange Peel and Mandarin Orange; middle notes are Vetiver and Geranium; base notes are Cedar, Patchouli and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.41517.jpg",
+  "rating": 4.0,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Orange",
+      "Orange Peel",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Vetiver",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "FZOTIC Lampblack"
+    },
+    {
+      "name": "Bentley Bentley For Men Absolute"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "FZOTIC Room 237"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Night Vision Eau de Toilette"
+    },
+    {
+      "name": "Tabac Tabac Wild Ride"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Vyrao Witchy Woo"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Bjork and Berries White Forest"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "This is Her",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "White Suede",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Nudiflorum",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Batucada",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Blanche",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Aqua Allegoria Herba Fresca",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "No. 29",
+      "brand": "Sélection Excellence"
+    },
+    {
+      "name": "Baraonda",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "You Or Someone Like You",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "No. 75",
+      "brand": "Sélection Excellence"
+    },
+    {
+      "name": "Café Tuberosa",
+      "brand": "Atelier Cologne"
+    },
+    {
+      "name": "Amber Musk",
+      "brand": "Aerin"
+    },
+    {
+      "name": "Marfa",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Narciso Poudree",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Mimosa & Cardamom",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Oajan",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Herod",
+      "brand": "Parfums de Marly"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Terre d Hermes",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Red Vetiver",
+      "brand": "Montale"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

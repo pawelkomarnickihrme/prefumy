@@ -1,0 +1,226 @@
+{
+  "perfumeName": "Fiori di Luna Bi-es",
+  "brand": "Bi-es",
+  "description": "Fiori di Luna by Bi-es is a Aromatic Fruity fragrance for women. Fiori di Luna was launched in 2014. Top notes are Mandarin Orange and Grapefruit; middle notes are Orange and Peach; base notes are Woody Notes and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30373.jpg",
+  "rating": 3.04,
+  "ratingCount": 28,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Orange",
+      "Peach"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ormonde Jayne Levant"
+    },
+    {
+      "name": "Bath & Body Works Into the Wild"
+    },
+    {
+      "name": "Gucci Gucci Rush"
+    },
+    {
+      "name": "Ormonde Jayne Ormonde Woman"
+    },
+    {
+      "name": "Mancera Aoud Lemon Mint"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "North Stag Neuf IX77"
+    },
+    {
+      "name": "Jusbox London Hall"
+    },
+    {
+      "name": "Swiss Arabian Rose and Patchouli"
+    },
+    {
+      "name": "Room 1015 Love-O-Matic"
+    },
+    {
+      "name": "Massimo Dutti Black Evening"
+    },
+    {
+      "name": "Lush Salty"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Lalique Le Parfum",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Anais Anais",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Burberry Brit",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Roberto Cavalli Eau de Parfum",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "My Name",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Far Away Infinity",
+      "brand": "Avon"
+    },
+    {
+      "name": "Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Hypnotic Poison Eau Sensuelle",
+      "brand": "Dior"
+    },
+    {
+      "name": "Un Jardin Sur Le Toit",
+      "brand": "Hermès"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Armani Code Luna",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Amore di Notte",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Seduction",
+      "brand": "New Brand Parfums"
+    },
+    {
+      "name": "DNA",
+      "brand": "Milton Lloyd"
+    },
+    {
+      "name": "Petite Mort Parfum d une Femme",
+      "brand": "Marc Atlan"
+    },
+    {
+      "name": "Sari Masala",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Smeralda Charme",
+      "brand": "Acqua di Sardegna"
+    },
+    {
+      "name": "Dia Woman",
+      "brand": "Amouage"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 33.3333,
+    "summer": 0.0,
+    "fall": 66.6667,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

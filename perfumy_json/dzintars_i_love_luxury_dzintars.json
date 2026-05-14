@@ -1,0 +1,217 @@
+{
+  "perfumeName": "I Love Luxury Dzintars",
+  "brand": "Dzintars",
+  "description": "I Love Luxury by Dzintars is a Oriental Floral fragrance for women. I Love Luxury was launched in 2011. Top notes are Basil, Violet, Tangerine and Rose; middle notes are Iris, Heliotrope, Petitgrain and Jasmine; base notes are Suede, Incense, Sandalwood, Benzoin and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20264.jpg",
+  "rating": 3.85,
+  "ratingCount": 95,
+  "notes": {
+    "topNotes": [
+      "Basil",
+      "Violet",
+      "Tangerine",
+      "Rose"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Heliotrope",
+      "Petitgrain",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Suede",
+      "Incense",
+      "Sandalwood",
+      "Benzoin",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Overose White Cashew"
+    },
+    {
+      "name": "Riiffs Perfumes Gemini Pour Femme"
+    },
+    {
+      "name": "Creed Silver Mountain Water"
+    },
+    {
+      "name": "Etat Libre d'Orange Spice Must Flow"
+    },
+    {
+      "name": "Lidl Suddenly Madame Glamour"
+    },
+    {
+      "name": "Le Bonheur Perfumes Sandy"
+    },
+    {
+      "name": "Azzaro The Most Wanted Intense"
+    },
+    {
+      "name": "Gucci Gucci Bloom"
+    },
+    {
+      "name": "Serge Lutens Jeux de Peau"
+    },
+    {
+      "name": "Kenzo Kenzo Jungle le Tigre"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2011"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Vanilla Dunes"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "I Love Tango",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Mystere",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Lalique Le Parfum",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dali Parfum de Toilette",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Rīdzinieces noslēpums (Тайна Рижанки)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "L'Instant de Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "La Belle de Russie",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Perles De Lalique",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Violet Blonde",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Splendida Iris d Or",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Dali Wild",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Velvet Orris Violet White Pepper",
+      "brand": "Korres"
+    },
+    {
+      "name": "Full Gallop",
+      "brand": "Diana Vreeland"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 4,
+    "moderate": 20,
+    "longLasting": 8,
+    "eternal": 4,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 79.1667,
+    "summer": 20.8333,
+    "fall": 95.8333,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 54.1667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 13,
+    "moderate": 19,
+    "strong": 10,
+    "enormous": 6,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

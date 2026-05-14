@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Snoopy Fragrance Gold Snoopy Fragrance",
+  "brand": "Snoopy Fragrance",
+  "description": "Snoopy Fragrance Gold by Snoopy Fragrance is a Floral Fruity Gourmand fragrance for women. Top notes are Black Pepper, Lemon and Cedar; middle notes are Caramel, Peach and Heliotrope; base notes are Vanilla, Raspberry and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21841.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Black Pepper",
+      "Lemon",
+      "Cedar"
+    ],
+    "heartNotes": [
+      "Caramel",
+      "Peach",
+      "Heliotrope"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Raspberry",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Emper Stallion 53"
+    },
+    {
+      "name": "Acqua di Parma Acqua di Parma Colonia Pura"
+    },
+    {
+      "name": "Penhaligon's Artemisia"
+    },
+    {
+      "name": "Al-Rehab Choco Musk"
+    },
+    {
+      "name": "Creed Absolu Aventus"
+    },
+    {
+      "name": "Loewe Bittersweet Oud"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "Lumira Soleil Du Maroc Parfum"
+    },
+    {
+      "name": "Cartier Pasha de Cartier Parfum"
+    },
+    {
+      "name": "Loewe Iris Root"
+    },
+    {
+      "name": "Lumira Cuban Tobacco Parfum"
+    },
+    {
+      "name": "Prada Paradigme"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Dolce Violet",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Grey Vetiver Parfum",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

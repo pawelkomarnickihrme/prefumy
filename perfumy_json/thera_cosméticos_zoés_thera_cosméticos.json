@@ -1,0 +1,141 @@
+{
+  "perfumeName": "Zoés Thera Cosméticos",
+  "brand": "Thera Cosméticos",
+  "description": "Zoés by Thera Cosméticos is a Oriental Floral fragrance for women. Zoés was launched in 2019. The nose behind this fragrance is Mário Torri Neto. Top notes are Black Pepper, Litchi and Tangerine; middle notes are Rose, Orange Blossom and Iris; base notes are Vanilla, Patchouli and Sandalowood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.57273.jpg",
+  "rating": 3.44,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Black Pepper",
+      "Litchi",
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Orange Blossom",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Patchouli",
+      "Sandalowood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Estée Lauder Amber Ylang Ylang Parfum"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "d'Annam The Silk Road"
+    },
+    {
+      "name": "Amouage Love Tuberose"
+    },
+    {
+      "name": "Mugler Alien Goddess"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium"
+    },
+    {
+      "name": "Lalique Lalique White in Black"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    },
+    {
+      "name": "Holy Oud Holy Oud Expression"
+    },
+    {
+      "name": "In The Box Colônia Aventhis"
+    },
+    {
+      "name": "Argos Sacred Flame"
+    },
+    {
+      "name": "Mugler A*Men Fantasm"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Elion",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Glamour",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Bella",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Floratta in Blue",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Floratta in Gold",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Sofia",
+      "brand": "Thera Cosméticos"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Lady Emblem Elixir",
+      "brand": "Montblanc"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 25.0,
+    "summer": 25.0,
+    "fall": 75.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

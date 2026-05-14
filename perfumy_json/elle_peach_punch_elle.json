@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Peach Punch Elle",
+  "brand": "Elle",
+  "description": "Peach Punch by Elle is a Floral Fruity fragrance for women. Peach Punch was launched in 2019. Top notes are Tangerine, Watermelon and Pear; middle notes are Powdery Notes, Jasmine and Peach; base notes are Musk, Vanilla and Sandalwood. \"Freshen yourself up with this juicy and seriously fruity fragrance mist. Succulent peach notes blend together with tangy tangerine, powdery jasmine, and smooth vanilla to create a perfectly sweet and oh so refreshing scent for any occasion. Life’s never been peachier!\"",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90332.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Tangerine",
+      "Watermelon",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Powdery Notes",
+      "Jasmine",
+      "Peach"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Laverne Sense Forever"
+    },
+    {
+      "name": "Maison Tahité – Officine Creative Profumi Vanextasy"
+    },
+    {
+      "name": "Chanel Antaeus"
+    },
+    {
+      "name": "Une Nuit Nomade Chemin D'Amande"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male"
+    },
+    {
+      "name": "Ex Nihilo Atlas Fever"
+    },
+    {
+      "name": "Lush Sticky Dates"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "Memo Paris Italian Leather"
+    },
+    {
+      "name": "Montblanc Legend Spirit"
+    },
+    {
+      "name": "Régime des Fleurs Willows"
+    },
+    {
+      "name": "Prada Paradigme"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,117 @@
+{
+  "perfumeName": "BEBE LANSY LANSY",
+  "brand": "LANSY",
+  "description": "BEBE LANSY by LANSY is a Floral Fruity fragrance for women and men. BEBE LANSY was launched in 2022. Top notes are Orange, Red Fruits and Bergamot; middle notes are Heliotrope, Chamomile and Rose; base notes are Musk, Iris, Vanilla and White Peach.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73925.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Red Fruits",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Heliotrope",
+      "Chamomile",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Iris",
+      "Vanilla",
+      "White Peach"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bath & Body Works Waikiki Beach Coconut"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Zaharoff Sun-Kissed Island"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Vilhelm Parfumerie A Lilac a Day"
+    },
+    {
+      "name": "Carolina Herrera Good Girl Blush"
+    },
+    {
+      "name": "Louis Vuitton Myriad"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Parfums de Marly Herod"
+    },
+    {
+      "name": "PARIS CORNER Mehwish"
+    },
+    {
+      "name": "Juliette Has A Gun Juliette"
+    },
+    {
+      "name": "Room 1015 Love-O-Matic"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Petits et Mamans",
+      "brand": "Bvlgari"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

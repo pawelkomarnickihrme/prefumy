@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Безопасность Theme",
+  "brand": "Theme",
+  "description": "Безопасность by Theme is a Citrus Aromatic fragrance for women and men. Безопасность was launched in 2020. The nose behind this fragrance is Elena Razumova. Top notes are Litsea Cubeba and Lavender; middle notes are Watery Notes, Eucalyptus, Magnolia and Peony; base notes are Pine Tree, Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72762.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Litsea Cubeba",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Watery Notes",
+      "Eucalyptus",
+      "Magnolia",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Pine Tree",
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Louis Varel Extreme Rose"
+    },
+    {
+      "name": "Montblanc Legend"
+    },
+    {
+      "name": "Lattafa Perfumes Ajwaa"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "One Direction Our Moment"
+    },
+    {
+      "name": "MAISON ASRAR Muharib"
+    },
+    {
+      "name": "Alexandria Fragrances Hafez's Cigar"
+    },
+    {
+      "name": "Armaf Dubai Nights Umbra"
+    },
+    {
+      "name": "Henry Rose Jake's House"
+    },
+    {
+      "name": "Armaf Odyssey Go Mango"
+    },
+    {
+      "name": "Diptyque L'Ombre Dans L'Eau Eau de Toilette"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Monkey",
+      "brand": "RudRoss"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

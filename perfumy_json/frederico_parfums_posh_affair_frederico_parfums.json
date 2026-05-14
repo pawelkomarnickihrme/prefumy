@@ -1,0 +1,209 @@
+{
+  "perfumeName": "Posh Affair Frederico Parfums",
+  "brand": "Frederico Parfums",
+  "description": "Posh Affair by Frederico Parfums is a Chypre Floral fragrance for women and men. Posh Affair was launched in 2023. The nose behind this fragrance is Justin Frederico. Top notes are Aldehydes, Bergamot, Peach and Rose; middle notes are Ceylon Cinnamon and Guaiac Wood; base notes are Ambrettolide, Patchouli, Labdanum, Galbanum, Oakmoss, Vetiver and Orris. This perfume is the winner of 3 awards: Best of Scent, Ça Fleure Bon and 2023.This is a story of reds and greens never meant to be together, now they can’t be apart. Posh Affair is a sophisticated chypre fragrance—fruity red florals dancing the night away with powdery green moss and deep aromatic woods. A new love that’s both bitter and sweet - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93748.jpg",
+  "rating": 4.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Aldehydes",
+      "Bergamot",
+      "Peach",
+      "Rose"
+    ],
+    "heartNotes": [
+      "Ceylon Cinnamon",
+      "Guaiac Wood"
+    ],
+    "baseNotes": [
+      "Ambrettolide",
+      "Patchouli",
+      "Labdanum",
+      "Galbanum",
+      "Oakmoss",
+      "Vetiver",
+      "Orris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Acqua di Parma Osmanthus Eau de Parfum"
+    },
+    {
+      "name": "Snif Gentle Reminder"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Elie Saab Le Parfum in White"
+    },
+    {
+      "name": "Snif Hazel Split"
+    },
+    {
+      "name": "Bohoboco Coffee White Flowers"
+    },
+    {
+      "name": "Al Wataniah Khayaali"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Oud Satin Mood"
+    },
+    {
+      "name": "LR Pseudonym"
+    },
+    {
+      "name": "Elie Saab Le Parfum Royal"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum Reserve Privée"
+    },
+    {
+      "name": "Miguel Matos Electric Dreams"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lemon Basil Fizz",
+      "brand": "Frederico Parfums"
+    },
+    {
+      "name": "Parfum Ensoleillé",
+      "brand": "Frederico Parfums"
+    },
+    {
+      "name": "Blooming Amber",
+      "brand": "Frederico Parfums"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Maggie the Cat is Alive! I’m Alive!",
+      "brand": "Marissa Zappas"
+    },
+    {
+      "name": "Followed",
+      "brand": "Kerosene"
+    },
+    {
+      "name": "Tonka Cola",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Night Flower",
+      "brand": "Eris Parfums"
+    },
+    {
+      "name": "Incendo",
+      "brand": "La Curie"
+    },
+    {
+      "name": "Escapade Gourmande",
+      "brand": "Maison Mataha"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Empyreal",
+      "brand": "Navitus Parfums"
+    },
+    {
+      "name": "Gucci Guilty Absolute",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Chipmunk",
+      "brand": "Zoologist Perfumes"
+    },
+    {
+      "name": "Silky Woods",
+      "brand": "Goldfield & Banks Australia"
+    },
+    {
+      "name": "Slowdive",
+      "brand": "Hiram Green"
+    },
+    {
+      "name": "Gucci Guilty Absolute Pour Femme",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Madeleine",
+      "brand": "Masque Milano"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "21 50 Reverie",
+      "brand": "Victoria Beckham Beauty"
+    },
+    {
+      "name": "Mitsouko Eau de Parfum",
+      "brand": "Guerlain"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 66.6667,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "My final sample in the Frederico discovery experience. It is another that seemed to take me back to a vintage affair similar to PE. It could be the Aldehydes that always makes me feel like the fragrance has a gauzy quality. With the addition of the Orris it takes this fragrance to the 1920's dressing table of that darling actress who's sitting at her boudoir preparing to hit the speakeasy! As with other Frederico's this has nice sillage and great lasting power.",
+    "My final try of the current Frederico Parfums lineup, Posh Affair, a powdery, aldehydic, sharp floral blend with a lovely jasmine/orris center, flanked by resins (galbanum, labdanum), guaiac, and oakmoss. It’s somewhat fresh, opulent, and seems like it’s from an earlier era, a little feminine, but very well assembled, with just a bit of raw oakmoss, vetiver, and jasmine to keep it a bit wild, tempered by peach, albeit with a sort of funky quality to it that really makes it quite daring and unique. I find it quite powerful, overall, but I feel I would enjoy smelling it on someone else rather than me, and that it might suit someone else better, but it’s really a great sampling experience, as I reapplied it on my other wrist after letting it dry down for some hours on the first. The dry down is certainly a bit more easygoing, with the raw/funky aspect becoming more toned down over time. Posh Affair, like the rest of the house’s offerings, is parfum concentration, sold both via the house website and Perfumology. Its pricing is on the higher end, at $225 for 50ml (as is Silken Skin, vs. most of the house at $185), but the creativity, performance, and quality are very high. I’d certainly recommend sampling this via the discovery set. 7 out of 10",
+    "My final try of the current Frederico Parfums lineup, Posh Affair, a powdery, aldehydic, sharp floral blend with a lovely jasmine/orris center, flanked by resins (galbanum, labdanum), guaiac, and oakmoss. It’s somewhat fresh, opulent, and seems like it’s from an earlier era, a little feminine, but very well assembled, with just a bit of raw oakmoss, vetiver, and jasmine to keep it a bit wild, tempered by peach, albeit with a sort of funky quality to it that really makes it quite daring and unique. I find it quite powerful, overall, but I feel I would enjoy smelling it on someone else rather than me, and that it might suit someone else better, but it’s really a great sampling experience, as I reapplied it on my other wrist after letting it dry down for some hours on the first. The dry down is certainly a bit more easygoing, with the raw/funky aspect becoming more toned down over time. Posh Affair, like the rest of the house’s offerings, is parfum concentration, sold both via the house website and Perfumology. Its pricing is on the higher end, at $225 for 50ml (as is Silken Skin, vs. most of the house at $185), but the creativity, performance, and quality are very high. I’d certainly recommend sampling this via the discovery set. 7 out of 10"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "perfumeName": "Deen Orientica",
+  "brand": "Orientica",
+  "description": "Deen by Orientica is a Floral Woody Musk fragrance for women. Deen was launched in 2018. Top notes are Bergamot, Lemon and Grenadine; middle notes are Violet, Rose and Cedar; base notes are Musk, Woodsy Notes and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55909.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Grenadine"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Rose",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Woodsy Notes",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Louis Vuitton Matière Noire"
+    },
+    {
+      "name": "Zara Ancestral Papyrus"
+    },
+    {
+      "name": "Etat Libre d'Orange Tilda Swinton Like This"
+    },
+    {
+      "name": "Arabiyat Prestige Mahd Al Dhahab"
+    },
+    {
+      "name": "Kenzo Flower by Kenzo"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Initio Parfums Prives Blessed Baraka"
+    },
+    {
+      "name": "Juliette Has A Gun Musc Invisible"
+    },
+    {
+      "name": "Mancera Cedrat Boise"
+    },
+    {
+      "name": "Ralph Lauren Polo Blue"
+    },
+    {
+      "name": "Chloé Nomade Nuit d’Egypte"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Midnight Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Ma Dame Eau Fraiche",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Ma Dame Eau de Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Ma Dame Eau Fraiche Summer 2010",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Olympea",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

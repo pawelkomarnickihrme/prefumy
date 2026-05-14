@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Ocean Tansy Foras",
+  "brand": "Foras",
+  "description": "Ocean Tansy by Foras is a fragrance for women and men. Ocean Tansy was launched during the 2020's. The nose behind this fragrance is Alex Verier. Top notes are Sea Notes, Citruses and Mint; middle notes are Fruity Notes, Green Notes and Lavender; base notes are Woody Notes, Amber and Stone. Dip your toes in the cooling waters of the English Coastline. Dive in and create new memories and adventures. Scream in the waves. Run out onto sunlit shingle and dry off for the afternoon. Relaxing, calming, exciting and warming. A delicate blend of coastal plants, ocean water and warming citrus notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97308.jpg",
+  "rating": 4.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Sea Notes",
+      "Citruses",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Fruity Notes",
+      "Green Notes",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Amber",
+      "Stone"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lolita Lempicka LolitaLand"
+    },
+    {
+      "name": "Initio Parfums Prives Atomic Rose"
+    },
+    {
+      "name": "Mabelle O'Rama Lunar Dust"
+    },
+    {
+      "name": "Le Labo The Matcha 26"
+    },
+    {
+      "name": "Zara Sunkissed Banana"
+    },
+    {
+      "name": "French Connection UK Friction for Her"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "Demeter Fragrance This Is Not A Pipe"
+    },
+    {
+      "name": "Orientica Premium Melodie de Orientica"
+    },
+    {
+      "name": "Bath & Body Works Butterfly"
+    },
+    {
+      "name": "Amouage Overture Man"
+    },
+    {
+      "name": "Tom Ford Oud Voyager"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 66.6667,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Elixir Fratelli Diamanti",
+  "brand": "Fratelli Diamanti",
+  "description": "Elixir by Fratelli Diamanti is a Floral fragrance for women and men. Elixir was launched in 2021. The nose behind this fragrance is Angéline Leporini. Top notes are Licorice, Pink Pepper and Saffron; middle notes are Plum, Rose and Freesia; base notes are Cashmeran, Labdanum and Patchouli. “The only way to get rid of a temptation is to yield to it”, Oscar Wilde.The delight starts with liquorous notes blended with hints of pink pepper and saffron. The heart is addictive with a succulent red plum, honey rose and freesia. The syrupy labdanum, crunchy patchouli and rich cashmere will make you succumb to this intoxicating perfume.Don’t resist to temptation!",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76663.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Licorice",
+      "Pink Pepper",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Plum",
+      "Rose",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Cashmeran",
+      "Labdanum",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Francis Kurkdjian Aqua Media Cologne Forte"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "French Avenue Fierte"
+    },
+    {
+      "name": "Dior Poison Girl"
+    },
+    {
+      "name": "Demeter Fragrance Fuzzy Sweater"
+    },
+    {
+      "name": "PARIS CORNER Marshmallow Blush"
+    },
+    {
+      "name": "Memo Paris Marfa"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "By Corel Perfumes Dialma"
+    },
+    {
+      "name": "Banana Republic Tuberose Overdose"
+    },
+    {
+      "name": "Arabiyat Sugar Chocolate Ganache"
+    },
+    {
+      "name": "Lalique Lalique Le Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Bad Boy Cobalt Elixir",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

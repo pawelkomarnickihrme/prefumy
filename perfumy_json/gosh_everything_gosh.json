@@ -1,0 +1,148 @@
+{
+  "perfumeName": "Everything Gosh",
+  "brand": "Gosh",
+  "description": "Everything by Gosh is a Floral fragrance for women. Top notes are Bergamot, Amalfi Lemon, Mandarin Orange, Peach and Green Notes; middle notes are Floral Notes and Jasmine; base notes are Vetiver, Musk, Sandalwood, Virginia Cedar, Amber, Benzoin, Tonka Bean and Vanille.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.14353.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Amalfi Lemon",
+      "Mandarin Orange",
+      "Peach",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Musk",
+      "Sandalwood",
+      "Virginia Cedar",
+      "Amber",
+      "Benzoin",
+      "Tonka Bean",
+      "Vanille"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "FOMO Fraglover's Tea"
+    },
+    {
+      "name": "Louis Vuitton L’Immensité"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "MAISON ASRAR Oh Honey!"
+    },
+    {
+      "name": "Dossier Citrus Tea"
+    },
+    {
+      "name": "Hermès L’Ambre des Merveilles"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Tom Ford Neroli Portofino Parfum"
+    },
+    {
+      "name": "Sorce Sit for a Spell"
+    },
+    {
+      "name": "By Kilian Born to be Unforgettable"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Kayali Fragrances Yum Boujee Marshmallow | 81"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "J'ose",
+      "brand": "Eisenberg"
+    },
+    {
+      "name": "Yohji",
+      "brand": "Yohji Yamamoto"
+    },
+    {
+      "name": "Casanova",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Aventus for Her",
+      "brand": "Creed"
+    },
+    {
+      "name": "Desir de Nature",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Chyprissime",
+      "brand": "Mugler"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

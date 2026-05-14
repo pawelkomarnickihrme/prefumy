@@ -1,0 +1,211 @@
+{
+  "perfumeName": "Prestizs Dzintars",
+  "brand": "Dzintars",
+  "description": "Prestizs by Dzintars is a Floral fragrance for women. Prestizs was launched in 1982. The nose behind this fragrance is Antonina Vitkovskaya. Top notes are Ylang-Ylang, Bergamot, Lily-of-the-Valley and Cloves; middle notes are Vetiver, Coriander, Tuberose and Patchouli; base notes are Leather, Amber and Tobacco.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42320.jpg",
+  "rating": 4.43,
+  "ratingCount": 53,
+  "notes": {
+    "topNotes": [
+      "Ylang-Ylang",
+      "Bergamot",
+      "Lily-of-the-Valley",
+      "Cloves"
+    ],
+    "heartNotes": [
+      "Vetiver",
+      "Coriander",
+      "Tuberose",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Amber",
+      "Tobacco"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "The Merchant of Venice Venetian Jade"
+    },
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Arabiyat Prestige Nayel Her Majesty"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods"
+    },
+    {
+      "name": "Elizabeth Arden Green Tea"
+    },
+    {
+      "name": "Welton London Keemun Eau de Parfum"
+    },
+    {
+      "name": "Lush No Way To Say Goodbye"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "La Perla Possibilities"
+    },
+    {
+      "name": "Xerjoff Ceylon"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Paloma Picasso",
+      "brand": "Paloma Picasso"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Rīdzinieces noslēpums (Тайна Рижанки)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Aromatics Elixir",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Eden",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Mystere",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Patchouli Magique",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Miss Dior",
+      "brand": "Dior"
+    },
+    {
+      "name": "Шахразада - Shakhrazada",
+      "brand": "Алые Паруса (Alye Parusa)"
+    },
+    {
+      "name": "Ispahan",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Кузнецкий мост (Kuznetsky Most)",
+      "brand": "Новая Заря (The New Dawn)"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Sardoniks Sardonics 3",
+      "brand": "Novaa Zara The New Dawn"
+    },
+    {
+      "name": "Cabochard",
+      "brand": "Gres"
+    },
+    {
+      "name": "I Love Tango",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 6,
+    "longLasting": 7,
+    "eternal": 6,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 7,
+    "moreFemale": 0,
+    "unisex": 7,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 3,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 56.25,
+    "spring": 25.0,
+    "summer": 18.75,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 56.25,
+    "night": 75.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 6,
+    "strong": 13,
+    "enormous": 5,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

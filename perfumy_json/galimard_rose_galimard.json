@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Rose Galimard",
+  "brand": "Galimard",
+  "description": "Rose by Galimard is a fragrance for women and men. Rose was launched in 2021.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93331.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lolita Lempicka Star Dust Midnight Fragrance"
+    },
+    {
+      "name": "Juliette Has A Gun Mmmm..."
+    },
+    {
+      "name": "Frederic Malle En Passant"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Toilette Intense"
+    },
+    {
+      "name": "Les EAUX Primordiales Musk Superfluide"
+    },
+    {
+      "name": "Aerin Lilac Path"
+    },
+    {
+      "name": "Cartier La Panthere"
+    },
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "Zimaya INEKAS LUNA"
+    },
+    {
+      "name": "Byredo Oud Immortel"
+    },
+    {
+      "name": "Pana Dora Skadi"
+    },
+    {
+      "name": "Prada Paradigme"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

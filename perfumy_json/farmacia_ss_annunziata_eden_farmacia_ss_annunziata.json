@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Eden Farmacia SS. Annunziata",
+  "brand": "Farmacia SS. Annunziata",
+  "description": "Eden by Farmacia SS. Annunziata is a Floral Woody Musk fragrance for women and men. Eden was launched in 2017. Top notes are Grapefruit, Pink Pepper and Artemisia; middle notes are Jasmine, Magnolia and Fig; base notes are Fig Tree, Musk and Cashmeran.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46481.jpg",
+  "rating": 3.5,
+  "ratingCount": 26,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Pink Pepper",
+      "Artemisia"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Magnolia",
+      "Fig"
+    ],
+    "baseNotes": [
+      "Fig Tree",
+      "Musk",
+      "Cashmeran"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Kayali Fragrances Eden Sparkling Lychee | 39 Eau de Parfum"
+    },
+    {
+      "name": "Maison Alhambra Delilah"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Mancera Red Tobacco"
+    },
+    {
+      "name": "Tom Ford Tobacco Oud"
+    },
+    {
+      "name": "By Kilian Moonlight in Heaven"
+    },
+    {
+      "name": "Guerlain L’Homme Idéal"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "PARIS CORNER December Ambar"
+    },
+    {
+      "name": "Roja Dove Aoud Extraordinaire"
+    },
+    {
+      "name": "Davidoff Cool Water Intense"
+    },
+    {
+      "name": "Lalique Encre Noire A L'Extreme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Un Bois Vanille",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Virgin Island Water 2007",
+      "brand": "Creed"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Traversee du Bosphore",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Oajan",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Enchanted Forest",
+      "brand": "The Vagabond Prince"
+    },
+    {
+      "name": "Wulóng Chá",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Mojave Ghost",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Lune Feline",
+      "brand": "Atelier des Ors"
+    },
+    {
+      "name": "Every Storm a Serenade",
+      "brand": "Imaginary Authors"
+    },
+    {
+      "name": "Tonka Imperiale",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Issara",
+      "brand": "Parfums Dusita"
+    },
+    {
+      "name": "Verde di Persia",
+      "brand": "Farmacia SS. Annunziata"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Neo Eden",
+      "brand": "Thomas de Monaco"
+    },
+    {
+      "name": "L Arbre de la Connaissance",
+      "brand": "Jovoy Paris"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 12.5,
+    "spring": 87.5,
+    "summer": 37.5,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 4,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

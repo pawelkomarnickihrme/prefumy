@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Imperial Duae Atralia",
+  "brand": "Atralia",
+  "description": "Imperial Duae by Atralia is a Leather fragrance for women and men. Imperial Duae was launched in 2023. Top notes are Pine, Saffron and Nutmeg; middle notes are Vanilla, Patchouli and Hay; base notes are Leather and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100260.jpg",
+  "rating": 4.58,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Pine",
+      "Saffron",
+      "Nutmeg"
+    ],
+    "heartNotes": [
+      "Vanilla",
+      "Patchouli",
+      "Hay"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Fragrance World Star Men Nebula"
+    },
+    {
+      "name": "Vilhelm Parfumerie Mango Skin"
+    },
+    {
+      "name": "Afnan 9 PM Rebel"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Swiss Arabian Bakhoor Al Arais"
+    },
+    {
+      "name": "Elizabeth and James Nirvana Black"
+    },
+    {
+      "name": "Strangers Parfumerie Oliver"
+    },
+    {
+      "name": "Clive Christian Cosmos Flower"
+    },
+    {
+      "name": "Geoffrey Beene Grey Flannel"
+    },
+    {
+      "name": "Prada Luna Rossa Black"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Armaf Blue Sky"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Island",
+      "brand": "Khadlaj Perfumes"
+    },
+    {
+      "name": "Absolute Noir",
+      "brand": "Atralia"
+    },
+    {
+      "name": "Elixir",
+      "brand": "Atralia"
+    },
+    {
+      "name": "Shaghaf Oud Azraq",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Tonka Gold",
+      "brand": "Atralia"
+    },
+    {
+      "name": "Liquid Brun",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Rifaaqat",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Rayhaan Elixir",
+      "brand": "Rayhaan"
+    },
+    {
+      "name": "Khamrah Qahwa",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Hawas for Him",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Spectre Ghost",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Liam",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Amazonas Avalanche",
+      "brand": "Atralia"
+    },
+    {
+      "name": "Imperial Unus",
+      "brand": "Atralia"
+    },
+    {
+      "name": "Hercules",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Royal Taboo",
+      "brand": "Aromatix X French Avenue"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "MYSLF Le Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Odyssey Homme",
+      "brand": "Armaf"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Wild Leather",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Ferragamo Spicy Leather",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "Tuxedo",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 9,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 5,
+    "male": 4,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 5,
+    "excellentQuality": 5,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 90.0,
+    "spring": 70.0,
+    "summer": 30.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 70.0,
+    "night": 80.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 7,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Lavande Mury Paris",
+  "brand": "Mury Paris",
+  "description": "Lavande by Mury Paris is a Floral fragrance for women and men. Lavande was launched in 1920.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.43438.jpg",
+  "rating": 2.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Pinnace Noir"
+    },
+    {
+      "name": "Ariana Grande Wicked For Good – Elphaba Enchanted"
+    },
+    {
+      "name": "Toouch Creamy Tide"
+    },
+    {
+      "name": "Guerlain Shalimar Eau de Parfum"
+    },
+    {
+      "name": "Memo Paris African Leather"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Trussardi Primo"
+    },
+    {
+      "name": "Helan Fragranza Pandoro"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF L’Absolu"
+    },
+    {
+      "name": "Bentley Bentley for Men Intense"
+    },
+    {
+      "name": "Sorce Stuck on You"
+    },
+    {
+      "name": "Clean Whipped Cherry"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

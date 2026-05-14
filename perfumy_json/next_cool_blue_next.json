@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Cool Blue Next",
+  "brand": "Next",
+  "description": "Cool Blue by Next is a Citrus Aromatic fragrance for men. Top notes are Grapefruit and Bergamot; middle notes are Mandarin Orange and Ginger; base notes are Woody Notes and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42319.jpg",
+  "rating": 3.17,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Mandarin Orange",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chloé Jasminum Sambac"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Calvin Klein CK One Shock For Her"
+    },
+    {
+      "name": "Ariana Grande Thank U Next 2.0"
+    },
+    {
+      "name": "Zimaya Zahir Gold"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Afnan 9am pour Femme"
+    },
+    {
+      "name": "Lush Lord of Misrule Body Spray"
+    },
+    {
+      "name": "Clive Christian Matsukita"
+    },
+    {
+      "name": "Victoria's Secret Body by Victoria 2002"
+    },
+    {
+      "name": "Omnia Profumi Platino"
+    },
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 12.5,
+    "spring": 100.0,
+    "summer": 87.5,
+    "fall": 37.5,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 12.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,103 @@
+{
+  "perfumeName": "Floralia Iris Imperiale Borsari",
+  "brand": "Borsari",
+  "description": "Floralia Iris Imperiale by Borsari is a Floral Fruity fragrance for women. Floralia Iris Imperiale was launched in 2014. Top notes are Black Currant, Bergamot, Grapefruit and Peach; middle notes are Jasmine, Magnolia, Peony and Lemongrass; base notes are Musk, Sandalwood and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64233.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Black Currant",
+      "Bergamot",
+      "Grapefruit",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Magnolia",
+      "Peony",
+      "Lemongrass"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Thin Wild Mercury Zuma, 1975"
+    },
+    {
+      "name": "French Avenue Sweet Paradise"
+    },
+    {
+      "name": "Lattafa Perfumes Petra"
+    },
+    {
+      "name": "Dior Sauvage Rare Blend"
+    },
+    {
+      "name": "Jean Paul Gaultier Classique Xmas Limited Edition"
+    },
+    {
+      "name": "Tom Ford Santal Blush"
+    },
+    {
+      "name": "Chanel Chance Eau de Parfum"
+    },
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Candy"
+    },
+    {
+      "name": "Salvatore Ferragamo Uomo Salvatore Ferragamo"
+    },
+    {
+      "name": "Paris Hilton Iconic"
+    },
+    {
+      "name": "Maison Martin Margiela Matcha Meditation"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

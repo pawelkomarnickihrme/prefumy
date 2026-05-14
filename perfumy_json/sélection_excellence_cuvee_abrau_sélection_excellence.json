@@ -1,0 +1,195 @@
+{
+  "perfumeName": "Cuvee Abrau Sélection Excellence",
+  "brand": "Sélection Excellence",
+  "description": "Cuvee Abrau by Sélection Excellence is a Chypre fragrance for women and men. Top notes are Champagne and Bergamot; middle notes are Oakmoss and Hibiscus; base notes are Neroli, Patchouli and Fern.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.41524.jpg",
+  "rating": 3.88,
+  "ratingCount": 17,
+  "notes": {
+    "topNotes": [
+      "Champagne",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Oakmoss",
+      "Hibiscus"
+    ],
+    "baseNotes": [
+      "Neroli",
+      "Patchouli",
+      "Fern"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jo Malone London Ginger Biscuit Cologne (2023)"
+    },
+    {
+      "name": "Lush Cherryish"
+    },
+    {
+      "name": "Bath & Body Works Cereal Milk Soft Serve"
+    },
+    {
+      "name": "Camara Perfumes Velvet Candy"
+    },
+    {
+      "name": "The Merchant of Venice Venetian Jade"
+    },
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Arabiyat Prestige Nayel Her Majesty"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods"
+    },
+    {
+      "name": "Elizabeth Arden Green Tea"
+    },
+    {
+      "name": "Welton London Keemun Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "L'Eau par Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Chanel No 5 L'Eau",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Enchanted Forest",
+      "brand": "The Vagabond Prince"
+    },
+    {
+      "name": "La Tulipe",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Moonlight in Heaven",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Dia Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Ananda",
+      "brand": "M. Micallef"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Ubar",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Patchouli d'Or",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Lalique Le Parfum",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Comme des Garcons Series 2 Red: Sequoia",
+      "brand": "Comme des Garcons"
+    },
+    {
+      "name": "Bas de Soie",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "La Chasse aux Papillons",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Chanel N°5 Eau Premiere",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Traversee du Bosphore",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Jonquille de Nuit",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "French Lime Blossom",
+      "brand": "Jo Malone London"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Kenzo Jungle L Elephant",
+      "brand": "Kenzo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 40.0,
+    "spring": 60.0,
+    "summer": 60.0,
+    "fall": 80.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

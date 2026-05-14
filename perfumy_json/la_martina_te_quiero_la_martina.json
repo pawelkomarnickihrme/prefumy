@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Te Quiero La Martina",
+  "brand": "La Martina",
+  "description": "Te Quiero by La Martina is a Aromatic Aquatic fragrance for men. Te Quiero was launched in 2018. Top notes are Bergamot, Lavender and Nutmeg; middle notes are Orange Blossom, Amber and Patchouli; base notes are Musk, Vetiver and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52172.jpg",
+  "rating": 4.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lavender",
+      "Nutmeg"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Amber",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vetiver",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Avon Bart Simpson"
+    },
+    {
+      "name": "Jo Malone London Ginger Biscuit Cologne (2023)"
+    },
+    {
+      "name": "Lush Cherryish"
+    },
+    {
+      "name": "Bath & Body Works Cereal Milk Soft Serve"
+    },
+    {
+      "name": "Camara Perfumes Velvet Candy"
+    },
+    {
+      "name": "The Merchant of Venice Venetian Jade"
+    },
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Arabiyat Prestige Nayel Her Majesty"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Bad Boy",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 5,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 4,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

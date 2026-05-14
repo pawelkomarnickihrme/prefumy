@@ -1,0 +1,245 @@
+{
+  "perfumeName": "Avon Beautiful Butterfly Avon",
+  "brand": "Avon",
+  "description": "Avon Beautiful Butterfly by Avon is a Floral Fruity fragrance for women. Avon Beautiful Butterfly was launched in 2015. Top notes are Green Apple, Nectarine and Lemon; middle notes are Lily-of-the-Valley, Gardenia and Jasmine; base notes are Musk, Woodsy Notes and Madagascar Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.31284.jpg",
+  "rating": 3.35,
+  "ratingCount": 175,
+  "notes": {
+    "topNotes": [
+      "Green Apple",
+      "Nectarine",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Gardenia",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Woodsy Notes",
+      "Madagascar Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff Torino24"
+    },
+    {
+      "name": "Amouage Jubilation 40 Man"
+    },
+    {
+      "name": "Le Labo Rose 31"
+    },
+    {
+      "name": "Maison Mataha Escapade Gourmande"
+    },
+    {
+      "name": "Serge Lutens Sa Majeste la Rose"
+    },
+    {
+      "name": "Roja Dove Elysium Noir"
+    },
+    {
+      "name": "Nasomatto Blamage"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Avon Today Tomorrow Always Radiance"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Floraïku One Umbrella for Two"
+    },
+    {
+      "name": "Geparlys Parfums Bleu Royal"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Today",
+      "brand": "Avon"
+    },
+    {
+      "name": "Incandessence",
+      "brand": "Avon"
+    },
+    {
+      "name": "Attraction",
+      "brand": "Avon"
+    },
+    {
+      "name": "Femme",
+      "brand": "Avon"
+    },
+    {
+      "name": "Perceive",
+      "brand": "Avon"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Cherish",
+      "brand": "Avon"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Premiere Luxe",
+      "brand": "Avon"
+    },
+    {
+      "name": "Little Black Dress",
+      "brand": "Avon"
+    },
+    {
+      "name": "Tomorrow",
+      "brand": "Avon"
+    },
+    {
+      "name": "Avon Luck for Her",
+      "brand": "Avon"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Rare Pearls",
+      "brand": "Avon"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Fleur",
+      "brand": "Avon"
+    },
+    {
+      "name": "Avon Sensuelle",
+      "brand": "Avon"
+    },
+    {
+      "name": "In Bloom",
+      "brand": "Avon"
+    },
+    {
+      "name": "Premiere Luxe Oud for Her",
+      "brand": "Avon"
+    },
+    {
+      "name": "Always",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Incanto Shine",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "Pure Grace Summer Surf",
+      "brand": "Philosophy"
+    },
+    {
+      "name": "Amorous Intense",
+      "brand": "Navitus Parfums"
+    },
+    {
+      "name": "Urban Seduction Blue",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Perceive Silk",
+      "brand": "Avon"
+    },
+    {
+      "name": "Flower by Kenzo Summer Fragrance 2006",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Gucci Bamboo",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Miu Miu L Eau Bleue",
+      "brand": "Miu Miu"
+    },
+    {
+      "name": "Dream",
+      "brand": "Symetrie"
+    },
+    {
+      "name": "Pretty Butterfly",
+      "brand": "Betty Barclay"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 10,
+    "weak": 15,
+    "moderate": 27,
+    "longLasting": 8,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 8,
+    "moreFemale": 3,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 4,
+    "goodQuality": 5,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 9.87654,
+    "spring": 76.5432,
+    "summer": 74.0741,
+    "fall": 9.87654,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 3.7037,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 24,
+    "moderate": 28,
+    "strong": 8,
+    "enormous": 6,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Why so many dislikes. Its fresh floral, bright scent.",
+    "Incanto by F bottle!!!???",
+    "i mostly wear it at the gym, has an obvious chemical feel to it",
+    "Definitly fresh & zingy . Aqua di gio ish . Or ck one i get a hint of . It is nice - pleasant - and has a cool icy edge .. definitly apple - lilly of the valley - vanilla - and some citrus . It Is also quite strong at first - then mellows out nicely . 8/10 - great lasting traits too - 9/10",
+    "I wouldn't call this perfume \"delicate\"... It kind of stings my nose. It's more citrusy than flowery. Don't spray too much of it and it's ok. It's a nice fragrance for spring/summer.",
+    "I'm collecting items with butterfly and dragon fly theme in our holiday home. Tested this scent: beautiful bottle and color, and I like the fresh, early summer feelings it brings. Unfortunately, this is one of those scents that has poor longevity..( there should be a law against it!) With a bit more quality, Beautiful Butterfly would be a perfect spring and summer scent. A perfume should always last longer than one hour, and other people near you should be able to smell it.",
+    "A sparkling white floral fragrance! I can smell lily of the valey, juicy green apple and nectarine. Fresh and tasty. I do recommend, especially for summer.",
+    "Very delicate, fruity/soapy fragrance. One more non-disturbing Avon production, perfect for holiday or a weekend in the countryside. Slightly fruity with noticable lily-of-the-valley. As is usually the case with Avon, the musky base note eventually ruins the fresh and airy image of the perfume. I'd advise it for someone who is just beginning her journey into the world of perfumes and does not want to risk too much money.",
+    "I'm collecting items with butterfly and dragon fly theme in our holiday home. Tested this scent: beautiful bottle and color, and I like the fresh, early summer feelings it brings. Unfortunately, this is one of those scents that has poor longevity..( there should be a law against it!) With a bit more quality, Beautiful Butterfly would be a perfect spring and summer scent. A perfume should always last longer than one hour, and other people near you should be able to smell it.",
+    "A sparkling white floral fragrance! I can smell lily of the valey, juicy green apple and nectarine. Fresh and tasty. I do recommend, especially for summer.",
+    "Why so many dislikes. Its fresh floral, bright scent."
+  ]
+}

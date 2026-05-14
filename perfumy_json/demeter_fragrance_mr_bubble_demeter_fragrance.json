@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Mr. Bubble Demeter Fragrance",
+  "brand": "Demeter Fragrance",
+  "description": "Mr. Bubble by Demeter Fragrance is a Floral Fruity fragrance for women and men. Mr. Bubble was launched in 2015. Top notes are Banana, Coconut and Peach; middle notes are Rose and Jasmine; base notes are Powdery Notes, Vanilla and Raspberry.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.31390.jpg",
+  "rating": 4.3,
+  "ratingCount": 44,
+  "notes": {
+    "topNotes": [
+      "Banana",
+      "Coconut",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Powdery Notes",
+      "Vanilla",
+      "Raspberry"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jorum Studio Healing Berry"
+    },
+    {
+      "name": "Pierre Guillaume Paris L'Eau Guerriere 20"
+    },
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez for Him Bleu Noir"
+    },
+    {
+      "name": "Nest Balinese Coconut Perfume Oil"
+    },
+    {
+      "name": "Rouge Bunny Rouge Embers"
+    },
+    {
+      "name": "Atelier Cologne Cedrat Enivrant"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Aramis Aramis"
+    },
+    {
+      "name": "James Heeley Cardinal"
+    },
+    {
+      "name": "Rabanne 1 Million"
+    },
+    {
+      "name": "Marie Jeanne ローズ シソ (Rose Shiso)"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Vanille Banane",
+      "brand": "Comptoir Sud Pacifique"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Choco Musk",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Mon Paris",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Pure Honey",
+      "brand": "Kim Kardashian"
+    },
+    {
+      "name": "La Chasse aux Papillons",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "At the Beach",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Marc Jacobs",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Couture Couture",
+      "brand": "Juicy Couture"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Peaches Crave Ultraviolet",
+      "brand": "Arcana Craves"
+    },
+    {
+      "name": "Lolli Unicorn",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "English Rose",
+      "brand": "Yardley"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 4,
+    "moderate": 8,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 3,
+    "unisex": 7,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 7,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 22.2222,
+    "spring": 77.7778,
+    "summer": 83.3333,
+    "fall": 27.7778,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 16.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 11,
+    "strong": 2,
+    "enormous": 5,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,121 @@
+{
+  "perfumeName": "I Love Exotic Dzintars",
+  "brand": "Dzintars",
+  "description": "I Love Exotic by Dzintars is a Floral Fruity fragrance for women. I Love Exotic was launched in 2007.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20241.jpg",
+  "rating": 3.33,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Angelos Créations Olfactives Tabac Libre"
+    },
+    {
+      "name": "Fragrance World Venti Sublime"
+    },
+    {
+      "name": "French Avenue Spectre Ghost"
+    },
+    {
+      "name": "Coach Coach Dreams Moonlight"
+    },
+    {
+      "name": "Bath & Body Works Dark Kiss"
+    },
+    {
+      "name": "Creed Love in White 2024"
+    },
+    {
+      "name": "Creed Eladaria"
+    },
+    {
+      "name": "Xerjoff Tony Iommi Monkey Special"
+    },
+    {
+      "name": "Yves Saint Laurent Y Le Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Dynasty"
+    },
+    {
+      "name": "Armaf Odyssey Tyrant Special Edition"
+    },
+    {
+      "name": "Ariana Grande Wicked For Good – Glinda Bubbly Pink"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bonbon",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "I Love Dancing",
+      "brand": "Dzintars"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bis Bis",
+      "brand": "Dzintars"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 42.8571,
+    "spring": 57.1429,
+    "summer": 85.7143,
+    "fall": 42.8571,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 42.8571,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

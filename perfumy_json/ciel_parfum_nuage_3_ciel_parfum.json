@@ -1,0 +1,133 @@
+{
+  "perfumeName": "Nuage № 3 CIEL Parfum",
+  "brand": "CIEL Parfum",
+  "description": "Nuage № 3 by CIEL Parfum is a Chypre fragrance for women. Top notes are Green Notes, Bergamot, Mandarin Orange and Peach; middle notes are Peony, Violet Leaf and Sea Notes; base notes are Sandalwood, Cedar, Patchouli and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34116.jpg",
+  "rating": 2.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Green Notes",
+      "Bergamot",
+      "Mandarin Orange",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Peony",
+      "Violet Leaf",
+      "Sea Notes"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cedar",
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Couvent Maison de Parfum Kythnos"
+    },
+    {
+      "name": "Zimaya Sharaf Blend"
+    },
+    {
+      "name": "Killer Oud Midnight Ecstasy"
+    },
+    {
+      "name": "Floraïku Sand and Skin"
+    },
+    {
+      "name": "Lattafa Perfumes Ishq Al Shuyukh Silver"
+    },
+    {
+      "name": "Francesca Bianchi The Dark Side"
+    },
+    {
+      "name": "Rasasi Shuhrah Elixir"
+    },
+    {
+      "name": "Jorum Studio Gorseland"
+    },
+    {
+      "name": "Jousset Parfums Accident À La Vanille"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '39"
+    },
+    {
+      "name": "Mind Games Opera Mate"
+    },
+    {
+      "name": "MDCI Parfums Cio Cio San"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "La Belle de Russie",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Narciso Eau de Toilette",
+      "brand": "Narciso Rodriguez"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Cerruti 1881 Lumieres d Ete",
+      "brand": "Cerruti"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

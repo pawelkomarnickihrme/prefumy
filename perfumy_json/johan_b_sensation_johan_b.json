@@ -1,0 +1,211 @@
+{
+  "perfumeName": "Sensation Johan B",
+  "brand": "Johan B",
+  "description": "Sensation by Johan B is a Floral Woody Musk fragrance for women. Top notes are Grapefruit, Mandarin Orange and Lemon; middle notes are Orange Blossom, Lily-of-the-Valley and Jasmine; base notes are Amber, Moss, Patchouli, Tonka Bean, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22122.jpg",
+  "rating": 4.12,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Mandarin Orange",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Lily-of-the-Valley",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Moss",
+      "Patchouli",
+      "Tonka Bean",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Miller Harris Oud Éclat"
+    },
+    {
+      "name": "Frederic Malle L'Eau d'Hiver"
+    },
+    {
+      "name": "Dior Miss Dior Parfum (2024)"
+    },
+    {
+      "name": "19-69 Miami Blue"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Shaikh Mohd Saeed Wadi Al Muluk Silver Elixir"
+    },
+    {
+      "name": "Dior Dior Homme Parfum 2025"
+    },
+    {
+      "name": "Régime des Fleurs Chloë Sevigny Little Flower"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Zoologist Perfumes Tyrannosaurus Rex"
+    },
+    {
+      "name": "Moschino Toy 2"
+    },
+    {
+      "name": "Francesca Bianchi Luxe Calme Volupte"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Zen",
+      "brand": "Shiseido"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Insolence Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Interlude Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Illusions Noires Si Lolita Eau de Minuit",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Pink Coral",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Derby Club House Belmont",
+      "brand": "Armaf"
+    },
+    {
+      "name": "White Musk",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Epic Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Quelques Fleurs Royale",
+      "brand": "Houbigant"
+    },
+    {
+      "name": "Bois Farine",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Mandragore",
+      "brand": "Goutal"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Honey Aoud",
+      "brand": "Montale"
+    },
+    {
+      "name": "Club de Nuit Woman",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Wisal Al Ahaba",
+      "brand": "Ard Al Zaafaran"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Love Story",
+      "brand": "Chloe"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Chloe Parfums Chloe",
+      "brand": "Chloe"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 5,
+    "eternal": 3,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 83.3333,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 2,
+    "strong": 3,
+    "enormous": 5,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

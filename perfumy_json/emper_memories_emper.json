@@ -1,0 +1,238 @@
+{
+  "perfumeName": "Memories Emper",
+  "brand": "Emper",
+  "description": "Memories by Emper is a Floral Green fragrance for women. Top notes are Apple, Green Leaves, Currant buds and Bergamot; middle notes are White Flowers, Tuberose, Honeysuckle and Rose; base notes are Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22139.jpg",
+  "rating": 3.78,
+  "ratingCount": 51,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Green Leaves",
+      "Currant buds",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "White Flowers",
+      "Tuberose",
+      "Honeysuckle",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Arabiyat Prestige Nyla"
+    },
+    {
+      "name": "Atelier des Ors Novae Vanilla"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba Wood Intense"
+    },
+    {
+      "name": "Memo Paris Abu Dhabi"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Maison Alhambra Sceptre Malachite"
+    },
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Kayali Fragrances Eden Sparkling Lychee | 39 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Omnia Crystalline",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Le Parfum",
+      "brand": "Elie Saab"
+    },
+    {
+      "name": "Eau des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Jasmin Noir",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "La Panthere",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Perles De Lalique",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Chance Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Midnight Poison",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Impossible Bouquet Olene",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Olene Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Red",
+      "brand": "Bill Blass"
+    },
+    {
+      "name": "Sophie Matisse Art Edition Good Girl Gone Bad Splash of Neroli",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Blauer Boston 1936 For Her",
+      "brand": "Blauer"
+    },
+    {
+      "name": "Belara",
+      "brand": "Mary Kay"
+    },
+    {
+      "name": "Chifon",
+      "brand": "Emper"
+    },
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 7,
+    "moderate": 13,
+    "longLasting": 7,
+    "eternal": 3,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 12,
+    "moreFemale": 2,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 4,
+    "excellentQuality": 8,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 15.7895,
+    "spring": 100.0,
+    "summer": 63.1579,
+    "fall": 47.3684,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 94.7368,
+    "night": 21.0526,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 10,
+    "moderate": 19,
+    "strong": 11,
+    "enormous": 8,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "This was so unexpected! Bought it second hand for absolutely nothing, got 75 ml of a very fine Pure Poison dupe! Sweet florals, airy, a bit more watery and green than Pure Poison. Lovely!",
+    "this is probably the most unique scent i have ever had! even though the notes screams green, fresh, citrus-y floral, but what i actually got the most is the apple fused with.. coffee 😀 that's not bad at all though! it is spicy and mature on my skin, and the beginning was VERY strong, i cough most of the time when spraying this lol I don't know if there's any differences in the smell of the ones in travel size (which is the one i have) with the one in full size but, i feel like it wasn't supposed to smell like this 😅 but it's unique nevertheless! i like to use this when the weather is cold or when i'm attending a formal event, the warm spice and the fruitiness from the apple really fill the whole room when you wear this! It's special <3 8/10 🍏🫚",
+    "Lovely perfume. The mid/dry down has a similar vibe to Crystal Noir with that laundry/ detergent touch. I had to double check the base notes for both perfumes as I thought I was going out of it! But both essentially the same base notes, although the sandalwood shines more in Memories. The opening in Memories is apple-y and the florals adds a touch of sweetness, whereas Crystal Noir has a coconut/peppery/spicy feel. Similar vibes - take Crystal Noir and take away the pepper note, swap the fruits and douse it in sandalwood!",
+    "It’s really a lovely scent. A bit sharp in the beginning but settles down really lovely. Lasts a good while and is a compliment magnet. The packaging is really nice",
+    "I have just got it today in the deo spray form to test it . The beautiful packaging and bottle caught my eye . At first it's too sharply green but it settles down quickly into soft tuberose & white flowers , very light and not offensive fragrance that smells like something really familiar to me ...In fact it's nothing special at all , but just a good smell for a casual day . The price is okay for such a smell ...but honestly I can get something much distinguished for less price ....",
+    "Lovely perfume. The mid/dry down has a similar vibe to Crystal Noir with that laundry/ detergent touch. I had to double check the base notes for both perfumes as I thought I was going out of it! But both essentially the same base notes, although the sandalwood shines more in Memories. The opening in Memories is apple-y and the florals adds a touch of sweetness, whereas Crystal Noir has a coconut/peppery/spicy feel. Similar vibes - take Crystal Noir and take away the pepper note, swap the fruits and douse it in sandalwood!",
+    "this is probably the most unique scent i have ever had! even though the notes screams green, fresh, citrus-y floral, but what i actually got the most is the apple fused with.. coffee 😀 that's not bad at all though! it is spicy and mature on my skin, and the beginning was VERY strong, i cough most of the time when spraying this lol I don't know if there's any differences in the smell of the ones in travel size (which is the one i have) with the one in full size but, i feel like it wasn't supposed to smell like this 😅 but it's unique nevertheless! i like to use this when the weather is cold or when i'm attending a formal event, the warm spice and the fruitiness from the apple really fill the whole room when you wear this! It's special <3 8/10 🍏🫚"
+  ]
+}

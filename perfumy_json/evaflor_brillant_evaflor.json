@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Brillant Evaflor",
+  "brand": "Evaflor",
+  "description": "Brillant by Evaflor is a Oriental Fougere fragrance for men. Top notes are Bergamot, Lemon, Lavender and Clary Sage; middle notes are Labdanum, Geranium and Leather; base notes are Patchouli, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22231.jpg",
+  "rating": 4.15,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Lavender",
+      "Clary Sage"
+    ],
+    "heartNotes": [
+      "Labdanum",
+      "Geranium",
+      "Leather"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Brioni Brioni Eau de Parfum Intense"
+    },
+    {
+      "name": "Donna Karan Cashmere & Palo Santo"
+    },
+    {
+      "name": "Maison Mataha Printemps Blanc"
+    },
+    {
+      "name": "Jacques Bogart One Man Show Oud Edition"
+    },
+    {
+      "name": "Adi Ale Van My Judgement Day - Elixirul Vecerniei"
+    },
+    {
+      "name": "La Rive Metaphor"
+    },
+    {
+      "name": "Cacharel Eden"
+    },
+    {
+      "name": "Prada Prada L'Homme Intense"
+    },
+    {
+      "name": "Dior Sauvage"
+    },
+    {
+      "name": "Mugler Angel"
+    },
+    {
+      "name": "Orebella Eternal Roots"
+    },
+    {
+      "name": "Fragrance du Bois Parisian"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Zino Davidoff",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Lomani pour Homme",
+      "brand": "Lomani"
+    },
+    {
+      "name": "Bogart Pour Homme",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Bogart",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Lapidus Pour Homme",
+      "brand": "Ted Lapidus"
+    },
+    {
+      "name": "Original",
+      "brand": "Denim"
+    },
+    {
+      "name": "L'Instant de Guerlain pour Homme",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "One Man Show",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Cobra",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "Royale",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Grey Flannel",
+      "brand": "Geoffrey Beene"
+    },
+    {
+      "name": "Habit Rouge Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Aramis",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Twice Pour Homme",
+      "brand": "Iceberg"
+    },
+    {
+      "name": "Burberry Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "One Man Show Oud Edition",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Double Whisky",
+      "brand": "Evaflor"
+    },
+    {
+      "name": "Quorum",
+      "brand": "Antonio Puig"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Tuscany Per Uomo",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Original",
+      "brand": "Denim"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 4,
+    "longLasting": 3,
+    "eternal": 4,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 8,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 71.4286,
+    "spring": 71.4286,
+    "summer": 57.1429,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 85.7143,
+    "night": 71.4286,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 7,
+    "strong": 7,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

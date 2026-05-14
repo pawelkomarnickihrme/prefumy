@@ -1,0 +1,106 @@
+{
+  "perfumeName": "Flor Negra Eau de Attraction Refan",
+  "brand": "Refan",
+  "description": "Flor Negra Eau de Attraction by Refan is a fragrance for men. Top notes are Bergamot and Grapefruit; middle notes are Beeswax and Gardenia; base notes are Cedar and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21885.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Beeswax",
+      "Gardenia"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Akro Smile"
+    },
+    {
+      "name": "Moschino Uomo?"
+    },
+    {
+      "name": "Penhaligon's Luna"
+    },
+    {
+      "name": "The Dua Brand The Gourmand Lounge"
+    },
+    {
+      "name": "Plume Impression Onda d'Oro"
+    },
+    {
+      "name": "Versace Versace Pour Homme"
+    },
+    {
+      "name": "Comme des Garcons Monocle Scent Five: Syros"
+    },
+    {
+      "name": "The Saltworks Company Cherry Oakee"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Khadlaj Perfumes Cream Velvet"
+    },
+    {
+      "name": "Ard Al Zaafaran Al Dirgham Special Edition"
+    },
+    {
+      "name": "Theodoros Kalotinis Coffee Addict"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

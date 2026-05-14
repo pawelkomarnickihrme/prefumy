@@ -1,0 +1,105 @@
+{
+  "perfumeName": "Istanbul Muschieri",
+  "brand": "Muschieri",
+  "description": "Istanbul by Muschieri is a Woody Spicy fragrance for women and men. Istanbul was launched during the 2020's. Top note is Black Pepper; middle note is Agarwood; base notes are Patchouli and Oakmoss. Immerse yourself in the millennial culture of Istanbul. Over the centuries emperors and conquerors have desired it, the cradle of multiethnic cultures and a land between the Eastern and Western worlds. With this fragrance we have delved into its olfactory tradition, which has seen crowned emperors, sultans and princes. A unique journey through the scents of this land.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101652.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Black Pepper"
+    ],
+    "heartNotes": [
+      "Agarwood"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bvlgari Tygar"
+    },
+    {
+      "name": "Maison Alhambra Dark Aoud"
+    },
+    {
+      "name": "Bath & Body Works Winter Candy Apple"
+    },
+    {
+      "name": "Lush We Believe in Glinda"
+    },
+    {
+      "name": "Lattafa Perfumes Eternal Oud"
+    },
+    {
+      "name": "Bvlgari Pour Homme Eau De Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Atheeri"
+    },
+    {
+      "name": "Profumum Roma Acqua Viva"
+    },
+    {
+      "name": "Lush Lust"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Elixir"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Sospiro Perfumes Vibrato"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Dear Jasmine Sabon",
+  "brand": "Sabon",
+  "description": "Dear Jasmine by Sabon is a Floral fragrance for women and men. Dear Jasmine was launched in 2016. Top note is Orange Blossom; middle note is Jasmine; base notes are Cedar and Honey.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42461.jpg",
+  "rating": 3.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom"
+    ],
+    "heartNotes": [
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Honey"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Miu Miu Miutine"
+    },
+    {
+      "name": "Maison Martin Margiela Jazz Club"
+    },
+    {
+      "name": "Aromatix X French Avenue X Xandal"
+    },
+    {
+      "name": "Tom Ford Black Orchid Reserve"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    },
+    {
+      "name": "Louis Vuitton L’Immensité"
+    },
+    {
+      "name": "Maison Martin Margiela Coffee Break"
+    },
+    {
+      "name": "Arabiyat Prestige Mahd Al Dhahab"
+    },
+    {
+      "name": "Britney Spears Electric Fantasy"
+    },
+    {
+      "name": "Atkinsons Mint & Tonic"
+    },
+    {
+      "name": "Masaki Matsushima Masaki Shiro"
+    },
+    {
+      "name": "Orto Parisi Boccanera"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Carolina Herrera by Carolina Herrera",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

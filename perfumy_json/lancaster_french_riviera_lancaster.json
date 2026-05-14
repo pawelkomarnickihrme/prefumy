@@ -1,0 +1,215 @@
+{
+  "perfumeName": "French Riviera Lancaster",
+  "brand": "Lancaster",
+  "description": "French Riviera by Lancaster is a Floral fragrance for women. French Riviera was launched in 2019. Top notes are Neroli and Bergamot; middle notes are Orange Blossom, Magnolia and Heliotrope; base notes are White Musk and Woodsy Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.54156.jpg",
+  "rating": 3.95,
+  "ratingCount": 22,
+  "notes": {
+    "topNotes": [
+      "Neroli",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Magnolia",
+      "Heliotrope"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Woodsy Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Patek Maison Merakái Passion"
+    },
+    {
+      "name": "Phlur Strawberry Letter"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Ellis Brooklyn Guava Granita"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Extreme"
+    },
+    {
+      "name": "Ralph Lauren Polo Blue Parfum"
+    },
+    {
+      "name": "Prin Burmite Honey"
+    },
+    {
+      "name": "Mancera French Riviera"
+    },
+    {
+      "name": "Byredo Alto Astral"
+    },
+    {
+      "name": "Tom Ford Oud Wood"
+    },
+    {
+      "name": "Miller Harris L'Air de Rien"
+    },
+    {
+      "name": "Britney Spears Fantasy"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Pure Musc For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Joop! Le Bain",
+      "brand": "Joop!"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Ô de Lancôme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Chance Eau Fraiche",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "1881",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Roberto Cavalli Eau de Parfum",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Maroussia",
+      "brand": "Slava Zaitsev"
+    },
+    {
+      "name": "Eau Belle D'Azzaro",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Sun",
+      "brand": "Jil Sander"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Agua de Colonia",
+      "brand": "Nenuco"
+    },
+    {
+      "name": "She Wood Golden Light Wood",
+      "brand": "DSQUARED2"
+    },
+    {
+      "name": "Cologne Precieuse",
+      "brand": "La Manufacture"
+    },
+    {
+      "name": "Pur Desir de Fleur d Oranger",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Prodigieux Le Parfum",
+      "brand": "Nuxe"
+    },
+    {
+      "name": "Matin Blanc",
+      "brand": "Yves Rocher"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 5,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 26.6667,
+    "spring": 40.0,
+    "summer": 100.0,
+    "fall": 33.3333,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

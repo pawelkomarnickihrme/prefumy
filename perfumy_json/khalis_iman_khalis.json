@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Iman Khalis",
+  "brand": "Khalis",
+  "description": "Iman by Khalis is a Floral Fruity Gourmand fragrance for women. Top note is Sweet Orange; middle notes are White Musk and Wild Strawberry; base notes are Vanilla and Floral Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34334.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Sweet Orange"
+    ],
+    "heartNotes": [
+      "White Musk",
+      "Wild Strawberry"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Floral Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Comptoir Sud Pacifique Musc Cristal"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "House of BŌ Casa Blanca"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Dries Van Noten Soie Malaquais"
+    },
+    {
+      "name": "Byredo Seven Veils"
+    },
+    {
+      "name": "DedCool Red Dakota"
+    },
+    {
+      "name": "Aramis New West for Her"
+    },
+    {
+      "name": "Giorgio Armani My Way"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Candy"
+    },
+    {
+      "name": "Chanel Gardénia Eau de Parfum"
+    },
+    {
+      "name": "Milton Lloyd Spirit of Heaven"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

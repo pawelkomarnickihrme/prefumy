@@ -1,0 +1,151 @@
+{
+  "perfumeName": "GOAT Palm Beach Beauté",
+  "brand": "Palm Beach Beauté",
+  "description": "GOAT by Palm Beach Beauté is a fragrance for women. Top notes are Strawberry, Tangerine and Freesia; middle notes are Raspberry, Jasmine and Rose; base notes are Woody Notes, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.85829.jpg",
+  "rating": 2.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Strawberry",
+      "Tangerine",
+      "Freesia"
+    ],
+    "heartNotes": [
+      "Raspberry",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Diptyque L'Eau Papier"
+    },
+    {
+      "name": "Abercrombie & Fitch First Instinct Blue"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Maison Alhambra Tonic Ice"
+    },
+    {
+      "name": "Snif Gentle Reminder"
+    },
+    {
+      "name": "Al-Rehab Choco Musk"
+    },
+    {
+      "name": "Atelier des Ors Novae Vanilla"
+    },
+    {
+      "name": "Creed Centaurus"
+    },
+    {
+      "name": "Laboratorio Olfattivo Vanagloria"
+    },
+    {
+      "name": "Parfums de Marly Valero"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Parfum"
+    },
+    {
+      "name": "Fragrance World Irish Coffee"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Messi Eau de Parfum",
+      "brand": "Messi"
+    },
+    {
+      "name": "CR7 Discover",
+      "brand": "Cristiano Ronaldo"
+    },
+    {
+      "name": "CR7 Play It Cool",
+      "brand": "Cristiano Ronaldo"
+    },
+    {
+      "name": "CR7",
+      "brand": "Cristiano Ronaldo"
+    },
+    {
+      "name": "CR7 Game On",
+      "brand": "Cristiano Ronaldo"
+    },
+    {
+      "name": "Whatever It Takes Kanye West",
+      "brand": "Apple Beauty"
+    },
+    {
+      "name": "Real Madrid EDT",
+      "brand": "Air Val International"
+    },
+    {
+      "name": "VPA",
+      "brand": "Pisello Parfum"
+    },
+    {
+      "name": "Messi Platinum",
+      "brand": "Messi"
+    },
+    {
+      "name": "FC Barcelona",
+      "brand": "FC Barcelona"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

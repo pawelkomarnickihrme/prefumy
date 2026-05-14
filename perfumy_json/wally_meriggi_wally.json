@@ -1,0 +1,198 @@
+{
+  "perfumeName": "Meriggi Wally",
+  "brand": "Wally",
+  "description": "Meriggi by Wally is a Floral Fruity fragrance for women and men. Top notes are Lilac, Jasmine, Gardenia, Rose, Geranium, Mandarin Orange, Lime and Grapefruit; middle notes are Black Currant Blossom, Basil, Pineapple, White Peach, Seaweed, Melon, Violet Leaf, Galbanum and Cloves; base notes are Star Anise, Cedar, Sandalwood, White Musk and Malt.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.44987.jpg",
+  "rating": 4.5,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Lilac",
+      "Jasmine",
+      "Gardenia",
+      "Rose",
+      "Geranium",
+      "Mandarin Orange",
+      "Lime",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Black Currant Blossom",
+      "Basil",
+      "Pineapple",
+      "White Peach",
+      "Seaweed",
+      "Melon",
+      "Violet Leaf",
+      "Galbanum",
+      "Cloves"
+    ],
+    "baseNotes": [
+      "Star Anise",
+      "Cedar",
+      "Sandalwood",
+      "White Musk",
+      "Malt"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    },
+    {
+      "name": "Givenchy Irresistible Givenchy"
+    },
+    {
+      "name": "Michael Malul London Zest+Vetiver"
+    },
+    {
+      "name": "Rare Beauty Rare"
+    },
+    {
+      "name": "Le Chameau Arabia Al Oud"
+    },
+    {
+      "name": "Jaguar Jaguar For Men Oud"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba"
+    },
+    {
+      "name": "Scents of Wood Mycelium in Chestnut"
+    },
+    {
+      "name": "Bond No 9 Saks Fifth Avenue for Her"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Intense Cafe",
+      "brand": "Montale"
+    },
+    {
+      "name": "Prima Neve",
+      "brand": "Wally"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Pape Satàn",
+      "brand": "Wally"
+    },
+    {
+      "name": "Vanille Noire",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Wish",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Starry Nights",
+      "brand": "Montale"
+    },
+    {
+      "name": "Roses Vanille",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Bois Doré",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Cuore di Pepe Nero",
+      "brand": "Erbario Toscano"
+    },
+    {
+      "name": "So Elixir Purple Eau de Parfum",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Precious Oud",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Womanity",
+      "brand": "Mugler"
+    },
+    {
+      "name": "212 Sexy Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Fico d'Elba",
+      "brand": "Erbario Toscano"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Ocean View for Women",
+      "brand": "Karl Lagerfeld"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 4,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 14.2857,
+    "spring": 85.7143,
+    "summer": 71.4286,
+    "fall": 42.8571,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 42.8571,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 5,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

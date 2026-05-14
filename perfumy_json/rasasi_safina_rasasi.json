@@ -1,0 +1,290 @@
+{
+  "perfumeName": "Safina Rasasi",
+  "brand": "Rasasi",
+  "description": "Safina by Rasasi is a Chypre Floral fragrance for women. Top notes are Aldehydes, Rhubarb, Bergamot and Green Notes; middle notes are Rose, Ylang-Ylang, Jasmine and Orris Root; base notes are Oakmoss, Patchouli, Resins, Castoreum and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19665.jpg",
+  "rating": 3.48,
+  "ratingCount": 166,
+  "notes": {
+    "topNotes": [
+      "Aldehydes",
+      "Rhubarb",
+      "Bergamot",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Ylang-Ylang",
+      "Jasmine",
+      "Orris Root"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Patchouli",
+      "Resins",
+      "Castoreum",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "The 7 Virtues Candied Lychee"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Eau de Parfum"
+    },
+    {
+      "name": "Demeter Fragrance Thunderstorm"
+    },
+    {
+      "name": "Demeter Fragrance Funeral Home"
+    },
+    {
+      "name": "Cacharel LouLou"
+    },
+    {
+      "name": "Givenchy Pi"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum Reserve Privée"
+    },
+    {
+      "name": "Amouage Outlands"
+    },
+    {
+      "name": "Givenchy Gentleman (1974)"
+    },
+    {
+      "name": "Giorgio Armani Musc Shamal"
+    },
+    {
+      "name": "Giorgio Armani Cuir Zerzura"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Vanderbilt",
+      "brand": "Gloria Vanderbilt"
+    },
+    {
+      "name": "Casmir",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Perles De Lalique",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Paloma Picasso",
+      "brand": "Paloma Picasso"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Coriandre",
+      "brand": "Jean Couturier"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Aromatics Elixir",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Maroussia",
+      "brand": "Slava Zaitsev"
+    },
+    {
+      "name": "Cabotine",
+      "brand": "Grès"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Mauboussin",
+      "brand": "Mauboussin"
+    },
+    {
+      "name": "Youth-Dew",
+      "brand": "Estée Lauder"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Vinegia",
+      "brand": "The Merchant of Venice"
+    },
+    {
+      "name": "Cuba Strass Snake",
+      "brand": "Cuba Paris"
+    },
+    {
+      "name": "Coriandre",
+      "brand": "Jean Couturier"
+    },
+    {
+      "name": "Intimate",
+      "brand": "Revlon"
+    },
+    {
+      "name": "Petite Fleur Bleue",
+      "brand": "Godet"
+    },
+    {
+      "name": "Chique",
+      "brand": "Milton Lloyd"
+    },
+    {
+      "name": "Zinnia",
+      "brand": "Antonio Puig"
+    },
+    {
+      "name": "Claiborne for Men",
+      "brand": "Liz Claiborne"
+    },
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Eau du Soir",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Agent Provocateur",
+      "brand": "Agent Provocateur"
+    },
+    {
+      "name": "Choc de Cardin",
+      "brand": "Pierre Cardin"
+    },
+    {
+      "name": "Madame Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Paloma Picasso",
+      "brand": "Paloma Picasso"
+    },
+    {
+      "name": "Alf Zahra",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Chanel No 5 Eau de Parfum",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 13,
+    "moderate": 30,
+    "longLasting": 35,
+    "eternal": 17,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 24,
+    "moreFemale": 19,
+    "unisex": 29,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 2,
+    "fair": 7,
+    "goodQuality": 25,
+    "excellentQuality": 37,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 46.5517,
+    "spring": 82.7586,
+    "summer": 58.6207,
+    "fall": 81.0345,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 48.2759,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 10,
+    "moderate": 43,
+    "strong": 40,
+    "enormous": 21,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "This is really something. The opening is a like a glass of very strong rhubarb liquor, sweet and bitter at the same time, but after a couple of minutes it settles down to a beautiful and round vintage type oriental chypre. Unisex, very soapy clean and bright. Very strong and long lasting. Now when I'm in my 40s I don't really care if my perfumes are expensive or not (actually much better if they are not) or if they make some kind of statement besides that I can wear just what I want. And this really is a perfume in that category. It's not modern or trendy, but that's great because I don't want to smell like everyone else, I wan't to smell like me. It also brings back memories from my childhood in the 80s. I think that many products and perfumes smelled quite similar back then. So it's very comforting and cosy, happy times and happy memories. Love it. I could wear it anytime and everywhere. And I will.",
+    "Vintage, beautiful chipre. This is great, and well done fragrance only, for truly chipre lovers. Performanse is excellent. Highly recomanding",
+    "I got this from Notino for, I think, €12. When this first goes on, it seems anemic, soapy and bitter. Heavy aldehydes and oakmoss bordering on cigarette smoke. I would expect it to be gone within an hour. BUT. Four, five hours later, it's radiating. When I move, I get a whiff of something that grabs my attention. It takes me a second to realize it's not a beautiful-smelling stranger, it's me. The soapiness is still there, but the bitterness is gone and it just smells clean. I love ELDO Exit the King, and originally got this to see if it had dupe potential. While there's some similarity on paper, the strong ylang-ylang in Safina makes it a significant departure. I'm okay with that, since I like what this is. It's slightly sweet, but the way a flower smells sweet, not sugary. Almost a little boozy with realistic ylang-ylang and rose. It's somehow stronger than when it went on. I wonder what my grandmother would have thought of it. Safina reminds me of a ylang-ylang shampoo I used in college. What it develops into is completely different from how it starts, and I love it. I should wear it more than I do, but I seem to forget it develops like this. Note that I've had my bottle for about a year, and through inattention, let it sit in the dark for months. It's possible that it's developed some on its own. Considering how cheap this was, I'm impressed, but it needs some time to settle down after application to really hit its stride.",
+    "Category Is: Drugstore Chypre. It's moderately charming and odd, and not too strong or cloying, to its own benefit. Perhaps a cousin to Animale Animale. I suppose it is worth 12 bucks as a curiosity piece. The aldehyde pops more on paper and clothes, but it smells better on skin.",
+    "Classic Chypre fragrance... It opens very green and bright, then dries down into a warm herbacious, woody fragrance, with a little bit of mystery in the air to it. For a chypre, it is quite good... Chypre fragrances are a bit challenging for me, so I am trying to learn to appreciate them more. But memories attached to chypre scents make this difficult. I got very easily car sick when I was a child, and my grandma wore the HELL out of chypre fragrances. She used to take us on long road trips through the mountains where I would get soooooo sick in the car... So I associate the chypre smell with that motion sickness feeling.... That aside, it is a nice fragrance, and I am slowly being able to really enjoy it.",
+    "Heatwave now in June 2023 and been wearing this lovely perfume since friday and all weekend gorgeous chypre floral great for use during heatwave. 9.6 - 11.6. 2023. Bottle is very pretty too. The fragrance reminds me of a perfume worn by a lady from Lebanon in the 1960s when visiting her shop.",
+    "Mneh. I read the reviews and blind bought this. People compare this with Diva, Dior,, saying it's in the Canel 5 area. Sorry, but these perfumes are from another universe than Safina Safina is a mossy..bittherish...adelhideish..some sort of messy diluted scent. Sorry but there's a reason why it's scored so low on fragrantica. It has none of the complexity of a Dior or Estee. It's badly blended, it'a a shy cheap scent that might have a remote Cabochard vibe, but it's nothing clear, or well made, or elegant or.. anything. I don't really smell any flowers, it's blunt, linear, not at all sweet, it smells very very cheap. It smells more like my CIF surface cleaner than like a perfume. If you deeply inspire Safina, it' s the same chimical, citrusy bitter scent. The floral might be done better in CIF though.",
+    "This could be a vintage Estee Lauder or Dior. Safina is retro green as Private Collection, Aliage or Dioressence, though Safina apart from mossy greenes posseses some yellow floral and ripe fruity aspects, which compared to EL, makes it more versatile and wearable.",
+    "I like this so much, it's such a weirdly attractive scent I can't stop smelling. It smells alcoholical to me. Like booze. The soapiness is gorgeous. I would classify this as unisex. So sharp, juicy and balsamic. Reminds me of my grandpa just a tad bit, lots of very old, vintage vibes. It also reminds me of the bath scene in Barbie and the Pauper for no apparent reason. It does kinda have a synthetic citrus vibe, like cleaning product citrus and candy citrus... which you'd think I'd hate but in this case I actually like! I just feel like it belongs and works so well in this blend! It's a very comforting and cute citrus. Makes me happy lmao. I can definitely see how this would unease some people or cause migraines. Use/buy with caution.",
+    "If you’re not yet into chypre scents, but you’re curious and like that kind of sweet sizzling fruit scents then check this out. This is a mood uplifting, bright sitrus-soda whit some oakmoss and that's that. Don't scare the beaver or think Cabochard, there is nothing animalic, dirty, offensive or ashtrays at all. This is very happy chypre, just try it.",
+    "Good revew by Albertos ! Mossy mossy mossy, for fans of Cabochard de Grés et Diva d' Ungaro...",
+    "Safina Flower-aldehyde Parfum A mild, aldehyde-based odor in which the aldehydes form an illusion of pure oxygen add a rose, jasmine and ylang-ylang glow and strengthen it by adding charm. Aldehyde ozone effect resembles the aroma of saturated air of the eastern garden, creating us the elegance and the influx of luxury. The whole is a balsamic-powdery subtle beauty essence that takes us on a journey to the eastern love gardens. Go on a journey and be delighted with beauty and yourself. P.S many compliments, the smell is long held. Perfect!",
+    "Hi. Delicatessen, balsamic, elegant oriental fragrance that is intriguing, safe for any season, useful from spring to autumn. A typical Unisex for men and women, on parfumo.net the scent is assigned as unisex. I agree to a typical unisex, fragrantica should correct the entry. Smell does not suffocate, for devotees of aldehydes. Safe and nice bottle. Another pearl from Rasasi.",
+    "I am not happy to talk about perfumes in this manner but this thing is just so bad! Repelling, offensive, not safe for people with breathing problems, very cheap and bad smelling I hate it!",
+    "although i love many of Rasasi fragrances , this one smells very bad , it smells actually like a room spray. Very disappointed .",
+    "Did anyone try it? How is it?",
+    "Safina Flower-aldehyde Parfum A mild, aldehyde-based odor in which the aldehydes form an illusion of pure oxygen add a rose, jasmine and ylang-ylang glow and strengthen it by adding charm. Aldehyde ozone effect resembles the aroma of saturated air of the eastern garden, creating us the elegance and the influx of luxury. The whole is a balsamic-powdery subtle beauty essence that takes us on a journey to the eastern love gardens. Go on a journey and be delighted with beauty and yourself. P.S many compliments, the smell is long held. Perfect!",
+    "I like this so much, it's such a weirdly attractive scent I can't stop smelling. It smells alcoholical to me. Like booze. The soapiness is gorgeous. I would classify this as unisex. So sharp, juicy and balsamic. Reminds me of my grandpa just a tad bit, lots of very old, vintage vibes. It also reminds me of the bath scene in Barbie and the Pauper for no apparent reason. It does kinda have a synthetic citrus vibe, like cleaning product citrus and candy citrus... which you'd think I'd hate but in this case I actually like! I just feel like it belongs and works so well in this blend! It's a very comforting and cute citrus. Makes me happy lmao. I can definitely see how this would unease some people or cause migraines. Use/buy with caution.",
+    "If you’re not yet into chypre scents, but you’re curious and like that kind of sweet sizzling fruit scents then check this out. This is a mood uplifting, bright sitrus-soda whit some oakmoss and that's that. Don't scare the beaver or think Cabochard, there is nothing animalic, dirty, offensive or ashtrays at all. This is very happy chypre, just try it.",
+    "Good revew by Albertos ! Mossy mossy mossy, for fans of Cabochard de Grés et Diva d' Ungaro...",
+    "Vintage, beautiful chipre. This is great, and well done fragrance only, for truly chipre lovers. Performanse is excellent. Highly recomanding",
+    "although i love many of Rasasi fragrances , this one smells very bad , it smells actually like a room spray. Very disappointed .",
+    "I am not happy to talk about perfumes in this manner but this thing is just so bad! Repelling, offensive, not safe for people with breathing problems, very cheap and bad smelling I hate it!",
+    "Mneh. I read the reviews and blind bought this. People compare this with Diva, Dior,, saying it's in the Canel 5 area. Sorry, but these perfumes are from another universe than Safina Safina is a mossy..bittherish...adelhideish..some sort of messy diluted scent. Sorry but there's a reason why it's scored so low on fragrantica. It has none of the complexity of a Dior or Estee. It's badly blended, it'a a shy cheap scent that might have a remote Cabochard vibe, but it's nothing clear, or well made, or elegant or.. anything. I don't really smell any flowers, it's blunt, linear, not at all sweet, it smells very very cheap. It smells more like my CIF surface cleaner than like a perfume. If you deeply inspire Safina, it' s the same chimical, citrusy bitter scent. The floral might be done better in CIF though."
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "perfumeName": "Ferdinando Mazzolari",
+  "brand": "Mazzolari",
+  "description": "Ferdinando by Mazzolari is a fragrance for women and men. Top notes are Lemon Peel, Mint and Orange; middle notes are Honey, Jasmine, Nutmeg and Geranium; base notes are Cedar, Agarwood (Oud), Tonka Bean and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78999.jpg",
+  "rating": 4.83,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Lemon Peel",
+      "Mint",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Honey",
+      "Jasmine",
+      "Nutmeg",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Agarwood (Oud)",
+      "Tonka Bean",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Prada Prada Paradoxe Virtual Flower"
+    },
+    {
+      "name": "Moroccanoil L'Originale"
+    },
+    {
+      "name": "5 Sens Happy Tears"
+    },
+    {
+      "name": "Grossmith Hasu-no-Hana"
+    },
+    {
+      "name": "Maracujá Brasil Pralinê & Vanilla"
+    },
+    {
+      "name": "Rabanne Olympéa"
+    },
+    {
+      "name": "Parfums Dusita Le Pavillon D'Or"
+    },
+    {
+      "name": "Versace Yellow Diamond"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Fleurit Parfums Gâteau des Anges"
+    },
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Boadicea the Victorious Blue Sapphire Supercharged"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "African Leather",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Imagination",
+      "brand": "Louis Vuitton"
+    },
+    {
+      "name": "Pacific Rock Moss",
+      "brand": "Goldfield & Banks Australia"
+    },
+    {
+      "name": "Portraits Of Portofino",
+      "brand": "Birkholz"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "The Tragedy of Lord George",
+      "brand": "Penhaligon's"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Spicebomb Extreme",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Mercedes Benz Club Black Eau de Toilette",
+      "brand": "Mercedes-Benz"
+    },
+    {
+      "name": "Malibu - Party in the Bay",
+      "brand": "Simone Andreoli"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Instant Crush",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Sunrise On The Red Sand Dunes",
+      "brand": "Zara"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Megamare",
+      "brand": "Orto Parisi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 71.4286,
+    "spring": 28.5714,
+    "summer": 14.2857,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 42.8571,
+    "night": 42.8571,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

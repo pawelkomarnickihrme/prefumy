@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Lavande Galimard",
+  "brand": "Galimard",
+  "description": "Lavande by Galimard is a fragrance for women and men. Lavande was launched in 2021.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93279.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zimaya INEKAS LUNA"
+    },
+    {
+      "name": "Byredo Oud Immortel"
+    },
+    {
+      "name": "Pana Dora Skadi"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Mischief Academy Hansel & Gretel"
+    },
+    {
+      "name": "Hermès Hermessence Ambre Narguile"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Noir Ambre"
+    },
+    {
+      "name": "Mugler Angel"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Mugler Alien Eau de Toilette"
+    },
+    {
+      "name": "Britney Spears Midnight Fantasy"
+    },
+    {
+      "name": "What We Do Is Secret What We Do In Paris Is Secret"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

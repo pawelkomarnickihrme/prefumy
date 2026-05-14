@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Lavina Le Bonheur Perfumes",
+  "brand": "Le Bonheur Perfumes",
+  "description": "Lavina by Le Bonheur Perfumes is a Floral fragrance for women and men. This is a new fragrance. Lavina was launched in 2024. Top notes are Green Leaves, Bergamot and Saffron; middle notes are Ylang-Ylang, Jasmine and Rose; base notes are Cedarwood, Musk and Amber. Lavina is a floral fragrance that opens with top notes of bergamot, leafy green, and saffron. The heart reveals a bouquet of jasmine, ylang-ylang, and rose, while the base is composed of cedarwood, musk, and amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96755.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Green Leaves",
+      "Bergamot",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Cedarwood",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zoologist Perfumes Bee"
+    },
+    {
+      "name": "Armaf Club de Nuit Precieux I"
+    },
+    {
+      "name": "Les EAUX Primordiales Oud Supermassive"
+    },
+    {
+      "name": "Rabanne 1 Million Parfum"
+    },
+    {
+      "name": "Rayhaan Lion"
+    },
+    {
+      "name": "Yves Saint Laurent Kouros"
+    },
+    {
+      "name": "Ibrahim Al Qurashi White Regent Diamond"
+    },
+    {
+      "name": "Billie Eilish Eilish"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Amyris Homme Extrait de Parfum"
+    },
+    {
+      "name": "Valentino Valentino Uomo Intense"
+    },
+    {
+      "name": "Zara Supreme Vanilla"
+    },
+    {
+      "name": "Oriza L. Legrand L'Eau De Corse Cologne"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Supreme Bouquet Le Vestiaire des Parfums",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Millesime Imperial",
+      "brand": "Creed"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

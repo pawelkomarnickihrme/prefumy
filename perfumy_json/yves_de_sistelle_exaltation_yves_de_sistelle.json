@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Exaltation Yves de Sistelle",
+  "brand": "Yves de Sistelle",
+  "description": "Exaltation by Yves de Sistelle is a Floral Fruity Gourmand fragrance for women. Top notes are Red Berries, Apple and Peach; middle notes are Jasmine, Rose and Praline; base notes are Patchouli, Sandalwood, Amber and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19714.jpg",
+  "rating": 4.33,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Red Berries",
+      "Apple",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Rose",
+      "Praline"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Sandalwood",
+      "Amber",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Penhaligon's Terrible Teddy"
+    },
+    {
+      "name": "Ariana Grande Sweet Like Candy"
+    },
+    {
+      "name": "Yves Saint Laurent Muse"
+    },
+    {
+      "name": "Theodoros Kalotinis Pear Gelato"
+    },
+    {
+      "name": "Nasomatto Black Afgano"
+    },
+    {
+      "name": "Borouj Perlador"
+    },
+    {
+      "name": "Initio Parfums Prives Rehab"
+    },
+    {
+      "name": "Theodoros Kalotinis Cinnamon Rolls"
+    },
+    {
+      "name": "Parfums de Marly Pegasus"
+    },
+    {
+      "name": "Theodoros Kalotinis Lemon Tart"
+    },
+    {
+      "name": "Louis Vuitton L’Immensité"
+    },
+    {
+      "name": "Lattafa Perfumes Layaan"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Diorissimo",
+      "brand": "Dior"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Idylle",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Opium Eau de Parfum 2009",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Doriane",
+      "brand": "Yves de Sistelle"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Fiore del Dragone",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Dolce&Gabbana Pour Femme",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "So Elixir Purple Eau de Parfum",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Pleasures",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce&Gabbana"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "La Panthere",
+      "brand": "Cartier"
+    },
+    {
+      "name": "La Panthere Edition Soir",
+      "brand": "Cartier"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 5,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

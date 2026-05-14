@@ -1,0 +1,222 @@
+{
+  "perfumeName": "Merci Jequiti",
+  "brand": "Jequiti",
+  "description": "Merci by Jequiti is a Aromatic Fougere fragrance for men. Merci was launched in 2015. Top notes are Mandarin Orange and Mint; middle notes are Cardamom and Nutmeg; base notes are Musk and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37921.jpg",
+  "rating": 4.29,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Cardamom",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hugo Boss Boss The Scent"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Risala Elite Aroosat Al Arab"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "BDK Parfums Tubereuse Imperiale"
+    },
+    {
+      "name": "Philosophy Snow Angel"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    },
+    {
+      "name": "Van Cleef & Arpels Orchidée Vanille"
+    },
+    {
+      "name": "Aquolina Pink Sugar Red Velvet"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Egeo Choc",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Cabotine",
+      "brand": "Grès"
+    },
+    {
+      "name": "Topaze",
+      "brand": "Avon"
+    },
+    {
+      "name": "Insensatez",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Far Away Exotic",
+      "brand": "Avon"
+    },
+    {
+      "name": "Far Away Infinity",
+      "brand": "Avon"
+    },
+    {
+      "name": "Petit Bisou",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Dolce&Gabbana",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Malbec",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Pur Blanca Noite",
+      "brand": "Avon"
+    },
+    {
+      "name": "Toque de Amor",
+      "brand": "Avon"
+    },
+    {
+      "name": "Egeo Dolce",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Feminino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Bem-Me-Quer Com Magia",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Tarot",
+      "brand": "Natura"
+    },
+    {
+      "name": "Pi",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Paris",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fontainebleau Orange",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Mint and Wood",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Mint Julep",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "Minty Mint",
+      "brand": "Superfumista"
+    },
+    {
+      "name": "Mintea",
+      "brand": "Hint"
+    },
+    {
+      "name": "Mint Cocoa",
+      "brand": "Pineward Perfumes"
+    },
+    {
+      "name": "Mint Tea",
+      "brand": "Les Princes Du Golfe"
+    },
+    {
+      "name": "Mint moon",
+      "brand": "VDOHNI"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,105 @@
+{
+  "perfumeName": "ETHERIUM #3 Viorica Cosmetics",
+  "brand": "Viorica Cosmetics",
+  "description": "ETHERIUM #3 by Viorica Cosmetics is a Woody Spicy fragrance for men. Top notes are Orange Blossom, Violet Leaves, Cardamom and Lemon; middle notes are Black Pepper, Geranium, Tiramisu and Coffee; base notes are White Cedar Extract, Kashmir wood, Anise, Musk and Licorice.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82859.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Violet Leaves",
+      "Cardamom",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Black Pepper",
+      "Geranium",
+      "Tiramisu",
+      "Coffee"
+    ],
+    "baseNotes": [
+      "White Cedar Extract",
+      "Kashmir wood",
+      "Anise",
+      "Musk",
+      "Licorice"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Al Haramain Perfumes Zahara Ajwa Dubai"
+    },
+    {
+      "name": "Rabanne Phantom"
+    },
+    {
+      "name": "Dior La Collection Couturier Parfumeur Mitzah"
+    },
+    {
+      "name": "4711 4711 Jasmine Eau de Cologne"
+    },
+    {
+      "name": "Les EAUX Primordiales Couleur Primaire"
+    },
+    {
+      "name": "By Kilian Straight to Heaven"
+    },
+    {
+      "name": "Diptyque Eau Rose"
+    },
+    {
+      "name": "Jo Malone London Velvet Rose & Oud"
+    },
+    {
+      "name": "Victoria's Secret Bare Vanilla"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Acqua di Parma Acqua di Parma Colonia Assoluta"
+    },
+    {
+      "name": "Creed Aventus"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

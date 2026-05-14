@@ -1,0 +1,242 @@
+{
+  "perfumeName": "Café de Dua The Dua Brand",
+  "brand": "The Dua Brand",
+  "description": "Café de Dua by The Dua Brand is a Oriental Vanilla fragrance for women and men. Café de Dua was launched in 2021.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76325.jpg",
+  "rating": 4.4,
+  "ratingCount": 25,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rabanne 1 Million Lucky"
+    },
+    {
+      "name": "The Dua Brand Aoud Intense Bleu"
+    },
+    {
+      "name": "Michela Mezzetti Parfums Lick Me"
+    },
+    {
+      "name": "Mancera Velvet Vanilla"
+    },
+    {
+      "name": "Lattafa Perfumes Al Azal"
+    },
+    {
+      "name": "Diptyque Eau Capitale Eau de Parfum"
+    },
+    {
+      "name": "English Laundry Crown"
+    },
+    {
+      "name": "Atelier des Ors Lune Feline"
+    },
+    {
+      "name": "Nobile 1942 Il Colore del Vento"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium Over Red"
+    },
+    {
+      "name": "Filippo Sorcinelli Quickie and Coffee"
+    },
+    {
+      "name": "Anfar London Midnight Homme Intense"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Jazz Club",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Noir Extreme",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Acqua di Parma Blu Mediterraneo - Mandorlo di Sicilia",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "I Don't Need A Prince By My Side To Be A Princess",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Bake",
+      "brand": "Akro"
+    },
+    {
+      "name": "Escapade Gourmande",
+      "brand": "Maison Mataha"
+    },
+    {
+      "name": "Sunset Hour",
+      "brand": "Goldfield & Banks Australia"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Gris Charnel",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Midnight in Paris",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Vanilla Cake",
+      "brand": "Montale"
+    },
+    {
+      "name": "CK One Shock For Him",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Coffee Addict",
+      "brand": "Theodoros Kalotinis"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "sunsetcafe 2023",
+      "brand": "Ramon Monegal"
+    },
+    {
+      "name": "King",
+      "brand": "Fragrance World"
+    },
+    {
+      "name": "Oud Excelsa",
+      "brand": "Caron"
+    },
+    {
+      "name": "Cafe De Dua 2 0",
+      "brand": "The Dua Brand"
+    },
+    {
+      "name": "Casino",
+      "brand": "Brown Girl Jane"
+    },
+    {
+      "name": "Intense Cafe",
+      "brand": "Montale"
+    },
+    {
+      "name": "Crystal Rose",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Cafe Oud",
+      "brand": "Aromas de Salazar"
+    },
+    {
+      "name": "Velvet Gold",
+      "brand": "Orientica Premium"
+    },
+    {
+      "name": "Gentleman Society Eau de Parfum Extreme",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Ristretto Intense Cafe",
+      "brand": "Montale"
+    },
+    {
+      "name": "Cup of Ambition",
+      "brand": "Sucreabeille"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 9,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 7,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 5,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 30.7692,
+    "summer": 7.69231,
+    "fall": 76.9231,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 38.4615,
+    "night": 46.1538,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 6,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "Cade de Dua has become a surprising favourite in my gourmand layering routine. I particularly enjoy pairing it with Crème de Chestnut & Vanille Français and Pistachio Treat - one spray each at different points on the front of my neck. The result is a beautifully blended, nutty gourmand experience that feels both indulgent and comforting. While Dua fragrances often receive mixed reactions, perhaps due to their flashy labelling, premium pricing for 30ml extrait bottles and the occasional hit-or-miss release, I find their gourmand offerings to be impressively well-crafted and true to their inspirations. That said, I believe Dua could benefit from a more curated approach. Slowing down on hybrid experiments and focusing on perfecting their inspired creations might ennoble their overall quality. Sometimes, less truly is more and a “quality over quantity” mindset could help refine their already promising range.",
+    "I got a faint whiff of coffee, followed by an offensive and overwhelming pure rubbing alcohol smell. Just plain awful.",
+    "Café de Dua is a 2021 release and original blend that entails the smells of a diverse café, from coffee itself to cookies, cakes, maple, chocolate, and vanilla, a quite heterogenous mix of different goods that one might smell being prepared or enjoyed in a cafe. Its successor, Café de Dua 2.0, entails a lot more coffee and a bit less sweetness, and that fragrance is my preference of the two, in large part due to how much I enjoy coffee as an intensive note in fragrance, but this original Café de Dua is more the blended gourmand, sweeter, and a bit more sumptuous. Surely it’s one of Dua’s options that should be tried by gourmand fans. The Dua original Choco Biscotti is also similar, with a bit more of an emphasis on the dry cookie aspect and less the coffee, but with a significant amount of overlap, overall. 7 out of 10",
+    "Vietnamese condensed milk coffee. The fragrance that got me into DUA, this has you smelling like you spilt vanilla milk coffee on yourself.",
+    "Cafe beans! Im not a coffee connoisseur but it smells like the grocery store isle with the coffee beans! So good!",
+    "First whiff blew my mind, I thought it was pure love then it became increasingly sickening. It’s TOO sweet and TOO salty at the same time. The dry down takes on a very intense and bitter sweet/salty popcorn scent. It takes almost a full day before it’s manageable up close, for me. After about 24 hours, it’s the softest salted caramel latte but that requires me spraying it on whatever item of clothing I’ll be wearing an entire day before and locking that away in the closet until it’s time to wear it. Usually with a punchy scent like this, it can be balanced by layering but not Cafe de Dua. It’s so strong, literally no other scent can manipulate those notes.",
+    "Amazing gourmand scent! 🍫☕️🧁 Mostly chocolate, vanilla with a splash of coffee. But that isn't everything, there is buttery cake, and maple nuances. Perfect scent for Autumn and Winter 🍁❄️",
+    "Amazing gourmand scent! 🍫☕️🧁 Mostly chocolate, vanilla with a splash of coffee. But that isn't everything, there is buttery cake, and maple nuances. Perfect scent for Autumn and Winter 🍁❄️",
+    "Café de Dua is a 2021 release and original blend that entails the smells of a diverse café, from coffee itself to cookies, cakes, maple, chocolate, and vanilla, a quite heterogenous mix of different goods that one might smell being prepared or enjoyed in a cafe. Its successor, Café de Dua 2.0, entails a lot more coffee and a bit less sweetness, and that fragrance is my preference of the two, in large part due to how much I enjoy coffee as an intensive note in fragrance, but this original Café de Dua is more the blended gourmand, sweeter, and a bit more sumptuous. Surely it’s one of Dua’s options that should be tried by gourmand fans. The Dua original Choco Biscotti is also similar, with a bit more of an emphasis on the dry cookie aspect and less the coffee, but with a significant amount of overlap, overall. 7 out of 10",
+    "Vietnamese condensed milk coffee. The fragrance that got me into DUA, this has you smelling like you spilt vanilla milk coffee on yourself.",
+    "Cafe beans! Im not a coffee connoisseur but it smells like the grocery store isle with the coffee beans! So good!",
+    "I got a faint whiff of coffee, followed by an offensive and overwhelming pure rubbing alcohol smell. Just plain awful."
+  ]
+}

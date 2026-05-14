@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Armory David Yurman",
+  "brand": "David Yurman",
+  "description": "Armory by David Yurman is a fragrance for women and men. Armory was launched in 2020.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63404.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Vivamor Parfums Dubai Chocolate Perfume"
+    },
+    {
+      "name": "d'Annam Strawberry Mochi"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Versace Bright Crystal"
+    },
+    {
+      "name": "Al Haramain Perfumes Belle Rouge"
+    },
+    {
+      "name": "Loewe Loewe 7 Cobalt"
+    },
+    {
+      "name": "Al-Rehab French Coffee"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Extreme 2025"
+    },
+    {
+      "name": "Al Haramain Perfumes Belle"
+    },
+    {
+      "name": "Squishmallows Pink Possibilities"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

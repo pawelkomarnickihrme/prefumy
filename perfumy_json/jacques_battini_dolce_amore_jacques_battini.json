@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Dolce Amore Jacques Battini",
+  "brand": "Jacques Battini",
+  "description": "Dolce Amore by Jacques Battini is a fragrance for women. Dolce Amore was launched in 2020. Top notes are Pink Pepper, Black Currant, Apple and Bergamot; middle notes are Rose, Raspberry and Jasmine; base notes are Vanilla, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.59545.jpg",
+  "rating": 4.38,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Black Currant",
+      "Apple",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Raspberry",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jo Malone London Vetiver & Golden Vanilla"
+    },
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "Carolina Herrera Very Good Girl"
+    },
+    {
+      "name": "Alghabra Parfums Neva Winged Lions"
+    },
+    {
+      "name": "Zara Vanilla Collection 02: Unique, Hypnotic, Seductive"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Mancera Amore Caffè"
+    },
+    {
+      "name": "Zimaya Sharaf Divine"
+    },
+    {
+      "name": "Clue Perfumery Dandelion Butter"
+    },
+    {
+      "name": "Mango Linen Vanilla"
+    },
+    {
+      "name": "Body Fantasies Vanilla"
+    },
+    {
+      "name": "Mango Suede Cream"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Very Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "My Way",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Perfect",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Tendre Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    },
+    {
+      "name": "Azuree Soleil Eau Fraiche Skinscent",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Megamare",
+      "brand": "Orto Parisi"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "La Yuqawam Jasmine Wisp",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Aura Mugler",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Hot Couture",
+      "brand": "Givenchy"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Idole",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Miss Dior Blooming Bouquet",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mon Paris Intensement",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 5,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 2,
+    "excellentQuality": 3,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 83.3333,
+    "summer": 50.0,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 16.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 5,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

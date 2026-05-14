@@ -1,0 +1,248 @@
+{
+  "perfumeName": "Flower Mahogany",
+  "brand": "Mahogany",
+  "description": "Flower by Mahogany is a Floral fragrance for women. Flower was launched in 2003. Top notes are Iris, White Flowers, Violet, Jasmine and Lily-of-the-Valley; middle notes are Green Notes and Fruity Notes; base notes are Vanilla, Black Pepper and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24994.jpg",
+  "rating": 4.01,
+  "ratingCount": 85,
+  "notes": {
+    "topNotes": [
+      "Iris",
+      "White Flowers",
+      "Violet",
+      "Jasmine",
+      "Lily-of-the-Valley"
+    ],
+    "heartNotes": [
+      "Green Notes",
+      "Fruity Notes"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Black Pepper",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Calvin Klein My Euphoria"
+    },
+    {
+      "name": "Commodity Milk +"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Revlon Charlie Red"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Sisley Eau du Soir"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "PARIS CORNER North Stag Expressions IV QUATRE"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Make Me Fever Gold",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Uma Tarde na Toscana",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Floratta in Rose",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Floratta in Blue",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "La Panthere",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Accordes Harmonia",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Una Artisan",
+      "brand": "Natura"
+    },
+    {
+      "name": "Insensatez",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Elysée",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Una Senses",
+      "brand": "Natura"
+    },
+    {
+      "name": "212",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Ilía Secreto",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "1920",
+      "brand": "Agua de Cheiro"
+    },
+    {
+      "name": "Flower by Kenzo Legere",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Cassandra Violette Intense",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "Papillon D Amour",
+      "brand": "Linn Young"
+    },
+    {
+      "name": "Miss You",
+      "brand": "Lonkoom Parfum"
+    },
+    {
+      "name": "Infusion d Iris",
+      "brand": "Prada"
+    },
+    {
+      "name": "Vanilla 28",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Nude",
+      "brand": "Rihanna"
+    },
+    {
+      "name": "The Only One",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Amei",
+      "brand": "Gavea Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 9,
+    "weak": 3,
+    "moderate": 17,
+    "longLasting": 5,
+    "eternal": 9,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 16,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 3,
+    "fair": 7,
+    "goodQuality": 4,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 86.1111,
+    "summer": 50.0,
+    "fall": 58.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 58.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 10,
+    "moderate": 17,
+    "strong": 8,
+    "enormous": 11,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "In a time when all perfumes tend to caramel and marshmallow (very sweet) this is a delicious aroma of flowers. The aroma of violet is what appears first with a woody background. Do not harm the smell and is very feminine. But I had to return because the fixation was practically nil; after 15 minutes is powdery and within 30 minutes no trace of perfume. Too bad Mahogany isn't taking care of longevity of their perfumes, there are a lot of complaints about that. I still have a Black Rose that is out of line and its fixation is much better than current perfumes. I had to return Flower and switched to other products that don't lose their function if the perfume doesn't last (body cream and hair conditioner)",
+    "He's back! 😍 I went to the store to try another perfume and the saleswoman sprayed this one on my arm, without telling me the name! I touched my nose and IMMEDIATELY said \"eitaaa, Flower By Kenzo\"! The saleswoman: \"This is Flower by Mahogany\" kkkkkkkkkkkkkkkkk I cried with laughter. I couldn't believe it was back in the brand's portfolio, along with Mel da Flores. Guys, it's very similar to Flower By Kenzo! As a fan of the imported brand, I fell in love with it, because I knew this perfume existed, but I did NOT get to know it before it was discontinued. Anyone who likes Kenzo but finds the rose/violet/resin load too heavy there can be fine, the national one is less suffocating, muskier and less incensey. It lasted 5 to 6 hours on me, after 2 sprays. I feel it exhales more than the imported stuff, it seems more volatile. It's a Kenzo cologne, but a strong one. The bottle is now different from the one in the photo here on the site, it's transparent with a red floral artwork. A great relaunch for the cold season. Typical hug perfume. 🥰 Comfort perfume! Anyone who likes perfumes like Accordes Harmonia will love it. Thanks for listening to our pleas on social media, Mahogany!🥰",
+    "I started looking for perfumes that were soft, cuddly and comfortable. I came across Flower by Kenzo and realized that I really wanted a perfume that smelled like talcum powder, comfortable, slightly sweet, very different from the gourmands I used to see in shop windows. It was in Flower \"by Mahogany\" that I found this scent. Does it resemble its gringo cousin? Yes, but the gringo cousin suffocates me, while the Tupiniquim one comforts me, is light, soft and very beautiful. Talc slightly sweetened by flowers, it reminds me of affection, hugs and coziness. I love it! I want liters! It sets and projects moderately.",
+    "For me, it works like a Flower by Kenzo body splash, which I love with a passion. It lingers well, but with little projection. It doesn't have the complexity of the gringo (in fact, I think it lacks some element - the most notable incense and vanilla - to be Kenzo's twin), but it does its job in a softer and less long-lasting proposal, making it impossible not to associate the national with the imported.",
+    "I'd say this is the everyday version of Kenzo's perfume! On the nose, it's very reminiscent of the beloved Flower, with less talc and less complexity, without the mystery and density of the original. It's a good choice for work, as it doesn't linger for an absurd 4 hours, remaining close to the skin and fresher as it evolves.",
+    "A long time ago I wore Le Dix De Balenciaga and every time I wore it, I felt sorry that when it ran out I wouldn't be able to buy that tart delicacy anymore, that's when I met Flower By Kenzo which is of the same vibe and I felt more resigned, but it was still a high cost for a perfume, when I came across Flower by Mahogany, how wonderful to discover such a good perfume in the same vibe and so cheap. I hope they don't discontinue it any time soon.",
+    "What a delicious perfume! Just like Flower by Kenzo. It lasted all day on my skin, but the projection is low, it stays very close to the skin. In the shower, I could still smell its sweet talcum powder scent! I also feel \"zen\" wearing Flower, it brings me comfort, peace... It's not like a sensual perfume, but it reminds me of a clean, sweet, delicate girl... A common characteristic of floral scents.",
+    "I agree with Thiago Fonseca: I can hardly find any differences between this and Kenzo. Only, on my skin, Kenzo's vanilla stands out more and this one is a bit more floral. When I wore Flower by Kenzo I had the same feeling as Thiago: that my day was more peaceful, balanced and harmonious. So much so that if I didn't wake up feeling very well, Flower would definitely be my perfume of the day! This Mahogany scent, like Kenzo, brings a feeling of lightness, well-being and warmth. It has a very good projection and lasts from 8 to 10 hours.",
+    "Just to reinforce: it's Kenzo's twin brother! Frankly, I didn't see any difference between the two... I've had Flower by Kenzo and some similar ones, but I've never been able to find one with the same quality as the imported one...the \"imitations\" I bought were more like disinfectants than perfume, they smelled of \"pine and eucalyptus\"...this search ended with Flower, but this time from Mahogany! Divine and how it stays on! How it exhales! How \"zen\" the day is with this perfume! And needless to say, I've already bought it...hahaha"
+  ]
+}

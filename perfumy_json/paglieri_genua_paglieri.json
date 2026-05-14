@@ -1,0 +1,254 @@
+{
+  "perfumeName": "Genua Paglieri",
+  "brand": "Paglieri",
+  "description": "Genua by Paglieri is a Woody fragrance for women and men. Genua was launched in 2016. Genua was created by Henri Bergia and Eric Fracapane. Top notes are Pepper, Lemon and Olive Blossom; middle notes are Myrhh, Vetiver, Cedar and Basil; base notes are Resin, Cypress, Incense, Sandalwood and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37339.jpg",
+  "rating": 3.65,
+  "ratingCount": 93,
+  "notes": {
+    "topNotes": [
+      "Pepper",
+      "Lemon",
+      "Olive Blossom"
+    ],
+    "heartNotes": [
+      "Myrhh",
+      "Vetiver",
+      "Cedar",
+      "Basil"
+    ],
+    "baseNotes": [
+      "Resin",
+      "Cypress",
+      "Incense",
+      "Sandalwood",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Noyz Sh**ty Day"
+    },
+    {
+      "name": "DedCool Mochi Milk"
+    },
+    {
+      "name": "Lush Vanillary"
+    },
+    {
+      "name": "Byredo Alto Astral"
+    },
+    {
+      "name": "Brioni Brioni Eau de Parfum Intense"
+    },
+    {
+      "name": "Cra-yon The Dusk Daze"
+    },
+    {
+      "name": "Parfums de Marly Galloway"
+    },
+    {
+      "name": "Lush Cardamom Coffee"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Lush Lust"
+    },
+    {
+      "name": "Day Three Midnight Raspberry"
+    },
+    {
+      "name": "JAFRA Meet Me In Dubai"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Tuscan Leather",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Tobacco",
+      "brand": "Franck Boclet"
+    },
+    {
+      "name": "Dom Rosa",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Memoir Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Bello Rabelo",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Five O'Clock Au Gingembre",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Paradis Perdu",
+      "brand": "Frapin"
+    },
+    {
+      "name": "Un Jardin en Méditerranée",
+      "brand": "Hermès"
+    },
+    {
+      "name": "1740 Marquis de Sade",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "Bloody Wood",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Florentia",
+      "brand": "Paglieri"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Paestum Rose",
+      "brand": "Eau D Italie"
+    },
+    {
+      "name": "Riviera Riviera",
+      "brand": "Fragonard"
+    },
+    {
+      "name": "Escentric 04",
+      "brand": "Escentric Molecules"
+    },
+    {
+      "name": "Punks In Paradise",
+      "brand": "Philly Phill"
+    },
+    {
+      "name": "Twirl",
+      "brand": "Soul Of Mine"
+    },
+    {
+      "name": "Yohji",
+      "brand": "Yohji Yamamoto"
+    },
+    {
+      "name": "The One Royal Night",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "The Secret Temptation",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Hotis",
+      "brand": "Once"
+    },
+    {
+      "name": "Note di Colonia III",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Casafutura",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Limoncello Season",
+      "brand": "El Ganso"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Une Flanerie Sous l Oratoire",
+      "brand": "Rose et Marius"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 4,
+    "moderate": 23,
+    "longLasting": 15,
+    "eternal": 6,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 19,
+    "moreMale": 13,
+    "male": 11,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 4,
+    "fair": 15,
+    "goodQuality": 11,
+    "excellentQuality": 4,
+    "mostVoted": "fair"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 8,
+    "moderate": 29,
+    "strong": 13,
+    "enormous": 6,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "I just adore the cedar and spice at the beginning. Because of this `start` you may consider it masculine but wait some more minutes, the drydown is balsamic and citrusy which makes it special.",
+    "Smoky fragrance with dominating myrrh in the dry out. It comes quite quickly to this point. On a pale skin stays close but for a long time. I love woody balsamic fragrances and this one is enjoyable. It is overpriced though, 149 eur for 100 ml.",
+    "4/10",
+    "All i get is myrhh. Kills anything else. I don't like it.",
+    "Smoky fragrance with dominating myrrh in the dry out. It comes quite quickly to this point. On a pale skin stays close but for a long time. I love woody balsamic fragrances and this one is enjoyable. It is overpriced though, 149 eur for 100 ml.",
+    "4/10",
+    "All i get is myrhh. Kills anything else. I don't like it."
+  ]
+}

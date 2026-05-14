@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Exotic Waters Pink Paradise Avon",
+  "brand": "Avon",
+  "description": "Exotic Waters Pink Paradise by Avon is a Floral Fruity fragrance for women. Exotic Waters Pink Paradise was launched in 2020.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73644.jpg",
+  "rating": 4.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Amouage Love Tuberose"
+    },
+    {
+      "name": "Tom Ford Soleil Brûlant"
+    },
+    {
+      "name": "Chanel 1957 Eau de Parfum"
+    },
+    {
+      "name": "Toskovat' Age of Innocence"
+    },
+    {
+      "name": "Mugler A*Men Stellar"
+    },
+    {
+      "name": "Etat Libre d'Orange Exit The King"
+    },
+    {
+      "name": "Al-Rehab Superman"
+    },
+    {
+      "name": "Fragrance World Montera Instant Love"
+    },
+    {
+      "name": "Fragrance World Ace"
+    },
+    {
+      "name": "Afnan 9 PM Rebel"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Paris Hilton",
+      "brand": "Paris Hilton"
+    },
+    {
+      "name": "Wink",
+      "brand": "Avon"
+    },
+    {
+      "name": "Exotic Waters",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fleur de Peau Eau de Toilette",
+      "brand": "Diptyque"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

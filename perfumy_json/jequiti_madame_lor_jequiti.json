@@ -1,0 +1,142 @@
+{
+  "perfumeName": "Madame L'or Jequiti",
+  "brand": "Jequiti",
+  "description": "Madame L'or by Jequiti is a Floral fragrance for women. Madame L'or was launched in 2015. The nose behind this fragrance is Marion Costero. Top notes are Raspberry, Bergamot and Cinnamon; middle notes are Peach, White Flowers, Grasse Rose and Lily-of-the-Valley; base notes are Vanilla, Musk and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34612.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Bergamot",
+      "Cinnamon"
+    ],
+    "heartNotes": [
+      "Peach",
+      "White Flowers",
+      "Grasse Rose",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Gulf Orchid Cookie Bite"
+    },
+    {
+      "name": "Maison Alhambra Floral Profumo"
+    },
+    {
+      "name": "Victoria's Secret Tease Candy Noir"
+    },
+    {
+      "name": "Lattafa Perfumes Masa"
+    },
+    {
+      "name": "Davidoff Zino Davidoff"
+    },
+    {
+      "name": "Ard Al Zaafaran Mousuf Wardi"
+    },
+    {
+      "name": "Maison Martin Margiela When the Rain Stops"
+    },
+    {
+      "name": "John Varvatos John Varvatos XX Intense"
+    },
+    {
+      "name": "DedCool Mochi Milk"
+    },
+    {
+      "name": "Trussardi Trussardi Uomo"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Brown Girl Jane Chalet"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eliana Cristal",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Colony Eliana",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Paris 2",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Eliana Glamour",
+      "brand": "Jequiti"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dapper",
+      "brand": "Sapil"
+    },
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Radiant Green",
+      "brand": "Maybach"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 40.0,
+    "spring": 80.0,
+    "summer": 60.0,
+    "fall": 80.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 80.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

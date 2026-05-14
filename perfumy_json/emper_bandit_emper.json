@@ -1,0 +1,147 @@
+{
+  "perfumeName": "Bandit Emper",
+  "brand": "Emper",
+  "description": "Bandit by Emper is a Woody Spicy fragrance for men. Top notes are Black Pepper, Bergamot, Cardamom and Ginger; middle notes are Peppermint, Granny Smith apple, Teak Wood and Cinnamon; base notes are Vanilla, Tonka Bean and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22153.jpg",
+  "rating": 3.88,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Black Pepper",
+      "Bergamot",
+      "Cardamom",
+      "Ginger"
+    ],
+    "heartNotes": [
+      "Peppermint",
+      "Granny Smith apple",
+      "Teak Wood",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Grès Cabotine"
+    },
+    {
+      "name": "Armaf Odyssey Go Mango"
+    },
+    {
+      "name": "Initio Parfums Prives Side Effect"
+    },
+    {
+      "name": "Zara Cocoa & Latte"
+    },
+    {
+      "name": "Ahmed Al Maghribi Kaaf"
+    },
+    {
+      "name": "Ibraheem AlQurashi Blue Oud"
+    },
+    {
+      "name": "Lattafa Perfumes Eternal Oud"
+    },
+    {
+      "name": "Khadlaj Perfumes Karus Blu Spice"
+    },
+    {
+      "name": "Guerlain Tobacco Honey"
+    },
+    {
+      "name": "Tom Ford Oud Wood"
+    },
+    {
+      "name": "Hormone Paris Gaba"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hawas Ice",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "L'Eau Bleue d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Intense For Men",
+      "brand": "Sapil"
+    },
+    {
+      "name": "Turathi Blue",
+      "brand": "Afnan"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Les Parfums Mythiques Givenchy III",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Bad Boy",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Eros Eau de Parfum",
+      "brand": "Versace"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 5,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 14.2857,
+    "summer": 0.0,
+    "fall": 71.4286,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 14.2857,
+    "night": 85.7143,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 6,
+    "strong": 4,
+    "enormous": 5,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

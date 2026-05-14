@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Orange Flowers Monotheme Venezia",
+  "brand": "Monotheme Venezia",
+  "description": "Orange Flowers by Monotheme Venezia is a Floral Fruity fragrance for women. Orange Flowers was launched in 2005. The nose behind this fragrance is Lorenzo Vidal. Top notes are Bergamot and Tea; middle note is African Orange Flower; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.12649.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Tea"
+    ],
+    "heartNotes": [
+      "African Orange Flower"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "The 7 Virtues Amber Vanilla"
+    },
+    {
+      "name": "Al Haramain Perfumes L'Aventure Knight"
+    },
+    {
+      "name": "Maison Crivelli Patchouli Magnetik"
+    },
+    {
+      "name": "Honore des Pres Sexy Angelic"
+    },
+    {
+      "name": "Xerjoff Torino22"
+    },
+    {
+      "name": "Etat Libre d'Orange You Or Someone Like You"
+    },
+    {
+      "name": "Giardini Di Toscana Shabby Chic"
+    },
+    {
+      "name": "Etat Libre d'Orange The Ghost In The Shell"
+    },
+    {
+      "name": "Mad et Len No. XIX Terre Noire"
+    },
+    {
+      "name": "d'Annam Mooncake"
+    },
+    {
+      "name": "Khloe and Lamar Unbreakable"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 80.0,
+    "summer": 100.0,
+    "fall": 20.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

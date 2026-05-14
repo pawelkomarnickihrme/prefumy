@@ -1,0 +1,219 @@
+{
+  "perfumeName": "Désirée Lumière Jequiti",
+  "brand": "Jequiti",
+  "description": "Désirée Lumière by Jequiti is a Oriental Floral fragrance for women. Désirée Lumière was launched in 2019. Top notes are Peach, Mandarin Orange, Pear and Raspberry; middle notes are Freesia, White Flowers and Iris; base notes are Vanilla, Cashmeran, Sandalowood and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.59410.jpg",
+  "rating": 4.0,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Mandarin Orange",
+      "Pear",
+      "Raspberry"
+    ],
+    "heartNotes": [
+      "Freesia",
+      "White Flowers",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Cashmeran",
+      "Sandalowood",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "G Parfums Cocporn"
+    },
+    {
+      "name": "Le Labo Poudre D’Orient"
+    },
+    {
+      "name": "The Body Shop White Musk"
+    },
+    {
+      "name": "Chanel Comète"
+    },
+    {
+      "name": "Zara Supreme Vanilla"
+    },
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Chanel Allure Sensuelle Eau de Toilette"
+    },
+    {
+      "name": "Nest Indigo"
+    },
+    {
+      "name": "Mancera Xplicit Vanilla"
+    },
+    {
+      "name": "Giorgio Armani Armani Code Eau de Parfum (2024)"
+    },
+    {
+      "name": "Rania J Musc Moschus"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Her",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Incandessence Lotus",
+      "brand": "Avon"
+    },
+    {
+      "name": "Luiza Brunet Radiance",
+      "brand": "Avon"
+    },
+    {
+      "name": "Luna Intenso",
+      "brand": "Natura"
+    },
+    {
+      "name": "Luna Radiante",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "La Victorie Intense",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Essencial Exclusivo",
+      "brand": "Natura"
+    },
+    {
+      "name": "Linda",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Pur Blanca My Essence",
+      "brand": "Avon"
+    },
+    {
+      "name": "Eudora Unique",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Ilía Laços",
+      "brand": "Natura"
+    },
+    {
+      "name": "Prelude S.",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Adriane Galisteu",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Claudia Leitte",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Linda Felicidade",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Eliana Cristal",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Patricia Abravanel Essence",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Love Lily",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Maiara",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Bonbon",
+      "brand": "Viktor Rolf"
+    },
+    {
+      "name": "La Jonquille",
+      "brand": "O U i Original Unique Individual"
+    },
+    {
+      "name": "Ellas Collection",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Olympea Solar",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Adriane Galisteu Ella",
+      "brand": "Jequiti"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 71.4286,
+    "spring": 42.8571,
+    "summer": 28.5714,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 71.4286,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 7,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

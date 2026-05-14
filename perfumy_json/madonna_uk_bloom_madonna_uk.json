@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Bloom Madonna UK",
+  "brand": "Madonna UK",
+  "description": "Bloom by Madonna UK is a Woody fragrance for women. Bloom was launched during the 2020's. Top note is Bergamot; middle note is Cedarwood; base note is Oud. Bloom by Madonna UK is a floral and fruity fragrance for women. It is classed as a fresh and sweet scent.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96503.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Cedarwood"
+    ],
+    "baseNotes": [
+      "Oud"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Infiniment Coty Paris Ambre Antique"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    },
+    {
+      "name": "Creed Virgin Island Water 2007"
+    },
+    {
+      "name": "Lattafa Perfumes Yara"
+    },
+    {
+      "name": "Afnan 9pm pour Femme"
+    },
+    {
+      "name": "Leonard Léonard de Léonard"
+    },
+    {
+      "name": "Nishane Kredo"
+    },
+    {
+      "name": "Zara 002: ASTRAL VEIL"
+    },
+    {
+      "name": "Ulyka Parfums Nota Vanilla"
+    },
+    {
+      "name": "Armaf Private Key To My Success"
+    },
+    {
+      "name": "Issey Miyake A Drop d'Issey Essentielle"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Forever Elizabeth",
+      "brand": "Elizabeth Taylor"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

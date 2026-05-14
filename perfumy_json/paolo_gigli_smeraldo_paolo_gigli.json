@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Smeraldo Paolo Gigli",
+  "brand": "Paolo Gigli",
+  "description": "Smeraldo by Paolo Gigli is a Floral Fruity fragrance for women. Top notes are Gardenia, Lilac, Ylang-Ylang, Jasmine, Lemon, Rose and Bergamot; middle notes are Papaya, Plum, Pineapple, Violet and Peach; base notes are Vanilla Bean and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.15687.jpg",
+  "rating": 3.8,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Gardenia",
+      "Lilac",
+      "Ylang-Ylang",
+      "Jasmine",
+      "Lemon",
+      "Rose",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Papaya",
+      "Plum",
+      "Pineapple",
+      "Violet",
+      "Peach"
+    ],
+    "baseNotes": [
+      "Vanilla Bean",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Atlantis Extrait"
+    },
+    {
+      "name": "Maison Alhambra Sceptre Amazonite"
+    },
+    {
+      "name": "Oakcha Marshmallow Mist"
+    },
+    {
+      "name": "Acqua di Parma Acqua di parma Blue Mediterraneo - Mirto di Panarea"
+    },
+    {
+      "name": "Maison Alhambra Luxe Blanc"
+    },
+    {
+      "name": "French Avenue Fierte Luna"
+    },
+    {
+      "name": "Lattafa Perfumes Suqraat"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Maison Alhambra Luxe Chic"
+    },
+    {
+      "name": "Aesop Aurner"
+    },
+    {
+      "name": "Le Labo The Matcha 26"
+    },
+    {
+      "name": "Ariana Grande Mod Vanilla"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Sunshine Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Coeur de Vanille",
+      "brand": "Antonio Visconti"
+    },
+    {
+      "name": "Russian Tea",
+      "brand": "Masque Milano"
+    },
+    {
+      "name": "Epic Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "La Danza delle Libellule",
+      "brand": "Nobile 1942"
+    },
+    {
+      "name": "Datura Noir",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Baraonda",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Interlude Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Aqua Allegoria Mandarine Basilic",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Memoir Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Eau Duelle Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Aura Mugler",
+      "brand": "Mugler"
+    },
+    {
+      "name": "La Belle Helene",
+      "brand": "MDCI Parfums"
+    },
+    {
+      "name": "Fate Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Cruz del Sur II",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "SHAMAN",
+      "brand": "MiN NEW YORK"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Beloved Woman",
+      "brand": "Amouage"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fleurissimo",
+      "brand": "Creed"
+    },
+    {
+      "name": "Valentino",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Gardenia",
+      "brand": "Roja Dove"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 80.0,
+    "summer": 60.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

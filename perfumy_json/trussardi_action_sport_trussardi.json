@@ -1,0 +1,223 @@
+{
+  "perfumeName": "Action Sport Trussardi",
+  "brand": "Trussardi",
+  "description": "Action Sport by Trussardi is a Aromatic Fougere fragrance for men. Action Sport was launched in 1993. Top notes are Bergamot, Grapefruit, Lemon and Mandarin Orange; middle notes are Basil, Lavender, Neroli, Geranium, Tarragon, Jasmine and Iris; base notes are Oakmoss, Vetiver, Patchouli, Ambergris, Tonka Bean and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46326.jpg",
+  "rating": 4.29,
+  "ratingCount": 21,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Grapefruit",
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Basil",
+      "Lavender",
+      "Neroli",
+      "Geranium",
+      "Tarragon",
+      "Jasmine",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Vetiver",
+      "Patchouli",
+      "Ambergris",
+      "Tonka Bean",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dolce&Gabbana My Devotion Eau de Parfum Intense"
+    },
+    {
+      "name": "Maison Alhambra Jean Lowe Azure"
+    },
+    {
+      "name": "Jouissance En Plein Air"
+    },
+    {
+      "name": "Orto Parisi Bergamask"
+    },
+    {
+      "name": "Guerlain Herbes Troublantes"
+    },
+    {
+      "name": "Miss Kay Urban Love"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "By / Rosie Jane Dulce"
+    },
+    {
+      "name": "Michael Kors Michael Kors Pour Homme"
+    },
+    {
+      "name": "Guerlain Shalimar Eau de Parfum"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "G Parfums Cocporn"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Opium Pour Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Drakkar Noir",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Paco Rabanne Pour Homme",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Polo",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "M7",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Guerlain Homme",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Tuscan Leather",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Heritage Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Good Life",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Eau Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Gucci pour Homme (2003)",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Eau Sauvage Extreme",
+      "brand": "Dior"
+    },
+    {
+      "name": "Santos de Cartier",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Allure Homme Sport",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "London for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Chez Bond",
+      "brand": "Bond No 9"
+    },
+    {
+      "name": "Homme de Gres",
+      "brand": "Gres"
+    },
+    {
+      "name": "Trophee",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Sport de Paco Rabanne",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Rosendo Mateu No 7 Patchouli Oud Vanilla",
+      "brand": "Rosendo Mateu Olfactive Expressions"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 15.3846,
+    "spring": 69.2308,
+    "summer": 100.0,
+    "fall": 23.0769,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 30.7692,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 4,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "the name \"action\" fits better on this than the original, and the subtitle \"sport\" is perfect. this one has the sport activity in the dna, u want to go out for jogging or play football smelling this fragrance, it's a very \"during workout\" edt. it's very uplifting, invigorating, energising. it's a classic aromatic fougere but revisited in a sporty way, it's fresh spicy with a gentle note of lemon and mandarin, then basil, oakmoss, vetiver and musk became more detectable. it's not dated, maybe i prefer this to the original, which is fantastic too, older and better performing. action sport is not a great performer in terms of longevity and projection, but if u use it for your sport activities it works well. if u wear it casually spring and summer are the best seasons. per le vostre sessioni sportive. scent-8,5 long-6,5 sillage-6,5 uniqueness-7,5 bottle-7,5 versatility-8,5 compliment factor-7 my vote-8 in one word- energising"
+  ]
+}

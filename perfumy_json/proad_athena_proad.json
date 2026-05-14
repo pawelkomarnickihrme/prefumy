@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Athena Proad",
+  "brand": "Proad",
+  "description": "Athena by Proad is a Aromatic Green fragrance for women and men. Athena was launched in 2021. The nose behind this fragrance is François Robert.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70861.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Dior Dior Addict Eau de Parfum (2014)"
+    },
+    {
+      "name": "DS&Durga Black Magenta"
+    },
+    {
+      "name": "Natura Essencial Ato"
+    },
+    {
+      "name": "Lattafa Perfumes Ansaam Gold"
+    },
+    {
+      "name": "Profumum Roma Vanitas"
+    },
+    {
+      "name": "Victoria's Secret Coconut Passion"
+    },
+    {
+      "name": "PARIS CORNER Khair Felicity"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Commodity Milk Orchid"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "Thomas Kosmala Après l’Amour"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

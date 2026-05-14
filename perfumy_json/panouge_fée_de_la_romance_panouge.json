@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Fée de la Romance Panouge",
+  "brand": "Panouge",
+  "description": "Fée de la Romance by Panouge is a Floral Fruity fragrance for women. Top notes are Cherry, Apple and Tangerine; middle notes are Cherry Blossom, Freesia and Peony; base notes are Vanilla, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65040.jpg",
+  "rating": 4.33,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Cherry",
+      "Apple",
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Cherry Blossom",
+      "Freesia",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Azzaro The Most Wanted Intense"
+    },
+    {
+      "name": "Body Fantasies Vanilla"
+    },
+    {
+      "name": "Rabanne Million Gold Elixir"
+    },
+    {
+      "name": "Zoologist Perfumes Tyrannosaurus Rex"
+    },
+    {
+      "name": "Omanluxury Caden"
+    },
+    {
+      "name": "Calvin Klein CK One"
+    },
+    {
+      "name": "Davidoff Davidoff Cool Water Women Ice Fresh"
+    },
+    {
+      "name": "Versace Versace Woman"
+    },
+    {
+      "name": "Amouage Outlands"
+    },
+    {
+      "name": "Versace Red Jeans"
+    },
+    {
+      "name": "Anatoline Sardis"
+    },
+    {
+      "name": "Dior Oud Ispahan"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fluo",
+      "brand": "Masaki Matsushima"
+    },
+    {
+      "name": "Matsu Sakura",
+      "brand": "Masaki Matsushima"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Nina",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "L'Eau par Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Noix de Coco",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Ange Ou Demon Le Secret (2014)",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Made for Women",
+      "brand": "Bruno Banani"
+    },
+    {
+      "name": "Yujin Floa",
+      "brand": "Ella Mikao"
+    },
+    {
+      "name": "DKNY Be Extra Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Matsu Sunshïne",
+      "brand": "Masaki Matsushima"
+    },
+    {
+      "name": "Escada Moon Sparkle",
+      "brand": "Escada"
+    },
+    {
+      "name": "Moschino Funny!",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Fly High Woman",
+      "brand": "Mexx"
+    },
+    {
+      "name": "Incanto Shine",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "DKNY Be Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum Rouge",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "T-mat",
+      "brand": "Masaki Matsushima"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "XX by Mexx Lovesome",
+      "brand": "Mexx"
+    },
+    {
+      "name": "So Elixir Purple Eau de Parfum",
+      "brand": "Yves Rocher"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 3,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 100.0,
+    "summer": 80.0,
+    "fall": 60.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

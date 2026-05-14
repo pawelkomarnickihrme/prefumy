@@ -1,0 +1,191 @@
+{
+  "perfumeName": "Giraffe John Mac Steed",
+  "brand": "John Mac Steed",
+  "description": "Giraffe by John Mac Steed is a Oriental Floral fragrance for women. Top note is Orange Blossom; middle notes are Peach, Violet, Plum and Rose; base notes are Sandalwood, Cinnamon, Vanilla and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33483.jpg",
+  "rating": 3.67,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom"
+    ],
+    "heartNotes": [
+      "Peach",
+      "Violet",
+      "Plum",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cinnamon",
+      "Vanilla",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Matiere Premiere Parisian Musc"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Parfums de Marly Valaya Exclusif"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "By / Rosie Jane Rosie"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir Absolu"
+    },
+    {
+      "name": "Yves Saint Laurent Tuxedo Sharp Patchouli"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Extreme"
+    },
+    {
+      "name": "Aurora Scents Cherry in The Woods"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Elixir"
+    },
+    {
+      "name": "Flavia Kiss Me for Women"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Voile d'Ambre",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Paloma Picasso",
+      "brand": "Paloma Picasso"
+    },
+    {
+      "name": "Silences",
+      "brand": "Jacomo"
+    },
+    {
+      "name": "Vol de Nuit",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Orangers en Fleurs",
+      "brand": "Houbigant"
+    },
+    {
+      "name": "Datura Noir",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Five O'Clock Au Gingembre",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Sutra Ylang",
+      "brand": "Bois 1920"
+    },
+    {
+      "name": "Narcotic Venus",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Detchema",
+      "brand": "Revillon"
+    },
+    {
+      "name": "Body",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Narciso Rodriguez for Her Eau de Parfum",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Fame",
+      "brand": "Lady Gaga"
+    },
+    {
+      "name": "Habit Rouge Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Ombre Mercure",
+      "brand": "Terry de Gunzburg"
+    },
+    {
+      "name": "Ecstasy",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Secret d'Essences Neroli",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Eau de Joy",
+      "brand": "Jean Patou"
+    },
+    {
+      "name": "Opulent Shaik Gold Edition for Men",
+      "brand": "Shaik"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

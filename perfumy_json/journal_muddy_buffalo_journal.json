@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Muddy Buffalo Journal",
+  "brand": "Journal",
+  "description": "Muddy Buffalo by Journal is a Aromatic Spicy fragrance for women and men. Muddy Buffalo was launched in 2020. Top notes are Dill, Black Pepper, Coriander, Lime and White Grapefruit; middle notes are Vetiver, Nutmeg and Laurels; base notes are Siam Benzoin, Saffron, Agarwood (Oud) and Incense.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70331.jpg",
+  "rating": 3.91,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [
+      "Dill",
+      "Black Pepper",
+      "Coriander",
+      "Lime",
+      "White Grapefruit"
+    ],
+    "heartNotes": [
+      "Vetiver",
+      "Nutmeg",
+      "Laurels"
+    ],
+    "baseNotes": [
+      "Siam Benzoin",
+      "Saffron",
+      "Agarwood (Oud)",
+      "Incense"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Playboy VIP (2023)"
+    },
+    {
+      "name": "Diptyque Eau Capitale Eau de Parfum"
+    },
+    {
+      "name": "Zara Caviar Bergamot"
+    },
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Sarah Baker Perfumes Pastel Rumours"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "PARIS CORNER Tiramisu Speculoos"
+    },
+    {
+      "name": "Hilde Soliani Latte Freddo"
+    },
+    {
+      "name": "Francesca Bianchi The Code of Emotion"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue pour Homme"
+    },
+    {
+      "name": "Guerlain Habit Rouge Parfum"
+    },
+    {
+      "name": "Dior Sauvage"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Side Effect",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mystery For Him",
+      "brand": "Mith"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Percival",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Iris Malikhân",
+      "brand": "Maison Crivelli"
+    },
+    {
+      "name": "Ombré Leather (2018)",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Apple Brandy on the Rocks",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bowmakers",
+      "brand": "DS&Durga"
+    },
+    {
+      "name": "Ombre Nomade",
+      "brand": "Louis Vuitton"
+    },
+    {
+      "name": "The Hedonist",
+      "brand": "Ex Nihilo"
+    },
+    {
+      "name": "Tea Service",
+      "brand": "Chasing Scents"
+    },
+    {
+      "name": "Tempo Eau de Parfum",
+      "brand": "Diptyque"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "King Cobra",
+      "brand": "Zoologist Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 3,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 16.6667,
+    "spring": 100.0,
+    "summer": 83.3333,
+    "fall": 83.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

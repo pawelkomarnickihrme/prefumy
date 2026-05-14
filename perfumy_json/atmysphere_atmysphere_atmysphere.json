@@ -1,0 +1,233 @@
+{
+  "perfumeName": "Atmysphere Atmysphere",
+  "brand": "Atmysphere",
+  "description": "Atmysphere by Atmysphere is a Oriental Fougere fragrance for men. Atmysphere was launched in 2012. Top notes are Raspberry, Plum, Blackberry, Black Currant, Bergamot and Citruses; middle notes are Rose, Jasmine, Geranium, Lavender, Chili Pepper, Cloves, Resins, Anise, Vetiver and Cardamom; base notes are Cashmere Musk, Musk, Patchouli, Vanilla, Sandalwood, Amber, Tonka Bean, Incense, Oakmoss, Woody Notes, Cedar and Labdanum.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16591.jpg",
+  "rating": 4.43,
+  "ratingCount": 23,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Plum",
+      "Blackberry",
+      "Black Currant",
+      "Bergamot",
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Geranium",
+      "Lavender",
+      "Chili Pepper",
+      "Cloves",
+      "Resins",
+      "Anise",
+      "Vetiver",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Cashmere Musk",
+      "Musk",
+      "Patchouli",
+      "Vanilla",
+      "Sandalwood",
+      "Amber",
+      "Tonka Bean",
+      "Incense",
+      "Oakmoss",
+      "Woody Notes",
+      "Cedar",
+      "Labdanum"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Routine Paris Fabulous Whiskey"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Vivamor Parfums Tagomago"
+    },
+    {
+      "name": "French Avenue Royal Blend"
+    },
+    {
+      "name": "Paul Sebastian PS Fine Cologne"
+    },
+    {
+      "name": "Floris 1962"
+    },
+    {
+      "name": "L'Artisan Parfumeur Dzongkha"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel"
+    },
+    {
+      "name": "Demeter Fragrance Irish Cream"
+    },
+    {
+      "name": "Glossier You"
+    },
+    {
+      "name": "Serge Lutens Fleurs d'Oranger"
+    },
+    {
+      "name": "Ralph Lauren Polo Red"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Plum Japonais",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Eau des Baux",
+      "brand": "L'Occitane en Provence"
+    },
+    {
+      "name": "Noir Extreme",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "A*Men Pure Malt",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Soul",
+      "brand": "CoSTUME NATIONAL"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Individuel",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Gucci Pour Homme II",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Herod",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "New Musk Man",
+      "brand": "Dame Perfumery"
+    },
+    {
+      "name": "Sweet Tobacco Spirits",
+      "brand": "18.21 Man Made"
+    },
+    {
+      "name": "Fève Délicieuse",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "24 Gold",
+      "brand": "24"
+    },
+    {
+      "name": "Illusion",
+      "brand": "Nabeel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 10,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 3,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 88.8889,
+    "spring": 88.8889,
+    "summer": 55.5556,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 88.8889,
+    "night": 77.7778,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 7,
+    "strong": 9,
+    "enormous": 3,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "Just get rid of the plum, lavender and patchouli notes, and we just might have an absolutely stunning fragrance! Yes, a woman can easily wear this thanks to the mighty plum, along with the berries and rose! It is more feminine than masculine. If I wear this, which I rarely do, I usually will layer this with something else as it is too feminine.",
+    "This definitely could be a unisex scent. When I wore this to work, my coworkers, people that are not really into fragrances the way that we are, thought I was wearing women's perfume due to how sweet and floral it smells. It starts off being very resinous with the amber and then it moves into all the fruit and floral notes. It made me think of being ina huge field of flowers surrounded by trees that all have different fully ripened fruits. The fragrances is definitely a bit feminine smelling due to how sweet it smells but I would not consider this not for men. In regards to the sillage, most people smelled it within an arms length, but some people smelled it from over five feet away. It is also very long lasting. I bought this as a blind buy, as it seems it isnt distributed by anyone besides very few third party resellers. I wouldn't consider this a fragrance that I would wear often, but it is very good. Every time I smell it, throughout the day, it smells a bit different, allowing your nose and mind to go on a journey.",
+    "Just received so haven’t tested it out on skin just yet. Scored a good price on this blind buy, and upon opening I saw (and smelled) that the bottle had leaked a small amount from the top. This juice is strong! The whole first floor of the house was taken over- primarily smells like a woodsy sweetish pine. I like it a lot and will test it soon. I’m a female and this smells to me like it’s totally unisex. (That is, if you enjoy this type of forest-y scent.)",
+    "where can i buy this scent?",
+    "Wow... Pretty good stuff here. The fruit blend smells a little bit like cotton candy - but soft. Trying to find this is like finding the fountain of youth - there's a bottle on eBay right now, but they want $199, which is completely insane. If you have a chance to try this, don't hesitate. If you like sweet, softer scents - do yourself a favor and seek it out. Second wearing today/night - the berries and sweetness remind me of 24 gold - but lighter and not as overbearing. 8/10",
+    "This can easily be a unisex fragrance. I ran into several bottles of this and bought them all. Interesting scent, I really enjoy the dry down.",
+    "THE BEST!!!, It first has this bite of berries but not in a feminine way. Because the floral/spicy notes come right in to mingle with the fruit. This sits like this for a while then towards the drydown you'll find this smooth as ice. It's just a cool mellow scent that you would not mind getting a whiff of every so often. This stuff is quality IMO",
+    "I've actually wore this, so i definetly think this can cross over for women... I received TONS of compliments on this as well...",
+    "THE BEST!!!, It first has this bite of berries but not in a feminine way. Because the floral/spicy notes come right in to mingle with the fruit. This sits like this for a while then towards the drydown you'll find this smooth as ice. It's just a cool mellow scent that you would not mind getting a whiff of every so often. This stuff is quality IMO",
+    "Wow... Pretty good stuff here. The fruit blend smells a little bit like cotton candy - but soft. Trying to find this is like finding the fountain of youth - there's a bottle on eBay right now, but they want $199, which is completely insane. If you have a chance to try this, don't hesitate. If you like sweet, softer scents - do yourself a favor and seek it out. Second wearing today/night - the berries and sweetness remind me of 24 gold - but lighter and not as overbearing. 8/10",
+    "This definitely could be a unisex scent. When I wore this to work, my coworkers, people that are not really into fragrances the way that we are, thought I was wearing women's perfume due to how sweet and floral it smells. It starts off being very resinous with the amber and then it moves into all the fruit and floral notes. It made me think of being ina huge field of flowers surrounded by trees that all have different fully ripened fruits. The fragrances is definitely a bit feminine smelling due to how sweet it smells but I would not consider this not for men. In regards to the sillage, most people smelled it within an arms length, but some people smelled it from over five feet away. It is also very long lasting. I bought this as a blind buy, as it seems it isnt distributed by anyone besides very few third party resellers. I wouldn't consider this a fragrance that I would wear often, but it is very good. Every time I smell it, throughout the day, it smells a bit different, allowing your nose and mind to go on a journey.",
+    "Just received so haven’t tested it out on skin just yet. Scored a good price on this blind buy, and upon opening I saw (and smelled) that the bottle had leaked a small amount from the top. This juice is strong! The whole first floor of the house was taken over- primarily smells like a woodsy sweetish pine. I like it a lot and will test it soon. I’m a female and this smells to me like it’s totally unisex. (That is, if you enjoy this type of forest-y scent.)"
+  ]
+}

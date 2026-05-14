@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Jovita Thera Cosméticos",
+  "brand": "Thera Cosméticos",
+  "description": "Jovita by Thera Cosméticos is a Floral fragrance for women. This is a new fragrance. Jovita was launched in 2024. Top notes are Lemon, Pineapple and Melon; middle notes are Black Currant, May Rose, Lotus and Lily of the Valley; base notes are Blackberry, Sandalwood and Peach.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93391.jpg",
+  "rating": 3.55,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Pineapple",
+      "Melon"
+    ],
+    "heartNotes": [
+      "Black Currant",
+      "May Rose",
+      "Lotus",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Blackberry",
+      "Sandalwood",
+      "Peach"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Demeter Fragrance Chocolate Covered Cherries"
+    },
+    {
+      "name": "Essential Parfums Velvet Iris"
+    },
+    {
+      "name": "Lolita Lempicka Star Dust Midnight Fragrance"
+    },
+    {
+      "name": "Juliette Has A Gun Mmmm..."
+    },
+    {
+      "name": "Frederic Malle En Passant"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Toilette Intense"
+    },
+    {
+      "name": "Les EAUX Primordiales Musk Superfluide"
+    },
+    {
+      "name": "Aerin Lilac Path"
+    },
+    {
+      "name": "Cartier La Panthere"
+    },
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "Zimaya INEKAS LUNA"
+    },
+    {
+      "name": "Byredo Oud Immortel"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Capricho",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Brisia",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Karité",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Essencial Feminino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Sentir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Bvlgari Pour Femme",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Egeo Vanilla Vibe",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Toy 2",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Daisy Dream",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Gucci Guilty",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Floratta in Rose",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "La Panthere",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Ilía",
+      "brand": "Natura"
+    },
+    {
+      "name": "Acqua Essence Floral",
+      "brand": "Muriel Cosméticos"
+    },
+    {
+      "name": "Bella",
+      "brand": "Thera Cosméticos"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Laguna",
+      "brand": "Salvador Dali"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 5,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 2,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 22.2222,
+    "spring": 66.6667,
+    "summer": 88.8889,
+    "fall": 33.3333,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

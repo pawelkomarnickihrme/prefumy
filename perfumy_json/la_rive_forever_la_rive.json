@@ -1,0 +1,251 @@
+{
+  "perfumeName": "Forever La Rive",
+  "brand": "La Rive",
+  "description": "Forever by La Rive is a Floral fragrance for women. Top notes are Pomegranate, Watery Notes, Fruity Notes and Yuzu; middle notes are Peony, Lotus and Magnolia; base notes are Musk, Mahogany and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33245.jpg",
+  "rating": 3.78,
+  "ratingCount": 46,
+  "notes": {
+    "topNotes": [
+      "Pomegranate",
+      "Watery Notes",
+      "Fruity Notes",
+      "Yuzu"
+    ],
+    "heartNotes": [
+      "Peony",
+      "Lotus",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Mahogany",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Juicy Couture Couture La La"
+    },
+    {
+      "name": "Fine'ry. Not Another Cherry"
+    },
+    {
+      "name": "Guess Guess Dare"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Givenchy Hot Couture"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Issey Miyake L'eau d'Issey"
+    },
+    {
+      "name": "Henry Rose Boys of Summer"
+    },
+    {
+      "name": "Nemat International Amber Fragrance Oil"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Unlimited"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Cash Woman",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Fleur de Femme",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "In Woman",
+      "brand": "La Rive"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Touch of Woman",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Little Black Dress",
+      "brand": "Avon"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Escada Magnetism",
+      "brand": "Escada"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Pure Lightness",
+      "brand": "Adidas"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Love Potion",
+      "brand": "Oriflame"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Bright Crystal Absolu",
+      "brand": "Versace"
+    },
+    {
+      "name": "Gucci Rush 2",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Ralph",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Parisienne",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Dolce",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Flora by Gucci Eau de Toilette",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Midnight Dahlia",
+      "brand": "Korres"
+    },
+    {
+      "name": "Khumrat Al Musk",
+      "brand": "Mashaer"
+    },
+    {
+      "name": "Cool Water Freeze Me",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Yellow Diamond",
+      "brand": "Versace"
+    },
+    {
+      "name": "Flora by Gucci Generous Violet",
+      "brand": "Gucci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 14,
+    "moderate": 15,
+    "longLasting": 4,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 7,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 5,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 88.0,
+    "summer": 72.0,
+    "fall": 24.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 8.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 11,
+    "moderate": 28,
+    "strong": 13,
+    "enormous": 13,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "One of the few La Rive perfumes that don't smell synthetic. I find the scent nice. Nothing impressive, but it's not bad either. Smells clean. Like a spring flower bouquet. Gentle and feminine. Suitable for everyday use/ office. Projection is moderate and it's long lasting - 12 + hours, which is impressive for such a cheap fragrance.",
+    "It smells like one of those generic floral VS perfumes, almost like the Secret Dream Angels Blush along with another VS one that turns weird on my skin. On tester paper it smells wonderful, but it does smell weird on the skin. 13 bux hair spray - thank god the bottle is small LOL. The only one from La Rive that was pretty bad for me. Update 2020: Okay so I wore this all summer long and it actually is bearable on my skin, not as bad, I did get used to it and like it, still generic and plain tho. La Rive perfumes tho go bad in the bottle after a year or so and smell dusty. Update 2021: A very close dupe for this is BBW Fresh Gardenia. Although that one is fresher and less sweet than this",
+    "Big no to this. So synthetic. I hate it.",
+    "I dont get how anybody can vote this being similar to Bright Crystal?? this is no fruit at all, this is a pretty good copy of Gucci Rush 2, actually. Since I own it, I dont Need this, though",
+    "More intensive than the original",
+    "I dont get how anybody can vote this being similar to Bright Crystal?? this is no fruit at all, this is a pretty good copy of Gucci Rush 2, actually. Since I own it, I dont Need this, though",
+    "It smells like one of those generic floral VS perfumes, almost like the Secret Dream Angels Blush along with another VS one that turns weird on my skin. On tester paper it smells wonderful, but it does smell weird on the skin. 13 bux hair spray - thank god the bottle is small LOL. The only one from La Rive that was pretty bad for me. Update 2020: Okay so I wore this all summer long and it actually is bearable on my skin, not as bad, I did get used to it and like it, still generic and plain tho. La Rive perfumes tho go bad in the bottle after a year or so and smell dusty. Update 2021: A very close dupe for this is BBW Fresh Gardenia. Although that one is fresher and less sweet than this",
+    "One of the few La Rive perfumes that don't smell synthetic. I find the scent nice. Nothing impressive, but it's not bad either. Smells clean. Like a spring flower bouquet. Gentle and feminine. Suitable for everyday use/ office. Projection is moderate and it's long lasting - 12 + hours, which is impressive for such a cheap fragrance."
+  ]
+}

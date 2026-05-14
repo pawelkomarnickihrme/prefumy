@@ -1,0 +1,101 @@
+{
+  "perfumeName": "Ghala Musky",
+  "brand": "Musky",
+  "description": "Ghala by Musky is a Woody fragrance for women and men. Ghala was launched in 2022. Top notes are Heliotrope, Bergamot, Saffron and Cumin; middle notes are Amberwood, Lavender, Jasmine and Almond; base notes are Sandalwood, Fir Resin, Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101875.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Heliotrope",
+      "Bergamot",
+      "Saffron",
+      "Cumin"
+    ],
+    "heartNotes": [
+      "Amberwood",
+      "Lavender",
+      "Jasmine",
+      "Almond"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Fir Resin",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Victoria"
+    },
+    {
+      "name": "Britney Spears Candied Fantasy"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Les EAUX Primordiales Ambre Superfluide"
+    },
+    {
+      "name": "Jo Malone London Ginger Biscuit Cologne (2023)"
+    },
+    {
+      "name": "Les EAUX Primordiales Ambre Supermassive"
+    },
+    {
+      "name": "Rasasi Hawas Kobra"
+    },
+    {
+      "name": "Estée Lauder Bronze Goddess Nuit"
+    },
+    {
+      "name": "Heretic Parfum Nosferatu"
+    },
+    {
+      "name": "Matiere Premiere Encens Suave Extrait"
+    },
+    {
+      "name": "Xerjoff Lira"
+    },
+    {
+      "name": "Juicy Couture Viva la Juicy"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

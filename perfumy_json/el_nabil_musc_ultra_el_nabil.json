@@ -1,0 +1,127 @@
+{
+  "perfumeName": "Musc Ultra El Nabil",
+  "brand": "El Nabil",
+  "description": "Musc Ultra by El Nabil is a Oriental Fougere fragrance for men. Top notes are Pink Pepper, Nutmeg, Mint, Orange, Grapefruit and Lemon; middle notes are Jasmine, Dry Wood, Cedar, Vetiver and Ginger; base notes are Olibanum, Patchouli, Sandalwood, Musk and Labdanum.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64874.jpg",
+  "rating": 3.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Nutmeg",
+      "Mint",
+      "Orange",
+      "Grapefruit",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Dry Wood",
+      "Cedar",
+      "Vetiver",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Olibanum",
+      "Patchouli",
+      "Sandalwood",
+      "Musk",
+      "Labdanum"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue After Effect"
+    },
+    {
+      "name": "J-Scent Roasted Green Tea"
+    },
+    {
+      "name": "Kerosene Summer of 84"
+    },
+    {
+      "name": "SweDoft 565 by Swedoft"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Tiger Lily"
+    },
+    {
+      "name": "Les EAUX Primordiales Couleur Primaire"
+    },
+    {
+      "name": "Matiere Premiere Encens Suave"
+    },
+    {
+      "name": "Rosendo Mateu Olfactive Expressions 1968"
+    },
+    {
+      "name": "Victoria's Secret Pink Honey"
+    },
+    {
+      "name": "Louis Vuitton Pacific Chill"
+    },
+    {
+      "name": "SweDoft Black Rose"
+    },
+    {
+      "name": "Bvlgari Bvlgari Man In Black"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Spicebomb",
+      "brand": "Viktor Rolf"
+    },
+    {
+      "name": "Bvlgari Man In Black",
+      "brand": "Bvlgari"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

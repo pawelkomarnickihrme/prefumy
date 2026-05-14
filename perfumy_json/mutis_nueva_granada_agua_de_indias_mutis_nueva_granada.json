@@ -1,0 +1,220 @@
+{
+  "perfumeName": "Agua de Indias Mutis Nueva Granada",
+  "brand": "Mutis Nueva Granada",
+  "description": "Agua de Indias by Mutis Nueva Granada is a Aromatic Spicy fragrance for women and men. Agua de Indias was launched in 2021. The nose behind this fragrance is Dominique Moellhausen. Top notes are Leather, Vanilla, Benzoin, Spicy Notes and Tomato Leaf; middle notes are Iris, Labdanum, Galbanum and Sage; base notes are Vanilla, Tolu Balsam, Musk, Myrrh and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69504.jpg",
+  "rating": 4.26,
+  "ratingCount": 23,
+  "notes": {
+    "topNotes": [
+      "Leather",
+      "Vanilla",
+      "Benzoin",
+      "Spicy Notes",
+      "Tomato Leaf"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Labdanum",
+      "Galbanum",
+      "Sage"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tolu Balsam",
+      "Musk",
+      "Myrrh",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jovoy Paris Fire At Will"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    },
+    {
+      "name": "Zimaya Ramsh Diva"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Comme des Garcons Black Eau de Toilette"
+    },
+    {
+      "name": "Ibraheem AlQurashi Blue Oud"
+    },
+    {
+      "name": "Creed Centaurus"
+    },
+    {
+      "name": "Christian Louboutin Fétiche La Rose"
+    },
+    {
+      "name": "Caeleste Parfums Guardian Angel"
+    },
+    {
+      "name": "Zara Marshmallow Glow"
+    },
+    {
+      "name": "Cerruti Cerruti 1881 Rêve De Roses"
+    },
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Falcon Leather",
+      "brand": "Matiere Premiere"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "El Dorado",
+      "brand": "Mutis Nueva Granada"
+    },
+    {
+      "name": "Blamage",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Nudiflorum",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Van Py Rhum",
+      "brand": "Lorenzo Pazzaglia"
+    },
+    {
+      "name": "Ani",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Oud Aquilaria",
+      "brand": "Omanluxury"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Megamare",
+      "brand": "Orto Parisi"
+    },
+    {
+      "name": "Oud Satin Mood",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Sex-Sea",
+      "brand": "Lorenzo Pazzaglia"
+    },
+    {
+      "name": "Or du Serail",
+      "brand": "Naomi Goodsir"
+    },
+    {
+      "name": "EGE / ΑΙΓΑΙΟ",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Cuoium",
+      "brand": "Orto Parisi"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Italian Leather",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Cali",
+      "brand": "Mutis Nueva Granada"
+    },
+    {
+      "name": "Mon Seul Desir",
+      "brand": "Jul et Mad Paris"
+    },
+    {
+      "name": "Copper",
+      "brand": "Comme des Garcons"
+    },
+    {
+      "name": "Iris Malikhan",
+      "brand": "Maison Crivelli"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 3,
+    "longLasting": 6,
+    "eternal": 4,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 14,
+    "moreMale": 6,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 3,
+    "fair": 7,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 66.6667,
+    "summer": 20.0,
+    "fall": 93.3333,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 7,
+    "strong": 6,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Fragrance that I find masculine but with fissures of sweetness and floral softness. The opening is very earthy, a somewhat stale coffee powder, deprived of roasted hints, perhaps even patchouli. The effect does not last long, however, and the scent continues in a crescendo of smells that form a nice chorus. First leather, then flowers, and then a mix of woody and almost incensed notes, well balanced by something sweet that occasionally surfaces light and creamy. Of the whole line, it seems to me the most interesting reference; it proposes a mythical idea of nature, or perhaps a romantic idea of an ancient native. It could be the natural smell of a man living in contact with the primary elements: lighting fires, chopping wood, resting lying on grass and tanning hides. All of this, however, seen through a delicate, almost feminine lens, at the opposite extreme from, for example, Terroni, which also recalls primitive elements."
+  ]
+}

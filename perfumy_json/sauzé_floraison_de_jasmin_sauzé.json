@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Floraison de Jasmin Sauzé",
+  "brand": "Sauzé",
+  "description": "Floraison de Jasmin by Sauzé is a Floral fragrance for women. Floraison de Jasmin was launched during the 1900's.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80164.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Carolina Herrera Good Girl Blush"
+    },
+    {
+      "name": "Bath & Body Works Meet Me In Miami"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum Rouge"
+    },
+    {
+      "name": "The 7 Virtues Amber Vanilla"
+    },
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Hiram Green Shangri La Edition 2022"
+    },
+    {
+      "name": "Afnan 9 PM Rebel"
+    },
+    {
+      "name": "Victoria's Secret Bare Vanilla"
+    },
+    {
+      "name": "Burberry Touch for Men"
+    },
+    {
+      "name": "Borsalino White Iris"
+    },
+    {
+      "name": "Bath & Body Works Cucumber Melon"
+    },
+    {
+      "name": "Sorce Snow Moon Magic"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Lady B. Malanotte",
+  "brand": "Malanotte",
+  "description": "Lady B. by Malanotte is a Floral Woody Musk fragrance for women. Lady B. was launched in 2022. Top notes are Neroli, Almond, Green Notes and Tangerine; middle notes are Orange Blossom, Lily and Water Lily; base notes are Vanilla, Tuberose and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74907.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Neroli",
+      "Almond",
+      "Green Notes",
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Lily",
+      "Water Lily"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tuberose",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Molton Brown Re-charge Black Pepper Eau de Parfum"
+    },
+    {
+      "name": "Maison Violet Compliment"
+    },
+    {
+      "name": "Lush Yog Nog"
+    },
+    {
+      "name": "Louis Vuitton City Of Stars"
+    },
+    {
+      "name": "Etat Libre d'Orange The Ghost In The Shell"
+    },
+    {
+      "name": "Molton Brown Mesmerising Oudh Accord & Gold Eau de Parfum"
+    },
+    {
+      "name": "Khadlaj Perfumes Shiyaaka Snow"
+    },
+    {
+      "name": "Molton Brown Wild Mint & Lavandin"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Glossier You"
+    },
+    {
+      "name": "Armaf Club De Nuit Urban Elixir"
+    },
+    {
+      "name": "Goldfield & Banks Australia Pacific Rock Flower"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Fleurs d Oranger",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 75.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

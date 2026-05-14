@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Tobacco Amber Salas",
+  "brand": "Salas",
+  "description": "Tobacco Amber by Salas is a fragrance for women and men. Top notes are Violet Leaves and Cypress; middle notes are Powdery Notes, Iris, Cedar and Animal notes; base notes are oak moss, White Musk, Amber and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78853.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Violet Leaves",
+      "Cypress"
+    ],
+    "heartNotes": [
+      "Powdery Notes",
+      "Iris",
+      "Cedar",
+      "Animal notes"
+    ],
+    "baseNotes": [
+      "oak moss",
+      "White Musk",
+      "Amber",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Versace Yellow Diamond"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Fleurit Parfums Gâteau des Anges"
+    },
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Boadicea the Victorious Blue Sapphire Supercharged"
+    },
+    {
+      "name": "M. Micallef Notorious XO"
+    },
+    {
+      "name": "Wesker Histria"
+    },
+    {
+      "name": "Amouage Lyric Man"
+    },
+    {
+      "name": "Zara Fashionably London Elixir"
+    },
+    {
+      "name": "Mith Blue Wood"
+    },
+    {
+      "name": "Les Soeurs de Noe Mitsio Vanille"
+    },
+    {
+      "name": "Jo Malone London Red Hibiscus"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Voyage d'Hermes Parfum",
+      "brand": "Hermès"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 33.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

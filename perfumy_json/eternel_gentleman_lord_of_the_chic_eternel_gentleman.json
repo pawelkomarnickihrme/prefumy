@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Lord of The Chic Eternel Gentleman",
+  "brand": "Eternel Gentleman",
+  "description": "Lord of The Chic by Eternel Gentleman is a Oriental fragrance for men. Lord of The Chic was launched in 2017. Top notes are Leather, Rose and Peru Balsam; middle notes are Patchouli, Papyrus and Vetiver; base notes are Vanilla, Peru Balsam, Benzoin, Olibanum, Musk and Oakmoss. \"Lord of the Chic well suited to a bowtie, a waistcoat, fashionable polished shoes, accompany the wardrobe of a man to be found in all worldly ceremonies. Its scent transports you into a world of lightness and refinement where verve and wit can shine at its best.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45270.jpg",
+  "rating": 4.0,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Leather",
+      "Rose",
+      "Peru Balsam"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Papyrus",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Peru Balsam",
+      "Benzoin",
+      "Olibanum",
+      "Musk",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "G Parfums Cocporn"
+    },
+    {
+      "name": "Le Labo Poudre D’Orient"
+    },
+    {
+      "name": "The Body Shop White Musk"
+    },
+    {
+      "name": "Chanel Comète"
+    },
+    {
+      "name": "Zara Supreme Vanilla"
+    },
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Chanel Allure Sensuelle Eau de Toilette"
+    },
+    {
+      "name": "Nest Indigo"
+    },
+    {
+      "name": "Mancera Xplicit Vanilla"
+    },
+    {
+      "name": "Giorgio Armani Armani Code Eau de Parfum (2024)"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Suède de Suède",
+      "brand": "Mona di Orio"
+    },
+    {
+      "name": "Habit Rouge Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Bel Ami",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Pasha Cartier",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Armani Eau Pour Homme",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Silver Mountain Water",
+      "brand": "Creed"
+    },
+    {
+      "name": "Original Santal",
+      "brand": "Creed"
+    },
+    {
+      "name": "Green Irish Tweed",
+      "brand": "Creed"
+    },
+    {
+      "name": "Egoiste",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Gucci Eau de Parfum",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Cuir Béluga",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "French Lover",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Timbuktu",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Moss Breches",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Jubilation XXV Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Inlé",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Bois d'Armenie",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Pardon",
+      "brand": "Nasomatto"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

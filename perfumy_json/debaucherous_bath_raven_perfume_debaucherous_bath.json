@@ -1,0 +1,98 @@
+{
+  "perfumeName": "Raven Perfume Debaucherous Bath",
+  "brand": "Debaucherous Bath",
+  "description": "Raven Perfume by Debaucherous Bath is a Oriental Vanilla fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63676.jpg",
+  "rating": 3.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Federico Cantelli Exclusive Collection Panettone Cioccolato"
+    },
+    {
+      "name": "Lolita Lempicka Lolita Lempicka"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Geoffrey Beene Grey Flannel"
+    },
+    {
+      "name": "Guerlain Angélique Noire"
+    },
+    {
+      "name": "Imaginary Authors Bull's Blood 2nd Edition"
+    },
+    {
+      "name": "Borghese Il Bacio"
+    },
+    {
+      "name": "Guerlain Vétiver Fauve"
+    },
+    {
+      "name": "Anna Sui Anna Sui"
+    },
+    {
+      "name": "Afnan 9am Dive"
+    },
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Tom Ford Noir Extreme Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

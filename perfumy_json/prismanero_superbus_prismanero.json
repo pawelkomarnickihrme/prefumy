@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Superbus PrismaNero",
+  "brand": "PrismaNero",
+  "description": "Superbus by PrismaNero is a fragrance for women and men. Superbus was launched in 2022. Top notes are Silk, Wool, cannabis, Lavender, Papyrus and Cotton Flower; middle notes are White Lily, Pineapple, Rose and Cypress; base notes are Woody Notes, Oakmoss and Nard.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79675.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Silk",
+      "Wool",
+      "cannabis",
+      "Lavender",
+      "Papyrus",
+      "Cotton Flower"
+    ],
+    "heartNotes": [
+      "White Lily",
+      "Pineapple",
+      "Rose",
+      "Cypress"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Oakmoss",
+      "Nard"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "LoveShackFancy Secret Crush"
+    },
+    {
+      "name": "Givenchy Gentleman Society Eau de Parfum Ambrée"
+    },
+    {
+      "name": "Arabiyat Sugar Dulce de Leche"
+    },
+    {
+      "name": "Juliette Has A Gun Moscow Mule"
+    },
+    {
+      "name": "Une Nuit Nomade Chemin D'Amande"
+    },
+    {
+      "name": "Memo Paris Shams Oud"
+    },
+    {
+      "name": "Fugazzi Fugazzi Parfum 1"
+    },
+    {
+      "name": "Gissah La Luna"
+    },
+    {
+      "name": "Burberry Goddess Intense"
+    },
+    {
+      "name": "For Me by Gold Apple Mesmerize Me"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighra'a"
+    },
+    {
+      "name": "By Kilian Love Don't Be Shy"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

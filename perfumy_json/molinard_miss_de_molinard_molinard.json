@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Miss de Molinard Molinard",
+  "brand": "Molinard",
+  "description": "Miss de Molinard by Molinard is a Floral Fruity fragrance for women. Top notes are Chinese Osmanthus, Grapes and Lemon; middle notes are White Peach, Ylang-Ylang, Orchid and Jasmine; base notes are Vanilla, Vetiver and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45547.jpg",
+  "rating": 3.94,
+  "ratingCount": 17,
+  "notes": {
+    "topNotes": [
+      "Chinese Osmanthus",
+      "Grapes",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "White Peach",
+      "Ylang-Ylang",
+      "Orchid",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Vetiver",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Billie Eilish Eilish No 2"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud Tonka"
+    },
+    {
+      "name": "Monotheme Venezia Wisteria"
+    },
+    {
+      "name": "Dolce&Gabbana D&G Anthology L'Imperatrice 3"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Parfum"
+    },
+    {
+      "name": "Bvlgari BLV Notte Pour Femme"
+    },
+    {
+      "name": "PARIS CORNER Khair Felicity"
+    },
+    {
+      "name": "Profumum Roma Arso"
+    },
+    {
+      "name": "Lattafa Perfumes Art Of Universe"
+    },
+    {
+      "name": "Houbigant Tabac Nomade"
+    },
+    {
+      "name": "Montale Lucky Candy"
+    },
+    {
+      "name": "Aromatix X French Avenue Magnetiq"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "L'Instant de Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Mitsouko Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Miss Habanita",
+      "brand": "Molinard"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Honour Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Feminité du Bois",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Love Tuberose",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Chanel No 5 L'Eau",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Boucheron",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Terracotta Le Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Vanderbilt",
+      "brand": "Gloria Vanderbilt"
+    },
+    {
+      "name": "Bal à Versailles",
+      "brand": "Jean Desprez"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Chance Eau Fraiche",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Joy",
+      "brand": "Jean Patou"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Miss Habanita",
+      "brand": "Molinard"
+    },
+    {
+      "name": "La Collection Yvresse",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Tresor",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 2,
+    "eternal": 3,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 62.5,
+    "spring": 87.5,
+    "summer": 37.5,
+    "fall": 87.5,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 5,
+    "strong": 3,
+    "enormous": 7,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

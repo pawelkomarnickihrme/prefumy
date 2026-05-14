@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Dramtheatre Nikolai Yarec",
+  "brand": "Nikolai Yarec",
+  "description": "Dramtheatre by Nikolai Yarec is a fragrance for women and men. Dramtheatre was launched in 2023. Top notes are Fir and Bergamot; middle notes are Geranium and Jasmine; base notes are Myrrh, Oakmoss and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87610.jpg",
+  "rating": 1.67,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Fir",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Myrrh",
+      "Oakmoss",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Gucci Flora Gorgeous Gardenia"
+    },
+    {
+      "name": "Hugo Boss BOSS The Collection Velvet & Amber"
+    },
+    {
+      "name": "Lorenzo Villoresi Teint de Neige Eau de Parfum"
+    },
+    {
+      "name": "Sora Dora Lü Bu"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa 67"
+    },
+    {
+      "name": "Chanel Gabrielle Essence"
+    },
+    {
+      "name": "Amouage Interlude Man"
+    },
+    {
+      "name": "Mancera Red Tobacco"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Rabanne Pure XS For Her"
+    },
+    {
+      "name": "Le Labo Another 13"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle Vanille Nude"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

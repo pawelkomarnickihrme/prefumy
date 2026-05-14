@@ -1,0 +1,107 @@
+{
+  "perfumeName": "Solidos Pour Femme Flavia",
+  "brand": "Flavia",
+  "description": "Solidos Pour Femme by Flavia is a fragrance for women. Top notes are Grapefruit, Lemon and Mandarin Orange; middle notes are Heliotrope, Jasmine and Orange; base notes are Patchouli, Vanilla, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.85206.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Heliotrope",
+      "Jasmine",
+      "Orange"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Parfums Berdoues Musc Blanc & Lin"
+    },
+    {
+      "name": "Kylie Cosmetics Sweet Éclair"
+    },
+    {
+      "name": "Armaf Odyssey Spectra"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Maison Francis Kurkdjian APOM"
+    },
+    {
+      "name": "J-Scent On A Cloud"
+    },
+    {
+      "name": "Mondo Mondo Cowboy"
+    },
+    {
+      "name": "Rasasi Daarej pour Homme"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Tom Ford Bois Pacifique"
+    },
+    {
+      "name": "Burberry Goddess"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Downtown",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

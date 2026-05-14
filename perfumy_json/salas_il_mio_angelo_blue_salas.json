@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Il Mio Angelo Blue Salas",
+  "brand": "Salas",
+  "description": "Il Mio Angelo Blue by Salas is a fragrance for women and men. Il Mio Angelo Blue was launched in 2023. The nose behind this fragrance is Christian Provenzano. Top notes are Lemon, Cinnamon, Cardamom and Orange; middle notes are Jasmine, Geranium, Patchouli and Cedar; base notes are Agarwood (Oud) and Leather. Exotic and mysterious, Il Mio Angelo Blu’s beguiling citrus-spice allure enraptures. A lemon and orange greeting is complemented by cinnamon and cardamom. The presence of sweet jasmine and geranium aligns with patchouli and cedarwood to create an irresistible heart. At its core, Il Mio Angelo Blu is anchored by agarwood and notes of leather.Top notes: Lemon, Cinnamon, Cardamom, Orange Middle notes: Jasmine, Geranium, Patchouli, Cedarwood Base notes: Agarwood, Leathery Notes",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80390.jpg",
+  "rating": 3.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Cinnamon",
+      "Cardamom",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Geranium",
+      "Patchouli",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Les Exclusifs de Chanel 1932"
+    },
+    {
+      "name": "Armaf Club de Nuit Sillage"
+    },
+    {
+      "name": "By Kilian Old Fashioned"
+    },
+    {
+      "name": "Trussardi My Name"
+    },
+    {
+      "name": "Eudora Club 6"
+    },
+    {
+      "name": "Ard Al Zaafaran Liwan"
+    },
+    {
+      "name": "Nishane Suede et Safran"
+    },
+    {
+      "name": "Initio Parfums Prives Narcotic Delight"
+    },
+    {
+      "name": "Nishane EGE / ΑΙΓΑΙΟ"
+    },
+    {
+      "name": "Chanel Comète"
+    },
+    {
+      "name": "Vilhelm Parfumerie Mango Skin"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Isola Blu",
+      "brand": "Roja Dove"
+    },
+    {
+      "name": "Bouquet Encore",
+      "brand": "L'Orchestre Parfum"
+    },
+    {
+      "name": "Wonderland",
+      "brand": "Paradis des Sens"
+    },
+    {
+      "name": "Mula Mula Rouge Extrême",
+      "brand": "Byron Parfums"
+    },
+    {
+      "name": "Vanille Havane",
+      "brand": "Les Indemodables"
+    },
+    {
+      "name": "Moonlight in Chiangmai",
+      "brand": "Parfums Dusita"
+    },
+    {
+      "name": "Bianco Latte",
+      "brand": "Giardini Di Toscana"
+    },
+    {
+      "name": "Pantheon M",
+      "brand": "Pantheon Roma"
+    },
+    {
+      "name": "Spicebomb Infrared",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Material",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Black Dragon",
+      "brand": "Byron Parfums"
+    },
+    {
+      "name": "Amethyst Haze",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Possibilities",
+      "brand": "La Perla"
+    },
+    {
+      "name": "Vanilla Diorama",
+      "brand": "Dior"
+    },
+    {
+      "name": "Aqua de Dora",
+      "brand": "Pana Dora"
+    },
+    {
+      "name": "Velvet Iris",
+      "brand": "Pana Dora"
+    },
+    {
+      "name": "Hibiscus Mahajád",
+      "brand": "Maison Crivelli"
+    },
+    {
+      "name": "Manhattan",
+      "brand": "Roja Dove"
+    },
+    {
+      "name": "NoMad",
+      "brand": "Bond No 9"
+    },
+    {
+      "name": "Vetiver Java",
+      "brand": "Perris Monte Carlo"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Blue Sapphire",
+      "brand": "Boadicea the Victorious"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "The bottles 🥰 they were in the Milan show"
+  ]
+}

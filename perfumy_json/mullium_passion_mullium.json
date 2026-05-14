@@ -1,0 +1,103 @@
+{
+  "perfumeName": "passion Mullium",
+  "brand": "Mullium",
+  "description": "passion by Mullium is a Oriental fragrance for women. passion was launched in 2021.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68321.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lancôme La Vie Est Belle Vanille Nude"
+    },
+    {
+      "name": "LR LR Classics Singapore"
+    },
+    {
+      "name": "LR LR Classics Marbella"
+    },
+    {
+      "name": "LR Harem"
+    },
+    {
+      "name": "Ahmed Al Maghribi Joud"
+    },
+    {
+      "name": "LR Femme Noblesse"
+    },
+    {
+      "name": "LR Beauty Queen"
+    },
+    {
+      "name": "Rosendo Mateu Olfactive Expressions 1970"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "LR LR Classics Hawaii"
+    },
+    {
+      "name": "Room 1015 Love-O-Matic"
+    },
+    {
+      "name": "Rabanne Pure XS Night"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Montabaco",
+      "brand": "Ormonde Jayne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

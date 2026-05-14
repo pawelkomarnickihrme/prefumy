@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Evening Blush Medeau",
+  "brand": "Medeau",
+  "description": "Evening Blush by Medeau is a Oriental Floral fragrance for women. Evening Blush was launched in 2021. Evening Blush was created by Allison Stubbings and Azzi Glasser. Top notes are Green Leaves, Peach and Water Notes; middle notes are Jasmine and Japanese Cherry Blossom; base notes are Vanilla, Musk, Sandalwood, Vetiver and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75833.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Green Leaves",
+      "Peach",
+      "Water Notes"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Japanese Cherry Blossom"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Sandalwood",
+      "Vetiver",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hermès Kelly Calèche"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Oud"
+    },
+    {
+      "name": "Lou De Pre Amber Flame"
+    },
+    {
+      "name": "Perris Monte Carlo Santal du Pacifique"
+    },
+    {
+      "name": "Borouj Modernity"
+    },
+    {
+      "name": "Snif Heal the Way by Alex Elle"
+    },
+    {
+      "name": "Serge Lutens Dans Le Bleu Qui Pétille"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum"
+    },
+    {
+      "name": "Armaf Club De Nuit Maleka"
+    },
+    {
+      "name": "The Unleashed Apothecary Musk Vernaculaire"
+    },
+    {
+      "name": "MAISON ASRAR Majesty"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

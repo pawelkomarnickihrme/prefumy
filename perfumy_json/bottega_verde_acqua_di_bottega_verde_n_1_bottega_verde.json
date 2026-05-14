@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Acqua di Bottega Verde N° 1 Bottega Verde",
+  "brand": "Bottega Verde",
+  "description": "Acqua di Bottega Verde N° 1 by Bottega Verde is a Aromatic fragrance for women and men. Acqua di Bottega Verde N° 1 was launched during the 2000's. Top notes are Bergamot, Lemon, Mandarin Orange and Violet Leaf; middle notes are Jasmine, Rose, Geranium, Galbanum and Clary Sage; base notes are Vetiver and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.15772.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Mandarin Orange",
+      "Violet Leaf"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Rose",
+      "Geranium",
+      "Galbanum",
+      "Clary Sage"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Gulf Orchid Mango Ice"
+    },
+    {
+      "name": "Pineward Perfumes Oxylus"
+    },
+    {
+      "name": "Anka Kuş Parfüm Vétivérité"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Carolina Herrera Good Girl Blush"
+    },
+    {
+      "name": "Armaf Club de Nuit Precieux I"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Naughton & Wilson Old Money"
+    },
+    {
+      "name": "Atelier des Ors Novae Vanilla"
+    },
+    {
+      "name": "Maison Martin Margiela Jazz Club"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Amber Infusion"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

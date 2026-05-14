@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Constance Chopin Perfumes",
+  "brand": "Chopin Perfumes",
+  "description": "Constance by Chopin Perfumes is a Floral Fruity fragrance for women. Top notes are Lemon, Mandarin, Peach, Apple and Sea Notes; middle notes are Jasmine, Ginger, Sage and Cinnamon; base notes are White Musk, Cedar, Amber and Plum.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101046.jpg",
+  "rating": 3.5,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Mandarin",
+      "Peach",
+      "Apple",
+      "Sea Notes"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Ginger",
+      "Sage",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Cedar",
+      "Amber",
+      "Plum"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Alhambra Sugar Me Dulce de Leche"
+    },
+    {
+      "name": "Tiziana Terenzi Orion"
+    },
+    {
+      "name": "Bohoboco Magic Mushrooms"
+    },
+    {
+      "name": "Lush Rose Jam Body Spray"
+    },
+    {
+      "name": "Antonio Alessandria Fleurs et Flammes"
+    },
+    {
+      "name": "DedCool Milk"
+    },
+    {
+      "name": "Versace Versace Pour Femme Dylan Purple"
+    },
+    {
+      "name": "Ariana Grande Thank U, Next"
+    },
+    {
+      "name": "DedCool Madonna (Lilly)"
+    },
+    {
+      "name": "Juliette Has A Gun Miami Shake"
+    },
+    {
+      "name": "Fugazzi Sugardaddy"
+    },
+    {
+      "name": "Diptyque L'Ombre Dans L'Eau Eau de Toilette"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Un Jardin Sur Le Toit",
+      "brand": "Hermès"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Rifaaqat",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Splendida Jasmin Noir",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Black Tourmaline",
+      "brand": "Olivier Durbano"
+    },
+    {
+      "name": "Jasmin Noir",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Mauboussin",
+      "brand": "Mauboussin"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Bentley For Men Absolute",
+      "brand": "Bentley"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Comme des Garcons Series 3 Incense: Kyoto",
+      "brand": "Comme des Garcons"
+    },
+    {
+      "name": "Bvlgari Man In Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Cape Heartache",
+      "brand": "Imaginary Authors"
+    },
+    {
+      "name": "Fatale Intense",
+      "brand": "Agent Provocateur"
+    },
+    {
+      "name": "Toy Boy",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Opium Eau de Toilette 2009",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Euphoria Intense",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Rose Patchouli",
+      "brand": "NOU"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Cheap Chic I Love Love",
+      "brand": "Moschino"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 6,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 7,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 7,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 55.5556,
+    "summer": 100.0,
+    "fall": 22.2222,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 88.8889,
+    "night": 11.1111,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 7,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,250 @@
+{
+  "perfumeName": "Monsieur Lancetti",
+  "brand": "Lancetti",
+  "description": "Monsieur by Lancetti is a Citrus Aromatic fragrance for men. Monsieur was launched in 1995. Top notes are Lavender, Lemon, Petitgrain Paraguay, Thyme, Mint and Bergamot; middle notes are Palisander Rosewood, Sage and Nutmeg; base notes are Oakmoss, Balsam Fir, Labdanum, Sandalwood, Cedar, Patchouli, Incense, Tonka Bean and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.38363.jpg",
+  "rating": 4.51,
+  "ratingCount": 43,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Lemon",
+      "Petitgrain Paraguay",
+      "Thyme",
+      "Mint",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Palisander Rosewood",
+      "Sage",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Balsam Fir",
+      "Labdanum",
+      "Sandalwood",
+      "Cedar",
+      "Patchouli",
+      "Incense",
+      "Tonka Bean",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lorenzo Pazzaglia Foresta Magica"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Lalique Amethyst"
+    },
+    {
+      "name": "Omanluxury Mariya"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Dark Leather"
+    },
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Arabiyat Prestige Nyla"
+    },
+    {
+      "name": "Atelier des Ors Novae Vanilla"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba Wood Intense"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vetiver",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Antaeus",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Gucci Guilty Absolute",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eau Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Le 3e Homme de Caron",
+      "brand": "Caron"
+    },
+    {
+      "name": "Egoiste",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Pour Un Homme de Caron",
+      "brand": "Caron"
+    },
+    {
+      "name": "Equipage",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Oscar de la Renta Pour Lui",
+      "brand": "Oscar de la Renta"
+    },
+    {
+      "name": "Quorum",
+      "brand": "Antonio Puig"
+    },
+    {
+      "name": "Hommage à l'Homme Eau de Toilette",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Boucheron Pour Homme",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Pour Monsieur",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Habit Rouge Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "1881 Men",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Aramis",
+      "brand": "Aramis"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Milano Cento For Him",
+      "brand": "Milano Cento"
+    },
+    {
+      "name": "Le Barbier de Tanger",
+      "brand": "MDCI Parfums"
+    },
+    {
+      "name": "Cologne Intense",
+      "brand": "Houbigant"
+    },
+    {
+      "name": "Moschino Pour Homme",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Eau de Cologne Fraiche",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eau Fraiche",
+      "brand": "Dior"
+    },
+    {
+      "name": "Duc de Vervins L Extreme",
+      "brand": "Houbigant"
+    },
+    {
+      "name": "JD Santal Superbe",
+      "brand": "JD Jeffrey Dame"
+    },
+    {
+      "name": "Eau Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Guepard for Man",
+      "brand": "Guepard"
+    },
+    {
+      "name": "Swiss Army",
+      "brand": "Victorinox Swiss Army"
+    },
+    {
+      "name": "Scandal Pour Homme Parfum Cologne",
+      "brand": "Roja Dove"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 9,
+    "longLasting": 14,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 4,
+    "male": 12,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 7,
+    "excellentQuality": 4,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 87.5,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 83.3333,
+    "night": 70.8333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 18,
+    "strong": 6,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

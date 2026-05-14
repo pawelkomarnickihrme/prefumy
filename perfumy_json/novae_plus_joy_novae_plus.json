@@ -1,0 +1,105 @@
+{
+  "perfumeName": "Joy Novae Plus",
+  "brand": "Novae Plus",
+  "description": "Joy by Novae Plus is a Floral Fruity fragrance for women. Top notes are Grapefruit and Bergamot; middle notes are Rose and Black Currant; base notes are Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45205.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Black Currant"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lolita Lempicka Mon Premier Parfum Edition Limitée 2025 (Flacon Mon Printemps)"
+    },
+    {
+      "name": "Nobile 1942 Perdizione"
+    },
+    {
+      "name": "Miu Miu Miutine"
+    },
+    {
+      "name": "Maison Crivelli Safran Secret"
+    },
+    {
+      "name": "Oriflame So Fever Together For Her"
+    },
+    {
+      "name": "Yves Saint Laurent Kouros"
+    },
+    {
+      "name": "Aaron Terence Hughes Red Fever"
+    },
+    {
+      "name": "Caron Santal Précieux (2021)"
+    },
+    {
+      "name": "Goutal Ambre Fétiche"
+    },
+    {
+      "name": "Armaf Odyssey Go Mango"
+    },
+    {
+      "name": "Nobile 1942 Café Chantant"
+    },
+    {
+      "name": "Goutal Encens Flamboyant"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

@@ -1,0 +1,128 @@
+{
+  "perfumeName": "Guter Mann Volga",
+  "brand": "Volga",
+  "description": "Guter Mann by Volga is a Oriental Woody fragrance for men. Guter Mann was launched in 2023. The nose behind this fragrance is Vanessa Ribeiro Pinheiro. Top notes are Mandarin Orange and Clary Sage; middle notes are Caramel and Tonka Bean; base note is Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89930.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Clary Sage"
+    ],
+    "heartNotes": [
+      "Caramel",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Unique'e Luxury Kutay"
+    },
+    {
+      "name": "Nishane Mana"
+    },
+    {
+      "name": "Ariana Grande Cloud"
+    },
+    {
+      "name": "Rochas Moustache Eau de Parfum"
+    },
+    {
+      "name": "Malin+Goetz Dark Rum"
+    },
+    {
+      "name": "Maksim Perfume Bestia Sacra"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Honor & Glory"
+    },
+    {
+      "name": "Unique'e Luxury Aphrodisiac Touch"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Profumo"
+    },
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "Prada Prada Paradoxe Virtual Flower"
+    },
+    {
+      "name": "Versace Versace Pour Homme Dylan Blue"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Netter Mann",
+      "brand": "Volga"
+    },
+    {
+      "name": "Sportler",
+      "brand": "Volga"
+    },
+    {
+      "name": "Charme",
+      "brand": "Volga"
+    },
+    {
+      "name": "Harmonie",
+      "brand": "Volga"
+    },
+    {
+      "name": "Sinnlich",
+      "brand": "Volga"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

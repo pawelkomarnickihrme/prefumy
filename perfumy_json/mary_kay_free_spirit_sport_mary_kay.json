@@ -1,0 +1,158 @@
+{
+  "perfumeName": "Free Spirit Sport Mary Kay",
+  "brand": "Mary Kay",
+  "description": "Free Spirit Sport by Mary Kay is a Aromatic Fougere fragrance for men. Free Spirit Sport was launched in 2021. Top notes are Yuzu, Mandarin Orange and Grapefruit; middle notes are Verbena, Lavender and Violet; base notes are Musk, Labdanum, Olibanum and Australian Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65713.jpg",
+  "rating": 3.6,
+  "ratingCount": 20,
+  "notes": {
+    "topNotes": [
+      "Yuzu",
+      "Mandarin Orange",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Verbena",
+      "Lavender",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Labdanum",
+      "Olibanum",
+      "Australian Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "d'Annam Sakura Snow"
+    },
+    {
+      "name": "Maison Matine Faire Le Mur"
+    },
+    {
+      "name": "Valentino Valentino Uomo Intense 2021"
+    },
+    {
+      "name": "Marissa Zappas Maggie the Cat is Alive! I’m Alive!"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Jovoy Paris Ha Long Bay"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Lattafa Perfumes Mashrabya"
+    },
+    {
+      "name": "Rasasi Hawas Elixir"
+    },
+    {
+      "name": "Frederic Malle Promise"
+    },
+    {
+      "name": "Toskovat' Last Birthday Cake"
+    },
+    {
+      "name": "d'Annam Moonlight Samurai"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Acqua di Giò Profondo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Polo",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Eros Flame",
+      "brand": "Versace"
+    },
+    {
+      "name": "Boss in Motion",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Egeo Hit",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Acqua di Gio Eau de Parfum",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Terre d Hermes Eau Givree",
+      "brand": "Hermes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 4,
+    "moderate": 10,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 4,
+    "male": 11,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 5,
+    "excellentQuality": 6,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 7.14286,
+    "spring": 92.8571,
+    "summer": 92.8571,
+    "fall": 21.4286,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 7.14286,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 10,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

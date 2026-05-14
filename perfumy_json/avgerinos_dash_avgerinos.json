@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Dash Avgerinos",
+  "brand": "Avgerinos",
+  "description": "Dash by Avgerinos is a fragrance for women and men. Top notes are Lemon, Mandarin Orange and Bergamot; middle notes are Lily, Magnolia and Green Leaves; base notes are Amber, Musk and Woody Notes. \"Pleasant and irresistible aroma, starring the beautiful lilies that represent purity, passion and evoke feelings of warmth, energy and happiness. It also contains citrus notes that offer a fresh and refreshing experience.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63378.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Mandarin Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lily",
+      "Magnolia",
+      "Green Leaves"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Vivamor Parfums Dubai Chocolate Perfume"
+    },
+    {
+      "name": "d'Annam Strawberry Mochi"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Versace Bright Crystal"
+    },
+    {
+      "name": "Al Haramain Perfumes Belle Rouge"
+    },
+    {
+      "name": "Loewe Loewe 7 Cobalt"
+    },
+    {
+      "name": "Al-Rehab French Coffee"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Extreme 2025"
+    },
+    {
+      "name": "Al Haramain Perfumes Belle"
+    },
+    {
+      "name": "Squishmallows Pink Possibilities"
+    },
+    {
+      "name": "By Kilian Apple Brandy on the Rocks"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hero",
+      "brand": "STR8"
+    },
+    {
+      "name": "Armani Eau Pour Homme",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 33.3333,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

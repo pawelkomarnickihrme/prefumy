@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Kōdō Neus Parfum",
+  "brand": "Neus Parfum",
+  "description": "Kōdō by Neus Parfum is a fragrance for women and men. Kōdō was launched in 2023. Top notes are Bergamot, Ginger and Cumin; middle notes are Geranium and Labdanum; base notes are Vetiver, Incense and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84987.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Ginger",
+      "Cumin"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Labdanum"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Incense",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Phlur Missing Person"
+    },
+    {
+      "name": "Calvin Klein Eternity For Men"
+    },
+    {
+      "name": "Lattafa Perfumes Lail Maleki"
+    },
+    {
+      "name": "MAISON ASRAR Faris Al Arab"
+    },
+    {
+      "name": "Parfums Vintage Emperor Eau de Parfum"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Rasasi Hawas Verde"
+    },
+    {
+      "name": "Milestone Perfumes All Yours Homme Sport"
+    },
+    {
+      "name": "Immortal Perfumes Pemberley"
+    },
+    {
+      "name": "Oakcha Choco Break"
+    },
+    {
+      "name": "Maison Crivelli Ambre Chromatique"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Eterno",
+      "brand": "Simone Andreoli"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

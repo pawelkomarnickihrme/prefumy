@@ -1,0 +1,127 @@
+{
+  "perfumeName": "Eu Arraso Jequiti",
+  "brand": "Jequiti",
+  "description": "Eu Arraso by Jequiti is a Floral Fruity fragrance for women. Eu Arraso was launched in 2012.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34630.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Labo Another 13"
+    },
+    {
+      "name": "President Trump Fight Fight Fight Cologne for Men"
+    },
+    {
+      "name": "Gulf Orchid Cookie Bite"
+    },
+    {
+      "name": "Maison Alhambra Floral Profumo"
+    },
+    {
+      "name": "Victoria's Secret Tease Candy Noir"
+    },
+    {
+      "name": "Lattafa Perfumes Masa"
+    },
+    {
+      "name": "Davidoff Zino Davidoff"
+    },
+    {
+      "name": "Ard Al Zaafaran Mousuf Wardi"
+    },
+    {
+      "name": "Maison Martin Margiela When the Rain Stops"
+    },
+    {
+      "name": "John Varvatos John Varvatos XX Intense"
+    },
+    {
+      "name": "DedCool Mochi Milk"
+    },
+    {
+      "name": "Trussardi Trussardi Uomo"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Petit",
+      "brand": "Avon"
+    },
+    {
+      "name": "Laguna",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Fame",
+      "brand": "Lady Gaga"
+    },
+    {
+      "name": "Elegance",
+      "brand": "Ana Hickmann"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Endless Love",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "A Tentacao",
+      "brand": "Juliana Paes"
+    },
+    {
+      "name": "My Naked Truth",
+      "brand": "Oriflame"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

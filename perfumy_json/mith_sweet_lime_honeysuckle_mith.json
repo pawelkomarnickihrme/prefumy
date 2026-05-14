@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Sweet Lime & Honeysuckle Mith",
+  "brand": "Mith",
+  "description": "Sweet Lime & Honeysuckle by Mith is a Floral Woody Musk fragrance for women and men. Sweet Lime & Honeysuckle was launched in 2022. Top notes are Lime, Grapefruit and Orange; middle notes are Honeysuckle, Lily-of-the-Valley, Jasmine and Gardenia; base notes are Musk and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79299.jpg",
+  "rating": 3.67,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Grapefruit",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Honeysuckle",
+      "Lily-of-the-Valley",
+      "Jasmine",
+      "Gardenia"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue After Effect"
+    },
+    {
+      "name": "J-Scent Roasted Green Tea"
+    },
+    {
+      "name": "Kerosene Summer of 84"
+    },
+    {
+      "name": "SweDoft 565 by Swedoft"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Tiger Lily"
+    },
+    {
+      "name": "Les EAUX Primordiales Couleur Primaire"
+    },
+    {
+      "name": "Matiere Premiere Encens Suave"
+    },
+    {
+      "name": "Rosendo Mateu Olfactive Expressions 1968"
+    },
+    {
+      "name": "Victoria's Secret Pink Honey"
+    },
+    {
+      "name": "Louis Vuitton Pacific Chill"
+    },
+    {
+      "name": "SweDoft Black Rose"
+    },
+    {
+      "name": "Bvlgari Bvlgari Man In Black"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 5,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 16.6667,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

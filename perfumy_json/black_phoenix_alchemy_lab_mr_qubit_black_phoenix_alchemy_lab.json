@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Mr. Qubit Black Phoenix Alchemy Lab",
+  "brand": "Black Phoenix Alchemy Lab",
+  "description": "Mr. Qubit by Black Phoenix Alchemy Lab is a Aromatic Aquatic fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.10158.jpg",
+  "rating": 3.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Clean Skin [Intense]"
+    },
+    {
+      "name": "M. Micallef Hypnotic Musk"
+    },
+    {
+      "name": "Commodity Milk +"
+    },
+    {
+      "name": "Ex Nihilo The Hedonist"
+    },
+    {
+      "name": "d'Annam White Rice"
+    },
+    {
+      "name": "Geparlys Parfums Bois Noir"
+    },
+    {
+      "name": "Merit Retrospect"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Armaf Club de Nuit Blue Iconic"
+    },
+    {
+      "name": "House of BŌ Oro Verde"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Yves Saint Laurent Y Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

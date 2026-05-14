@@ -1,0 +1,149 @@
+{
+  "perfumeName": "Ultra Mau Perfume",
+  "brand": "Mau Perfume",
+  "description": "Ultra by Mau Perfume is a fragrance for men. Ultra was launched in 2020. Top notes are Fig, Bergamot, Orange, Lemon, Grapefruit and Mandarin Orange; middle notes are Fruits, Lily and Hyacinth; base notes are Amber, White Musk, Madagascar Vanilla and Massoia.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.60228.jpg",
+  "rating": 4.17,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Fig",
+      "Bergamot",
+      "Orange",
+      "Lemon",
+      "Grapefruit",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Fruits",
+      "Lily",
+      "Hyacinth"
+    ],
+    "baseNotes": [
+      "Amber",
+      "White Musk",
+      "Madagascar Vanilla",
+      "Massoia"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Manifesto"
+    },
+    {
+      "name": "Ahmed Al Maghribi Kaaf"
+    },
+    {
+      "name": "Bvlgari Petits et Mamans"
+    },
+    {
+      "name": "Kayali Fragrances The Wedding Velvet Santal | 35"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Tubbees Cookies & Cream"
+    },
+    {
+      "name": "Khadlaj Perfumes Titan"
+    },
+    {
+      "name": "Baruti Mono No Aware"
+    },
+    {
+      "name": "Lancôme La Vie est Belle L'Elixir"
+    },
+    {
+      "name": "Kyse Perfumes Frangipane al Pistacchio"
+    },
+    {
+      "name": "Calvin Klein Obsession for Men"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "White Mau",
+      "brand": "Mau Perfume"
+    },
+    {
+      "name": "Mau",
+      "brand": "Mau Perfume"
+    },
+    {
+      "name": "Mau Elan",
+      "brand": "Mau Perfume"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Honey Amber",
+      "brand": "Rirana Parfume"
+    },
+    {
+      "name": "Asad",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Dream Bright",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Le Male Elixir",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Blue Talisman",
+      "brand": "Ex Nihilo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 33.3333,
+    "summer": 100.0,
+    "fall": 16.6667,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 6,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

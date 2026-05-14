@@ -1,0 +1,209 @@
+{
+  "perfumeName": "Halston 101 Halston",
+  "brand": "Halston",
+  "description": "Halston 101 by Halston is a Leather fragrance for men. Halston 101 was launched in 1983. Top notes are Lavender, Clary Sage, Amalfi Lemon, Artemisia and Bergamot; middle notes are Carnation, Geranium, Pine and Caraway; base notes are Musk, Virginia Cedar, Amber and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.12510.jpg",
+  "rating": 4.56,
+  "ratingCount": 27,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Clary Sage",
+      "Amalfi Lemon",
+      "Artemisia",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Carnation",
+      "Geranium",
+      "Pine",
+      "Caraway"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Virginia Cedar",
+      "Amber",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Alhambra Desirable Addiction"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "BORNTOSTANDOUT® No Labels"
+    },
+    {
+      "name": "Parfums de Marly Sedley"
+    },
+    {
+      "name": "Rammstein Kokain Gold"
+    },
+    {
+      "name": "Nest Indigo"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Memo Paris African Leather"
+    },
+    {
+      "name": "Acqua di Parma Sandalo Eau de Parfum"
+    },
+    {
+      "name": "Orientica Premium Oud Saffron"
+    },
+    {
+      "name": "Cuba Paris Cuba Gold"
+    },
+    {
+      "name": "Michael Malul London 173 Candy"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Polo",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Halston Z14",
+      "brand": "Halston"
+    },
+    {
+      "name": "Oscar de la Renta Pour Lui",
+      "brand": "Oscar de la Renta"
+    },
+    {
+      "name": "Grey Flannel",
+      "brand": "Geoffrey Beene"
+    },
+    {
+      "name": "Antaeus",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Aramis",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Boucheron Pour Homme",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Gentleman (1974)",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Giorgio for Men",
+      "brand": "Giorgio Beverly Hills"
+    },
+    {
+      "name": "Van Cleef & Arpels pour Homme",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Vetiver",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Eau Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Drakkar Noir",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Calvin",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Tuscany Per Uomo",
+      "brand": "Aramis"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Guess Man",
+      "brand": "Guess"
+    },
+    {
+      "name": "The Des Vignes",
+      "brand": "Caudalie"
+    },
+    {
+      "name": "Jazzed Skyline",
+      "brand": "Oakcha"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 7,
+    "longLasting": 6,
+    "eternal": 6,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 7,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 4,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 35.7143,
+    "fall": 78.5714,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 57.1429,
+    "night": 85.7143,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 7,
+    "strong": 10,
+    "enormous": 5,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

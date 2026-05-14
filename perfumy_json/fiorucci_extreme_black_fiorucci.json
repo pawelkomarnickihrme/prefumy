@@ -1,0 +1,130 @@
+{
+  "perfumeName": "Extreme Black Fiorucci",
+  "brand": "Fiorucci",
+  "description": "Extreme Black by Fiorucci is a Oriental Woody fragrance for men. Extreme Black was launched during the 2000's. Top notes are Bergamot, Sage, Lemon and Petitgrain; middle notes are Juniper Berries, Caraway, Patchouli, Sandalowood and Chinese Cedar; base notes are Moss, Amber, Tonka Bean and Nutmeg.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.38082.jpg",
+  "rating": 1.5,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Sage",
+      "Lemon",
+      "Petitgrain"
+    ],
+    "heartNotes": [
+      "Juniper Berries",
+      "Caraway",
+      "Patchouli",
+      "Sandalowood",
+      "Chinese Cedar"
+    ],
+    "baseNotes": [
+      "Moss",
+      "Amber",
+      "Tonka Bean",
+      "Nutmeg"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Calvin Klein CK One"
+    },
+    {
+      "name": "Davidoff Davidoff Cool Water Women Ice Fresh"
+    },
+    {
+      "name": "Versace Versace Woman"
+    },
+    {
+      "name": "Amouage Outlands"
+    },
+    {
+      "name": "Versace Red Jeans"
+    },
+    {
+      "name": "Anatoline Sardis"
+    },
+    {
+      "name": "Dior Oud Ispahan"
+    },
+    {
+      "name": "Imaginary Authors Bull's Blood 2nd Edition"
+    },
+    {
+      "name": "Penhaligon's Elisabethan Rose"
+    },
+    {
+      "name": "Laverne La'dor Bakhur Classic"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "5 Sens In Too Deep"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Attimo",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Tai Winds",
+      "brand": "Avon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,129 @@
+{
+  "perfumeName": "Ramble On fūm",
+  "brand": "fūm",
+  "description": "Ramble On by fūm is a fragrance for women and men. Ramble On was launched in 2023.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83514.jpg",
+  "rating": 5.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Penhaligon's Eau de Audacity"
+    },
+    {
+      "name": "Fugazzi Orange Crush Extrait de Parfum"
+    },
+    {
+      "name": "Aaron Terence Hughes Hard Candy"
+    },
+    {
+      "name": "Calaj Delizia Oscura Gold"
+    },
+    {
+      "name": "Clue Perfumery Warm Bulb"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent Elixir For Him"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Beyond"
+    },
+    {
+      "name": "Zara (Leather Fever)"
+    },
+    {
+      "name": "Tocca Cleopatra"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud"
+    },
+    {
+      "name": "PARIS CORNER Khair Peach Delulu"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Paradisi",
+      "brand": "Jorum Studio"
+    },
+    {
+      "name": "Music For a While",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Spiritcask",
+      "brand": "Jorum Studio"
+    },
+    {
+      "name": "Medullary-ray",
+      "brand": "Jorum Studio"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Isle Ryder",
+      "brand": "DS Durga"
+    },
+    {
+      "name": "Cilice",
+      "brand": "Euphorium Brooklyn"
+    },
+    {
+      "name": "Amber Kiso",
+      "brand": "DS Durga"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 75.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

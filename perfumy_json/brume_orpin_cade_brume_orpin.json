@@ -1,0 +1,125 @@
+{
+  "perfumeName": "cade brume orpin",
+  "brand": "brume orpin",
+  "description": "cade by brume orpin is a Woody Aromatic fragrance for women and men. cade was launched in 2024. The nose behind this fragrance is Leslie Gauthier. Top notes are Thyme and Carrot Seeds; middle notes are Egyptian Jasmine and Aldehydes; base notes are Cade oil and Cypress.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101134.jpg",
+  "rating": 4.5,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Thyme",
+      "Carrot Seeds"
+    ],
+    "heartNotes": [
+      "Egyptian Jasmine",
+      "Aldehydes"
+    ],
+    "baseNotes": [
+      "Cade oil",
+      "Cypress"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Alhambra Rose Origami"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Metallic Musk"
+    },
+    {
+      "name": "Lacoste Fragrances Style in Play"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 God of Fire"
+    },
+    {
+      "name": "French Connection UK Connect Him"
+    },
+    {
+      "name": "Armaf Club de Nuit Untold"
+    },
+    {
+      "name": "Demeter Fragrance Kitten Fur"
+    },
+    {
+      "name": "Jo Malone London English Pear & Freesia"
+    },
+    {
+      "name": "Liz Claiborne Lucky Number 6 for Men"
+    },
+    {
+      "name": "Amouage Reflection 45 Man"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    },
+    {
+      "name": "Dumont Nitro White"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Theor",
+      "brand": "brume orpin"
+    },
+    {
+      "name": "Eau de Memo",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Vetiver Bourbon",
+      "brand": "Parfum d'Empire"
+    },
+    {
+      "name": "odosman",
+      "brand": "brume orpin"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 5,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Magic Trick Zara",
+  "brand": "Zara",
+  "description": "Magic Trick by Zara is a Floral Fruity fragrance for women. Magic Trick was launched in 2023. A floral fragrance with notes of dahlia and fresh flowers, with fruity notes of watermelon and red fruits that appear as if it were a magic trick.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88453.jpg",
+  "rating": 2.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Le Monarque Le Monarque I"
+    },
+    {
+      "name": "Laboratorio Olfattivo Tiglio Mirabilis"
+    },
+    {
+      "name": "Creed Silver Mountain Water"
+    },
+    {
+      "name": "Goldfield & Banks Australia Sunset Hour"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Dior Fahrenheit"
+    },
+    {
+      "name": "Jacques Fath Encens Copal"
+    },
+    {
+      "name": "Afnan Turathi Electric"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Rue Broca Théorème Matrix"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Bubble Hugs",
+      "brand": "Zara"
+    },
+    {
+      "name": "Pure Seduction Splash",
+      "brand": "Victoria s Secret"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

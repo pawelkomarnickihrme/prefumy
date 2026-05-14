@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Iris di Capri Boellis",
+  "brand": "Boellis",
+  "description": "Iris di Capri by Boellis is a Woody Spicy fragrance for women and men. Iris di Capri was launched in 2018. Top notes are Orange, Artemisia, Iris and Rosemary; middle notes are Marigold, Nutmeg and Cinnamon; base notes are Oakmoss, Patchouli, Cedar and Incense. \"Iris di Capri is part of the new Essenze d'Italia line Eau de Parfum, which is the 2018 novelty by Boellis. One of the noblest and most fascinating essences of the olfactory palette is the soul of this intense perfume that opens with notes of Iris, Arancio, Artemisia and Rosmarino Caprese. At the heart of the fragrance we find the spicy notes of Cinnamon and Nutmeg in a masterful combination with the delicate green note of the Tagete flower. The base notes of Oak Musk, Patchouly and Incense give strength and sensuality to the fragrance.\" - Brand Website.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56654.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Artemisia",
+      "Iris",
+      "Rosemary"
+    ],
+    "heartNotes": [
+      "Marigold",
+      "Nutmeg",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Patchouli",
+      "Cedar",
+      "Incense"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Clive Christian Town & Country"
+    },
+    {
+      "name": "Miller Harris La Feuille"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Nasomatto Duro"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Vetyver"
+    },
+    {
+      "name": "Xerjoff Torino25"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "DedCool Xtra Milk"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir Absolu"
+    },
+    {
+      "name": "Xerjoff Ivory Route"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,233 @@
+{
+  "perfumeName": "Cedar & Hemp Aéropostale",
+  "brand": "Aéropostale",
+  "description": "Cedar & Hemp by Aéropostale is a Woody fragrance for men. Cedar & Hemp was launched in 2021. Top notes are cannabis, Apple Leaf and Pomelo; middle notes are Lavender, Saffron and elemi; base notes are Sandalwood, Musk and Ambroxan.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88274.jpg",
+  "rating": 4.2,
+  "ratingCount": 41,
+  "notes": {
+    "topNotes": [
+      "cannabis",
+      "Apple Leaf",
+      "Pomelo"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Saffron",
+      "elemi"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Ambroxan"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bath & Body Works Raspberry Holiday Pie Bar"
+    },
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Gritti Violet Venom"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Elixir"
+    },
+    {
+      "name": "Lattafa Perfumes Nebras"
+    },
+    {
+      "name": "Bath & Body Works Peppermint Bark Truffle"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    },
+    {
+      "name": "Ariana Grande Cloud Pink"
+    },
+    {
+      "name": "Philosophy Baby Grace"
+    },
+    {
+      "name": "Amouage Decision"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Le Male Elixir",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "Asad",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Mercedes Benz Club Black Eau de Toilette",
+      "brand": "Mercedes-Benz"
+    },
+    {
+      "name": "Eros Flame",
+      "brand": "Versace"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "9pm",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Polo Red",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Eros Eau de Parfum",
+      "brand": "Versace"
+    },
+    {
+      "name": "Luna Rossa Black",
+      "brand": "Prada"
+    },
+    {
+      "name": "Sauvage Eau de Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Club de Nuit Sillage",
+      "brand": "Armaf"
+    },
+    {
+      "name": "L’Homme Idéal Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Side Effect",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "1 Million Lucky",
+      "brand": "Rabanne"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Armani Eau de Cedre",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Woodlands",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Le Beau Paradise Garden",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Cannabis Flower",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "Cedar",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "Cedar Breeze",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "Velvet Cedar",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "XX Artisan Teal",
+      "brand": "John Varvatos"
+    },
+    {
+      "name": "Valentino Uomo Born in Roma Green Stravaganza",
+      "brand": "Valentino"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 10,
+    "moderate": 16,
+    "longLasting": 5,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 18,
+    "male": 13,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 13,
+    "excellentQuality": 17,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 36.6667,
+    "fall": 73.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 83.3333,
+    "night": 43.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 12,
+    "moderate": 15,
+    "strong": 4,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

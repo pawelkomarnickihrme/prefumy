@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Outback Mate Wicked Good",
+  "brand": "Wicked Good",
+  "description": "Outback Mate by Wicked Good is a fragrance for women and men. Top note is Eucalyptus; middle note is Lemongrass; base note is Mint. Cleanliness and happiness are a slice with this zingy blend of eucalyptus infusion, lemongrass oil and peppermint oil. Outback Mate will put a smile on your face with the refreshing tingle of peppermint and the uplifting aroma of lemongrass. Eucalyptus brightens your mood, making this one your best mate to spritz away the blues and leave you feeling fresh.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79886.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Eucalyptus"
+    ],
+    "heartNotes": [
+      "Lemongrass"
+    ],
+    "baseNotes": [
+      "Mint"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Attar Al Has Fleur De Tabac"
+    },
+    {
+      "name": "Chloé Cedrus"
+    },
+    {
+      "name": "Bath & Body Works Warm Vanilla Sugar"
+    },
+    {
+      "name": "Prada Prada Paradoxe Intense"
+    },
+    {
+      "name": "MCM - Mode Creation Munich Zen Elephant"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "Amouage Reasons"
+    },
+    {
+      "name": "Mith Blue Wood"
+    },
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "Lattafa Perfumes Ana Abiyedh Scarlet"
+    },
+    {
+      "name": "By Kilian Good Girl Gone Bad"
+    },
+    {
+      "name": "Maison Martin Margiela On A Date"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Lemongrass Blend",
+      "brand": "Urban Rituelle"
+    },
+    {
+      "name": "Citronnelle Geranium",
+      "brand": "Diptyque"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

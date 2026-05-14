@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Surya Rajani",
+  "brand": "Rajani",
+  "description": "Surya by Rajani is a fragrance for women and men. Surya was launched in 2023. Top notes are Rosemary, Artemisia and Basil; middle notes are Lily of the Valley, May Rose, Cinnamon, Cypriol Oil or Nagarmotha and Apple; base notes are Vanilla, Guaiac Wood, Sandalwood, Ambergris and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.85105.jpg",
+  "rating": 4.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Rosemary",
+      "Artemisia",
+      "Basil"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "May Rose",
+      "Cinnamon",
+      "Cypriol Oil or Nagarmotha",
+      "Apple"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Guaiac Wood",
+      "Sandalwood",
+      "Ambergris",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Bleu de Chanel"
+    },
+    {
+      "name": "Armaf Odyssey Revolution"
+    },
+    {
+      "name": "Gissah La Luna"
+    },
+    {
+      "name": "I/ME Lucky U"
+    },
+    {
+      "name": "Aurora Scents Rage Of The Ocean"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Masculin Pluriel"
+    },
+    {
+      "name": "Mallo SOD"
+    },
+    {
+      "name": "Ibrahim Al Qurashi White Regent Diamond"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 God of Fire"
+    },
+    {
+      "name": "Byredo Bal d'Afrique Absolu"
+    },
+    {
+      "name": "Phlur Missing Person"
+    },
+    {
+      "name": "Calvin Klein Eternity For Men"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

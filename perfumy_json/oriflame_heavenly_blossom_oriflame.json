@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Heavenly Blossom Oriflame",
+  "brand": "Oriflame",
+  "description": "Heavenly Blossom by Oriflame is a fragrance for women and men. Heavenly Blossom was launched in 2013. Top notes are Sweet Pea, Tea, Floral Notes and Ozonic notes; middle notes are Cherry Blossom, Camelia and Peach Blossom; base notes are Green Almond, Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33877.jpg",
+  "rating": 4.36,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Sweet Pea",
+      "Tea",
+      "Floral Notes",
+      "Ozonic notes"
+    ],
+    "heartNotes": [
+      "Cherry Blossom",
+      "Camelia",
+      "Peach Blossom"
+    ],
+    "baseNotes": [
+      "Green Almond",
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Masque Milano Montecristo"
+    },
+    {
+      "name": "Oros Oros Donna"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gioia"
+    },
+    {
+      "name": "Roberto Cavalli Just Cavalli"
+    },
+    {
+      "name": "Montblanc Legend"
+    },
+    {
+      "name": "Lattafa Perfumes Nebras Elixir"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Giorgio Armani Armani Code Parfum"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Unique'e Luxury Woud And Mood Absolute"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Love Potion",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Fairy City Lights",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Lovely Garden",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Paradise",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Giordani Gold Essenza",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Pretty Swan",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Elvie",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Whispering Breeze",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Imagination",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Love Potion Secrets",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Sublime Nature Tuberose",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Very Me Spring Tenderness",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Tenderly",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Voyager Woman",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Enigma",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Miss O",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Signature",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Lady Avebury",
+      "brand": "Oriflame"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Cerisier en Fleurs",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Matsu Sakura",
+      "brand": "Masaki Matsushima"
+    },
+    {
+      "name": "Folies de Saisons L Eau A la Bouche en Ete",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Today Tomorrow Always Wonder",
+      "brand": "Avon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 10.0,
+    "spring": 80.0,
+    "summer": 70.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 30.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

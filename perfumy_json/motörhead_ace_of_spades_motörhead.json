@@ -1,0 +1,209 @@
+{
+  "perfumeName": "Ace of Spades Motörhead",
+  "brand": "Motörhead",
+  "description": "Ace of Spades by Motörhead is a Woody fragrance for men. Ace of Spades was launched in 2023. Top notes are Rhubarb, Lemon, elemi and Basil; middle notes are Whiskey, Frankincense, Rose and Cassis; base notes are Birch Tar, Atlas Cedar, Texas Cedar, Musk and Guaiac Wood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87456.jpg",
+  "rating": 3.89,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Rhubarb",
+      "Lemon",
+      "elemi",
+      "Basil"
+    ],
+    "heartNotes": [
+      "Whiskey",
+      "Frankincense",
+      "Rose",
+      "Cassis"
+    ],
+    "baseNotes": [
+      "Birch Tar",
+      "Atlas Cedar",
+      "Texas Cedar",
+      "Musk",
+      "Guaiac Wood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giorgio Armani Si Passione Red Musk"
+    },
+    {
+      "name": "Bvlgari Omnia Crystalline Eau de Parfum (2024)"
+    },
+    {
+      "name": "French Avenue Vulcan Feu"
+    },
+    {
+      "name": "Afnan Mystique Bouquet"
+    },
+    {
+      "name": "Le Labo Tonka 25"
+    },
+    {
+      "name": "Prada Infusion de Santal Chai"
+    },
+    {
+      "name": "Issey Miyake Le Sel d’Issey"
+    },
+    {
+      "name": "Khadlaj Perfumes Nafais Sharq"
+    },
+    {
+      "name": "Afnan Rare Carbon"
+    },
+    {
+      "name": "Marc Jacobs Daisy"
+    },
+    {
+      "name": "Armaf Club de Nuit White Imperiale"
+    },
+    {
+      "name": "Versace Rêve De Myrrhe"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Toy Boy",
+      "brand": "Moschino"
+    },
+    {
+      "name": "H24",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Zino Davidoff",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Blue Jeans",
+      "brand": "Versace"
+    },
+    {
+      "name": "London for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Givenchy pour Homme",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Bvlgari Extreme",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eau Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Pasha Cartier",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Allure Homme Sport",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Egoiste",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Antaeus",
+      "brand": "Chanel"
+    },
+    {
+      "name": "A*Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Burberry Men",
+      "brand": "Burberry"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Y Elixir",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Shuhrah Pour Homme",
+      "brand": "Rasasi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 83.3333,
+    "summer": 33.3333,
+    "fall": 83.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

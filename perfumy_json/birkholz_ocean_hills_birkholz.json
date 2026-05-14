@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Ocean Hills Birkholz",
+  "brand": "Birkholz",
+  "description": "Ocean Hills by Birkholz is a Woody Chypre fragrance for men. Ocean Hills was launched in 2017. Top notes are Lime, Bergamot, Mint and Pink Pepper; middle notes are Apple, Geranium, Lavender and Guaiac Wood; base notes are Cedar, Patchouli, Oakmoss and Leather. \"Ocean Hills is an interpretation of the rough sea - woody, aquatic-aromatic with a citrus freshness. The surf breaks foaming on the coastal reefs. The rough landscape shows a natural, beautiful play of colors from rich and fresh green, intensely cool granite gray and the constantly changing blue tones of the sea. In the midst of the beauty of the shapes and colors of the rocks and the sea, the wind blows strongly, the vegetation bends on the square-edged cliff ledge. The face tingles with the refreshing sharpness of the climate.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.59883.jpg",
+  "rating": 3.64,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Bergamot",
+      "Mint",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Apple",
+      "Geranium",
+      "Lavender",
+      "Guaiac Wood"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli",
+      "Oakmoss",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Welton London Keemun Eau de Parfum"
+    },
+    {
+      "name": "Lush No Way To Say Goodbye"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "La Perla Possibilities"
+    },
+    {
+      "name": "Xerjoff Ceylon"
+    },
+    {
+      "name": "Cerchi Nell’Acqua Gingerbread"
+    },
+    {
+      "name": "Jean Paul Gaultier La Belle Paradise Garden"
+    },
+    {
+      "name": "Guerlain Eau de Guerlain"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Dolce&Gabbana The One for Men Eau de Parfum"
+    },
+    {
+      "name": "Dior Spice Blend"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Oud Maracujá",
+      "brand": "Maison Crivelli"
+    },
+    {
+      "name": "Tilleul",
+      "brand": "Le Galion"
+    },
+    {
+      "name": "Carmina",
+      "brand": "Creed"
+    },
+    {
+      "name": "Narcotic Delight",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Erba Pura",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Siren & Sailors",
+      "brand": "Jusbox"
+    },
+    {
+      "name": "Delina Exclusif",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "B683",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Lamar Noir",
+      "brand": "Kajal"
+    },
+    {
+      "name": "Tubéreuse Astrale",
+      "brand": "Maison Crivelli"
+    },
+    {
+      "name": "Maraschino",
+      "brand": "Sospiro Perfumes"
+    },
+    {
+      "name": "Tilia",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Delphinus",
+      "brand": "Creed"
+    },
+    {
+      "name": "French Leather",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Guidance",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Legacy of Petra",
+      "brand": "Penhaligon's"
+    },
+    {
+      "name": "Baniyas",
+      "brand": "WIDIAN"
+    },
+    {
+      "name": "Van Exstasyx",
+      "brand": "Lorenzo Pazzaglia"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 5,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 6,
+    "moreMale": 4,
+    "male": 3,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 4,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 22.2222,
+    "spring": 88.8889,
+    "summer": 100.0,
+    "fall": 44.4444,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 88.8889,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 4,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

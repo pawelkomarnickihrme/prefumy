@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Florença Parfum Marie",
+  "brand": "Parfum Marie",
+  "description": "Florença by Parfum Marie is a Floral Fruity Gourmand fragrance for women. Florença was launched in 2018. Top notes are Raspberry, Sweet Notes and Nectarine; middle notes are Anise, Honeysuckle, Cotton Candy and Violet; base notes are Amber, Tonka Bean, Vanilla, Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65815.jpg",
+  "rating": 4.5,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Sweet Notes",
+      "Nectarine"
+    ],
+    "heartNotes": [
+      "Anise",
+      "Honeysuckle",
+      "Cotton Candy",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Tonka Bean",
+      "Vanilla",
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "SweDoft 565 by Swedoft"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Tiger Lily"
+    },
+    {
+      "name": "Les EAUX Primordiales Couleur Primaire"
+    },
+    {
+      "name": "Matiere Premiere Encens Suave"
+    },
+    {
+      "name": "Parfums de Marly Althaïr"
+    },
+    {
+      "name": "Rosendo Mateu Olfactive Expressions 1968"
+    },
+    {
+      "name": "Victoria's Secret Pink Honey"
+    },
+    {
+      "name": "Louis Vuitton Pacific Chill"
+    },
+    {
+      "name": "SweDoft Black Rose"
+    },
+    {
+      "name": "Bvlgari Bvlgari Man In Black"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Arabiyat Prestige Aariz"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Billion Woman Love",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Egeo Dolce",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Kriska Romance",
+      "brand": "Natura"
+    },
+    {
+      "name": "Una Artisan",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kriska Delírio",
+      "brand": "Natura"
+    },
+    {
+      "name": "Ilía Secreto",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Exclusivo Floral",
+      "brand": "Natura"
+    },
+    {
+      "name": "Classique Essence de Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Kaiak Aventura",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kriska Drama",
+      "brand": "Natura"
+    },
+    {
+      "name": "Pure XS For Her",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Cuide-se Bem Deleite Delight",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Egeo Vanilla Vibe",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Chocolá",
+      "brand": "Thipos"
+    },
+    {
+      "name": "212 Heroes Forever Young",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Biografia Encontros",
+      "brand": "Natura"
+    },
+    {
+      "name": "Idôle Nectar",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Humor 1",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Egeo Dolce",
+      "brand": "O Boticario"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

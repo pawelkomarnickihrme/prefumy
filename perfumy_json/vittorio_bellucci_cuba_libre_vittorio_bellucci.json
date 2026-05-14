@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Cuba Libre Vittorio Bellucci",
+  "brand": "Vittorio Bellucci",
+  "description": "Cuba Libre by Vittorio Bellucci is a Woody Aromatic fragrance for men. Cuba Libre was launched in 2017. Top notes are Bergamot, Cinnamon, Lavender and Orange Blossom; middle notes are Ambergris, Orange Blossom and White Musk; base notes are Moss and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74096.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Cinnamon",
+      "Lavender",
+      "Orange Blossom"
+    ],
+    "heartNotes": [
+      "Ambergris",
+      "Orange Blossom",
+      "White Musk"
+    ],
+    "baseNotes": [
+      "Moss",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ted Lapidus Pour Homme"
+    },
+    {
+      "name": "Rabanne Olympéa Solar"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Goldfield & Banks Australia Ingenious Ginger"
+    },
+    {
+      "name": "Lattafa Perfumes Art of Arabia III"
+    },
+    {
+      "name": "Yves Saint Laurent La Nuit de l'Homme"
+    },
+    {
+      "name": "Parfums Dusita Melodie de L'Amour"
+    },
+    {
+      "name": "Frederic Malle Acne Studios"
+    },
+    {
+      "name": "Orto Parisi Risvelium"
+    },
+    {
+      "name": "Initio Parfums Prives Side Effect"
+    },
+    {
+      "name": "Pacifica Dream Moon"
+    },
+    {
+      "name": "Orto Parisi Terroni"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

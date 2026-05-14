@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Canabis Kolmaz",
+  "brand": "Kolmaz",
+  "description": "Canabis by Kolmaz is a fragrance for women and men. \"The perfume comprises of a succulent smell radiates your heart and reaches the end of your soul. Its irresistibly fresh along with vibrant smell refreshes the body and soul. Its smell makes you come alive each moment you breathe.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49975.jpg",
+  "rating": 2.91,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Versace Bright Crystal"
+    },
+    {
+      "name": "Guerlain Pêche Mirage"
+    },
+    {
+      "name": "Phlur Cashmere Skin"
+    },
+    {
+      "name": "Kayali Fragrances Yum Boujee Marshmallow | 81"
+    },
+    {
+      "name": "Fragrance World Creme of Clouds"
+    },
+    {
+      "name": "Philosophy Amazing Grace"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '71"
+    },
+    {
+      "name": "Maison Alhambra Monocline 02"
+    },
+    {
+      "name": "Fine'ry. Magnetic Candy"
+    },
+    {
+      "name": "Bentley Bentley for Men Intense"
+    },
+    {
+      "name": "Profumum Roma Confetto"
+    },
+    {
+      "name": "Chloé Magnolia Alba"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "No Vacancy",
+      "brand": "Ssaint"
+    },
+    {
+      "name": "Amsterdam Intense",
+      "brand": "Jazeel"
+    },
+    {
+      "name": "Florabotanica",
+      "brand": "Balenciaga"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 60.0,
+    "fall": 80.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 6,
+    "strong": 2,
+    "enormous": 5,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

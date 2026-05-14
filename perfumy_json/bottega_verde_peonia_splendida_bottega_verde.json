@@ -1,0 +1,225 @@
+{
+  "perfumeName": "Peonia Splendida Bottega Verde",
+  "brand": "Bottega Verde",
+  "description": "Peonia Splendida by Bottega Verde is a Floral fragrance for women. Top notes are Peony, Citruses and Mandarin Orange; middle notes are Rose, Osmanthus and Orange; base notes are Pink Pepper, Sandalwood and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34601.jpg",
+  "rating": 4.16,
+  "ratingCount": 32,
+  "notes": {
+    "topNotes": [
+      "Peony",
+      "Citruses",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Osmanthus",
+      "Orange"
+    ],
+    "baseNotes": [
+      "Pink Pepper",
+      "Sandalwood",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Mauboussin Star For Men"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    },
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    },
+    {
+      "name": "President Trump Victory 45-47 for Women"
+    },
+    {
+      "name": "Rayhaan Tiger"
+    },
+    {
+      "name": "Abercrombie & Fitch Authentic Night Homme"
+    },
+    {
+      "name": "Nasomatto Sadonaso"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Mondo Mondo Doll"
+    },
+    {
+      "name": "Zoologist Perfumes Civet"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Vaniglia e Zenzero del Madagascar",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Alien Eau Extraordinaire",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Karma",
+      "brand": "Lush"
+    },
+    {
+      "name": "Legni Fruttati",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Cheirosa '62",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Omnia Paraiba",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Samsara Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Black Opium Floral Shock",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Rose Goldea",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Comme une Evidence",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Elixir des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Elvie",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "L'Eau D'Issey Absolue",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Trésor Midnight Rose",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Flora by Gucci Eau de Parfum",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Flora by Gucci Eau de Toilette",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Fruity",
+      "brand": "Zara"
+    },
+    {
+      "name": "Flora by Gucci Eau Fraiche",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Comme une Evidence L Eau de Parfum Intense",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Orange Blossom",
+      "brand": "Di Palomo"
+    },
+    {
+      "name": "Breeze Peonia Radiant",
+      "brand": "Avon"
+    },
+    {
+      "name": "Lightly Bloom 2018",
+      "brand": "Zara"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 0,
+    "moderate": 12,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 11,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 4,
+    "excellentQuality": 6,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 12.5,
+    "spring": 87.5,
+    "summer": 75.0,
+    "fall": 18.75,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 12.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 11,
+    "strong": 3,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

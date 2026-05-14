@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Amor Zahra",
+  "brand": "Zahra",
+  "description": "Amor by Zahra is a Floral fragrance for women. Top notes are Grapefruit and Black Currant; middle notes are White Peach, Red Rose and White Rose; base notes are Musk and Lily.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36522.jpg",
+  "rating": 3.86,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "White Peach",
+      "Red Rose",
+      "White Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Lily"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jo Malone London English Oak & Hazelnut"
+    },
+    {
+      "name": "Ibraheem AlQurashi Dominican Tobacco"
+    },
+    {
+      "name": "Jo Malone London Honeysuckle & Davana"
+    },
+    {
+      "name": "Miu Miu Miutine"
+    },
+    {
+      "name": "French Avenue Vulcan Sable"
+    },
+    {
+      "name": "PARIS CORNER Mehwish"
+    },
+    {
+      "name": "Aurora Scents Vanilla Espresso"
+    },
+    {
+      "name": "Michael Malul London West Loop"
+    },
+    {
+      "name": "Lalique Encre Noire A L'Extreme"
+    },
+    {
+      "name": "Omanluxury Caden"
+    },
+    {
+      "name": "The 7 Virtues Candied Lychee"
+    },
+    {
+      "name": "Givenchy Gentleman Society Eau de Parfum Ambrée"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Gucci Bloom",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Aphrodesia",
+      "brand": "Song of India"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "So Elixir Bois Sensuel",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Agent Provocateur Maitresse",
+      "brand": "Agent Provocateur"
+    },
+    {
+      "name": "Trésor Midnight Rose",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Argentina",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Aqua Allegoria Rosa Rossa",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Jeu d'Amour",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Lamsa",
+      "brand": "Arabian Oud"
+    },
+    {
+      "name": "Moroccan Rose",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Elena",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Bakhour",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Granada",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Beauty",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Ma Dame",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Io Sono L Amore",
+      "brand": "Moth and Rabbit Perfumes"
+    },
+    {
+      "name": "Vivamor",
+      "brand": "Navitus Parfums"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 20.0,
+    "summer": 100.0,
+    "fall": 20.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

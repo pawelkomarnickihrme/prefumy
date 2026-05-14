@@ -1,0 +1,89 @@
+{
+  "perfumeName": "Aisbergs Dzintars",
+  "brand": "Dzintars",
+  "description": "Aisbergs by Dzintars is a Citrus fragrance for women and men. Aisbergs was launched in 1985.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82481.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Montblanc Extreme Leather"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Extreme 2025"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Montblanc Patchouli Ink"
+    },
+    {
+      "name": "Lattafa Perfumes Ajwaa"
+    },
+    {
+      "name": "Juliette Has A Gun Miami Shake"
+    },
+    {
+      "name": "Aromatix X French Avenue Platine Blanc"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Dior Sauvage Rare Blend"
+    },
+    {
+      "name": "Lattafa Perfumes Choco Overdose"
+    },
+    {
+      "name": "Versace Versace L'Homme"
+    },
+    {
+      "name": "Yusuf Bhai Nostalgia"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

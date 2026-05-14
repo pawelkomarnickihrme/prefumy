@@ -1,0 +1,149 @@
+{
+  "perfumeName": "Elixir Jequiti",
+  "brand": "Jequiti",
+  "description": "Elixir by Jequiti is a Woody Spicy fragrance for men. Elixir was launched in 2012. Top notes are Ginger and Bergamot; middle notes are Pink Pepper and Cinnamon; base notes are Cedar and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45320.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Ginger",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Pink Pepper",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hugo Boss Boss Bottled Infinite"
+    },
+    {
+      "name": "Anfar 1950 Artisan Blu"
+    },
+    {
+      "name": "Mancera Wild Python"
+    },
+    {
+      "name": "Jean Paul Gaultier Classique Eau de Parfum"
+    },
+    {
+      "name": "Regina Harris Frankincense - Myrrh - Rose Maroc"
+    },
+    {
+      "name": "Moth and Rabbit Perfumes Mood Indigo"
+    },
+    {
+      "name": "D:SOL MMXVI ISLETA"
+    },
+    {
+      "name": "Regina Harris Amber Vanilla"
+    },
+    {
+      "name": "Revlon Jontue"
+    },
+    {
+      "name": "Xerjoff Soprano"
+    },
+    {
+      "name": "Burberry Touch for Men"
+    },
+    {
+      "name": "Tom Ford Noir Extreme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Instinct For Him",
+      "brand": "Avon"
+    },
+    {
+      "name": "Aire",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Doce Balanço",
+      "brand": "Avon"
+    },
+    {
+      "name": "Mito",
+      "brand": "Avon"
+    },
+    {
+      "name": "Portinari",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Outspoken by Fergie",
+      "brand": "Avon"
+    },
+    {
+      "name": "Royal Revolution",
+      "brand": "Katy Perry"
+    },
+    {
+      "name": "Avon Luck for Her",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bad Boy Cobalt Elixir",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 20.0,
+    "summer": 20.0,
+    "fall": 80.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 40.0,
+    "night": 80.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

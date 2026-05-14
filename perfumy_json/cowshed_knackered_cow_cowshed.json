@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Knackered Cow Cowshed",
+  "brand": "Cowshed",
+  "description": "Knackered Cow by Cowshed is a Aromatic fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30552.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Amouage Reflection Woman"
+    },
+    {
+      "name": "Montblanc Signature"
+    },
+    {
+      "name": "The Master Perfumer Dark Tobacco No. 23"
+    },
+    {
+      "name": "Mine Perfume Lab Sahel"
+    },
+    {
+      "name": "Chanel Allure Homme Sport"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Une Nuit Nomade Sugar Leather"
+    },
+    {
+      "name": "Masque Milano Terralba"
+    },
+    {
+      "name": "Armaf Odyssey Artisto"
+    },
+    {
+      "name": "Perfumérica Todos Santos"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Extreme"
+    },
+    {
+      "name": "Aaron Terence Hughes Requiem"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Malabah",
+      "brand": "Penhaligon's"
+    },
+    {
+      "name": "Lux",
+      "brand": "Mona di Orio"
+    },
+    {
+      "name": "Muguet En Fleurs",
+      "brand": "Yves Rocher"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Cloud No 9",
+      "brand": "Xyrena"
+    },
+    {
+      "name": "212 VIP Black NY",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Cow",
+      "brand": "Zoologist Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

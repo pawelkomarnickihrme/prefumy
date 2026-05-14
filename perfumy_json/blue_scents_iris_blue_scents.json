@@ -1,0 +1,196 @@
+{
+  "perfumeName": "Iris Blue Scents",
+  "brand": "Blue Scents",
+  "description": "Iris by Blue Scents is a fragrance for women and men. Iris was launched in 2016. Top notes are Violet, Red Currant and Raspberry; middle notes are Orange Blossom, Rose and Orris Root; base notes are Heliotrope, Tonka Bean and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49896.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Violet",
+      "Red Currant",
+      "Raspberry"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Rose",
+      "Orris Root"
+    ],
+    "baseNotes": [
+      "Heliotrope",
+      "Tonka Bean",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Aaron Terence Hughes Red Fever"
+    },
+    {
+      "name": "Caron Santal Précieux (2021)"
+    },
+    {
+      "name": "Goutal Ambre Fétiche"
+    },
+    {
+      "name": "Armaf Odyssey Go Mango"
+    },
+    {
+      "name": "Nobile 1942 Café Chantant"
+    },
+    {
+      "name": "Goutal Encens Flamboyant"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Eau de Toilette"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Renaissance"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "BDK Parfums Vanille Caviar"
+    },
+    {
+      "name": "Creed Aventus"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Girl of Now",
+      "brand": "Elie Saab"
+    },
+    {
+      "name": "Casmir",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Love",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Viva la Juicy Gold Couture",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Dolce&Gabbana Pour Femme",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "La Petite Robe Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Intimissimi",
+      "brand": "Intimissimi"
+    },
+    {
+      "name": "Pure eVe",
+      "brand": "The Different Company"
+    },
+    {
+      "name": "Chanel No 5 Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Infusion d'Iris",
+      "brand": "Prada"
+    },
+    {
+      "name": "Burberry Women",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Sicily",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Decadence",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Orchid Soleil",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Insolence",
+      "brand": "Guerlain"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 50.0,
+    "summer": 25.0,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

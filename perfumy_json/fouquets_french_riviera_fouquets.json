@@ -1,0 +1,113 @@
+{
+  "perfumeName": "French Riviera Fouquet's",
+  "brand": "Fouquet's",
+  "description": "French Riviera by Fouquet's is a Floral Fruity fragrance for women. French Riviera was launched in 2013. French Riviera was created by Christian Dussoulier, Jennifer Riley, Sébastien Martin and Corinne Cachen. Top notes are Lemon, Bergamot and elemi; middle notes are Iris, White Lily and Black Currant; base notes are Jasmine, Vanilla, White Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68200.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Bergamot",
+      "elemi"
+    ],
+    "heartNotes": [
+      "Iris",
+      "White Lily",
+      "Black Currant"
+    ],
+    "baseNotes": [
+      "Jasmine",
+      "Vanilla",
+      "White Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Dynasty"
+    },
+    {
+      "name": "Folkwinds American Amber"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "Arabiyat Sugar Dulce de Leche"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "Arabiyat Sugar Toffee Ganache"
+    },
+    {
+      "name": "Oscar de la Renta Alibi Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Tharwah Gold"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Byredo Eyes Closed"
+    },
+    {
+      "name": "Flavia Pure Scent"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Bubble Bath",
+      "brand": "Maison Martin Margiela"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

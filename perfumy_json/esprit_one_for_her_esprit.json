@@ -1,0 +1,117 @@
+{
+  "perfumeName": "One For Her Esprit",
+  "brand": "Esprit",
+  "description": "One For Her by Esprit is a Floral Fruity fragrance for women. One For Her was launched in 2020. Top notes are Peach Blossom, Bergamot and Mandarin Orange; middle notes are Rose, Cherry Blossom, Magnolia and Vanilla; base notes are Ambrette (Musk Mallow), Musk and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62717.jpg",
+  "rating": 3.33,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Peach Blossom",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Cherry Blossom",
+      "Magnolia",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Ambrette (Musk Mallow)",
+      "Musk",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Francis Kurkdjian APOM"
+    },
+    {
+      "name": "J-Scent On A Cloud"
+    },
+    {
+      "name": "Mondo Mondo Cowboy"
+    },
+    {
+      "name": "Rasasi Daarej pour Homme"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Tom Ford Bois Pacifique"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Ingegneria del Profumo Carbon Black - Dark Knight"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Givenchy Organza"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Gentle Fluidity Gold"
+    },
+    {
+      "name": "Maison Francis Kurkdjian 724"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Love Story Eau Sensuelle",
+      "brand": "Chloe"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 40.0,
+    "summer": 0.0,
+    "fall": 80.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 80.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,128 @@
+{
+  "perfumeName": "E5 Cerchi Nell’Acqua",
+  "brand": "Cerchi Nell’Acqua",
+  "description": "E5 by Cerchi Nell’Acqua is a Citrus Aromatic fragrance for women and men. E5 was launched in 2013. Top notes are Lemon, Petitgrain, Bitter Orange, Neroli and Bergamot; middle notes are Lavender, Coriander, Cinnamon, Carnation and Pink Pepper; base notes are Sandalwood, Vetiver and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18094.jpg",
+  "rating": 2.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Petitgrain",
+      "Bitter Orange",
+      "Neroli",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Coriander",
+      "Cinnamon",
+      "Carnation",
+      "Pink Pepper"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vetiver",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Armaf Odyssey BA HA MAS"
+    },
+    {
+      "name": "Parfums de Marly Perseus"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud Tonka"
+    },
+    {
+      "name": "Lattafa Perfumes Fire On Ice"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "BDK Parfums Velvet Tonka"
+    },
+    {
+      "name": "Celine Zouzou"
+    },
+    {
+      "name": "Celine Black Tie"
+    },
+    {
+      "name": "Florena Raffinesse"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Filippo Sorcinelli Fango e Pesca"
+    },
+    {
+      "name": "Lattafa Perfumes Suqraat"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Agua Miami Beach",
+      "brand": "Loewe"
+    },
+    {
+      "name": "4711 Remix Cologne Edition 2018",
+      "brand": "4711"
+    },
+    {
+      "name": "Agua Miami",
+      "brand": "Loewe"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,221 @@
+{
+  "perfumeName": "Truly Lace Coty",
+  "brand": "Coty",
+  "description": "Truly Lace by Coty is a Oriental Floral fragrance for women. Truly Lace was launched in 1992. Top notes are Fruity Notes, Orange Blossom, Gardenia, Green Notes and Bergamot; middle notes are Jasmine, Tuberose, Ylang-Ylang, Lily-of-the-Valley, Rose and Orchid; base notes are Vanilla, Amber, Sandalwood, Musk, Oakmoss and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.6100.jpg",
+  "rating": 3.88,
+  "ratingCount": 58,
+  "notes": {
+    "topNotes": [
+      "Fruity Notes",
+      "Orange Blossom",
+      "Gardenia",
+      "Green Notes",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Tuberose",
+      "Ylang-Ylang",
+      "Lily-of-the-Valley",
+      "Rose",
+      "Orchid"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Sandalwood",
+      "Musk",
+      "Oakmoss",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Gulf Orchid Moonlight"
+    },
+    {
+      "name": "Loewe Bittersweet Oud"
+    },
+    {
+      "name": "Lattafa Perfumes Azeezah"
+    },
+    {
+      "name": "By / Rosie Jane Dulce"
+    },
+    {
+      "name": "Creed Viking"
+    },
+    {
+      "name": "Toskovat' Age of Innocence"
+    },
+    {
+      "name": "Sarah Jessica Parker Lovely"
+    },
+    {
+      "name": "Bottega Veneta Hinoki"
+    },
+    {
+      "name": "Maison Alhambra Tabac"
+    },
+    {
+      "name": "Ramon Monegal Kiss My Name"
+    },
+    {
+      "name": "Loewe Roasted Vanilla"
+    },
+    {
+      "name": "The House of Oud L’Explicite"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Vanilla Fields",
+      "brand": "Coty"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Youth-Dew",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Casmir",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Phloria",
+      "brand": "Phlur"
+    },
+    {
+      "name": "24 Faubourg",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Giorgio Aire",
+      "brand": "Giorgio Beverly Hills"
+    },
+    {
+      "name": "J ai Ose",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Giorgio",
+      "brand": "Giorgio Beverly Hills"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 4,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 8,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 37.5,
+    "spring": 68.75,
+    "summer": 43.75,
+    "fall": 62.5,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 68.75,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 8,
+    "strong": 6,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,147 @@
+{
+  "perfumeName": "Nude Yes! Cosmetics",
+  "brand": "Yes! Cosmetics",
+  "description": "Nude by Yes! Cosmetics is a Floral fragrance for women. Nude was launched in 2017. Top notes are Bergamot and Pink Pepper; middle note is Wildflowers; base notes are Vanilla, Patchouli, Moss and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63600.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Wildflowers"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Patchouli",
+      "Moss",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Noir Extreme Parfum"
+    },
+    {
+      "name": "Kayali Fragrances Utopia Vanilla Coco 21"
+    },
+    {
+      "name": "Oakcha That Girl | Viral Vanilla"
+    },
+    {
+      "name": "Vilhelm Parfumerie 125th & Bloom"
+    },
+    {
+      "name": "Snif Extra Whip"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Bath & Body Works Inner Angel"
+    },
+    {
+      "name": "Carthusia Tuberosa"
+    },
+    {
+      "name": "Federico Cantelli Exclusive Collection Gourmand Power"
+    },
+    {
+      "name": "Vivamor Parfums Ultimate Aphrodisiac"
+    },
+    {
+      "name": "Third Eye Fragrance Co. Red Rum"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Insensatez",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Limão Siciliano",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Luz dos Olhos Teus",
+      "brand": "Avon"
+    },
+    {
+      "name": "Frescor de Moça",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kriska Jeans",
+      "brand": "Natura"
+    },
+    {
+      "name": "Dolce Amore",
+      "brand": "Fiorucci"
+    },
+    {
+      "name": "Diva Nuit",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Manga Rosa e Água de Coco",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

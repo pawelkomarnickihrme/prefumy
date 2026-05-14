@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Essence Yves d'Orgeval",
+  "brand": "Yves d'Orgeval",
+  "description": "Essence by Yves d'Orgeval is a Leather fragrance for men. Top notes are Violet and Myrhh; middle notes are Olibanum and Leather; base notes are Agarwood (Oud), Amber and Guaiac Wood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18700.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Violet",
+      "Myrhh"
+    ],
+    "heartNotes": [
+      "Olibanum",
+      "Leather"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Amber",
+      "Guaiac Wood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Essence de Blanc"
+    },
+    {
+      "name": "Creed Absolu Aventus 2025"
+    },
+    {
+      "name": "Etat Libre d'Orange The Ghost In The Shell"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Future Society Floating Forest"
+    },
+    {
+      "name": "Initio Parfums Prives Oud for Greatness"
+    },
+    {
+      "name": "Tokyo Milk Parfumerie Curiosite Dead Sexy"
+    },
+    {
+      "name": "Celine Parade"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "The Body Shop You, Me & Bubble Tea"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

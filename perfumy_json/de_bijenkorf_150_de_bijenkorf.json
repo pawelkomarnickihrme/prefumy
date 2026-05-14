@@ -1,0 +1,113 @@
+{
+  "perfumeName": "150 De Bijenkorf",
+  "brand": "De Bijenkorf",
+  "description": "150 by De Bijenkorf is a Oriental Floral fragrance for women. 150 was launched in 2020. Top notes are Bergamot, Grapefruit and Violet; middle notes are Jasmine, Rose and Iris; base notes are Patchouli, Vanilla, Cedar, Musk and Amber. \"This exclusive perfume was created in honor of the 150th anniversary of the Bijenkorf (Dutch luxury department store) and is only available in limited edition at the Bijenkorf.150 opens with fresh, crisp, fruity notes of Bergamot and Grapefruit. The fragrance continues with florals in the heart, bringing jasmine and roses. The iris gives a soft, powdery touch and the warm, seductive base consists of vanilla and amber.\" -Brand info.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72278.jpg",
+  "rating": 3.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Grapefruit",
+      "Violet"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Rose",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Cedar",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Demeter Fragrance Bubble Gum"
+    },
+    {
+      "name": "Creed Tabarome"
+    },
+    {
+      "name": "Régime des Fleurs Himitsu Violets"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Gucci Gucci Guilty Absolu de Parfum Pour Homme"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Nishane Papilefiko"
+    },
+    {
+      "name": "Lattafa Perfumes Fakhar Black"
+    },
+    {
+      "name": "Penhaligon's The Blazing Mr Sam"
+    },
+    {
+      "name": "Antonio Banderas Her Secret Pink Absolu"
+    },
+    {
+      "name": "PARIS CORNER Qissa Delicious"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

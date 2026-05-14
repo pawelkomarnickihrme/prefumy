@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Aoud No 4 Parfumerie Bruckner",
+  "brand": "Parfumerie Bruckner",
+  "description": "Aoud No 4 by Parfumerie Bruckner is a Oriental Woody fragrance for women and men. Top notes are Saffron, Mandarin Orange and Cumin; middle notes are Leather, Rose and Iris; base notes are Patchouli, Agarwood (Oud), Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35993.jpg",
+  "rating": 3.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Mandarin Orange",
+      "Cumin"
+    ],
+    "heartNotes": [
+      "Leather",
+      "Rose",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Agarwood (Oud)",
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Versace Eros Energy"
+    },
+    {
+      "name": "Dossier Lost Americana"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    },
+    {
+      "name": "FZOTIC Five Squared"
+    },
+    {
+      "name": "To Define 寓义 Limerence 迷途不知返"
+    },
+    {
+      "name": "Imaginary Authors Slow Explosions"
+    },
+    {
+      "name": "Paris Hilton Electrify"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "FZOTIC Lampblack"
+    },
+    {
+      "name": "Bentley Bentley For Men Absolute"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Blue Diamond Oud",
+      "brand": "Bella Bellissima"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

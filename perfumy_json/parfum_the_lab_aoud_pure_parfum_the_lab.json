@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Aoud Pure Parfum THE LAB",
+  "brand": "Parfum THE LAB",
+  "description": "Aoud Pure by Parfum THE LAB is a fragrance for women and men. This is a new fragrance. Aoud Pure was launched in 2024. Top notes are Pink Pepper, Bergamot and Lemon; middle notes are Galbanum, Cedar and White Flowers; base notes are Sandalwood, Agarwood, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91243.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Galbanum",
+      "Cedar",
+      "White Flowers"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Agarwood",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Yves Rocher Vanille Noire"
+    },
+    {
+      "name": "Al Absar Hiyam"
+    },
+    {
+      "name": "Ghalati Eternal Passion"
+    },
+    {
+      "name": "Guerlain Vétiver Fauve"
+    },
+    {
+      "name": "Nusuk Saher"
+    },
+    {
+      "name": "Testament London Tea On A Cruise"
+    },
+    {
+      "name": "Kayali Fragrances Yum Boujee Marshmallow | 81"
+    },
+    {
+      "name": "AXE Gold (Oud Wood and Dark Vanilla)"
+    },
+    {
+      "name": "L'Occitane en Provence Néroli & Orchidée"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Tom Ford Figue Érotique"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

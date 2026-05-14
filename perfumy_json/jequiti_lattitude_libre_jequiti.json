@@ -1,0 +1,114 @@
+{
+  "perfumeName": "L'Attitude Libre Jequiti",
+  "brand": "Jequiti",
+  "description": "L'Attitude Libre by Jequiti is a Aromatic Fougere fragrance for men. L'Attitude Libre was launched in 2016. Top notes are Bergamot, Lemon and Basil; middle notes are Lavender, Sage and Sandalwood; base notes are Cedar, Amber and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.41975.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Basil"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Sage",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Amber",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Armaf Odyssey Homme"
+    },
+    {
+      "name": "Aromatix X French Avenue X Xandal"
+    },
+    {
+      "name": "Dior Dior Homme Sport 2021"
+    },
+    {
+      "name": "Lush Time of the Season"
+    },
+    {
+      "name": "Rasasi Hawas Elixir"
+    },
+    {
+      "name": "Jovoy Paris Remember Me"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Lattafa Perfumes Ramz Lattafa Silver"
+    },
+    {
+      "name": "Lush Chelsea Morning"
+    },
+    {
+      "name": "Anfar London Date Nights"
+    },
+    {
+      "name": "Amouage Overture Man"
+    },
+    {
+      "name": "Evody Parfums Cuir Blanc"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Hugo",
+      "brand": "Hugo Boss"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

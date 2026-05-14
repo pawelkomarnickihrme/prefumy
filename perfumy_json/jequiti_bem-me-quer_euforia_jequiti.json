@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Bem-Me-Quer Euforia Jequiti",
+  "brand": "Jequiti",
+  "description": "Bem-Me-Quer Euforia by Jequiti is a Floral fragrance for women. Bem-Me-Quer Euforia was launched in 2023. Top notes are Fruits, Mandarin Orange and Bergamot; middle notes are Orange Blossom, Sunflower and Lily of the Valley; base notes are Sandalwood, Musk, Amber and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81347.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Fruits",
+      "Mandarin Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Sunflower",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Amber",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Cartier Pasha de Cartier Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Carner Barcelona Megalium"
+    },
+    {
+      "name": "Manos Gerakinis Sillage X"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Харьковская парфюмерно-косметическая фабрика - Kharkov perfume factory 8 марта"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Van Py Rhum"
+    },
+    {
+      "name": "Calvin Klein CK One"
+    },
+    {
+      "name": "Alfred Dunhill Dunhill Edition"
+    },
+    {
+      "name": "Ramon Monegal Flamenco"
+    },
+    {
+      "name": "Van Cleef & Arpels Moonlight Patchouli"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Lollipop",
+      "brand": "Ana Hickmann"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

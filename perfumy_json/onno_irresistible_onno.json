@@ -1,0 +1,106 @@
+{
+  "perfumeName": "Irresistible ONNO",
+  "brand": "ONNO",
+  "description": "Irresistible by ONNO is a Woody Aromatic fragrance for women and men. Irresistible was launched in 2022. Top notes are Bergamot and Cardamom; middle note is Woody Notes; base notes are White Musk and Cashmeran.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93309.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Woody Notes"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Cashmeran"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Les EAUX Primordiales Musk Superfluide"
+    },
+    {
+      "name": "Aerin Lilac Path"
+    },
+    {
+      "name": "Cartier La Panthere"
+    },
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "Zimaya INEKAS LUNA"
+    },
+    {
+      "name": "Byredo Oud Immortel"
+    },
+    {
+      "name": "Pana Dora Skadi"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Mischief Academy Hansel & Gretel"
+    },
+    {
+      "name": "Hermès Hermessence Ambre Narguile"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Noir Ambre"
+    },
+    {
+      "name": "Mugler Angel"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

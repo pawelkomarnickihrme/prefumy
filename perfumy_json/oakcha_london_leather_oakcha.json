@@ -1,0 +1,112 @@
+{
+  "perfumeName": "London Leather Oakcha",
+  "brand": "Oakcha",
+  "description": "London Leather by Oakcha is a fragrance for women and men. Top notes are Mint, Mandarin and Bergamot; middle notes are Cardamom, Cinnamon, Heliotrope and Nutmeg; base notes are Amber, Vanilla and Musk. London Leather is an Oriental-Spicy-Citrus scent with a vibrant mix of Mandarin, Bergamot, and Mint, spiced middle notes of Cardamom and Cinnamon, and a warm Oriental, Vanilla, and Musk base, embodying London's elegant yet edgy spirit. Oakcha's Barbershop Collection embodies the essence of a classic barbershop experience, featuring fragrances reminiscent of fresh cuts and soothing aftershaves, blended with the warm undertones of wood and leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93012.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Mint",
+      "Mandarin",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Cardamom",
+      "Cinnamon",
+      "Heliotrope",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Khadlaj Perfumes La Fede Aura Manga Splash"
+    },
+    {
+      "name": "Chris Collins African Rooibos"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Asdaaf Ameerat Al Arab Prive Rose"
+    },
+    {
+      "name": "ŌURTE HEY BITCH!"
+    },
+    {
+      "name": "Parfums Dusita Melodie de L'Amour"
+    },
+    {
+      "name": "ŌURTE CRISPY PORN"
+    },
+    {
+      "name": "FZOTIC Monserrat"
+    },
+    {
+      "name": "Prada Luna Rossa Carbon"
+    },
+    {
+      "name": "Xerjoff Dama Bianca"
+    },
+    {
+      "name": "Ellis Brooklyn Marshmallows"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

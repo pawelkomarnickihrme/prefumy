@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Je t'aime pour Lui Evaflor",
+  "brand": "Evaflor",
+  "description": "Je t'aime pour Lui by Evaflor is a Woody Spicy fragrance for men. Top notes are Bergamot, Cardamom and Coriander; middle notes are Cedar and Jasmine; base note is Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22253.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Cardamom",
+      "Coriander"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Essence de Blanc"
+    },
+    {
+      "name": "Creed Absolu Aventus 2025"
+    },
+    {
+      "name": "Etat Libre d'Orange The Ghost In The Shell"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Future Society Floating Forest"
+    },
+    {
+      "name": "Initio Parfums Prives Oud for Greatness"
+    },
+    {
+      "name": "Tokyo Milk Parfumerie Curiosite Dead Sexy"
+    },
+    {
+      "name": "Celine Parade"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "The Body Shop You, Me & Bubble Tea"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Armateur Gold Limited Edition",
+      "brand": "Paris Bleu Parfums"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Declaration",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Narciso Rodriguez for Him Bleu Noir",
+      "brand": "Narciso Rodriguez"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

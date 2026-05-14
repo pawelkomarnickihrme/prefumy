@@ -1,0 +1,124 @@
+{
+  "perfumeName": "Never Lost Vivinevo",
+  "brand": "Vivinevo",
+  "description": "Never Lost by Vivinevo is a Woody Spicy fragrance for men. Never Lost was launched in 2019. Top notes are Tangerine, Orange, Grapefruit, Mint and Pepper; middle notes are Rose Oil, Cinammon, Pepper and Spices; base notes are Leather, Patchouli, Cedar and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.59550.jpg",
+  "rating": 3.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Tangerine",
+      "Orange",
+      "Grapefruit",
+      "Mint",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Rose Oil",
+      "Cinammon",
+      "Pepper",
+      "Spices"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Patchouli",
+      "Cedar",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zadig & Voltaire This is Her"
+    },
+    {
+      "name": "Maison Martin Margiela Ideal One"
+    },
+    {
+      "name": "Phlur Not Your Baby"
+    },
+    {
+      "name": "Blomb 27 Tranquil"
+    },
+    {
+      "name": "Bortnikoff L'Heure Exquise"
+    },
+    {
+      "name": "Rasasi Hawas Tropical"
+    },
+    {
+      "name": "Lattafa Perfumes Petra"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Zielinski & Rozen Black Pepper & Amber, Neroli"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Amouage Purpose 50"
+    },
+    {
+      "name": "Le Monde Gourmand Lait de Coco"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Blue Jeans",
+      "brand": "Versace"
+    },
+    {
+      "name": "Seduction in Black",
+      "brand": "Antonio Banderas"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

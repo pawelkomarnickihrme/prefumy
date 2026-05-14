@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Orange Bloom Less Is More",
+  "brand": "Less Is More",
+  "description": "Orange Bloom by Less Is More is a Floral fragrance for women and men. Top notes are Sicilian Orange and Bergamot; middle notes are Neroli, Basil, Jasmine and Pepper; base note is Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72285.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Sicilian Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Neroli",
+      "Basil",
+      "Jasmine",
+      "Pepper"
+    ],
+    "baseNotes": [
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Clive Christian Blonde Amber"
+    },
+    {
+      "name": "Demeter Fragrance Bubble Gum"
+    },
+    {
+      "name": "Creed Tabarome"
+    },
+    {
+      "name": "Régime des Fleurs Himitsu Violets"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Gucci Gucci Guilty Absolu de Parfum Pour Homme"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Nishane Papilefiko"
+    },
+    {
+      "name": "Lattafa Perfumes Fakhar Black"
+    },
+    {
+      "name": "Penhaligon's The Blazing Mr Sam"
+    },
+    {
+      "name": "Antonio Banderas Her Secret Pink Absolu"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Eau D Orange Verte 1979",
+      "brand": "Hermes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

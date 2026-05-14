@@ -1,0 +1,213 @@
+{
+  "perfumeName": "Jasmin Fragonard",
+  "brand": "Fragonard",
+  "description": "Jasmin by Fragonard is a Floral fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66577.jpg",
+  "rating": 4.33,
+  "ratingCount": 27,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Burberry London for Men"
+    },
+    {
+      "name": "Heretic Parfum Voodoo Lily"
+    },
+    {
+      "name": "Floraïku Sand and Skin"
+    },
+    {
+      "name": "Chambre52 Tobacco Memories"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Initio Parfums Prives High Frequency"
+    },
+    {
+      "name": "Jul et Mad Paris Aqua Sextius"
+    },
+    {
+      "name": "Arabian Oud Zumorod"
+    },
+    {
+      "name": "Nest Madagascar Vanilla"
+    },
+    {
+      "name": "Rania J Musc Moschus"
+    },
+    {
+      "name": "Ralph Lauren Polo"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Fleur d'oranger",
+      "brand": "Fragonard"
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Eden",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "My Way",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Secret d'Essences Neroli",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Feminité du Bois",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Daisy Love",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "L'Interdit Eau de Toilette",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Amalfi Sunray",
+      "brand": "Zara"
+    },
+    {
+      "name": "Eau de Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Cheirosa '71",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Belle d'Arles",
+      "brand": "Fragonard"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "L'Eau par Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Eclat d Arpege",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Tendre Jasmin",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Tommy Girl",
+      "brand": "Tommy Hilfiger"
+    },
+    {
+      "name": "Gucci Bloom",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Sublime Nature Tuberose",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Jasmin Des Anges",
+      "brand": "Dior"
+    },
+    {
+      "name": "Jasmine Art of Scent",
+      "brand": "Atelier Segall Barutti"
+    },
+    {
+      "name": "O de L Orangerie",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 3,
+    "moderate": 17,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 19,
+    "moreFemale": 4,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 7,
+    "goodQuality": 6,
+    "excellentQuality": 7,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 7.69231,
+    "spring": 69.2308,
+    "summer": 100.0,
+    "fall": 7.69231,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 92.3077,
+    "night": 7.69231,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 17,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

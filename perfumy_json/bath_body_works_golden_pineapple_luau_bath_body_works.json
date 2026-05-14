@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Golden Pineapple Luau Bath & Body Works",
+  "brand": "Bath & Body Works",
+  "description": "Golden Pineapple Luau by Bath & Body Works is a Aromatic Fruity fragrance for women. Golden Pineapple Luau was launched in 2016. Top notes are Papaya, Pineapple, Goji Berries and Citruses; middle notes are Hibiscus, Water Lily, Fig and Seashells; base notes are Palm Leaf and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77037.jpg",
+  "rating": 4.0,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Papaya",
+      "Pineapple",
+      "Goji Berries",
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Hibiscus",
+      "Water Lily",
+      "Fig",
+      "Seashells"
+    ],
+    "baseNotes": [
+      "Palm Leaf",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Carven Carven Le Parfum"
+    },
+    {
+      "name": "Clinique Aromatics Elixir"
+    },
+    {
+      "name": "Escentric Molecules Molecule 01"
+    },
+    {
+      "name": "Le Couvent Maison de Parfum Heliaca"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue pour Homme"
+    },
+    {
+      "name": "Courrèges Rose de Courreges"
+    },
+    {
+      "name": "Rituals Maharaja d'Or"
+    },
+    {
+      "name": "Valentino Valentino Donna Born in Roma Green Stravaganza"
+    },
+    {
+      "name": "Tiziana Terenzi Kirke Overdose"
+    },
+    {
+      "name": "M. Micallef Ylang in Gold"
+    },
+    {
+      "name": "Jo Malone London Ginger Biscuit Cologne (2023)"
+    },
+    {
+      "name": "Akro Dark"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Strawberry Pound Cake",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Brown Sugar & Fig",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Boardwalk Taffy",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Coconut Cream Pie",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Cheirosa '71",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Bee",
+      "brand": "Ellis Brooklyn"
+    },
+    {
+      "name": "Warm Vanilla Sugar",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Candy Baby",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Cotton Candy Clouds",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Champagne Apple & Honey",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Be Enchanted",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Forever Red",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Caramel",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "Body Fantasies Signature Cotton Candy",
+      "brand": "Parfums de Coeur"
+    },
+    {
+      "name": "Among The Clouds",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Vanilla Cake",
+      "brand": "Montale"
+    },
+    {
+      "name": "Hibiscus Paradise",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Vanilla Bean Noel",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Bali Mango",
+      "brand": "Bath & Body Works"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Pineapple",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Belize Tropical Cabana",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Coco Blush",
+      "brand": "Good Chemistry"
+    },
+    {
+      "name": "Ruby",
+      "brand": "Kajal"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 25.0,
+    "summer": 100.0,
+    "fall": 25.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

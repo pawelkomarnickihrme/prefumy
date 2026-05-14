@@ -1,0 +1,198 @@
+{
+  "perfumeName": "Count Marc Joseph",
+  "brand": "Marc Joseph",
+  "description": "Count by Marc Joseph is a Woody Aromatic fragrance for men. Top notes are Bergamot and Lemon; middle notes are Lavender and Marjoram; base notes are Sandalwood and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55576.jpg",
+  "rating": 4.33,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Marjoram"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Alvarez Gómez Agua de Colonia Concentrada Eau Fraîche"
+    },
+    {
+      "name": "Bath & Body Works Rain"
+    },
+    {
+      "name": "MAISON ASRAR Wadi"
+    },
+    {
+      "name": "Amouage Interlude 53 Man"
+    },
+    {
+      "name": "Le Couvent Maison de Parfum Kythnos"
+    },
+    {
+      "name": "Zimaya Sharaf Blend"
+    },
+    {
+      "name": "Killer Oud Midnight Ecstasy"
+    },
+    {
+      "name": "Floraïku Sand and Skin"
+    },
+    {
+      "name": "Lattafa Perfumes Ishq Al Shuyukh Silver"
+    },
+    {
+      "name": "Francesca Bianchi The Dark Side"
+    },
+    {
+      "name": "Rasasi Shuhrah Elixir"
+    },
+    {
+      "name": "Jorum Studio Gorseland"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Terre d'Hermes Parfum",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Evoke Gold For Him",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Bright Neroli",
+      "brand": "Ferrari"
+    },
+    {
+      "name": "L’Extase",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "The One for Men Eau de Parfum",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Yves Saint Laurent Y",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Shades Wood",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Mercedes Benz Club Black Eau de Toilette",
+      "brand": "Mercedes-Benz"
+    },
+    {
+      "name": "Bleu de Chanel Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Ombré Leather (2018)",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Virgin Island Water 2007",
+      "brand": "Creed"
+    },
+    {
+      "name": "Acqua di Giò Absolu Instinct",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Atomic Rose",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Guerlain Homme L'Eau Boisée",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Club de Nuit White Imperiale",
+      "brand": "Armaf"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Silver Mountain Water",
+      "brand": "Creed"
+    },
+    {
+      "name": "Al Wisam Day",
+      "brand": "Rasasi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 7,
+    "longLasting": 5,
+    "eternal": 4,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 8,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 71.4286,
+    "spring": 42.8571,
+    "summer": 42.8571,
+    "fall": 71.4286,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 71.4286,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 15,
+    "strong": 2,
+    "enormous": 6,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

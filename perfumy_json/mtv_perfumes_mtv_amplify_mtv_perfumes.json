@@ -1,0 +1,166 @@
+{
+  "perfumeName": "MTV Amplify MTV Perfumes",
+  "brand": "MTV Perfumes",
+  "description": "MTV Amplify by MTV Perfumes is a Woody Aromatic fragrance for men. MTV Amplify was launched in 2015. Top notes are Sea Notes, Grapefruit, Mandarin Orange and Orange; middle notes are Bay Leaf and Jasmine; base notes are Amber, Patchouli, Guaiac Wood and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34940.jpg",
+  "rating": 3.45,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [
+      "Sea Notes",
+      "Grapefruit",
+      "Mandarin Orange",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Bay Leaf",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli",
+      "Guaiac Wood",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    },
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    },
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    },
+    {
+      "name": "President Trump Victory 45-47 for Women"
+    },
+    {
+      "name": "Rayhaan Tiger"
+    },
+    {
+      "name": "Abercrombie & Fitch Authentic Night Homme"
+    },
+    {
+      "name": "Nasomatto Sadonaso"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Mondo Mondo Doll"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Power of Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Black XS",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "212 VIP Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "L’Homme Idéal Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Pure XS Night",
+      "brand": "Rabanne"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Legend Spirit",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Invictus Aqua",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Vodka Brasil Yellow",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Zara Seoul 532 8 Sinsa Dong Gangnam Gu",
+      "brand": "Zara"
+    },
+    {
+      "name": "Invictus Intense",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Mercedes Benz CLUB",
+      "brand": "Mercedes Benz"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 3,
+    "longLasting": 3,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 55.5556,
+    "spring": 77.7778,
+    "summer": 100.0,
+    "fall": 66.6667,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 55.5556,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 6,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

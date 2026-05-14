@@ -1,0 +1,197 @@
+{
+  "perfumeName": "Sunday Brunch Marcoccia",
+  "brand": "Marcoccia",
+  "description": "Sunday Brunch by Marcoccia is a Oriental Vanilla fragrance for women and men. This is a new fragrance. Sunday Brunch was launched in 2024. The nose behind this fragrance is Andrea Marcoccia. Top notes are Milk, Black Pepper and Sandalwood; middle notes are Pink Pepper, Sugar Cane and Vanilla; base notes are Amber, Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101827.jpg",
+  "rating": 3.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Milk",
+      "Black Pepper",
+      "Sandalwood"
+    ],
+    "heartNotes": [
+      "Pink Pepper",
+      "Sugar Cane",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Les EAUX Primordiales Ambre Superfluide"
+    },
+    {
+      "name": "Jo Malone London Ginger Biscuit Cologne (2023)"
+    },
+    {
+      "name": "Les EAUX Primordiales Ambre Supermassive"
+    },
+    {
+      "name": "Rasasi Hawas Kobra"
+    },
+    {
+      "name": "Estée Lauder Bronze Goddess Nuit"
+    },
+    {
+      "name": "Heretic Parfum Nosferatu"
+    },
+    {
+      "name": "Matiere Premiere Encens Suave Extrait"
+    },
+    {
+      "name": "Xerjoff Lira"
+    },
+    {
+      "name": "Juicy Couture Viva la Juicy"
+    },
+    {
+      "name": "Bvlgari Bvlgari Man In Black"
+    },
+    {
+      "name": "Prada Paradigme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Red Hibiscus",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Bitter Peach",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Iris Empire",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Fire Sapphire",
+      "brand": "Boadicea the Victorious"
+    },
+    {
+      "name": "Oud Pashmina",
+      "brand": "Montale"
+    },
+    {
+      "name": "Blu Indaco",
+      "brand": "Giardini Di Toscana"
+    },
+    {
+      "name": "Celeste",
+      "brand": "Giardini Di Toscana"
+    },
+    {
+      "name": "Ameer Al Oudh Intense Oud",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Italica (2021)",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Gold Myrrh Absolute",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Velvet Tonka",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Vanilla Diorama",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bade'e Al Oud Amethyst",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Apple Brandy on the Rocks",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Blanche Bête",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Escapade Gourmande",
+      "brand": "Maison Mataha"
+    },
+    {
+      "name": "Magnolia Bliss",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "Gris Charnel Extrait",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Orange Crush",
+      "brand": "Fugazzi"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Carbonara",
+      "brand": "Lorenzo Pazzaglia"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

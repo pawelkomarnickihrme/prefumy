@@ -1,0 +1,110 @@
+{
+  "perfumeName": "27 The Fragrance Kitchen",
+  "brand": "The Fragrance Kitchen",
+  "description": "27 by The Fragrance Kitchen is a Citrus fragrance for women and men. Top note is Citruses; middle notes are Lemon and Lime; base notes are Orange, Carnation and Lemon.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16812.jpg",
+  "rating": 2.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Lemon",
+      "Lime"
+    ],
+    "baseNotes": [
+      "Orange",
+      "Carnation",
+      "Lemon"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Versace Eros Najim"
+    },
+    {
+      "name": "Louis Vuitton Fleur du Désert"
+    },
+    {
+      "name": "Valentino Valentino Uomo Edition Noire"
+    },
+    {
+      "name": "Khadlaj Perfumes Titan"
+    },
+    {
+      "name": "Valentino Voce Viva Intensa"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Fornasetti Giardino Segreto"
+    },
+    {
+      "name": "Versace Yellow Diamond"
+    },
+    {
+      "name": "Hiram Green Ultra"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Parfums de Marly Perseus"
+    },
+    {
+      "name": "PARIS CORNER Farah"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "Weirdest citrus I ever smelt... Grabbed it off eBay in a fit of perfume buying and after 5 minutes gave it to my mom. She enjoyed it but there was just such a weird smell behind a lemony scent that I just didn't want near me personally. I will add that I'm hardly a citrus fan but still..."
+  ]
+}

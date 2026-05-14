@@ -1,0 +1,232 @@
+{
+  "perfumeName": "Speakeasy Harlem Perfume Co.",
+  "brand": "Harlem Perfume Co.",
+  "description": "Speakeasy by Harlem Perfume Co. is a fragrance for women and men. Speakeasy was launched in 2023. Top notes are Cardamon, Pimento, Bourbon Whiskey, Bergamot and elemi; middle notes are Tobacco, Guaiac Wood, Labdanum, Saffron and Plum Blossom; base notes are Patchouli, Dark Chocolate, Cedarwood, Tonka, Amber and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88656.jpg",
+  "rating": 4.06,
+  "ratingCount": 32,
+  "notes": {
+    "topNotes": [
+      "Cardamon",
+      "Pimento",
+      "Bourbon Whiskey",
+      "Bergamot",
+      "elemi"
+    ],
+    "heartNotes": [
+      "Tobacco",
+      "Guaiac Wood",
+      "Labdanum",
+      "Saffron",
+      "Plum Blossom"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Dark Chocolate",
+      "Cedarwood",
+      "Tonka",
+      "Amber",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Korres Aegean Bronze"
+    },
+    {
+      "name": "L'Epoque Parfums Dopamine Rose"
+    },
+    {
+      "name": "Prissana Dunhuang (敦煌)"
+    },
+    {
+      "name": "Osmanli Oud Safiye the Pure"
+    },
+    {
+      "name": "Acqua di Parma Colonia Il Profumo"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium Le Parfum"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion Sacred Heart Limited Edition"
+    },
+    {
+      "name": "Khadlaj Perfumes Shiyaaka Snow"
+    },
+    {
+      "name": "Filippo Sorcinelli Trompette 8"
+    },
+    {
+      "name": "Lattafa Perfumes Fakhar Platin"
+    },
+    {
+      "name": "Rabanne Million Gold Elixir"
+    },
+    {
+      "name": "Coty La Rose Jacqueminot"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Langston",
+      "brand": "Harlem Perfume Co."
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Vanilla | 28",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Gris Charnel",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Musk Therapy",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Myth",
+      "brand": "Ellis Brooklyn"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Father Figure",
+      "brand": "Phlur"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Josephine",
+      "brand": "Harlem Perfume Co."
+    },
+    {
+      "name": "Jazz Club",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Cheirosa '62",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Blanche Bête",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Remember Me",
+      "brand": "Jovoy Paris"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Jazz Club",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Kenzo Jungle L Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Spicebomb",
+      "brand": "Viktor Rolf"
+    },
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Spice Black Vanilla",
+      "brand": "Cremo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 6,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 9,
+    "moreMale": 8,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 3,
+    "fair": 6,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 13.3333,
+    "summer": 0.0,
+    "fall": 93.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 26.6667,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 7,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "THIS!!!!! is what I want from a tobacco scent. The tobacco is there, but it isn't aggressive. It's smooth and mellowed out by the amber and vanilla, without adding too much sweetness. My nose doesn't pick up bourbon, but the mild spices from the cardamom and woods make up for that. Two things that I dislike about tobacco scents that I've experienced are: their limited wearability and how overwhelming they can be. I was recently at a museum and was so put off by a patron's loud, syrupy, smokey tobacco perfume. It was nice but intense and, in my opinion, inappropriate for a close, shared space. Speakeasy is not that! It's an easy, flexible wear. It won't offend you or others around you. And it softens throughout the drydown. It's perfect for someone who can be sensitive to fragrance or bold notes. This is such a beautiful, well-balanced tobacco scent!",
+    "The only imagery I get when I smell this perfume is a hot masc lesbian in a suit. I think the world would be a better place if more mascs wore this. That's it, that's the review.",
+    "Sexy, refined going-out scent. It’s boozy, slightly sweet, and slightly spicy in a tobacco way. Very well-blended and balanced. Truly unisex, to my nose. I’ve sampled the entire Harlem Perfume Co. lineup and this one is my favorite. It is a little bit similar to Josephine, but Speakeasy is more boozy and lacks the overt floral notes of Josephine. Update 2/17/25: I’ve worn this several times now and while I still adore it, I wanted to update my review to add that lasting power is noticeably lacking for a fragrance like this (and I’m not usually a huge stickler for longevity). Typically you’d expect a heavier, amber-ish EDP like this to have some “oomph” but it performs more like an Eau de Toilette - gone 4 hours later. If you’re applying this for a night out, that would be fine but I’ve been wearing this as a winter “daily” and I do find myself having to top up throughout the day. Just something to note.",
+    "Sexy. Cozy. Luxury. Speakeasy is the smell of a gorgeous woman, she’s in a vintage white fur coat. She is being driven to a private lounge by a kind older chauffeur in a cozy vintage car. The smell of leather, cedar and amber radiating around her. She smiles knowing her date is waiting for her. As they drive up a devilishly handsome man grins at her. He warmed up with a bit of bourbon that you can still sense on his breath. An expensive cigar in his pocket ready to dance the night away. He brought her favorite treat, a bar of chocolate with pimento and cardamom. She steps out of the car with anticipation they embrace, awaiting a night of fabulous merriment. This scent is so good. It’s addicting. Initially it’s heavy on the cardamom, chocolate, tobacco, amber and plum blossom. The patchouli, vanilla and tonka bean are definitely the last to come out on me. It’s more warm and woodsy and later sweet. Very inviting for the winter months.",
+    "I like this but it does remind me of replica jazz club. Which my husband owns already. If you like boozy and sweet tobacco scents this is a nice one but the market is flooded with them.",
+    "Speakeasy is the best scent EVER!! The sweet smokey cardamom with bourbon. The amazing Palo Santo and Tobacco. And the rich chocolate and creamy vanilla. I can’t get enough of this.",
+    "Sexy. Cozy. Luxury. Speakeasy is the smell of a gorgeous woman, she’s in a vintage white fur coat. She is being driven to a private lounge by a kind older chauffeur in a cozy vintage car. The smell of leather, cedar and amber radiating around her. She smiles knowing her date is waiting for her. As they drive up a devilishly handsome man grins at her. He warmed up with a bit of bourbon that you can still sense on his breath. An expensive cigar in his pocket ready to dance the night away. He brought her favorite treat, a bar of chocolate with pimento and cardamom. She steps out of the car with anticipation they embrace, awaiting a night of fabulous merriment. This scent is so good. It’s addicting. Initially it’s heavy on the cardamom, chocolate, tobacco, amber and plum blossom. The patchouli, vanilla and tonka bean are definitely the last to come out on me. It’s more warm and woodsy and later sweet. Very inviting for the winter months.",
+    "Speakeasy is the best scent EVER!! The sweet smokey cardamom with bourbon. The amazing Palo Santo and Tobacco. And the rich chocolate and creamy vanilla. I can’t get enough of this.",
+    "Sexy, refined going-out scent. It’s boozy, slightly sweet, and slightly spicy in a tobacco way. Very well-blended and balanced. Truly unisex, to my nose. I’ve sampled the entire Harlem Perfume Co. lineup and this one is my favorite. It is a little bit similar to Josephine, but Speakeasy is more boozy and lacks the overt floral notes of Josephine. Update 2/17/25: I’ve worn this several times now and while I still adore it, I wanted to update my review to add that lasting power is noticeably lacking for a fragrance like this (and I’m not usually a huge stickler for longevity). Typically you’d expect a heavier, amber-ish EDP like this to have some “oomph” but it performs more like an Eau de Toilette - gone 4 hours later. If you’re applying this for a night out, that would be fine but I’ve been wearing this as a winter “daily” and I do find myself having to top up throughout the day. Just something to note.",
+    "I like this but it does remind me of replica jazz club. Which my husband owns already. If you like boozy and sweet tobacco scents this is a nice one but the market is flooded with them.",
+    "THIS!!!!! is what I want from a tobacco scent. The tobacco is there, but it isn't aggressive. It's smooth and mellowed out by the amber and vanilla, without adding too much sweetness. My nose doesn't pick up bourbon, but the mild spices from the cardamom and woods make up for that. Two things that I dislike about tobacco scents that I've experienced are: their limited wearability and how overwhelming they can be. I was recently at a museum and was so put off by a patron's loud, syrupy, smokey tobacco perfume. It was nice but intense and, in my opinion, inappropriate for a close, shared space. Speakeasy is not that! It's an easy, flexible wear. It won't offend you or others around you. And it softens throughout the drydown. It's perfect for someone who can be sensitive to fragrance or bold notes. This is such a beautiful, well-balanced tobacco scent!"
+  ]
+}

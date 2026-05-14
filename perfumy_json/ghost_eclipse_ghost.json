@@ -1,0 +1,261 @@
+{
+  "perfumeName": "Eclipse Ghost",
+  "brand": "Ghost",
+  "description": "Eclipse by Ghost is a Floral Fruity fragrance for women. Eclipse was launched in 2014. Top notes are Mandarin Orange, Lemon, Bergamot, Marigold, Peach, Apple and Black Currant; middle notes are Lotus, Freesia and Rose; base notes are Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24707.jpg",
+  "rating": 3.81,
+  "ratingCount": 190,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Lemon",
+      "Bergamot",
+      "Marigold",
+      "Peach",
+      "Apple",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Lotus",
+      "Freesia",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Poesie Amaterasu"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Zoologist Perfumes Bat Edition 2020"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Mugler A*Men Pure Tonka"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    },
+    {
+      "name": "Mancera Velvet Vanilla"
+    },
+    {
+      "name": "Juicy Couture Couture La La"
+    },
+    {
+      "name": "Fine'ry. Not Another Cherry"
+    },
+    {
+      "name": "Guess Guess Dare"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Givenchy Hot Couture"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Ghost Deep Night",
+      "brand": "Ghost"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Deep Red",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Black XS for Her",
+      "brand": "Rabanne"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Light Blue",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Cheap Chic I Love Love",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Aromatherapy Revitalise Therapy",
+      "brand": "Avon"
+    },
+    {
+      "name": "Paradiso Inferno Pink",
+      "brand": "Benetton"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Bal d Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Donna Felice",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Very Irresistible Poesie d un Parfum d Hiver Cedre d Hiver",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Precious Pink Jasmine",
+      "brand": "Trish McEvoy"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 19,
+    "weak": 27,
+    "moderate": 33,
+    "longLasting": 6,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 21,
+    "moreFemale": 13,
+    "unisex": 5,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 7,
+    "fair": 14,
+    "goodQuality": 10,
+    "excellentQuality": 4,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 15.1163,
+    "spring": 60.4651,
+    "summer": 86.0465,
+    "fall": 32.5581,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 24.4186,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 42,
+    "moderate": 35,
+    "strong": 12,
+    "enormous": 15,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "my girlfriend likes it but i think it smells ever so slightly like someone spilled cumin into an ashtray full of water and benson and hedges butts",
+    "I wore this perfume on my wedding day back in June 2018 :) It's citrussy without being too sharp, the amber balances it out perfectly. This is definitely a summery daytime perfume!",
+    "I don't smell anything citrusy nor floral - it's very herbal to my nose like someone else had mentioned. It's almost bitter, with a floral note in the back. It is not a keep for me.",
+    "Man. I hate d&g light blue. Bought this because I was obsessed with the bottle and was hoping it'd be closer to Pacifica's Tuscan blood orange perfume, but I should have listened to the reviews, it's just too close to d&g for me to like it :/ the drydown is almost identical, in fact if I smelled it on someone I would definitely think it's d&g. I work in fragrance so I smell that perfume almost daily. So I'll hang on to it til summer and see if this blossoms into something better in the 100 degree weather, sigh. Edit- it's now June and hitting 100+ degrees. Unfortunately I sprayed like 10 sprays on me, body and clothes, and this is literally gone within 10 minutes. Still smelled like light blue but clearly the longevity isn't there. Wouldn't recommend recommend this at all to anyone unless you just want it for the bottle.",
+    "This is makes me think orange/citrus while D&G light blue is blue/aquatic, there is a slight sharpness to it that reminds me of light blue, is more fruity than anything else, the bottle is beautiful, like it but not love it. Is a spring summer scent that you can respray.",
+    "Smells very spicy/herbal to my nose. A little bit citrusy, not that close to DG LB to me.",
+    "Eclipse by Ghost is a really fruity and juicy, sweet and joyful fragrance. It isn't too fresh or sharp. For me, that is because of the large amount of fruit like bergamot, lemon, mandarin orange, peach and apple. Besides, I can sense some freesia and delicate rose. I bought it because I'm impressed by Deep Night by Ghost, but unfortunately I'm a bit disappointed with this one. It's too girlish. On the other hand, the scent is very similar to Light Blue by Dolce & Gabbana, so it may be loved by women. The longevity and sillage is average.",
+    "Tényleg hasonlít a Light Blue-re, de kellemesebb az illata. Nekem van egy 30 ml-s eladó. Akit érdekel, írjon.",
+    "Yep...Light Blue in a prettier bottle. Love it!",
+    "This is a perfume to wear when you just want to smell nice and fresh, but don't want to make a statement. I got a little bottle free with a magazine a while ago, and as others have said it's citrussy and to my nose, a bit oceanic, but nothing special. Still, I don't want to be too disparaging - it's very easy to wear and there's nothing wrong with just wanting to smell pretty and clean!",
+    "As others have said, this is extremely similar to Light Blue but I suspect it won't last half as long. Also just my opinion but reminds me very much of Anna Sui Flight of Fancy. Nice but nothing special.",
+    "I got a 1.5ml sample for this and the first thing i thought when i sprayed it was ORANGE. Smells very citrusy at first, turning slightly floral on the drydown. It would be perfect for a summers day however I'm very disappointed with the longevity and sillage. I sprayed this around 20 minutes ago and I'm struggling to smell it now unless i literally press my nose against my skin.",
+    "I tried on a single spray on one wrist yesterday, on a testing spree. It smells so pretty, citrussy floral, for the first half hour, then the dry down of bitter orange lingers as a skin scent. Amazingly I can still detect it on my skin 24 hours later.",
+    "Reminds of Moschino Love Love. In fact it's pretty much the same. The bottle is much nicer though. I far prefer the gold red moon to the hidious Olive Oil inspired creation of Moschinos. So buy this for that reason alone. The ad and the name are all disjointed. What has the edwardian woman wafting about in the meadow got to do with it? Call it eclipse and shape it like a moon, it should at least be twillight in the ad?",
+    "Where can you get this, online?",
+    "Loved this perfume when I tested it instore, bought it then found out why its called eclipse - spectacular but over too quickly !! On me it smells amazing but after a few minutes it totally disappears ?!I sprayed myself and then my clothes and 10 minutes later nothing. Very disappointed :-{",
+    "So you like D&G's Light Blue but don't want to spend that much and you can't deal with the bottle to Cheap & Chic I Love Love by Moschino...this is for you. The bottle in my opinion is prettier and the scent is in the line of Light Blue copy cats. The lasting power is ok, it'll get you through your working day but you'll need to re-apply before you go out for the evening. The scent throw is non offensive, people will get a light scent and not overpower the room. Overall not a bad effort Ghost.",
+    "I'm a big fan of Ghost Deep Night so I've been eager to try this. I know it's not a flanker, but I still expected it to be a summery sort of edition with similarities. Unfortunately I found it to be a bland, generic citrus scent with none of the character or intrigue of Deep Night. No doubt it is fresh and subtle if that is what you're looking for, but it's a bit too dull for me.",
+    "I sprayed this onto a card yesterday and the opening had this sort of tropical/citrusy/ambery feel to it. 6 hours later the drydown smelt extremely familiar and then I remembered which fragrance it smelt identical to. I Love Love by Moschino! The notes are similar as well. So basically another fragrance in a similar vein to D&G light blue has been released!",
+    "i want it so badly... i find it funny that its called ECLIPSE and the photo for the ad is in broad daylight ....just saying, but i think the bottle and notes look and sound amazing. im actually happy it doesnt seem to have vanilla in it.",
+    "I sooooo want this!!!",
+    "So you like D&G's Light Blue but don't want to spend that much and you can't deal with the bottle to Cheap & Chic I Love Love by Moschino...this is for you. The bottle in my opinion is prettier and the scent is in the line of Light Blue copy cats. The lasting power is ok, it'll get you through your working day but you'll need to re-apply before you go out for the evening. The scent throw is non offensive, people will get a light scent and not overpower the room. Overall not a bad effort Ghost.",
+    "I tried on a single spray on one wrist yesterday, on a testing spree. It smells so pretty, citrussy floral, for the first half hour, then the dry down of bitter orange lingers as a skin scent. Amazingly I can still detect it on my skin 24 hours later.",
+    "I got a 1.5ml sample for this and the first thing i thought when i sprayed it was ORANGE. Smells very citrusy at first, turning slightly floral on the drydown. It would be perfect for a summers day however I'm very disappointed with the longevity and sillage. I sprayed this around 20 minutes ago and I'm struggling to smell it now unless i literally press my nose against my skin.",
+    "Eclipse by Ghost is a really fruity and juicy, sweet and joyful fragrance. It isn't too fresh or sharp. For me, that is because of the large amount of fruit like bergamot, lemon, mandarin orange, peach and apple. Besides, I can sense some freesia and delicate rose. I bought it because I'm impressed by Deep Night by Ghost, but unfortunately I'm a bit disappointed with this one. It's too girlish. On the other hand, the scent is very similar to Light Blue by Dolce & Gabbana, so it may be loved by women. The longevity and sillage is average.",
+    "Tényleg hasonlít a Light Blue-re, de kellemesebb az illata. Nekem van egy 30 ml-s eladó. Akit érdekel, írjon.",
+    "Man. I hate d&g light blue. Bought this because I was obsessed with the bottle and was hoping it'd be closer to Pacifica's Tuscan blood orange perfume, but I should have listened to the reviews, it's just too close to d&g for me to like it :/ the drydown is almost identical, in fact if I smelled it on someone I would definitely think it's d&g. I work in fragrance so I smell that perfume almost daily. So I'll hang on to it til summer and see if this blossoms into something better in the 100 degree weather, sigh. Edit- it's now June and hitting 100+ degrees. Unfortunately I sprayed like 10 sprays on me, body and clothes, and this is literally gone within 10 minutes. Still smelled like light blue but clearly the longevity isn't there. Wouldn't recommend recommend this at all to anyone unless you just want it for the bottle.",
+    "I don't smell anything citrusy nor floral - it's very herbal to my nose like someone else had mentioned. It's almost bitter, with a floral note in the back. It is not a keep for me."
+  ]
+}

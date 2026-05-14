@@ -1,0 +1,125 @@
+{
+  "perfumeName": "YOU Morning Christine Lavoisier Parfums",
+  "brand": "Christine Lavoisier Parfums",
+  "description": "YOU Morning by Christine Lavoisier Parfums is a Floral Aquatic fragrance for women. Top notes are Mint, Citruses, Quince, Black Currant, Lotus and Lily; middle notes are Rose, Lily-of-the-Valley and Jasmine; base notes are mulberry, Musk, Sandalwood, Amber and Orris Root.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26897.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Mint",
+      "Citruses",
+      "Quince",
+      "Black Currant",
+      "Lotus",
+      "Lily"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Lily-of-the-Valley",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "mulberry",
+      "Musk",
+      "Sandalwood",
+      "Amber",
+      "Orris Root"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Capsule Parfums Troupe"
+    },
+    {
+      "name": "Le Labo The Noir 29"
+    },
+    {
+      "name": "Masque Milano Montecristo"
+    },
+    {
+      "name": "Oros Oros Donna"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gioia"
+    },
+    {
+      "name": "Roberto Cavalli Just Cavalli"
+    },
+    {
+      "name": "Montblanc Legend"
+    },
+    {
+      "name": "Lattafa Perfumes Nebras Elixir"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Giorgio Armani Armani Code Parfum"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Incandessence Lotus",
+      "brand": "Avon"
+    },
+    {
+      "name": "Hot Mimosa",
+      "brand": "ESSNCE"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Lusty Move Zync",
+  "brand": "Zync",
+  "description": "Lusty Move by Zync is a Oriental Vanilla fragrance for women. Top notes are Pink Pepper, Mandarin Orange, Orange and Bergamot; middle notes are Cotton Candy, Gardenia and Geranium; base notes are Musk, Sandalwood, Caramel and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33022.jpg",
+  "rating": 2.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Mandarin Orange",
+      "Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Cotton Candy",
+      "Gardenia",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Caramel",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Welton London Keemun Eau de Parfum"
+    },
+    {
+      "name": "Lush No Way To Say Goodbye"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "La Perla Possibilities"
+    },
+    {
+      "name": "Xerjoff Ceylon"
+    },
+    {
+      "name": "Cerchi Nell’Acqua Gingerbread"
+    },
+    {
+      "name": "Jean Paul Gaultier La Belle Paradise Garden"
+    },
+    {
+      "name": "Guerlain Eau de Guerlain"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Dolce&Gabbana The One for Men Eau de Parfum"
+    },
+    {
+      "name": "Dior Spice Blend"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

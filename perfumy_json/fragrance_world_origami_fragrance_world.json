@@ -1,0 +1,149 @@
+{
+  "perfumeName": "Origami Fragrance World",
+  "brand": "Fragrance World",
+  "description": "Origami by Fragrance World is a fragrance for women. This is a new fragrance. Origami was launched in 2024.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95405.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "Montblanc Explorer Extreme"
+    },
+    {
+      "name": "Abdes Salaam Attars Perfumes Tabac"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Magnolia"
+    },
+    {
+      "name": "Zara Moonlight Whisper"
+    },
+    {
+      "name": "French Avenue Vulcan Baie"
+    },
+    {
+      "name": "Jeanne en Provence Acqua"
+    },
+    {
+      "name": "Frederic Malle Monsieur"
+    },
+    {
+      "name": "Salvatore Ferragamo Signorina"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Voyage"
+    },
+    {
+      "name": "Initio Parfums Prives Absolute Aphrodisiac"
+    },
+    {
+      "name": "Theodoros Kalotinis Gingerbread Dough"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Royal Blend",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Feroce Pour Homme",
+      "brand": "Fragrance World"
+    },
+    {
+      "name": "Spectre Wraith",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Pinnace",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Aether",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Chaos",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Sultry Woods",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Lumière Elle",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Vulcan Feu",
+      "brand": "French Avenue"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Warm Vanilla Sugar",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Origami",
+      "brand": "Athoor Al Alam"
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

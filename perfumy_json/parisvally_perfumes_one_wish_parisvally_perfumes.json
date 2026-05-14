@@ -1,0 +1,99 @@
+{
+  "perfumeName": "One Wish Parisvally Perfumes",
+  "brand": "Parisvally Perfumes",
+  "description": "One Wish by Parisvally Perfumes is a Oriental Floral fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.41691.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bjork and Berries White Forest"
+    },
+    {
+      "name": "Etat Libre d'Orange Frustration"
+    },
+    {
+      "name": "Matiere Premiere Neroli Oranger"
+    },
+    {
+      "name": "Jo Levin OdeJo"
+    },
+    {
+      "name": "Badar Oriental Rida"
+    },
+    {
+      "name": "Lattafa Perfumes Al Nashama Caprice"
+    },
+    {
+      "name": "Parfum d'Empire Mal-Aimé"
+    },
+    {
+      "name": "Creed Absolu Aventus 2025"
+    },
+    {
+      "name": "Histoires de Parfums Encens Roi"
+    },
+    {
+      "name": "Nishane Wulong Cha X"
+    },
+    {
+      "name": "Matiere Premiere French Flower"
+    },
+    {
+      "name": "Lattafa Perfumes Habik For Women"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,208 @@
+{
+  "perfumeName": "Like Me Parfums Genty",
+  "brand": "Parfums Genty",
+  "description": "Like Me by Parfums Genty is a Floral Fruity fragrance for women. Top notes are Mango, Passionfruit and Grapefruit; middle notes are Violet and Jasmine; base notes are Raspberry, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46770.jpg",
+  "rating": 3.31,
+  "ratingCount": 16,
+  "notes": {
+    "topNotes": [
+      "Mango",
+      "Passionfruit",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Raspberry",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Raghba"
+    },
+    {
+      "name": "Scents of Wood Mycelium in Chestnut"
+    },
+    {
+      "name": "Bond No 9 Saks Fifth Avenue for Her"
+    },
+    {
+      "name": "Pepe Jeans London Addictive Indulgence For Her"
+    },
+    {
+      "name": "Maison Alhambra Cerulean Blue"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2025"
+    },
+    {
+      "name": "Azzaro The Most Wanted"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Maison Alhambra Minérale"
+    },
+    {
+      "name": "Tauer Perfumes 05 Incense Extreme"
+    },
+    {
+      "name": "Gulf Orchid Sweet Heaven Ice"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Attraction",
+      "brand": "Avon"
+    },
+    {
+      "name": "Cheap & Chic I Love Love",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Moschino Funny!",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Red Wood",
+      "brand": "DSQUARED²"
+    },
+    {
+      "name": "Tropicale Tentation",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Flora by Gucci Gorgeous Gardenia",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Desirable",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Aromania Mango",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Melodie",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "PINK MOLéCULE 090.09",
+      "brand": "ZARKOPERFUME"
+    },
+    {
+      "name": "Pour Toujours",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Donna Felice",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Marry Me",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Sportlife Aero",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Go",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Incandessence Soleil",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Escada Rockin Rio 2011",
+      "brand": "Escada"
+    },
+    {
+      "name": "Fruity Story",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Art Mosaic",
+      "brand": "Masaki Matsushima"
+    },
+    {
+      "name": "Passion",
+      "brand": "Franck Olivier"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 3,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 7,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 83.3333,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 83.3333,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 6,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

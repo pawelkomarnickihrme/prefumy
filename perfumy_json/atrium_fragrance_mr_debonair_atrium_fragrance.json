@@ -1,0 +1,217 @@
+{
+  "perfumeName": "Mr Debonair Atrium Fragrance",
+  "brand": "Atrium Fragrance",
+  "description": "Mr Debonair by Atrium Fragrance is a Woody Spicy fragrance for men. This is a new fragrance. Mr Debonair was launched in 2024. Top notes are Black Pepper, Mandarin and Bergamot; middle notes are Suede, Cardamom and Iris; base notes are Agarwood (Oud), Vetiver and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101142.jpg",
+  "rating": 3.37,
+  "ratingCount": 35,
+  "notes": {
+    "topNotes": [
+      "Black Pepper",
+      "Mandarin",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Suede",
+      "Cardamom",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Vetiver",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Bleu de Chanel L'Exclusif"
+    },
+    {
+      "name": "French Avenue Amber Saffron"
+    },
+    {
+      "name": "Al-Rehab Aroosah"
+    },
+    {
+      "name": "Tom Ford Oud Minérale"
+    },
+    {
+      "name": "By Kilian Playing With The Devil"
+    },
+    {
+      "name": "Spiritica Mangomacumba"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion Pour Homme"
+    },
+    {
+      "name": "Al-Rehab Choco Musk"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Natura Cereja e Avelã"
+    },
+    {
+      "name": "Bath & Body Works Inner Angel"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Mr Majestic",
+      "brand": "Atrium Fragrance"
+    },
+    {
+      "name": "Mr Maritime",
+      "brand": "Atrium Fragrance"
+    },
+    {
+      "name": "Fahrenheit Le Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mr Romantic",
+      "brand": "Atrium Fragrance"
+    },
+    {
+      "name": "Mr Momentum",
+      "brand": "Atrium Fragrance"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Mr Elegance",
+      "brand": "Atrium Fragrance"
+    },
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Gentleman Eau de Parfum Reserve Privée",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Bleu de Chanel Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Jazz Club",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Acqua di Giò Profondo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Mr Fragrant",
+      "brand": "Atrium Fragrance"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Spicebomb Extreme",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Layton",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Royal Oud",
+      "brand": "Creed"
+    },
+    {
+      "name": "Valentino Uomo 2021",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Clean Suede",
+      "brand": "Etat Libre d Orange"
+    },
+    {
+      "name": "Tom of Finland",
+      "brand": "Etat Libre d Orange"
+    },
+    {
+      "name": "L Eau d Issey Pour Homme Sport",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Babycat",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 10,
+    "weak": 0,
+    "moderate": 6,
+    "longLasting": 7,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 13,
+    "moreMale": 7,
+    "male": 6,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 2,
+    "fair": 9,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 95.6522,
+    "spring": 52.1739,
+    "summer": 21.7391,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 52.1739,
+    "night": 91.3043,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 11,
+    "moderate": 12,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

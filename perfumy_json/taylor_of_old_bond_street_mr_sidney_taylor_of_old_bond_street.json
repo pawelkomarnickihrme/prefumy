@@ -1,0 +1,124 @@
+{
+  "perfumeName": "Mr Sidney Taylor of Old Bond Street",
+  "brand": "Taylor of Old Bond Street",
+  "description": "Mr Sidney by Taylor of Old Bond Street is a Aromatic Fougere fragrance for men. Top notes are Camphor, Lemon, Basil and Bergamot; middle notes are elemi, Lavender, Jasmine, Ylang-Ylang, Cloves and Bay Leaf; base notes are Vetiver, Sandalwood and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24265.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Camphor",
+      "Lemon",
+      "Basil",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "elemi",
+      "Lavender",
+      "Jasmine",
+      "Ylang-Ylang",
+      "Cloves",
+      "Bay Leaf"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Sandalwood",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Issey Miyake L'eau d'Issey"
+    },
+    {
+      "name": "Henry Rose Boys of Summer"
+    },
+    {
+      "name": "Nemat International Amber Fragrance Oil"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Unlimited"
+    },
+    {
+      "name": "Maison IRFÉ Marshmallow Musk"
+    },
+    {
+      "name": "Parfums de Marly Athalia"
+    },
+    {
+      "name": "Noyz Sh**ty Day"
+    },
+    {
+      "name": "DedCool Mochi Milk"
+    },
+    {
+      "name": "Lush Vanillary"
+    },
+    {
+      "name": "Byredo Alto Astral"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Marlborough Cologne",
+      "brand": "Geo F Trumper"
+    },
+    {
+      "name": "Geo",
+      "brand": "Tru Western"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 33.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

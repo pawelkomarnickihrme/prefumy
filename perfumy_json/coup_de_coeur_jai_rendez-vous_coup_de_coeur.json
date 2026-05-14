@@ -1,0 +1,116 @@
+{
+  "perfumeName": "J'ai Rendez-Vous Coup de Coeur",
+  "brand": "Coup de Coeur",
+  "description": "J'ai Rendez-Vous by Coup de Coeur is a fragrance for women. J'ai Rendez-Vous was launched in 2023. Top notes are Freesia, Peony and Litchi; middle notes are Rose, Lily-of-the-Valley and Magnolia; base notes are Cedar, White Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82745.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Freesia",
+      "Peony",
+      "Litchi"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Lily-of-the-Valley",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "White Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Victoria's Secret Bare Vanilla"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Acqua di Parma Acqua di Parma Colonia Assoluta"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "Jo Malone London Myrrh & Tonka"
+    },
+    {
+      "name": "Matiere Premiere Crystal Saffron"
+    },
+    {
+      "name": "Montblanc Black Meisterstuck"
+    },
+    {
+      "name": "Montblanc Explorer Platinum"
+    },
+    {
+      "name": "Dolce&Gabbana The One Gold"
+    },
+    {
+      "name": "Versace Crystal Noir Eau de Toilette"
+    },
+    {
+      "name": "Rabanne Invictus Legend"
+    },
+    {
+      "name": "Montblanc Vetiver Glacier"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Chloe Eau de Parfum",
+      "brand": "Chloe"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

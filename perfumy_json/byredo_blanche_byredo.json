@@ -1,0 +1,496 @@
+{
+  "perfumeName": "Blanche Byredo",
+  "brand": "Byredo",
+  "description": "Blanche by Byredo is a Floral Aldehyde fragrance for women. Blanche was launched in 2009. Top notes are Aldehydes, Rose and Pink Pepper; middle notes are Peony, Violet and African Orange Flower; base notes are Musk, Woodsy Notes and Sandalwood. Blanche is a fragrance by Byredo introduced in 2009. Just like its name suggests, the perfume is dedicated to white colour. It is airy and simple in its structure, but captures thoughts about a certain person who inspired the creator with its innocence.The perfume opens with white roses, pink pepper and aldehydes. A heart includes violet, neroli and peony. A base is enriched with blond wood, sandalwood and musk. The perfume is available as EDP 100ml.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.6686.jpg",
+  "rating": 3.71,
+  "ratingCount": 7832,
+  "notes": {
+    "topNotes": [
+      "Aldehydes",
+      "Rose",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Peony",
+      "Violet",
+      "African Orange Flower"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Woodsy Notes",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "The Merchant of Venice Andalusian Soul"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Profondo"
+    },
+    {
+      "name": "Hiram Green Hyde"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Fragrance World Genuine Man Giovany Reserve"
+    },
+    {
+      "name": "Fugazzi Vanilla Haze"
+    },
+    {
+      "name": "Roja Dove Lost In Paris"
+    },
+    {
+      "name": "Byredo Eyes Closed"
+    },
+    {
+      "name": "Dolce&Gabbana Velvet Sicily"
+    },
+    {
+      "name": "Frederic Malle Carnal Flower Hair Mist"
+    },
+    {
+      "name": "Burberry Hero Parfum Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Fire On Ice"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Gypsy Water",
+      "brand": "Byredo"
+    },
+    {
+      "name": "La Tulipe",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Mojave Ghost",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Toy 2",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Richness",
+      "brand": "ByBozo"
+    },
+    {
+      "name": "Lefko",
+      "brand": "Korres"
+    },
+    {
+      "name": "Per Se",
+      "brand": "27 87"
+    },
+    {
+      "name": "Byredo Blanche Hair Perfume",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Blanche Absolu",
+      "brand": "Byredo"
+    },
+    {
+      "name": "H M Above The Clouds",
+      "brand": "H M"
+    },
+    {
+      "name": "Sun Bleached",
+      "brand": "Une Nuit Nomade"
+    },
+    {
+      "name": "724",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Clean Fragrance",
+      "brand": "Clean"
+    },
+    {
+      "name": "White Silk",
+      "brand": "Angeline"
+    },
+    {
+      "name": "White Crush",
+      "brand": "Obvious"
+    },
+    {
+      "name": "Fresh Laundry",
+      "brand": "Clean"
+    },
+    {
+      "name": "Musky Aldehydes",
+      "brand": "Dossier"
+    },
+    {
+      "name": "Fjaellsjoe",
+      "brand": "Bjork and Berries"
+    },
+    {
+      "name": "Brillant Nuage Pur",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Borelli",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Cotton Hug",
+      "brand": "Forment"
+    },
+    {
+      "name": "Clean Warm Cotton",
+      "brand": "Clean"
+    },
+    {
+      "name": "Musk Superfluide",
+      "brand": "Les EAUX Primordiales"
+    }
+  ],
+  "pros": [
+    "Fresh and clean scent",
+    "Pleasant everyday scent",
+    "Suitable for hot days or interviews",
+    "Gentle and friendly aldehydes",
+    "Pretty and feminine floral notes"
+  ],
+  "cons": [
+    "Expensive",
+    "Not worth the price tag for some",
+    "Too similar to laundry detergent for some",
+    "Strong aldehydes can be overpowering",
+    "Offensively clean and headache-inducing for some"
+  ],
+  "longevity": {
+    "veryWeak": 208,
+    "weak": 622,
+    "moderate": 1673,
+    "longLasting": 500,
+    "eternal": 145,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 901,
+    "moreFemale": 821,
+    "unisex": 1226,
+    "moreMale": 18,
+    "male": 16,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 744,
+    "overpriced": 1056,
+    "fair": 633,
+    "goodQuality": 104,
+    "excellentQuality": 35,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 36.548,
+    "spring": 93.7011,
+    "summer": 83.274,
+    "fall": 37.7224,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 16.7616,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 869,
+    "moderate": 1815,
+    "strong": 410,
+    "enormous": 239,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "it smells like marissa cooper in the oc, and no one will ever be able to drive me away from it. this HAS to be her smell.",
+    "Zarkoperfume the muse is much better and stays. This one nice and cozy clean sheets out of the dryer... nothing special.. not worth the price",
+    "So fresh & soapy! I love it.",
+    "I liked this scent. At least until I reach the peak of the art disease. I can't use this perfume anymore. It is a very popular, common, and pure soap flower scent. But I assure you that there will be no likes and dislikes. If you are a person who only looks for uniqueness, you will be reluctant to sprinkle it on my body. But if you smell this scent from someone else, you will feel better.",
+    "This perfume is extremely soapy smelling, but not in a nauseating way. It’s refreshing almost, and the woodiness makes this scent calming. While the longevity could be better, overall I would definitely wear this as a cute daily scent.",
+    "@Saringram Ummm girl fkng no ? Vintage who mama this is SOO MODERN GURL WDYM ? Did u ever tried chanel n’5 ? Did u ? If not then u don’t know how vintage aldehydes smells like This is very gorgeous musky soapy airy floral fragrance, vintage WHOOO",
+    "I AAADDDOORREEEEEEE this scent so much but its not worth the price tag to me even if it makes me die when smelling it but in my opinion no fragrance worth more than 660 Riyals to me { 176 US dollar } The cleanest soapy ultra creamy musk jasmine and peony type of scent this waaay more than gorgeous but again not worth the price tag even the projection is bad Although i have toy 2 moschino and its just one of the best clean scents i’ve tried in my life but is it similar to blanche ? Guys no its not not even close The scent 9,2/10 The price tag 1/10 The projection 5/10",
+    "This is too soapy for me, like a vintage aldehyde heavy soap smell. If you’re a soapy fan, and you tend to enjoy aldehyde fragrances you’ll probably like this. It seems to last a long time and gave me a little bit of a headache, but I can be somewhat sensitive to scents like this.",
+    "I think I found little sister of zarkoperfume the muse AND she isn't toxic !!!!! it smells like fresh linen. like getting out of the shower. like getting all your skincare routine. 🙏🙏🙏🙏🙏 I think we all need this type of fragrance - 'clean'. I'm still trying to find the best one and this one deserves a chance 🤍 (AND THIS SMELLS LIKE ARIANA'S SONG no tears left to cry I CAN'T STOP THINKING ABOUT IT.)",
+    "Favorite Byredo fragrance, hands down. Actually, my favorite fresh fragrance period.",
+    "Love at first sniff. Immediately purchased full bottle second hand. My issue is that this does not last on me more than an hour or two, which is the only thing stopping me from repurchasing. I flew through my bottle but only because I had to overspray like crazy and reapply if I wanted to smell like anything. I’m excited to try the new absolu version of this. Although I think that one is even more expensive :(",
+    "soapy and oddly nostalgic to me",
+    "i love clean laundry detergent scents but this one smells sour on my skin",
+    "Oh no this scent lingers forever the problem is i don’t like it, It makes me nauseous am i the only one? This is supposed to be an easy commercial perfume, but it’s not , don’t blind buy this.",
+    "Ah, so clean. So fresh. I like it a lot, but there’s no way I’m going to spend anything above 150 € on a scent like this. It would serve the same purpose as White Musk by The Body Shop, which is just as fleeting and intimate as Blanche.",
+    "Yes it smells like Toy 2 from moschino, and I actually prefer that one.",
+    "I was expecting luxurious clean smell but all I can smell is soap, and not a luxurious kind one, just plain cheap soap. Even after dry down.",
+    "Byredos Blanche smells exactly like these makeup removing wet wipes I get for 2$ and believe it or not the scent of the wipes lasts longer on my skin :)",
+    "Feminized version of bubble bath by replica. So good!",
+    "Honestlyyyy I can’t smell anything but soap😅🥲😞😞I reallyyyy wanted to enjoy it. I’m into clean scents and have Lazy Sunday Morning but this is literally just soap.",
+    "If you have MFK 724, Lattafa Breeze, Moschino Toy 2, or Le Labo Aldehyde 44 you don’t really need this. But if you’re an aldehyde/clean fresh laundry scent addict like me, definitely get this! I have all of the above mentioned, plus this one! If you’re looking for this vibe on a budget, definitely get Toy 2 and/or Breeze. My god this smells like clothes fresh out the dryer! Considering this is a laundry scent and we wash our clothes all seasons, it’s weird that anyone would not consider this an all seasons scent.",
+    "Smells like a 5 star sea side hotel in rural south korea 9.8/10",
+    "This smells like a balloon on me :(",
+    "Blanche is often celebrated as THE clean girl scent so I was excited to try it, but after sampling it...maybe I'm just not as 'clean girl' as I thought I was. This, to my nose, is a little TOO photorealistic soapy. Its not laundry-fresh clean to me, its doctor or dentists office clean. It doesn't smell like a perfume, it smells like you just washed your hands. That being said, I see it having its uses, i just think its a more challenging wear because its not a 'perfumey' scent and as a perfume hobbyist, I like smelling like perfume. I see this being worn by an orthodontist, or one of those really bougie travel nurses. Someone who works in an environment where perfume isn't encouraged. Me personally, I only see myself reaching for this for interviews or work conferences or something.",
+    "Oh, this is very much laundry detergent. Lol :D A very EXPENSIVE laundry detergent. Reminds me of Lazy Sunday Morning by Maison Margiela (ew) but unlike that stanky mess, at least Blanche is not headache-inducing. Still, it seems I lack appreciation for these kinds of scents, and it's time I stopped trying them.",
+    "smells like very strong chemical laundry detergent, and instantly goes powdery and stifling on my skin.",
+    "Dry, scratchy laundry detergent fragrance. I have Toy2 by Moschino and they are not really that similar. I prefer Toy2 - with its fruity top notes, though subtle, it is more of a freshly showered/shampoo fragrance. Blanche just smells dry and dusty to me, even after drydown. Maybe Byredo was trying to mimic the harsh chemical smell of a freshly starched shirt? I suppose that might be appealing to some, but I personally don't get the hype with this one. To each their own!",
+    "I'm a not big fan of clean fragrances, but this one finally grab my attention. I know that this fragrance is one of bestselling from Byredo, but it doesn't stop me from wearing it almost daily. Fabulous creation for those who love simplicity and elegance",
+    "Wet laundry- the waft of wet detergent clothes after you open the lid and dig your head in to grab it for the dryer.",
+    "I like laundry, clean smells but this is too much. Not even going to finish the sample, I'll spray my toilet or sum with it. It smells like it's for that.",
+    "Fabreeze.",
+    "i loved this but my sister said it smelled like a soap from a old village and i loved that",
+    "Way too expensive to smell like fabric softener. It’s pleasant, but I think there are much cheaper ways to smell this way.",
+    "Yes I agree it smells like washing powder. But it’s very pleasant. If you’re wearing this I suppose everyone will think your clothes smell great.",
+    "I like Blanche. It reminds me of freshly cleaned laundry. I’m imagining crisp white hotel sheets. I’m not a huge fan of laundry soap scents, but this is nice. It’s not giving me a headache, and I find it sophisticated. I can actually pick up on certain floral notes, the rose, peony and African orange flower more prominently, and then the slightly powdery violet in the background. The sandalwood and other woody notes balance this out from being a screechy headache. I recommend wearing this if you want to feel fresh and clean, but I do understand if laundry soap is not your forte! It’s suitable for day and night and any season really, because smelling fresh and clean can be a year round thing.",
+    "the perfume of a girl who can't stand her boyfriend (it's okay, he can't stand her either)",
+    "Find it to bee a copy of dolce and cabbana feminine From 1999, but without the depth and musky notes.",
+    "Screechy aldehyde. This is the laundry scent when you had put too much detergent or fabric softener and still needs another rinse. I tried to spray this as an after shower and didn't give me a relaxing before bed time scent that I expected. It's not terrible, not just for me.",
+    "STERILE sharp laundry detergent scent. Not bad but not for me personally.",
+    "This is a 99.999% dupe for Fresh Laundry by Clean. Kind of insulting, tbqf, because that perfume has been around since 2005 and Byredo Blanche is from 2009. If you love this, save yourself a few hundred bucks and pick up Fresh Laundry for $30. They are totally indistinguishable.",
+    "this is a pure, fresh out of the box dryer sheet. the realism is impressive.",
+    "clean, floral scent very nice but imo too expensive to warrant a whole bottle",
+    "This is a sterile laundry detergent smell. Straight up laundry powder & laundromat. I wasnt expecting to like it as much as I did. I do love a soapy clean scent, and for those wanting straight detergent fresh-linen smell, this is the queen right here! It's a very innocent scent, a kid's interpretation of the color white. Initial notes are quite strong, but longevity is poor (2-3 hours). I can see how it is polarizing, as its very loudly screaming I AM CLEAN. Im going to sit with it a bit more as I would love to dive deeper into the notes, but this was my first impression of Blanche. I want to try the Absolu version first (to see if longevity is better) but I do plan on buying a FB.",
+    "I liked it but it's not for me. It's too ozonic. Smells like fresh linen. Not impressed and just doesn't work for me but I can see it working for others who want a simple perfume.",
+    "This is my second review. First I thought that it was too screechy. Almost too industrial style laundry detergent. But I actually started loving these type of clean laundry scents and Blanche is amazing in this category. Such a clean, sharp, dry, washing-powder-esque type of scent. I dig it. I love it now.",
+    "I have a tester, and I am not a huge fan. I do not smell any flowers. It is clean, musty, and slightly sweet to me. But the aldehyde+pepper note is kinda sharp and unpleasant. I don't hate it, but I don't like it enough to buy a full bottle.",
+    "A beautiful and clean scent that is exactly like laundry detergents. I tried a sample but I don't think I will buy it.",
+    "This smells like being a little girl watching your mother put on her makeup before taking you to school. Fresh and clean with that depth of maturity yet unknown.",
+    "This smells very soft and clean with a sharp cut of musk and floral. I really do like this scent, I wish it lasted a bit longer but overall I think this is a win.",
+    "Glade clean linen.",
+    "Notes here sound heavenly, something right up my alley, but it’s not, it’s full of & only citrus, not nice & sweet ones, but sour ones. I’m not a fan. Thankfully I only have a sample & I won’t smell it again. Might be good for a 50yr old man. Not for me.",
+    "This perfume basically smells like freshly washed, starchy, sheer cotton fabrics. There are some subtle nuances in there, so it's not a linear perfume. It also has a sterile feel to it. I don't feel this perfume will appeal to the masses. Only to those with a specific sense of style. I can picture this perfume on a New York City girl dressed in expensive minimalistic clothing, like A.L.C., The Row or COS. I also think men could wear this too. Smelled and sprayed on my skin at Saks Fifth Avenue. Smell: 7 out of 10 Strength: 7 out of 10 Unisex For reference, I'm female.",
+    "Sorry, but I'm convinced you just like blowing money if you buy this scent. Here... go get something half decent for yourself in the $300+ price tier if dryer sheets is your thing: https://www.fragrantica.com/perfume/Frederic-Malle/Acne-Studios-91209.html",
+    "You need to study her in order to understand her. First time you met her, you'll only get a nauseating detergent scent, kind of irritating. If you choose to spend some time, you'll discover something unspoken. She will give you a home-like experience, hard to describe. It smells \"grey\", I would say. Made me love aldehydes.",
+    "I love the peppery fresh scent. Its such a weird combo. Fresh but peppery. Wish it lasted longer. I keep buying it for summer!! Please make it last longer ! From the few scents that i wear and im told wow you smell good !",
+    "Laundry detergent!",
+    "Buy this if you want to smell like you poured laundry detergent all over you. Very fresh, soapy, and clean. Not for me.",
+    "This perfume is one of my favorite perfumes. It smells like what your clothes smell like coming out of the washer right before you put them in the dryer. The violet gives it a nice soapy note. The Aldehyde is one of the first notes I smell in the opening as soon as you spray it. I know a lot of people either love or hate it. Its just so clean to me and not over done. It settles into a powdery wood in the dry down. I do get compliments wearing this",
+    "This beautiful scent doesn’t get enough love! It does exactly what it is supposed to do - envelope you with fresh and clean, just showered goodness. It’s light enough for bedtime and sits very close to the skin. I find it comforting. A love!",
+    "This is the epitome of everything I hate about Aldehydes. On the opening I was instantly transported to kindergarten where they had those gross old soap bars that would dry and crack. The dry down is an awful public toilet cleaning soap. I'm convinced aldehydes are like coriander, nice for some and gagworthy for others. The people who enjoy them are smelling something different. There are soapy perfumes I enjoy but this is not one of them. $527 (AUD) to smell like a public toilet??? Yikes!",
+    "Just tested a sample of this and first whiff was strong citrus this then softened to a soft pleasant fragrance.. Maybe I have the wrong sample ? Noone else mentions a citrus side. UPDATE This is what AI tells me:- Blanche opens with a crisp and bright combination of aldehydes, rose, and pink pepper. The aldehydes provide an initial burst of freshness, almost reminiscent of natural citrus. Now I get it",
+    "This smells exactly like the public bathroom at my local mall. Really. I want to like this, especially for summer or spring, because it's aldehydic and refreshing, with bright florals and a touch of sweetness, but all I see is white ceramic restrooms when I smell it. Not only is it off-putting to smell like bathroom cleaner, my mind also auto-completes the faint whiff of old piss.",
+    "So Byredo Blanche is so different from what I thought it would be. The musk here is more metallic and it gives the fragrance this fresh soapy clean smell. In my head I have this image of a person taking bath in cold water and using the cheapest bar of soap. No fancy soap, just the cheapest. No bubble bath. Just cold water in the bathtub .Then they put on clothes that were hand washed with laundry bar or washed in washing machine but with the cheapest laundry detergent. And that’s it. It’s nice but it’s not worth the money. But I still like the story it tells though the smell itself.",
+    "Linear profile and doesn't change much from the first spray. Some people will like the dependability of this, especially if they are in the market for an uber-clean scent. It softens a teeny bit after two hours and becomes a little creamier on skin. I'm trying to appreciate the African orange flower and aldehydes, but I can't shake the multi-purpose cleaner vibes. It smells like Unilever floor wipes to me, sadly.",
+    "cleaning product",
+    "Here's a fragrance that perfectly matches its name! It is indeed 'white' - clean, fluffy, powdery, ever so slightly sweetish. Although marketed as a unisex fragrance, I'd say that it leans feminine (but, of course, this is entirely subjective). The strongest notes are sparkling aldehydes and pink pepper, powdery flowers and musk, whereas the woodsy notes in the base are very faint and only add some depth. Those who dislike aldehydes should not worry, because those are not 1970s-style piercing chemicals - here they only serve to stop the powdery-musky notes from becoming too suffocating. Does this fragrance smell like shampoo, washing powder, or cleaning products? - Yes, it does, which may or may not be a good thing, depending on what you're looking for. Solid projection and longevity, much better than some other Byredo fragrances (but still quite overpriced).",
+    "I’m one of those people who loves testing “female” fragrances on myself — especially when a house like Byredo doesn’t believe in gendered scents to begin with. Their perfumes are all about the vibe, the feeling, the moment. So here I am, a unisex fragrance enthusiast, holding a bottle of Blanche and thinking: all right, surprise me. Now, I’m a huge fan of clean-smelling fragrances — aldehydic, laundry-fresh, chemical-clean, bleach-chic. My personal benchmark is Francis Kurkdjian’s 724, the holy grail of sterile elegance. And I’ve read that Blanche is like its softer, more floral sister. And you know what? It is. Blanche is what would happen if 724 had a drop of Bal d’Afrique in it — a clean floral haze, like rose petals suddenly blooming in a dry cleaner’s. I usually avoid rose in perfumery — not my thing. But here, the rose is so polite, so delicate, like a washed-out memory. Almost like the scent of a freshly laundered bedsheet that once touched a rose garden. There’s also pink pepper that tickles the nose in the most subtle, airy way. The opening is bright, clean, and surprisingly rich. It sits beautifully on male skin, too. Midway through, yes — it leans slightly feminine, but in a comforting way. Like your wife just washed and ironed your shirt with love, and now you’re wearing her care on your shoulders. Delicious. Quietly delicious. Longevity? Surprisingly good. Lingers on clothes for the whole day, and on skin for about 6–7 hours. Sillage? Moderate, arm’s length. It whispers “clean” instead of shouting it. Season? All-year-round, really. Refreshing and cooling in the heat. In winter, it fades a bit faster, but gives this beautiful chilly-crisp aura — like fresh air after laundry day. Overall? After spraying it on, the world just feels fresher, cleaner, calmer. Like someone opened a window in your mind. Definitely keeping this one. Blanche is what I’ll wear when I want a softer take on 724 — a scent for when you don’t want to announce yourself, but simply be.",
+    "Save yourself some money and buy a jug of Oxi Clean White Revive instead. They smell exactly the same.",
+    "A night in a hotel, just for yourself. With a jacuzzi and a view of the old town. You enter the room and pull the heavy linen shades closed. In the half-darkness, you undress. Lighter now, you walk to the bathroom. It’s truly luxurious—white, spotless, quiet. You take a long, hot shower until the mirrors fog with steam. The water pressure is strong. The heat rinses everything away. Still wet, without stopping to dry off, you slide under the sheets—crisp, white, and fresh, with a clean scent of fabric softener. Your damp skin cools against the cotton. You’re still. Wrapped up. A cool cocoon. Clothes, work, other people, and other BS of everyday life is far away. As far as you know, you don’t even have a name right now. No tragic backstory, no flaws, no addictions. You’re sterile, but not in a medicinal way — more like an angel, grown in a laboratory. Blanche by Byredo",
+    "Aldehyde bomb and that’s all I catch when I wear it. It’s so strong that it smells like acetone for the first few seconds which I’ve gotten used to but can absolutely be off putting to someone new to fragrances. I’m able to pick up the powdery rose and musky violet when I sniff my skin, it develops really warmly and soapy on the skin which I wish projected better in the air bubble. It’s overall clean, bright, and almost effervescent, perfect for hot summer days but I do wish the performance wasn’t as weak as all Byredo fragrances are (the absolu does last longer though!! Wouldn’t pay that much though).",
+    "for me this goes: crisp white flowers + soap (the powdery feel from the violet) = scent of freshly laundered and dried clothes. washing powder, basically, or, when it mixes with the scent of my warm skin, a certain humid quality - the smell of ariel powder in the laundry room, washing machine drum door open. not offensive in the slightest, every consumer in the world has been primed to like the smell of laundry detergent. a safe, pleasant, comforting, very literal scent. the definition of \"nice\". for me, i would even say it's the smell of a genuinely nice guy. feel his (thin summer) sweater, it's boyfriend material :D",
+    "Super clean scent, exactly like the name. I got this as a gift in the winter, but you really have to wear this in spring/summer. It really comes alive in warmer weather, otherwise it will smell like cleaning product. This + heat = perfect combo. Instantly makes you feel more put together and fresher.",
+    "smells like straight up soap and i love it",
+    "In me this is clean and rosy, I get the initial aldehide blast but it goes rose like very quickly. It dries pretty linearly on me, I get very little else other than sweet musks and definitely nothing woody... More than a clean shirt, for me this is a clean pink dress. It's not floral or natural smelling, it's more synthetically clean than that, a very \"city\" smell. It reminds me of an enchanted day I spent in the 90's in New York, in the summer, it reminds me of having the second shower of the day before heading out for the evening, which was cooler, and smelling of shampoo and soap from the hotel, and going to a party and feeling like the luckiest girl in the world.",
+    "A \"luxury detergent but a hundred times more expensive\" scent. I'm torn on the aldehydes in this. On the one hand, they keep it from becoming cloyingly sweet on my skin (that tends to emphasize sweet notes), which I appreciate. On the other hand, they give it a sanitizer/disinfectant vibe. Great for days when you want to smell aggressively clean (in a good way), and don't mind spending a small fortune to achieve it.",
+    "This smells straight-up like soap to me but in a good way. I wear it when I want to feel and smell extra clean (which is most of the time). My friend who also wears this said she gets a lot of compliments, and I’ve gotten a few too, even though I only started wearing it recently. It’s sooo clean. So fresh. I especially love wearing this on hot, humid days when everything feels overwhelming.",
+    "My fav scent!!! - Light floral/laundry scent upon opening - Fruity sweet/sour candy linen dry-down on my skin Very white t-shirt fragrance. Mild, inoffensive, pleasant, cozy!",
+    "For an anxious person. This is very safe and boring. Smells like a classic fabric softner. Blanche is the most uninteresting scent from Byredo. Update; tried the absolu version. Yupp, still boring :)",
+    "my favourite perfume. smells like clean laundry and has a lovely projection. everyone that knows me knows that I am wearing this perfume. if you are a fan of aldehydic perfume that gives a laundry fresh scent this one is definitely for you, although the price for it is horrendous.",
+    "I was searching for a perfume that is similar to Sun Bleached from Une Nuit Nomade that has a better longetivity. This one is in the same clean realm, however, the aldehydes come off very metallic on my skin. I tried Blanche Absolut, too, same metallic smell, but poorer longetivity than Blanche OG. Having a baby I now value Sun Bleached more as by the time I am back from my appointment the fragrance is gone.",
+    "If clean fresh aldehydic fragrances are your thing then you will LOVE Blanche. It's very beautiful and I just associate it with summer Sundays when all the sheets are washed and drying outside in the sunshine. I happen to think that sunwashed linen is one of the best scents in the world and getting into fresh bedding on a sunday evening is one of the best feelings in the world. It's one of life's most simple pleasures but therein lies the issue. I think Blanche is lovely but it's very simple. It's straight up fresh laundry to me albeit with a hit of citrus and it's expensive and you can probably find something similar for less. However, it's one of my most complimented scents not in a 'what perfume are you wearing as it smells amazing?' but rather 'you smell SO good!' so I will probably buy it again.",
+    "I'm genuinely so sad I'm not getting beautiful imagery like so many other people are getting with this scent. All I'm smelling is a nursing home mixed with one of those sterile alcohol prep pads that the doctor wipes your arm down with before a shot. I love clean fragrances, but not \"stuck in a sterile, white room with fluorescent lights while wearing a paper gown\" clean... But at least the aldehydes aren't screechy and headache-inducing.",
+    "A true clean girl perfume. Blanche smells like you just took a bath and you’re wearing a fluffy white robe in freshly washed white sheets. This might be the cleanest fragrance I’ve ever smelled. I’m absolutely obsessed and need a full bottle asap. This smells like a dryer sheet but better. If you aren’t into that kind of vibe then you won’t like this. But I think this is perfect.",
+    "Soapy, airy, floral, and bright. Reminds me of MFK’s 724. The main difference is that 724 has more citrus, whereas this is more floral. I also agree with another commenter that it smells like Head n Shoulders.",
+    "Very nice soap smelling clean perfume. Not a bad performer. All in all, big bucks to smell like soap? I have a 12ml bottle & will probably use it sporadically in certain mood/situations.",
+    "I am completely in love with this fragrance and have been for ages. I wish it was special enough to allow myself to splurge on a full bottle of this, but it really is quite pricey for what it is, and although the dupe (Toy 2) does not completely hit the same, it is close enough for me that with my current budget I cannot allow myself to get a bottle of Blanche. But I hope one day I will, it just hits so different to me from other 'clean' fragrances that I know, there is something so full about it that others lack, in my opinion. Maybe it is the aldehydes, though other aldehydic scents that are known to be 'clean' type perfumes, such as Lazy Sunday Morning, do not hit the same for me.",
+    "great fragrances, smells like fresh out of the drier clothes, but with florals. Although, I prefer the absolu",
+    "Everyone is entitled to their opinion, and my opinion is that the aldehydes in this fragrance are offensively stringent. Now, granted, I only sprayed on paper. HOWEVER the smell on paper was so strong and nauseatingly hand-sanitizory/nail polish removery that I can't imagine ever putting on my skin. My brain was like 'nope, chemicals. not safe for skin.' To each their own, I guess!",
+    "I enjoy this fragrance, but the price tag... It leans into that “fresh out of the shower” vibe—honestly, it feels like you’re still IN the shower, wrapped in warm steam. It reminds me of the EOS Fresh & Cozy body wash or a classic Dove soap bar lathered up in hot water. I don’t mind it at all since I love clean scents. On my skin, it’s comforting—very soapy, warm, and soft. Cozy and subtle, for sure. But as much as I like it, it’s not quite special enough to purchase a full bottle at this price.",
+    "Clean and contemporary, bright and crisp. Modern interpretation of aldehydes. Quite like this altho I suspect it is overpriced for what it is since the cleanliness feels a bit generic at times.",
+    "I heard a woman say to another woman in a movie that the most beautiful smell in the world on a woman was Byredo Blanche perfume. It made me curious, so I bought a sample and I love it! It's a soapy, fresh, peony, violet, and pink pepper scent. I really love pink pepper and peony. I'm not a musk fan, but I don't smell it like people say. At first, I thought the soapy scent might be too strong but the drydown is quick, lovely and blended well. It reminds me of a cool summer day with the windows open and curtains blowing in the breeze. It does become a skin scent very fast and needs to be re-applied often which makes it more expensive than it should be. I will still buy a full bottle as well as the hair perfume because I like it that much. This is a fun, bright, happy spring/summer (day/night) perfume and very inoffensive office appropriate. I wouldn't recommend wearing it to go out to clubs etc. because it's not strong enough. Longevity 3/10 Projection 3/10 Sillage 3/10",
+    "I won't pay 460$ on a scent I can get from usual fabric freshener",
+    "Oh my goodness. Such polarizing perceptions of such a simple perfume. The comment below about the heavy migrane in the cleanest sheets really amused me. I definitely respect everyone's opinions as it's normal to have different tastes. There are thousands perfumes for every taste That being said, thank God I blind bought this before reading all the comments. To me, it's perfection. Aldehydic, floral, quite long lasting. A clean girl's dream. Just wanted it a bit more airy. I've almost finished my 50 ml bottle in less than a month and it gives me anxiety. I need another bottle before running of it. Thank God I have so many perfumes that I use but I need a new bottle of Blanche for sure.",
+    "Imagine this: You wake up in the perfectly clean white mansion with the sun shyly shining through the window. It's a warm late spring morning and you can feel a light breeze in your room as you lay in your perfect white bed covered by freshly washed sheets. You're being slowly embraced by your freshly washed, lovely, perfect, white and fluffy blanket... all that while having a massive headache. This is what this fragrance smells like.",
+    "This might be my favorite Byredo that I've smelled. It just smells fresh, clean and floral, almost to an excessive-extent. It's a shame it smells overly feminine, but I may still pick up a bottle because i like the scent that much.",
+    "Smells very clean like soap and laundry detergent.",
+    "Nose Note #170 It is what it is. A laundry detergent smell. A smell of newly washed linen. It's not bad, of course, but you will just smell of a peony (or some other \"fresh\") laundry detergent a bit stronger, than you would after you actually washed your clothes. It's not very pushing.",
+    "I reviewed this before saying it smells like acetone. I sampled it again and yes it smells literally identical to nail polish remover- the kind that is dyed pink and scented. I have vivid memories from childhood of using the one that came in a tub with a big sponge soaked in the stuff and you stuck your finger in and twisted it around… Do they still make that? Anyway, it smells just like that. It’s weird more people aren’t talking about this.",
+    "first spray i thought it was gorgeous, then every spray after it smelt like a nursing home. actually cloying and couldnt wash it off",
+    "Yes, it smells like soap and like I just took a shower, and that's what I sometimes want—to prolong the smell of being freshly bathed since that doesn't last long. Sometimes, I crave just the fresh, clean, pure smell of the laundry, and this perfume gives me exactly that. One could argue that there are cheaper options for the same feel, but I really like Blanche. It is soft (not sharp, like many other scents from the same pool) and closest to the freshly showered skin. I tried many \" clean perfumes,\" and many were a bit too musky or flowery, but Blanche is neutral. No clean fragrances are long-lasting, but spray more if you like this scent. :)",
+    "It smells like clean skin, soap, and freshly washed clothes",
+    "\"Offensively Clean\"?? What does that even mean? I hope that deduction was as AI generated as it sounds. Anyhoo, though I like this one, it's just musk, a bit of floral, and more musk. You can get a similar, less musky, and less expensive vibe with Philosophy Pure Grace. I would not even consider buying it because to me, it's just not worth the price.",
+    "right - this isn't a perfume for everyone. it's pretty divided amongst people who have smelled it on me. it is divine and refreshing to me; to some others it can be offensive and smell like straight up laundry detergent. I wanted the cleanest of the clean perfumes I could find. this might be it. on me the sillage is strong and it is long-lasting. if you are not into slightly soapy smells, that might not be the one for you. personally, I love it and think it is absolutely beautiful.",
+    "Honestly, many of my favourite people have hyped this perfume and I got swayed too easily. Thankfully I was still in control and only bought a sample. First spray was very sharp in the and the performance long lasting which I have to applaud Byredo for. However the smell wasn’t as pleasant as many have described. What I don’t really like about this perfume is how too realistic it is with its vintage soap scent and over-powering powdery finish. Blanche as itself is more of a scent of nostalgia.",
+    "At first, this fragrance is light and can be described as clean—like fresh bed linen or laundry detergent. I also detect a subtle floral note in the background. In the middle and towards the end, it becomes heavier, and I start to feel a bit of a headache from it. I have a small version of this perfume, and I might consider getting the full size—it’s truly pleasant and very long-lasting. It reminds me of another perfume I own, Lazy Sunday Morning by Maison Martin Margiela, but that one is heavier, which is why I hardly ever use it.",
+    "Thought I would enjoy this scent but this was a scrubber for me. Smells like the soap you would use in an old bathroom that’s been sitting in the dispenser for years.",
+    "A lovely, soapy scent. It is pretty, and performance is not bad for such a profile, but not too impressive. However, I prefer this one to Blanche Absolu, it's just way more pretty. My ultimate soapy scent remains Acne Studios, nothing can beat its' appeal, uniqueness and performance.",
+    "When I saw the notes on this, and the fact that I own and love a couple of their other fragrances, I was sure I would love it and almost blind bought a bottle. Well, thank goodness I waited to sample, because all I got from this is very sharp powdered white laundry detergent, or a sharp white bar of soap from the 80’s (IYKYK). I got no sweetness or floral notes. This was both on paper and also on skin. I really wanted to love it.",
+    "I have a small travel tie of this that I received as a gift with purchase and honestly? Kinda love it. I remember hating the hand lotion version of it bc it was sooo strong and milky musky. I suppose the carrier of the fragrance does matter then! I low key want it in the larger bottle.... I think it's a lovely everyday clean scent that doesnt smell like soap. Ive said this before about a fragrance, but when I spray this on me I feel like I can complete everything on my to do list. Like I spray it and suddenly I am that bitch who can get shit done and I love that a fragrance can evoke that hahahahaha",
+    "Blanche is clean without smelling like straight up dryer sheets. a simple, sweet floral, that feels refined. Blanche Absolu is more unisex. at first it's very potent and reminds me of borax, but as it dries down it smells more like clean laundry, dryer sheets, and baby soap. It doesn't feel as refined as Blanche. Blanche > Blanche Absolu",
+    "As fan of “clean girl” scents, I really thought I’d love this. It was a bit of a splurge as I typically don’t spend this much on fragrances. However, it was on a good promotion on Jomashop so I decided to go for it. The first time I tried it, it smelled identical to fabric softener. I didn’t find it complex or interesting. I’m trying it again today, and I’m am starting to understand it a bit more. It definitely has pink pepper, (as I did my usual pink pepper sneeze when I sprayed it) but I don’t get it prominently. It’s soapy, a little waxy, the rose and peony sits a bit further back. I wish I could get some more woody/musky accords, but I think they’re a little faint on me. I think this is one that does better with a lighter spray. I think the first time, I oversprayed and it was way too much of the soapy scent. However, if you spray it lightly, it could be much more pleasant. I definitely don’t love it, it’s just ok. For the price point, (even on sale) I don’t think I would ever repurchase. It’s just ok to me. Funny thing is, I have a mega cheapie clean girl scent that I enjoy sooo much more and it’s 1/10 of the price, called AB spirit millionaire by Lomani! They don’t smell alike but if you like this type of scent, but want something more complex, try it! For some reason, it smells way more sophisticated to me, and leaves me with more money to buy more perfumes ! 🤣 Edit- I just remembered what this reminds me of! It’s a scent that came out in the 90s from BBW called Clean Cotton, I believe. Not sure if they still make it but it is just like I remember and it was $9 back then. Does anyone remember that? Just had to add that!",
+    "This is musky French clean, not fresh clean—so if you're looking for an airy, fresh-clean fragrance, this isn't for you. I actually like it. To me, it smells like sterilized cotton, white chocolate, classic white soap, and musk. If you're concerned about the price but enjoy this type of scent, I recommend White Musk from The Body Shop. I appreciate the peppery aspect; it contrasts with the rose, musk, and sandalwood creaminess, giving the fragrance structure. I don’t think it smells like baby wipes, talc powder, or laundry detergent—those all have synthetic, artificial scents, while this one smells natural. It blends seamlessly with the skin. I find it subtly surprising. Interestingly, it feels more peppery around my neck, giving it stronger projection, whereas on my wrists, it leans more into a soft, peony-rose musk. It likely reacts to heat differently, which is fascinating.",
+    "This smells like a body lotion that old people would wear.",
+    "This smells like baby wipes x fresh laundry. Not my thing :(",
+    "Smells very powdery, like bubble gum and Smarties candy. Not a fan.",
+    "It's a lot of pepper and a little bit of rose. Like a rose completely covered in pepper, fighting for its scent to come through. They should have called it pepper-rose. It's interesting for that, but not quite what I expected. I'm too distracted by the pepper.",
+    "Byredo \"Blanche\" is just too estringeant, bitter, and screechy. Jo Malone does better with \"clean\" type fragrances. 5/10",
+    "this smells like chanel 1957 and chanel jersey mixed together.",
+    "This smells like straight up Febreeze on my skin. It's unbearable. I had really high expectations for this I want to smell clean, not like I took a shower in a fabric deodoriser.",
+    "The most boring soap-like smell ever. I usually like powdery scents, but this is so generic and overly familiar that I wouldn't even bother taking a free sample. Take the most boring liquid hand soap or shower gel. It smells more exciting than this.",
+    "Baby-powdery, aldehydic, bubble-gummy scent. Very pleasant, but not worth the price point for me. I like the smell of this on other people though, I just didn't love.",
+    "This smells like old baby powder. I was super excited to try this but it is sadly not for me.",
+    "I love Blanche. It's clean, comforting, pure, and soft. It is evocative of taking freshly laundered linen sheets that have been drying in the sun on a beautiful spring day and wrapping yourself in them after you've had a long, luxurious bubble bath 🫧 I know this is a popular perfume in Korea where subtler, fresher scents dominate and I can see why. Very much a 'that girl' scent, the perfect 'clean girl' vibe. Performance wise, it is an intimate scent but surprisingly long-lasting on the skin. It's great for places you don't want your scent to be obtrusive. This is a perfume that people love to smell on you when they hug you because you just smell so clean and comforting; they may even go in for a second hug! Is it expensive? Yes. Is it worth it? Yes.",
+    "I was really excited for this scent, but I couldn't get pass that it smelled exactly the way the fingernail polish remover my mom would always buy smelt. Not worth the price point to smell like acetone.",
+    "The smell is lovely for the 3 seconds it lasts. It's fresh, clean, comforting, and has some sophistication to it- if only it lasted. I've sprayed it on skin, clothes, hair and none last longer than 10-15mins. I couldn't even call it a skin scent because I can barely pick it up at all. It's disappointing due to the price tag and due to the fact that I genuinely like the smell and wish it lasted longer.",
+    "This really just smells like soap and men's cologne. Warm",
+    "It's nothing special, except that it's a smell of cleanliness, clean sheets, fresh laundry. it's nothing extraordinary, but at the same time its not a super common perfume. Probably worth the money as longevity is quite all right on this one. Some say its similar to H&Ms Above the clouds. true, but H&Ms stuff won't last an hour.",
+    "This was a huge reminder to always try fragrances on! Bought another Byredo fragrance in november and got two samples, Blanche being one of them. I never liked Blanche from smelling the bottle or spraying on test paper. So the sample have been lying dormant in my sample stash ever since. Until recently where I pulled it out and gave it a try. And wow, what did I miss out on! I think it might be the best everyday scent I've had on my skin. Not too simple, not too overpowering, not too sweet, and not too fresh. Musky, floral, clean, and a bit soapy from the aldehydes. It's not a stunner or a head turner but it makes me feel so comfortable and calm.",
+    "love this so so much!! very clean scent. i also love aldehydes and florals so this is def a perfume for me",
+    "The BEST clean perfume on the market. Smells exactly like freshly washed clothes. I'm in love!!",
+    "This might be the best thing i've smelled in a while .. it's a clean ironed linen scent that dries down into the most comforting smell one's nose can experience .. what a beautiful warm and cozy vibe this is and i absolutely love it! .. although, obsurdly overpriced for what it does .. it delivers bliss in the form of an airy, clean, linen, rosey hug .. i'm out of words .. it's comfort in a bottle .. it really is but can i justify the price for a fragrance that id probably use at home? .. probably not .. Oh well at least i know that's a DNA i enjoy .. PS. Some might not enjoy it as it isn't anything daring but to each their own in the world perfumes .. some want to be noticed .. others want to smell clean in a comfortable and inofensive way.",
+    "This perfume has completely changed my view on perfumes. Ever since I discovered this scent, I can no longer enjoy other fragrances. Especially sweet and vanillas. This one has really won me over. I bought every Blanche product from Byredo. I’m totally hooked. The scent is so clean, so fresh , so pure and innocent and I’m blown away by the body care products and hair mists.",
+    "Byredo just announced the absolu version of Blanche, get hyped if you’re a fan! 🤙🏻",
+    "This smells absolutely beautiful. It doesn't have a wow factor, it's just a clean, soapy and fresh smelling fragrance, but it's so good that I want to keep smelling it. Definitely a more feminine leaning fragrance, but addicting for sure! Scent: 10/10 Performance: 5/10",
+    "Maybe I expect too much from Blanche, but it smells exactly like how most public restroom soap dispensers would smell. I wash my hands with my university soap almost every day and pick up this scent IMMEDIATELY when I try Blanche. It’s a very beautiful scent on its own, but I don’t think it’s worth the money.",
+    "Eerily similar to Toy 2 by Moschino. Like, scent, performance, the only difference is you get a cool, hip Byredo bottle with Blanche and Toy 2 you have a well, toy bear. You choose. Blanche is old enough that you can get her from discount websites for $125-$165 so it's not super crazy pricey but for Gods sake, do not buy her for $50 off eBay because that is 100% a fake. It's soapy peonies, aldehyde fresh violets and a clean white musk. This will be great when it's 120 outside.",
+    "Nothing clinical about it. Impersonal and forgettable..maybe for oud lovers but the dream, the quintessence of clean fragrances fans. Who's searching for clean, simple and perfect fresh aura, search no more. Give it some days before deciding your opinion. It really worth trying it. I'm a fan Oh, and btw: this is not a white t-shirt perfume. It's a white shirt perfume. A white costume perfume! That's how classy it is. If such a person is forgettable then yes, so is Blanche",
+    "I’m an absolute psycho for clean linen aldehydic scents so I might be a bit biased - since most don’t, but if you’re scared of a sharp, astringent detergent scent. Fear no more. This takes 724 and Lazy Sunday Morning and tones up the aldehydes, and takes out some musk and rose - more emphasis on peony and violet. This fragrance UNDOUBTEDLY the best linen scent I’ve tried. THIS is waking up in your NY penthouse in your clean white sheets that have still maintained the scent bead smell from the dryer and the sun diffusing through your windows onto your clean skin as you watch the morning view.",
+    "Come on, a bit more modern Chanel no. 5 Update: I humbly appologize to this beauty. The perfect fresh, soapy (but very wearable and modern) floral, classy, clean fragrance. 3 days after being so dissapointed by it,.i ended up adoring it and has become my current favourite. Definitely, my favourite clean perfume by far. I've been wanting for smth like this for years now. Simple and perfect. However, the longevity breaks my heart. Needs to be reapplied for.sure during the day. Awsome for office, for interviews, for doctors for whomever. I can't imagine a single person being offended by it. Love it",
+    "I work in a medical office and this is one of the few fragrances I can get away with wearing. It’s long lasting, I still get whiffs of it at the end of the day, but the projection is low enough that I never need to worry about offending a patient/coworker. It’s also very uplifting and cheerful which is great when working in a profession where you are constantly presented with sad situations. I find the reviews about evoking cleanliness not being the highest calling of perfumery to be ridiculous and snobby. Not every fragrance needs to be a work of art; there are many settings where one needs to smell clean, inoffensive or simple. Blanche is perfect for those occasions.",
+    "One of my recurring scrubber scents. I keep revisiting in the hopes I may understand it one day, and I never get it. It’s soapy, like bathing in a powdery, musky, laundry detergent. Every time I gag at just smelling the remnants of scent on my fingertips from application with a dabber.",
+    "Intensely soapy. It smells nice and clean but kind of reminds me of a public bathroom that has just been cleaned, so it's a pass for me.",
+    "Blanche opens pristine, airy, bright, an aldehydic shimmer over sheer florals, evoking freshly laundered linen billowing in the crisp nature-tinged wind. This initial radiance is soft, but in the best ever way—unlike whatever is to follow next. On settling, this delicate balance of shimmer and transparency gives way to something disappointingly pedestrian and absolutely lacklustre: a flat, soapy whiteness. More accurately, this white SOAPINESS, clings to the skin waxy and slippery, as though overdosing on fabric softener. The nuance of its opening dissolves into banality, all aspects invigorating going poof like soap bubbles, leaving behind a fragrance that is clean, if borderline sterile, and ultimately uninspired.",
+    "Smells like the hand soap in an airport terminal... not a fan.",
+    "Smells like a 3.5 star hotel to me. Clean enough, not unpleasant, cool to lay your head in for a couple days - but impersonal and forgettable.",
+    "@Blossomlove I love Byredo Blanche. Other aldehyde perfumes I really like are Maison Francis 724 and Acne Studios Frederic Malle. I also love clean scents like Maison Francis Petit Matin and Zarkoperfume The Muse. If you like Byredo Blanche you will most likely like these also",
+    "I'm wanting a fragrance with aldehydes in it, not an OD like Chanel No. 5. I think this might be my best bet. Peonies, violets, musk and aldehydes sound lovely and fresh...something I'm craving rn and something perfect for living in Palm Springs. Any other aldehyde perfume ideas ladies (and gents)?",
+    "Blanche has somehow become an archetype for me of a fragrance ideology I find disagreeable. Evoking “cleanliness” is not, to my mind, the highest calling of perfumery. It is somewhat…clinical. There are lovelier things to smell like—in fact, it smells “like” nothing, as it refers to nothing except washing your body or your textiles, and you do that anyway, right? I like being clean, but “clean girl” sets my teeth on edge. Not for me!",
+    "Just ok if you are expecting a flowery peony & lilac-heavy fragrance.",
+    "the perfect clean scent for anyone who dislikes heavy aldehydes, mild yet it’s there, safe blind buy for sure i don’t think anyone would dislike it or find it offensive",
+    "This is great. Frederic Malle Acne Studios is greater.",
+    "Blanche by Byredo is the perfect fragrance for me, especially since I work in the medical field. It has this clean, fresh, just-showered vibe—like fresh linens and soft skin. With notes of white rose, peony, and a touch of musk, it’s light and airy, never overpowering. I love that it’s subtle enough for daily wear in a professional environment, where I need something pleasant but not too strong or offensive. It feels refreshing and simple, like a breath of fresh air, which is exactly what I want in a fragrance I wear every day.",
+    "I have Lefko and Blanche, which are similar and both good, but Violet in the middle notes in Blanche as a middle note makes a huge difference....",
+    "Blanche... it always comes up as a recommendation for \"clean laundry scents\" and I've been dying to smell it. I finally did today, and yes, it is clean, it is pleasant, it is soapy and it is clean BUT it did not blow me away. I felt like it lacks a \"coziness\" that I need to make it \"wearable\". It smells like launddry detergent, but it's really nothing special to me.",
+    "I'm a fan of clean-scents, but this one smells too clean on dry down - as in disinfectant spray level clean! Initial spray was light and fresh, just like fresh laundry as everyone says. Unfortunately, it didn't settle nicely on my skin.",
+    "smells like lazy sunday morning's older sister. she's a lot more floral and plays into that fresh laundry detergent scent where as lazy sunday is soapier",
+    "Test before you buy !!! I played around with this for 6 months before I committed to a bottle. The comments around the smell of laundry are not misplaced however I get more of freshly dry linen , very clean airy fragrance. Performs beautifully in the spring / summer months . It is effortless yet classy . Easily my spring signature scent. Makes me think of an invitation to brunch in the garden of a countryside estate and after a quick stop at a Tesco express on the way back home.",
+    "Maybe I'm just not the chosen one, but this just smelled like laundry detergent/deodorant on me. A very artificial \"clean smell\" that doesn't evolve over time.",
+    "People who love this fragrance may be upset by the laundry freshener comments, but there is no better expression. It is like the products you can find in department stores, usually sold under the name \"Linen Something\". Still, sometimes I crave the smell of clean linens, and that's when I wear this one because it's softer than its counterparts.",
+    "Have the 2ml tester and tried wearing it, I’m not a big fan of soapy “fresh” fragrances but this one was alright I guess it grew on me. It smells like how soap tastes, it has that chemical smell to it sometimes, but nonetheless it has that classic soapy powdery aroma. I get none of the florals notes other than violet and I can’t pick up any of the woody notes sadly as I love a good wood base note.",
+    "This could either go to fresh laundry or a freshly cleaned bathroom! Either way its a clean smell but that doesn't make it a safe blind buy. Try before you buy!",
+    "Judging by the notes, I thought I would’ve liked this more, it doesn’t hit as hard as I thought it would 🤷♀️",
+    "I will never understand how this brand is so popular. Don't get me wrong most of their stuff smell pleasant but nothing wow or interesting. Just boring and generic. Most of them also have abysmal performance. For this price you can get so so much better. But just my opinion.",
+    "This is very pleasant and hard to dislike. Clean girl vibes 100%. Many people say it smells like laundry, but to me it smells like lotions from my childhood, nostalgic, comforting and soft. Reminds me of the yellow Vaseline lotion and Nivea cream in the blue tin. I like this and it’s a no brainer for any occasions, non-offensive. That being said, it’s not special enough for that price tag. It’s a nice but generic scent.",
+    "THE freshly washed linen sheets scent. its not masculine nor feminine coz it doesnt have to be, this smells like someone who takes care of themselves, stays clean, tidy, calm. this is what going to sleep in freshly washed sheets smells like.",
+    "Absolutely love the scent! It’s cosy, clean and smells almost like a baby powder. I like to pair it with the body lotion and the blanche’s roller oil so the performance is a lot better after that but for the price point sadly probably not worth your money if you’re looking for something with strong projection. I do wish the projection and sillage was better because I absolutely loveeeee the scent. But I think almost every byredo scents are very subtle and close to skin unless you pair with their body lotion.",
+    "This is way too soapy for me. Also the scent is really linear and doesn’t really change throughout the drydown, which makes it quite boring. These twk things make Blanche a pretty disappointing perfume. If you love the scent of freah laundry, then maybe this is for you, but I think there are way cheaper options out there that have the same scent profile",
+    "Does it smell like laundry detergent? Yes. Am I mad about it? No. I enjoy this for days I'm home and cleaning/doing chores- it feels fresh and airy.",
+    "Smells a little bit like insect repellent.",
+    "Basically rose soap bar",
+    "The scent is so addictive—I can’t stop smelling myself and feeling so clean and luxurious, also got the cream, which perfectly complements it for everyday wear.",
+    "Veering into cheap candle territory—here, one marked “Fresh Linen.” While I don’t have a lot of experience with “clean“ fragrances, I would think that there are others that do it more successfully for a less excessive price.",
+    "I often dislike derogatory comparisons like ’this smells like laundry detergent’, or whatever subjective and outright strange associations some might have. However, in the case of Blanche, I do understand this comparison. It’s high on aldehydes. Strangely I get quite a lot of lemon, although not listed. Aldehydic citrus-floral. Super synthetic. Smells like a high-priced perfume disguised as a supermarket fragrance. Performance is a bit on the weaker side, but acceptable. Growing up in the 90s, I kind of like this aldehydic overdose. Nostalgia somehow. Artificial chic.",
+    "Aldehydes take centre stage with fragrance, making it incredibly soapy. The aldehydic intensity can't even be described as \"fresh linen\" but rather straight up dish soap. It's giving fairy liquid.",
+    "Laundry detergent. Why would you want to smell like laundry detergent?",
+    "Smells a touch fabreezy to me, but in a good way! I actually smelled several fabreezes today and had a good chuckle remembering the tiktok girlies who secretly used them as perfume. Very clean girl, aldehydes not too strong, not too soapy, no distinct florals, just a light fresh skin scent. Not particularly the expensive kind so I wouldn't personally buy a bottle but it's perfectly enjoyable, in a fabreezy kind of way.",
+    "I can see why some people would enjoy this fragrance. It's good for when you want to smell really clean or fresh (clean girl kinda vibe, maybe for some ppl with OCD lol), but for me it's a no. To my nose it smells simple, like a one-dimensional scent, that just reminds me of two things: either a strong cleaning product or some kind of laundry detergent. Byredo looked at these clean, fresh smells as an inspiration and -in my opinion- took them way too literally. It literally smells like putting your head into a bucket of soap. Also not even that good of a soap smell. Rather sharp and stingy... It is not awful to me but also not even say I'd 'like' it. It's too much of a detergent smell. Not perfume. You'd be better off financially by just rubbing some Persil or Ariel on your wrists. 5/10",
+    "Really wanted to like this, but just smells like straight up laundry detergent to me.",
+    "This smells like some sort of sharp soap or antiseptic solution. It reminds me strongly of hospital or a bathroom that has just been thoroughly cleaned. I'd never want to wear this.",
+    "I adore this. I love the musky aldehyde and the cleanest of it. I smell crisp, clean sheets next to freshly washed warm, creamy, moisturised skin and it is super pleasant. I love all scents pretty much, I have issues with my sight and hearing, so my sense of smell is really where I get so much pleasure ❤️ especially woody florals, orientals and gourmands but there is a place in my perfume life for this and also, another favourite in the same ilk, MFK 724.",
+    "I'm not sure if I'm wrong, but it definitely smells like a soap yes, although I wouldn't say it's a good one. The scent is powdery and even a bit sweet but I don't think it is fresh. Instead, it feels somewhat overwhelming and not very clean. To be honest, I don't like it and can't quite explain why.",
+    "Yea it smells clean, but in a car clean way. Headache inducing perfume. Super aldehyde bomb. Would never be able to wear this fully through the day it smells so synthetic to me, like car sickness. Something non human from a non earthly origin. As if an AI made this Frédéric Malle Acne Studios is the better alternative to this concept if you think this is unbearable.",
+    "Unfortunately, not one to spend this type of money to smell like fresh laundry. Was expecting more of the floral notes, but couldn’t seem to smell it. Not even a lingering/subtle floral, shame.",
+    "Ohhh beautiful 😍 on me turns sweet candy like but clean cotton candy with some musk sandalwood and peony thas it .I ❤️",
+    "To me, this smells like freshly washed sheets on the washing line on a sunny day. Or white hotel soap and warm water. I think it's delightful. FWIW though, PdM Valaya is my go to clean scent, and gets more compliments than anything else I own. Im not *super* into it but it nails the clean girl aesthetic and fills a room with such an amazing clean, fresh, unique smell. Byredo Blanche is straight up laundry detergent or hotel soap. Which I love.",
+    "This smells like baby powder, but worse. Smelled fine on the tester, but on my skin it's atrocious. Old people and baby powder. I gave it an hour to settle hoping it would improve, as my experience is that many Byredo take some time to settle and reach their full potential, but it just kept getting worse. I tried to wash it off to no avail-- it's been TWO DAYS and I can still smell it on my arm where I sprayed it. So I guess... yay longevity?",
+    "theoretically i should love this bc i love clean scents but the sweetness in this smells so cheap and fake 4/10",
+    "10/19/24 - I Do NOT recommend. I agree with the reviewer who wrote that the scent reminded them of the soap used in a local fast food restaurant. The soap is “Safeguard” antibacterial liquid cream-orange in color. I cannot stand that soap! I’m sure now that it’s the pink pepper, violet, aldehydes, wood and musk that my nose is predominantly smelling. It reminds me of a geriatric-aged woman whose hair is still clean, but it’s been a day or two and the fresh shampoo scent has faded and it’s almost time she needs another wash ‘n set. I was so hoping the just-stepped-out-of-the-shower/laundry scents would have been predominant. It’s a hard no for me. Not even for an air freshener! It’s smells old and dirty to me.",
+    "Laundry light, clean. Almost more like remnants of a good-smelling deodorant left on clothes. True soap. Smells like a candle. This is a very gentle scent. Not really for me, but I will say the cleanliness goes in a different direction than, say, L’Eau Papier; this veers cooler, a bluer white, a crisp spring day. It’s a fine fragrance, but I don’t think I could call it unique or particularly interesting. Scents like this are too light for me, have no grounding, they’re just a layer of freshness. There does appear to be a little warmth that emerges as it develops, which is nice, but at this point, it’s just… it’s soap, you guys. It’s soap. Just go take a shower.",
+    "Ok hear me out…. This smells like the soap in McDonald’s bathrooms",
+    "Could be a great laundry scent, but the pink pepper ruins it for me. Great longevity, though!",
+    "Some of the commenters below know close to nothing about fragrances, or fragrance history other than what they \"heard\" on YouTube and TikTok. Blanche is not a new over hyped fragrance. It is close to 20 years old and is the OG clean, laundry type fragrance. When it came out, it was absolutely innovative, a modern take on aldehydes. It still is. It still smells absolutely wonderful. It depends on the vibe you are going for...this isn't a fragrance I would wear on a date, or an evening affair. It is rather an everyday fragrance, perfect for running errands or going to the office. Also, Byredos are not meant to be beast mode. They are known as skin scents.",
+    "Please, trust me. This is my first negative review. It’s REALLY not good. Smells like a cheap dryer sheet, lasts about 20 minutes and the dry down is worse This brand is brought to you by Influencers. I swear the knock offs online are just originals that over-flooded the market and they are selling for cheap. It’s the least authentic soapy fragrance you can get. You’ll feel like a comforter that should have been re-washed with less detergent while you are at work. It weirdly gets more dry and (fake) flowery as it dries down. So. Much. Hype. I wish I could sell this but it’s going for 1/3 of retail. And even for $80 I’d feel guilty to the next owner. I don’t even want to give it away for fear of being shamed, later. It’s THAT average.",
+    "Laundry detergent. Nothing more. It’s ok if you want to smell like washing I suppose. Not worth the price tag. This just feels like lazy perfumery to me.",
+    "Just another rubbish brand like jo malone, le labo etc. Youtube is the reason.",
+    "This smells like straight acetone to me. It was so offensive I threw my sample in the trash and I wish I still had it to see if I could detect anything different at this point since I’ve smelled so many other things now. But I kinda feel like probably not.",
+    "Clean and beautiful. I adore this because it's a huge blast of nostalgia for me. It smells like a cleaning product from the 90's in the very best way possible.",
+    "Bug spray or furniture polish. Tried it once - almost retched, later thought I was unfair towards it - sprayed again, felt stupid for not trusting my first impression. I guess aldehydes combo with musk and florals just isn't my thing",
+    "Tested it today. Love the opening. It reminds me TWIN by Azzaro.",
+    "I know it's a woman's fragrance, but I like it. Can't go wrong smelling clean, simple, and linear, like the name implies.",
+    "My 9 years old son told:\"It smells like a wind...\"",
+    "I LOVE this perfume so very much! omg I just literally pulled the trigger and finally bought this perfume earlier today after lusting over and testing this one for months. I'm like currently head over heels about Byredo Blanche! I've always thought the scent itself of this doesn't justify its hefty price tag. But I was so wrong! Some people may have said you're gonna waste your money buying this just because you'd just smell like laundry detergent. But don't really take that opinion too seriously. Because this perfume is more than just smelling like a clean freshly laundered clothes. There is something in this perfume that smells expensive compared to alot of the other regular soapy perfumes I've tried. This is one of the most beautiful aldehydic clean perfume I've ever smelled. Very clean, uplifting and confidence boosting. As a lover of clean, soapy and fresh scents. This is a huge and important addition to my perfume collection. Im a 1-2 spray kinda person, and I don't press the nozzle fully yet and still this lasts over 6-8 hours to me and it settles beautifully on my skin (it doesn't change into a whole different scent like some niche perfumes do) which im so pleased about. Currently smelling this perfume while writing this review and it just makes me happy and zen. I honestly can't wait to wear this perfume alot and possibly make it as a signature scent for me. Im so Inlove with this one! lol I haven't been this genuinely excited with a perfume in a while.",
+    "Blanche is my sister's signature spring and summer scent. Its funny to read all the negative comments because I personally think its such a beautiful perfume. Firstly, I can smell it on my sister for hours. And as soon as she comes, the whole room/area would fill up with Blanche. It is a very wearable scent, very pleasant. It is crisp and clean. There is something very innocent and simple about it too. If I were to describe the scent using the notes I would agree that the soft aldehyde and very soft white musk is the most dominant with a mixture of soft florals throughout. It somehow also reminds me of baby scents, like the Switzal or Johnson&Johnson baby soaps. Perhaps this is why I also consider it a very comforting and soft scent. It gives a feeling of happiness. I know perhaps for some people it is not worth it as Byredo is such an upscale brand, but I think the scent is absolutely gorgeous.",
+    "Considering this contains all notes I love, I'm not surprised I am low-key OBSESSED WITH THIS. It's a more floral, more typically-\"feminine\" version of MMM Replica's \"Lazy Sunday Morning\". I find it much more airy and fresher than \"NR For Her\". They might live on the same street, but not the same home. :) It's a gorgeous, airy, extremely pretty, fresh, floral scent. It definitely has those light sunshine-esque aldehydes. Not the more harsh, deeper kinds that you find in \"Chanel No.5\" & co. These aldehydes are gentle and friendly to all. It mingles with an extremely pretty and gentle blend of rose and peony. The violet is there, but more subdue. It does later calm down to include more sandalwood and a predominant musk. Again - the most gorgeous, pretty musk ever. This is a wrist-sniffer. I'm constantly smelling this beauty on my skin because I have no self-control. Its longevity and sillage could be better. There's no denial there. And those Byredo prices...*shudder*. BUT! ...I'm playing with the thought. I'm transitioning into *considering* buying this. It's just THAT PRETTY. I've used the word \"pretty\" four times now, so if pretty is what you're looking for in a scent... sniff this one. *** Kitty rating: 8.5/10. ***EDIT: 08-02-2021 - Okay, I bought a (slightly cheaper) bottle from online, and it is amaaaaaaazing. It's feminine, fresh, elegant, inoffensive, and - YES - PRETTY!***",
+    "Sweet clean air , coming from laundry dried outside in the wind. I really like this fragrance , for a clean soapy kind of perfume this is perfect. It's not a wow scent it's just really pleasant for some days when you want to have that clean showered feel of \"no perfume \" ,,, maybe on a hot day, or an interview , or just as an everyday clean feel. ,,,Blanche is just that , I love all the notes in it so no wonder I am a fan. Besides being a soapy and clean fresh scent this also has some elegance to it, like an aloof feeling. Think Iris Poudre , Frederic Malle ! The name Blanche is perfect for this fragrance , I love when the name really matches the smell, also the bottles are a piece of art , simplistic, minimalistic with a magnetic top. Luxury in a minimal style. My type of idea of beauty. In the sense of less is more. A lot more ! Aldehydes are clean and sparkly and add that soapy quality. Rose makes this fresh and violets sweet and a little powdery , and musk , in here is white clean musk, nothing dirty about this fragrance ,,,the sandalwood grounds this yummy cloud into a nice cozy base , well done scent and one to consider ! Also lots of soapy aldehyde scents of that genere are rather old fashioned and this one is more modern which may appeal to some.",
+    "I would say this fragrance represents what kind of brand Byredo is. An instagram trend, generic, overpriced, overrated. I am not willing to pay even the half the price of it. Cannot understand why this brand is so popular.",
+    "\"Laundry Detergent Intense\" Very aldehyde-heavy. Not even laundry detergent smells this much like laundry detergent (if that makes any sense). If you love \"clean\" scents, give this a try!",
+    "I came to Byredo BLANCHE with zero preconceptions about this house, and my immediate reaction was \"reminds me of Costume National SCENT SHEER.\" So, yes, it has that white noise, minimalist vibe. This composition seems a bit more complex and slightly green. The violet here must be violet leaves, because it is not at all sweet. The musk is clean, but this is not really my kind of thing. To me this is a unisex scent in a somewhat negative way: rather sterile and uninviting. I'm sure that others would like this, but to me it smells a bit like laundry starch. Try before you buy.",
+    "I didn't know \"offensively clean\" was possible. This is an aldehyde and floral bomb. Headache-inducing. I could not bring myself to do a wear test; what got on my hand was plenty.",
+    "Old fashioned soap bar. Headache after 10 minutes, had to wash this thing off my wrists. If you were into the original \"Clean\" perhaps you would like \"Blanche\" which is much stronger than \"Clean\". My least favorite of all Byredo scents."
+  ]
+}

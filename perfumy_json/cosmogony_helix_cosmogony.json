@@ -1,0 +1,198 @@
+{
+  "perfumeName": "Helix Cosmogony",
+  "brand": "Cosmogony",
+  "description": "Helix by Cosmogony is a Oriental Floral fragrance for men. This is a new fragrance. Helix was launched in 2024. The nose behind this fragrance is Bertrand Duchaufour. Top notes are Green Notes, Lavender, Watery Notes, Ginger and Ozonic notes; middle notes are Mineral notes, Woody Notes, Spices, Pink Pepper, Rose and Pimento Seeds; base notes are Vanilla, Suede, Vetiver and Cashmeran.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100328.jpg",
+  "rating": 3.0,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Green Notes",
+      "Lavender",
+      "Watery Notes",
+      "Ginger",
+      "Ozonic notes"
+    ],
+    "heartNotes": [
+      "Mineral notes",
+      "Woody Notes",
+      "Spices",
+      "Pink Pepper",
+      "Rose",
+      "Pimento Seeds"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Suede",
+      "Vetiver",
+      "Cashmeran"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sol de Janeiro Rio Radiance"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud Azraq"
+    },
+    {
+      "name": "French Avenue An Equestrian Series Haydan"
+    },
+    {
+      "name": "Afnan Rare Reef"
+    },
+    {
+      "name": "Lolita Lempicka Lolita Lempicka Mon Premier Parfum"
+    },
+    {
+      "name": "Bvlgari Tygar"
+    },
+    {
+      "name": "Maison Alhambra Dark Aoud"
+    },
+    {
+      "name": "Bath & Body Works Winter Candy Apple"
+    },
+    {
+      "name": "Lush We Believe in Glinda"
+    },
+    {
+      "name": "Lattafa Perfumes Eternal Oud"
+    },
+    {
+      "name": "Bvlgari Pour Homme Eau De Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Atheeri"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Blue Flash",
+      "brand": "Cosmogony"
+    },
+    {
+      "name": "Silver Illusion",
+      "brand": "Tree Of Life"
+    },
+    {
+      "name": "Proserphina",
+      "brand": "Cosmogony"
+    },
+    {
+      "name": "Vasilisa Prekrasnaya Василиса Прекрасная",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Moment Perpetuel",
+      "brand": "Les EAUX Primordiales"
+    },
+    {
+      "name": "Sultan an Aura of Purity",
+      "brand": "Khalis"
+    },
+    {
+      "name": "Nevermore",
+      "brand": "Frapin"
+    },
+    {
+      "name": "Vicuña Wool",
+      "brand": "Luigi Borrelli"
+    },
+    {
+      "name": "Nawab of Oudh",
+      "brand": "Ormonde Jayne"
+    },
+    {
+      "name": "Memory Motel",
+      "brand": "Une Nuit Nomade"
+    },
+    {
+      "name": "Dama Bianca",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Ombre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Feminité du Bois",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Le Participe Passé",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Piment Brulant",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Encre Indigo",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Rock The Kasbah",
+      "brand": "Franck Boclet"
+    },
+    {
+      "name": "Tonka Cola",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Mexican Cactus",
+      "brand": "History Parfums"
+    },
+    {
+      "name": "Superstitious",
+      "brand": "Frederic Malle"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 3,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

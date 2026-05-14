@@ -1,0 +1,221 @@
+{
+  "perfumeName": "Daisy Glow Marc Jacobs",
+  "brand": "Marc Jacobs",
+  "description": "Daisy Glow by Marc Jacobs is a Floral Fruity fragrance for women. This is a new fragrance. Daisy Glow was launched in 2024. Top note is Strawberry; middle notes are Violet and Marigold; base notes are Blonde Woods and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101225.jpg",
+  "rating": 3.79,
+  "ratingCount": 100,
+  "notes": {
+    "topNotes": [
+      "Strawberry"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Marigold"
+    ],
+    "baseNotes": [
+      "Blonde Woods",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ralph Lauren Polo Oud"
+    },
+    {
+      "name": "Issey Miyake Le Sel d’Issey"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Night Vision Eau de Parfum"
+    },
+    {
+      "name": "The Merchant of Venice Gyokuro"
+    },
+    {
+      "name": "Ralph Lauren Polo Red"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Azzaro Chrome"
+    },
+    {
+      "name": "Flavia Tangy Cherry"
+    },
+    {
+      "name": "Elie Saab Girl of Now"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Jean Paul Gaultier La Belle Le Parfum"
+    },
+    {
+      "name": "Gucci Intense Oud"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Daisy Wild",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Yum Boujee Marshmallow | 81",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Angel Nova",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Vanilla Candy Rock Sugar | 42",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Burberry Her Elixir de Parfum",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Vanilla | 28",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Black Opium Over Red",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Daisy Eau So Fresh Glow",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Million Gold For Her",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Valentino Donna Born In Roma",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Cheirosa '40",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Perfect",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Born in Roma Extradose Donna",
+      "brand": "Valentino"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Daisy",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Daisy Sunshine",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Insolence Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Coach Floral Eau The Parfum",
+      "brand": "Coach"
+    },
+    {
+      "name": "Oltremare",
+      "brand": "Bois 1920"
+    },
+    {
+      "name": "Daisy Eau So Fresh Glow",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Aqua Allegoria Flora Salvaggia",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Flower By Kenzo Cherry Poppy",
+      "brand": "Kenzo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 14,
+    "moderate": 18,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 34,
+    "moreFemale": 6,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 6,
+    "fair": 23,
+    "goodQuality": 5,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 16.2162,
+    "spring": 91.8919,
+    "summer": 100.0,
+    "fall": 29.7297,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 18.9189,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 10,
+    "moderate": 25,
+    "strong": 5,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

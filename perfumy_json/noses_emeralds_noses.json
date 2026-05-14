@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Emeralds Noses",
+  "brand": "Noses",
+  "description": "Emeralds by Noses is a Woody Spicy fragrance for women and men. Emeralds was launched in 2022.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76037.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Louis Vuitton Afternoon Swim"
+    },
+    {
+      "name": "Starbucks România EAU de PSL"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2025"
+    },
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    },
+    {
+      "name": "Goldfield & Banks Australia Tales of Amber"
+    },
+    {
+      "name": "Tom Ford Oud Wood"
+    },
+    {
+      "name": "Decorté Kimono Tsuya"
+    },
+    {
+      "name": "Pineward Perfumes Cotswold"
+    },
+    {
+      "name": "Reyane Tradition R2B2 Crypto"
+    },
+    {
+      "name": "House of BŌ Cosmos"
+    },
+    {
+      "name": "Roja Dove Oceania"
+    },
+    {
+      "name": "Osma Perfumes Paudree' F"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "ADONIS",
+      "brand": "Athena Fragrances"
+    },
+    {
+      "name": "TANIS TABAC",
+      "brand": "Nilafar du Nil"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Material",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Signature Tabac",
+      "brand": "Zaharoff"
+    },
+    {
+      "name": "Boundless",
+      "brand": "Amouage"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Nancy Bow New York",
+  "brand": "Bow New York",
+  "description": "Nancy by Bow New York is a Oriental Vanilla fragrance for women. Nancy was launched in 2025. Top notes are Black Currant, Pear and Green Mandarin; middle notes are Jasmine, Tea, Orange Blossom and Coffee; base notes are White Musk and White Woods.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101593.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Black Currant",
+      "Pear",
+      "Green Mandarin"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Tea",
+      "Orange Blossom",
+      "Coffee"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "White Woods"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Juicy Couture Viva la Juicy"
+    },
+    {
+      "name": "Bvlgari Bvlgari Man In Black"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Chanel Le Lion Eau de Parfum"
+    },
+    {
+      "name": "The Nue Co. Past Time"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Intense"
+    },
+    {
+      "name": "By Kilian Angel's Share On The Rocks"
+    },
+    {
+      "name": "Maison Crivelli Oud Maracujá"
+    },
+    {
+      "name": "Bath & Body Works Cereal Milk Soft Serve"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "KITSCH Rustic Vanilla"
+    },
+    {
+      "name": "Bath & Body Works Vanilla Romance"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

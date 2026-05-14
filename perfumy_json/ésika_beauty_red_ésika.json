@@ -1,0 +1,212 @@
+{
+  "perfumeName": "Beauty Red Ésika",
+  "brand": "Ésika",
+  "description": "Beauty Red by Ésika is a Floral fragrance for women. Beauty Red was launched in 2014. The nose behind this fragrance is Rafael Marano. Top notes are Peach, Grapes, Neroli, Mandarin Orange and Orange; middle notes are Jasmine, Gardenia, Rose, Violet, Orange Blossom and Tuberose; base notes are Cedar, Sandalwood, Patchouli, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36542.jpg",
+  "rating": 3.78,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Grapes",
+      "Neroli",
+      "Mandarin Orange",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Gardenia",
+      "Rose",
+      "Violet",
+      "Orange Blossom",
+      "Tuberose"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Sandalwood",
+      "Patchouli",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Maison Crivelli Patchouli Magnetik"
+    },
+    {
+      "name": "d'Annam Monsoon Tea"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Nettare di Sole"
+    },
+    {
+      "name": "Courrèges Slogan"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Parfums de Marly Valaya"
+    },
+    {
+      "name": "Afnan Rare Reef"
+    },
+    {
+      "name": "Areej Le Doré Oud Luwak II"
+    },
+    {
+      "name": "Juliette Has A Gun Juliette"
+    },
+    {
+      "name": "Le Labo Aldehyde 44 Dallas"
+    },
+    {
+      "name": "Jo Malone London Blackberry & Bay"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Red Temptation For Her",
+      "brand": "Zara"
+    },
+    {
+      "name": "Frescor de Açaí",
+      "brand": "Natura"
+    },
+    {
+      "name": "Acqua di Gioia",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Bonbon",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "The Key",
+      "brand": "Justin Bieber"
+    },
+    {
+      "name": "You Live",
+      "brand": "Ésika"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Tommy Girl",
+      "brand": "Tommy Hilfiger"
+    },
+    {
+      "name": "Tous",
+      "brand": "Tous"
+    },
+    {
+      "name": "CK IN2U for Her",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "In The Stars",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "212 Sexy",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Midnight Bloom",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Magnat",
+      "brand": "Ésika"
+    },
+    {
+      "name": "Rock! by Shakira",
+      "brand": "Shakira"
+    },
+    {
+      "name": "RiRi",
+      "brand": "Rihanna"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Killer Queen",
+      "brand": "Katy Perry"
+    },
+    {
+      "name": "Brasil Dream",
+      "brand": "Estee Lauder"
+    },
+    {
+      "name": "Deep Red",
+      "brand": "Hugo Boss"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 20.0,
+    "summer": 0.0,
+    "fall": 40.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 20.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

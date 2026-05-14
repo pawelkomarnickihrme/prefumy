@@ -1,0 +1,223 @@
+{
+  "perfumeName": "Booze and Baccy Captain Fawcett's",
+  "brand": "Captain Fawcett's",
+  "description": "Booze and Baccy by Captain Fawcett's is a Woody Spicy fragrance for women and men. Top notes are Bay Leaf, Rum, Orange and Bergamot; middle notes are Galbanum, Thyme and Coriander; base notes are Tobacco Leaf, Kyara Incense, Vanilla and Benzoin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45848.jpg",
+  "rating": 4.22,
+  "ratingCount": 127,
+  "notes": {
+    "topNotes": [
+      "Bay Leaf",
+      "Rum",
+      "Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Galbanum",
+      "Thyme",
+      "Coriander"
+    ],
+    "baseNotes": [
+      "Tobacco Leaf",
+      "Kyara Incense",
+      "Vanilla",
+      "Benzoin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Labo Gaiac 10 Tokyo"
+    },
+    {
+      "name": "Afnan Supremacy Not Only Intense"
+    },
+    {
+      "name": "Prada Prada Paradoxe Virtual Flower"
+    },
+    {
+      "name": "Lattafa Perfumes Liam"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Rasasi La Yuqawam Jasmine Wisp"
+    },
+    {
+      "name": "Régime des Fleurs Rock River Melody"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Xerjoff Richwood"
+    },
+    {
+      "name": "Tom Ford Soleil Blanc"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Green Irish Tweed",
+      "brand": "Creed"
+    },
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Gucci Guilty Absolute",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Spicebomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bvlgari Man In Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "L’Homme Idéal Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Spicebomb Extreme",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Potpourri",
+      "brand": "Santa Maria Novella"
+    },
+    {
+      "name": "Roma Uomo",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Bay Rum",
+      "brand": "Olympic Orchids Artisan Perfumes"
+    },
+    {
+      "name": "Infinite Spicy by Olivier Cresp",
+      "brand": "Mercedes Benz"
+    },
+    {
+      "name": "Arso",
+      "brand": "Profumum Roma"
+    },
+    {
+      "name": "Enigma Pour Homme Parfum Cologne",
+      "brand": "Roja Dove"
+    },
+    {
+      "name": "Feuilles de Tabac",
+      "brand": "Miller Harris"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 25,
+    "longLasting": 38,
+    "eternal": 26,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 9,
+    "moreMale": 16,
+    "male": 63,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 4,
+    "overpriced": 19,
+    "fair": 34,
+    "goodQuality": 14,
+    "excellentQuality": 6,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 44.4444,
+    "summer": 22.2222,
+    "fall": 98.6111,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 59.7222,
+    "night": 86.1111,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 7,
+    "moderate": 29,
+    "strong": 49,
+    "enormous": 12,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

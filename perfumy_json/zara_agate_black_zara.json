@@ -1,0 +1,234 @@
+{
+  "perfumeName": "Agate Black Zara",
+  "brand": "Zara",
+  "description": "Agate Black by Zara is a Leather fragrance for men. Agate Black was launched in 2020. Top note is Bergamot; middle note is Musk; base note is Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62358.jpg",
+  "rating": 3.79,
+  "ratingCount": 28,
+  "notes": {
+    "topNotes": [
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Musk"
+    ],
+    "baseNotes": [
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bath & Body Works All Eyes On Her"
+    },
+    {
+      "name": "Bath & Body Works Pink Obsessed"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Amouage Interlude Man"
+    },
+    {
+      "name": "Imaginary Authors A Whiff of Wafflecone"
+    },
+    {
+      "name": "Prada Prada Paradoxe Virtual Flower"
+    },
+    {
+      "name": "Dior Eau Sauvage"
+    },
+    {
+      "name": "d'Annam Sakura Snow"
+    },
+    {
+      "name": "Maison Matine Faire Le Mur"
+    },
+    {
+      "name": "Valentino Valentino Uomo Intense 2021"
+    },
+    {
+      "name": "Marissa Zappas Maggie the Cat is Alive! I’m Alive!"
+    },
+    {
+      "name": "Jovoy Paris Ha Long Bay"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vibrant Leather Eau de Parfum",
+      "brand": "Zara"
+    },
+    {
+      "name": "Warm Black",
+      "brand": "Zara"
+    },
+    {
+      "name": "9.0 Zara",
+      "brand": "Zara"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "The One for Men Eau de Parfum",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Uomo Salvatore Ferragamo Signature",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "Pegasus",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Acqua di Giò Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "L’Homme Idéal Cologne",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Prada L'Homme Intense",
+      "brand": "Prada"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Tobacco Collection Rich Warm Addictive",
+      "brand": "Zara"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Amber Ego",
+      "brand": "Zara"
+    },
+    {
+      "name": "Valentino Uomo",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Noir Extreme",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Acqua di Gio Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Explorer",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Sartorial",
+      "brand": "Penhaligon s"
+    },
+    {
+      "name": "Office For Men",
+      "brand": "Fragrance One"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "The Secret Temptation",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Voyage d Hermes",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bentley For Men Black Edition",
+      "brand": "Bentley"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 5,
+    "moderate": 15,
+    "longLasting": 0,
+    "eternal": 4,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 14,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 6,
+    "excellentQuality": 9,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 41.1765,
+    "spring": 88.2353,
+    "summer": 82.3529,
+    "fall": 64.7059,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 70.5882,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 17,
+    "strong": 1,
+    "enormous": 8,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "This isn't similar to Sauvage or Dylan Blue to me. I find it to be the closest to Voyage d'Hermés. I can kind of see the similarity to AdG Profumo in the drydown too.",
+    "There's not really much to say, it's a citrus opening with a very dark drydown, ambroxan like Montblanc Explorer and Dylan Blue, and to some extent AdG Profumo (but its patchoulli+incense), but from this Zara line i think I prefer Navy Black. Compared side-by-side and Navy Black lasted more or less 1h longer. For those who like Bleu de Chanel, its good.",
+    "Did anyone try this one? Really, similar to Office for men?",
+    "I recently purchased all three fragrances of the 2020 Zara Black line. Agate, Warm and Navy and I like them all. Agate Black is a greenish/blue fragrance mix. In the immediate opening I get sweet watery citruses with a very faint smoky note, but it is very weak. I would assume it is the listed leather, but as the scent progresses it feels a bit more like incense rather than leather, which would make sense if you are trying to copy Versace’s Dylan Blue and Armani’s Acqua di Gio Profumo. Because, it feels like Dylan Blue in the opening, though it is settling more towards Profumo in the dry down. As I also own Bentleys For Man Black Edition, I can say Agate Black has similarities to that one as well, which it is an excellent supplement to Acqua di Gio in my opinion. Not outright copying it, but going into the same direction with a slightly manlier and less people pleasing approach. Agate black however is (in best Zara tradition) a copy of a popular fragrance DNA. Longevity is ok considering the price tag. About 5h with decent projection. As a final thought: It feels like the entire Zara Black series (Warm, Agate, Navy) is one of “blended” perfumes. Navy Black reminds me of Sauvage (opening) and Bleu de Chanel (dry down) Warm Black reminds me of Tom Ford Tobacco Vanille (opening) and V&R Spice Bomb (dry down) Agate Black reminds me of Dylan Blue (opening) and Acqua di Gio Profumo (dry down)",
+    "I recently purchased all three fragrances of the 2020 Zara Black line. Agate, Warm and Navy and I like them all. Agate Black is a greenish/blue fragrance mix. In the immediate opening I get sweet watery citruses with a very faint smoky note, but it is very weak. I would assume it is the listed leather, but as the scent progresses it feels a bit more like incense rather than leather, which would make sense if you are trying to copy Versace’s Dylan Blue and Armani’s Acqua di Gio Profumo. Because, it feels like Dylan Blue in the opening, though it is settling more towards Profumo in the dry down. As I also own Bentleys For Man Black Edition, I can say Agate Black has similarities to that one as well, which it is an excellent supplement to Acqua di Gio in my opinion. Not outright copying it, but going into the same direction with a slightly manlier and less people pleasing approach. Agate black however is (in best Zara tradition) a copy of a popular fragrance DNA. Longevity is ok considering the price tag. About 5h with decent projection. As a final thought: It feels like the entire Zara Black series (Warm, Agate, Navy) is one of “blended” perfumes. Navy Black reminds me of Sauvage (opening) and Bleu de Chanel (dry down) Warm Black reminds me of Tom Ford Tobacco Vanille (opening) and V&R Spice Bomb (dry down) Agate Black reminds me of Dylan Blue (opening) and Acqua di Gio Profumo (dry down)",
+    "Did anyone try this one? Really, similar to Office for men?"
+  ]
+}

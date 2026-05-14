@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Fragrance №03 Nikkos-Oskol Fragrance",
+  "brand": "Nikkos-Oskol Fragrance",
+  "description": "Fragrance №03 by Nikkos-Oskol Fragrance is a Aromatic fragrance for women and men. Fragrance №03 was launched in 2013. Fragrance №03 was created by Benoit Vittet and Gerard Anthony. Top notes are Pepper, Ginger and Nutmeg; middle notes are Wormwood, Violet and Lavender; base notes are Pine Tree, Cedar, Sandalwood and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37933.jpg",
+  "rating": 4.67,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Pepper",
+      "Ginger",
+      "Nutmeg"
+    ],
+    "heartNotes": [
+      "Wormwood",
+      "Violet",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Pine Tree",
+      "Cedar",
+      "Sandalwood",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfums de Marly Valero"
+    },
+    {
+      "name": "Maison Martin Margiela Jazz Club"
+    },
+    {
+      "name": "Jorum Studio Boswellia Scotia"
+    },
+    {
+      "name": "Serge Lutens Santal Majuscule"
+    },
+    {
+      "name": "Victoria's Secret Cherry Cola Hair and Body Mist"
+    },
+    {
+      "name": "Akro Awake"
+    },
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Parfums de Marly Eragon"
+    },
+    {
+      "name": "Jo Malone London Fig & Lotus Flower"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Eau de Parfum"
+    },
+    {
+      "name": "Giorgio Armani My Way"
+    },
+    {
+      "name": "Serge Lutens Ambre Sultan"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Five O'Clock Au Gingembre",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Guerlain Shalimar Parfum Initial L'Eau",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dali Parfum de Toilette",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "La Religieuse",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Cristalle Eau Verte",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Louve",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "I'm Not Going to Disturb You Femme",
+      "brand": "Yohji Yamamoto"
+    },
+    {
+      "name": "Omnia Coral",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Aqua Allegoria Granada Salvia",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Volare",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Les Creations de Monsieur Dior Forever and Ever",
+      "brand": "Dior"
+    },
+    {
+      "name": "I Am",
+      "brand": "Eisenberg"
+    },
+    {
+      "name": "La Couche du Diable",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Vanhera",
+      "brand": "Laboratorio Olfattivo"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Excentrique Moi",
+      "brand": "Art de Parfum"
+    },
+    {
+      "name": "Dalmatian Sage",
+      "brand": "The Merchant of Venice"
+    },
+    {
+      "name": "Pomegranate Noir",
+      "brand": "Jo Malone London"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 4,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 5,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "A dry spicy fougere packed with clouds of ginger, nutmeg, and pepper mixed with delightfully herbaceous bitter wormwood and lavender heart all resting on cedarwood and vetiver base."
+  ]
+}

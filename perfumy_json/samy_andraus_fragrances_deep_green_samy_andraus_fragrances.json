@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Deep Green Samy Andraus Fragrances",
+  "brand": "Samy Andraus Fragrances",
+  "description": "Deep Green by Samy Andraus Fragrances is a Chypre fragrance for women and men. Deep Green was launched in 2021. Top notes are Bergamot, Apple, Lime and Lemon; middle notes are Black Currant, Coconut, Lavender and Vanilla; base notes are Birch, Mate, Oakmoss and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69094.jpg",
+  "rating": 2.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Apple",
+      "Lime",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Black Currant",
+      "Coconut",
+      "Lavender",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Birch",
+      "Mate",
+      "Oakmoss",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "L'Atelier Parfum Dose of Rose"
+    },
+    {
+      "name": "d'Annam Pho Breakfast"
+    },
+    {
+      "name": "Byredo Animalique"
+    },
+    {
+      "name": "Stora Skuggan Monkeyflower"
+    },
+    {
+      "name": "Etat Libre d'Orange Exit The King"
+    },
+    {
+      "name": "Marc Jacobs Perfect"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion Intense"
+    },
+    {
+      "name": "Maison Crivelli Oud Stallion"
+    },
+    {
+      "name": "Nusuk Ana Al Awwal Golden"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Maison Crivelli Safran Secret"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "EGE AIGAIO",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Andres Croxatto Man",
+      "brand": "Andres Croxatto"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 33.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

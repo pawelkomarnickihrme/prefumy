@@ -1,0 +1,203 @@
+{
+  "perfumeName": "Mía Solar Ésika",
+  "brand": "Ésika",
+  "description": "Mía Solar by Ésika is a Floral fragrance for women. Top notes are White Peach, Ginger, Bergamot, Mandarin Orange and Pear; middle notes are Solar Notes, Tuberose, Jasmine, Magnolia and Gardenia; base notes are Vanilla, Patchouli, Sandalwood, Cedar and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90625.jpg",
+  "rating": 4.27,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [
+      "White Peach",
+      "Ginger",
+      "Bergamot",
+      "Mandarin Orange",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Solar Notes",
+      "Tuberose",
+      "Jasmine",
+      "Magnolia",
+      "Gardenia"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Patchouli",
+      "Sandalwood",
+      "Cedar",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Montale Vanilla Cake"
+    },
+    {
+      "name": "FOMO Alpha Desire"
+    },
+    {
+      "name": "Senyokô Une Île Pluvieuse"
+    },
+    {
+      "name": "BellaVita Fresh Unisex"
+    },
+    {
+      "name": "Dior Sauvage Eau de Parfum"
+    },
+    {
+      "name": "Nemat International Amber Fragrance Oil"
+    },
+    {
+      "name": "Parfum d'Empire Cuir Ottoman"
+    },
+    {
+      "name": "Armaf Ombre d'Or"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Tubbees Cookies & Cream"
+    },
+    {
+      "name": "Lattafa Perfumes Nebras Elixir"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Mía Sensual Night",
+      "brand": "Ésika"
+    },
+    {
+      "name": "Bare Vanilla",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Sweet Black Intense",
+      "brand": "Cyzone"
+    },
+    {
+      "name": "Vibranza Blanc",
+      "brand": "Ésika"
+    },
+    {
+      "name": "Vibranza",
+      "brand": "Ésika"
+    },
+    {
+      "name": "Frescor de Maracujá",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kriska Delírio",
+      "brand": "Natura"
+    },
+    {
+      "name": "Seductive Red",
+      "brand": "Guess"
+    },
+    {
+      "name": "Fancy",
+      "brand": "Jessica Simpson"
+    },
+    {
+      "name": "Kriska Mania",
+      "brand": "Natura"
+    },
+    {
+      "name": "Sweet Chic",
+      "brand": "Cyzone"
+    },
+    {
+      "name": "Liam",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Far Away Royale",
+      "brand": "Avon"
+    },
+    {
+      "name": "Frescor de Castanha",
+      "brand": "Natura"
+    },
+    {
+      "name": "Mía",
+      "brand": "Ésika"
+    },
+    {
+      "name": "Sweet Black",
+      "brand": "Cyzone"
+    },
+    {
+      "name": "Impredecible",
+      "brand": "Ésika"
+    },
+    {
+      "name": "Biografia Assinatura",
+      "brand": "Natura"
+    },
+    {
+      "name": "Dark Cherry & Amber",
+      "brand": "Banana Republic"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Phloria",
+      "brand": "Phlur"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 9,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 10,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 7,
+    "excellentQuality": 5,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 90.0,
+    "summer": 60.0,
+    "fall": 70.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 9,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

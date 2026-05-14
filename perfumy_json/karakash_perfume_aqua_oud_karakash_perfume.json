@@ -1,0 +1,132 @@
+{
+  "perfumeName": "Aqua Oud Karakash Perfume",
+  "brand": "Karakash Perfume",
+  "description": "Aqua Oud by Karakash Perfume is a fragrance for women and men. Aqua Oud was launched in 2023. The nose behind this fragrance is Mohammad Tammam Mando. Top notes are Cypress Leaf, Artemisia, Bergamot, Saffron and Cardamom; middle notes are Bulgarian Rose, Nutmeg, Jasmine, Vanilla, Musk and Grapefruit; base notes are Agarwood (Oud), Leather, Cedar, Sandalwood, Amber and Tonka Bean. Join an experience you will be passionate about. You will feel the first notes of cypress leaf, saffron and cardamom, followed by artemis and bergamot. Discover the dance of fruits and flowers with vanilla and musk and finally the essence of mystery with the magical touch of agarwood and sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89488.jpg",
+  "rating": 3.43,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Cypress Leaf",
+      "Artemisia",
+      "Bergamot",
+      "Saffron",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Bulgarian Rose",
+      "Nutmeg",
+      "Jasmine",
+      "Vanilla",
+      "Musk",
+      "Grapefruit"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Leather",
+      "Cedar",
+      "Sandalwood",
+      "Amber",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "One Direction Our Moment"
+    },
+    {
+      "name": "MAISON ASRAR Muharib"
+    },
+    {
+      "name": "Alexandria Fragrances Hafez's Cigar"
+    },
+    {
+      "name": "Armaf Dubai Nights Umbra"
+    },
+    {
+      "name": "Henry Rose Jake's House"
+    },
+    {
+      "name": "Armaf Odyssey Go Mango"
+    },
+    {
+      "name": "Diptyque L'Ombre Dans L'Eau Eau de Toilette"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Fragrance World Barakkat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Dior Ambre Nuit Esprit De Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Costume National Homme",
+      "brand": "CoSTUME NATIONAL"
+    },
+    {
+      "name": "Halfeti",
+      "brand": "Penhaligon s"
+    },
+    {
+      "name": "Essence",
+      "brand": "The Woods Collection"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 3,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 60.0,
+    "summer": 40.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 4,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

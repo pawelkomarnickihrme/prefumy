@@ -1,0 +1,131 @@
+{
+  "perfumeName": "Pine Tree + Vetiver Brûmée",
+  "brand": "Brûmée",
+  "description": "Pine Tree + Vetiver by Brûmée is a Woody fragrance for women and men. Pine Tree + Vetiver was launched in 2021. Top notes are Bergamot, Chamomile, Mandarin Orange and Grapefruit; middle notes are Balsam Fir, Cedar, Sage and Osmanthus; base notes are Patchouli, Vetiver and Benzoin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68264.jpg",
+  "rating": 3.4,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Chamomile",
+      "Mandarin Orange",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Balsam Fir",
+      "Cedar",
+      "Sage",
+      "Osmanthus"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vetiver",
+      "Benzoin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ahmed Al Maghribi Joud"
+    },
+    {
+      "name": "LR Femme Noblesse"
+    },
+    {
+      "name": "LR Beauty Queen"
+    },
+    {
+      "name": "Rosendo Mateu Olfactive Expressions 1970"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "LR LR Classics Hawaii"
+    },
+    {
+      "name": "Room 1015 Love-O-Matic"
+    },
+    {
+      "name": "Rabanne Pure XS Night"
+    },
+    {
+      "name": "Francesca Bianchi The Dark Side"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Nectar"
+    },
+    {
+      "name": "Al Haramain Perfumes Amber Oud Aqua Dubai"
+    },
+    {
+      "name": "BellaVita Goat Man"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Golden Berry Mistletoe",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eilish No 3",
+      "brand": "Billie Eilish"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 5,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 71.4286,
+    "spring": 42.8571,
+    "summer": 42.8571,
+    "fall": 71.4286,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 42.8571,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

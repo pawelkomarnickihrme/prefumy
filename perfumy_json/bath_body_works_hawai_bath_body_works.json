@@ -1,0 +1,186 @@
+{
+  "perfumeName": "Hawai Bath & Body Works",
+  "brand": "Bath & Body Works",
+  "description": "Hawai by Bath & Body Works is a Aromatic Aquatic fragrance for women. Hawai was launched in 2013. Top notes are Maraschino Cherry, Orange and Lemon; middle notes are Sea Notes, Plum, Pineapple and Acai Berry; base notes are Ozonic notes, Coconut, Vanilla and Rum.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77032.jpg",
+  "rating": 4.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Maraschino Cherry",
+      "Orange",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Sea Notes",
+      "Plum",
+      "Pineapple",
+      "Acai Berry"
+    ],
+    "baseNotes": [
+      "Ozonic notes",
+      "Coconut",
+      "Vanilla",
+      "Rum"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Recreation Stardust"
+    },
+    {
+      "name": "Ellis Brooklyn Guava Granita"
+    },
+    {
+      "name": "Jovoy Paris Gardez Moi"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Strangers Parfumerie SM Café"
+    },
+    {
+      "name": "Fragrance World Le Fleur Narcotique"
+    },
+    {
+      "name": "Lattafa Perfumes Ra'ed Oud"
+    },
+    {
+      "name": "CZAR Trend"
+    },
+    {
+      "name": "Hermès Un Jardin Sur La Lagune"
+    },
+    {
+      "name": "Bath & Body Works Denim Daises"
+    },
+    {
+      "name": "Louis Vuitton Afternoon Swim"
+    },
+    {
+      "name": "Starbucks România EAU de PSL"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ginger Biscuit Cologne (2023)",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Beach Walk",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Funfair Evening",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Vanilla Bean Noel",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Cry Baby Perfume Milk",
+      "brand": "Melanie Martinez"
+    },
+    {
+      "name": "Warm Vanilla Sugar",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Bubble Bath",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Viva la Juicy",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Cherry Amaretto",
+      "brand": "Strangers Parfumerie"
+    },
+    {
+      "name": "Forever Red",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Sunset Hour",
+      "brand": "Goldfield & Banks Australia"
+    },
+    {
+      "name": "Changing Constance",
+      "brand": "Penhaligon's"
+    },
+    {
+      "name": "Pink Chiffon",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Sweet Pea",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Cheirosa '62",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Burberry Her",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Maui Mango Surf",
+      "brand": "Bath & Body Works"
+    },
+    {
+      "name": "Carried Away",
+      "brand": "Bath & Body Works"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 25.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

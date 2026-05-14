@@ -1,0 +1,207 @@
+{
+  "perfumeName": "Gaucho Farmasi",
+  "brand": "Farmasi",
+  "description": "Gaucho by Farmasi is a Aromatic Green fragrance for men. Top notes are Cardamom, Green Notes, Violet Leaf, Bergamot, Basil, Pineapple and Mandarin Orange; middle notes are Clary Sage, Lavender, Cloves and Geranium; base notes are Cedar, Sandalwood, Oakmoss and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.43602.jpg",
+  "rating": 3.6,
+  "ratingCount": 20,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Green Notes",
+      "Violet Leaf",
+      "Bergamot",
+      "Basil",
+      "Pineapple",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Clary Sage",
+      "Lavender",
+      "Cloves",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Sandalwood",
+      "Oakmoss",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Xerjoff Richwood"
+    },
+    {
+      "name": "Tom Ford Soleil Blanc"
+    },
+    {
+      "name": "Parfums de Marly Althaïr"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Infinite"
+    },
+    {
+      "name": "VÛRV Royce Black"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Salvador Dali Dali Parfum de Toilette"
+    },
+    {
+      "name": "Fragrance World Barakkat Satin Oud"
+    },
+    {
+      "name": "Afnan Supremacy Not Only Intense"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Toilette"
+    },
+    {
+      "name": "French Avenue Spectre Wraith"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "212 VIP Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Aqva Pour Homme",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Gentleman Eau de Parfum Reserve Privée",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Eau de Lacoste L.12.12. White",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Acqua di Giò Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Bvlgari Man In Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Ani X",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Allure Homme Sport",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Valentino Uomo",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "The One for Men",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Malizia Uomo Vetyver",
+      "brand": "Malizia"
+    },
+    {
+      "name": "A*Men Pure Havane",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Valentino Uomo Born in Roma",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Herod",
+      "brand": "Parfums de Marly"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Hugo",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 6,
+    "moderate": 12,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 15,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 3,
+    "excellentQuality": 11,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 16.6667,
+    "spring": 100.0,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 83.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 12,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,130 @@
+{
+  "perfumeName": "Stark Bravery Dilís Parfum",
+  "brand": "Dilís Parfum",
+  "description": "Stark Bravery by Dilís Parfum is a Woody fragrance for men. Stark Bravery was launched in 2020. Top notes are Rosemary, Black Pepper, Nutmeg, Cardamom and Lavender; middle notes are Patchouli, Cedar, Sandalwood, Cashmere Wood, Violet, Iris and Jasmine; base notes are Oakmoss, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67244.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Rosemary",
+      "Black Pepper",
+      "Nutmeg",
+      "Cardamom",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Cedar",
+      "Sandalwood",
+      "Cashmere Wood",
+      "Violet",
+      "Iris",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "Dilís Parfum#3 Pink Pepper"
+    },
+    {
+      "name": "Dilís Parfum#2 citrus/basil"
+    },
+    {
+      "name": "Dilís Parfum#3 cedar/fig"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "1872 Vetiver",
+      "brand": "Clive Christian"
+    },
+    {
+      "name": "Uomo Legno Marino",
+      "brand": "Bottega Verde"
+    },
+    {
+      "name": "Le Monde Sur Mesure",
+      "brand": "Morreale Paris"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

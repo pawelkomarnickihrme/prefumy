@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Charming Explosion Trend Perfumes",
+  "brand": "Trend Perfumes",
+  "description": "Charming Explosion by Trend Perfumes is a Woody fragrance for women and men. Charming Explosion was launched in 2018. Top notes are Orange and Grapefruit; middle notes are Rose and Violet; base notes are Animal notes, Musk, Vetiver, Sandalwood and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74654.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Animal notes",
+      "Musk",
+      "Vetiver",
+      "Sandalwood",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Versace Crystal Noir Eau de Toilette"
+    },
+    {
+      "name": "House of Brandt Everveil"
+    },
+    {
+      "name": "Etat Libre d'Orange Frustration"
+    },
+    {
+      "name": "Juicy Couture Just Moi"
+    },
+    {
+      "name": "Khadlaj Perfumes Island"
+    },
+    {
+      "name": "Victorinox Swiss Army Swiss Army"
+    },
+    {
+      "name": "Aromatix X French Avenue Magnetiq"
+    },
+    {
+      "name": "Lattafa Perfumes Khaltaat Al Arabia Royal Blends"
+    },
+    {
+      "name": "Le Monde Gourmand Chai Épicé"
+    },
+    {
+      "name": "Maison Alhambra Baroque Rouge 540"
+    },
+    {
+      "name": "Xerjoff P.33"
+    },
+    {
+      "name": "Nishane Fan Your Flames"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Smoky Vanilla",
+      "brand": "Trend Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

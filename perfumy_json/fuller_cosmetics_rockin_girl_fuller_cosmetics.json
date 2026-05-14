@@ -1,0 +1,129 @@
+{
+  "perfumeName": "Rockin Girl Fuller Cosmetics®",
+  "brand": "Fuller Cosmetics®",
+  "description": "Rockin Girl by Fuller Cosmetics® is a Floral Fruity fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36953.jpg",
+  "rating": 4.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Revlon Jontue"
+    },
+    {
+      "name": "Xerjoff Soprano"
+    },
+    {
+      "name": "Burberry Touch for Men"
+    },
+    {
+      "name": "Tom Ford Noir Extreme"
+    },
+    {
+      "name": "Initio Parfums Prives Oud for Greatness"
+    },
+    {
+      "name": "Ex Nihilo Night Call"
+    },
+    {
+      "name": "Lush No Way To Say Goodbye"
+    },
+    {
+      "name": "Amouage Overture Man"
+    },
+    {
+      "name": "Simone Andreoli Tulum Junglescape"
+    },
+    {
+      "name": "D:SOL MMXVI Ládano"
+    },
+    {
+      "name": "Xerjoff Tony Iommi Monkey Special"
+    },
+    {
+      "name": "Xeena Lumen"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "CK One Shock For Her",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Meow",
+      "brand": "Katy Perry"
+    },
+    {
+      "name": "Sweet Like Candy",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Incredible",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "Island Kiss",
+      "brand": "Escada"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

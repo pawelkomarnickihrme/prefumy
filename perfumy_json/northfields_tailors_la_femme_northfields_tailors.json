@@ -1,0 +1,117 @@
+{
+  "perfumeName": "La Femme Northfields Tailors",
+  "brand": "Northfields Tailors",
+  "description": "La Femme by Northfields Tailors is a Floral Fruity fragrance for women. Top notes are Lemon, Watermelon and Yuzu; middle notes are Jasmine Tea, Lotus and Orange Blossom; base notes are Cedar, Vanilla, Patchouli and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51310.jpg",
+  "rating": 3.56,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Watermelon",
+      "Yuzu"
+    ],
+    "heartNotes": [
+      "Jasmine Tea",
+      "Lotus",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Vanilla",
+      "Patchouli",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Khadlaj Perfumes Nuha Vanilla Pearl"
+    },
+    {
+      "name": "Régime des Fleurs Blood Spider Orchids 2025"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Yves Saint Laurent Y Eau de Parfum Intense"
+    },
+    {
+      "name": "Parfums de Marly Valaya"
+    },
+    {
+      "name": "Estée Lauder Bronze Goddess Aegea"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Dkhoon Emirates ALHILAL 37"
+    },
+    {
+      "name": "Ormonde Jayne Levant"
+    },
+    {
+      "name": "Bath & Body Works Into the Wild"
+    },
+    {
+      "name": "Gucci Gucci Rush"
+    },
+    {
+      "name": "Ormonde Jayne Ormonde Woman"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Colors de Benetton Woman Blue",
+      "brand": "Benetton"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

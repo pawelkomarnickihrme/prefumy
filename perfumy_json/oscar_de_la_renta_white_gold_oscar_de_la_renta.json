@@ -1,0 +1,217 @@
+{
+  "perfumeName": "White Gold Oscar de la Renta",
+  "brand": "Oscar de la Renta",
+  "description": "White Gold by Oscar de la Renta is a fragrance for women and men. White Gold was launched in 2017. Top notes are Citrus Blossom, Gardenia, Bergamot and Peach; middle notes are Orchid, Lavender, Tuberose and Jasmine; base notes are Sandalwood, Lavender, Amber, Patchouli and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.47537.jpg",
+  "rating": 4.14,
+  "ratingCount": 50,
+  "notes": {
+    "topNotes": [
+      "Citrus Blossom",
+      "Gardenia",
+      "Bergamot",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Orchid",
+      "Lavender",
+      "Tuberose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Lavender",
+      "Amber",
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mind Games Opera Mate"
+    },
+    {
+      "name": "Zimaya Sharaf The Club"
+    },
+    {
+      "name": "Initio Parfums Prives Musk Therapy"
+    },
+    {
+      "name": "Loree Rodkin Gothic II"
+    },
+    {
+      "name": "Tom Ford Noir Extreme"
+    },
+    {
+      "name": "Lush Turmeric Latte Perfume"
+    },
+    {
+      "name": "Maison Francis Kurkdjian APOM Pour Femme"
+    },
+    {
+      "name": "Sorce Ephemera"
+    },
+    {
+      "name": "Lush Super Fairy"
+    },
+    {
+      "name": "DedCool Milk"
+    },
+    {
+      "name": "Nishane Nefs"
+    },
+    {
+      "name": "Santa Maria Novella Acqua di Sicilia"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Esprit d’Oscar",
+      "brand": "Oscar de la Renta"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    },
+    {
+      "name": "Coco Noir",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Casmir",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Roberto Cavalli Eau de Parfum",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Elixir des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Lovely",
+      "brand": "Sarah Jessica Parker"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Truth or Dare",
+      "brand": "Madonna"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Arden Beauty",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dior Addict Eau de Toilette",
+      "brand": "Dior"
+    },
+    {
+      "name": "Always Red",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Ever Bloom Eau de Toilette",
+      "brand": "Shiseido"
+    },
+    {
+      "name": "Desire for a Man",
+      "brand": "Alfred Dunhill"
+    },
+    {
+      "name": "Ungaro Gold",
+      "brand": "Emanuel Ungaro"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 2,
+    "moderate": 14,
+    "longLasting": 8,
+    "eternal": 3,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 10,
+    "moreFemale": 1,
+    "unisex": 4,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 6,
+    "excellentQuality": 6,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 52.6316,
+    "spring": 100.0,
+    "summer": 89.4737,
+    "fall": 84.2105,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 63.1579,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 16,
+    "strong": 15,
+    "enormous": 16,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

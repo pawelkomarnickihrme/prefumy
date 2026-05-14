@@ -1,0 +1,199 @@
+{
+  "perfumeName": "Pivoine Esteban",
+  "brand": "Esteban",
+  "description": "Pivoine by Esteban is a Floral Fruity fragrance for women. Top notes are Freesia and Litchi; middle notes are Peony, Violet and Plum; base notes are Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21462.jpg",
+  "rating": 3.65,
+  "ratingCount": 17,
+  "notes": {
+    "topNotes": [
+      "Freesia",
+      "Litchi"
+    ],
+    "heartNotes": [
+      "Peony",
+      "Violet",
+      "Plum"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Florena Raffinesse"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Filippo Sorcinelli Fango e Pesca"
+    },
+    {
+      "name": "Lattafa Perfumes Suqraat"
+    },
+    {
+      "name": "Shiseido Ginza Datura"
+    },
+    {
+      "name": "Filippo Sorcinelli Ascetic Vanilla"
+    },
+    {
+      "name": "Lattafa Perfumes Atheeri"
+    },
+    {
+      "name": "Akro Smoke"
+    },
+    {
+      "name": "Initio Parfums Prives Musk Therapy"
+    },
+    {
+      "name": "Initio Parfums Prives Power Self"
+    },
+    {
+      "name": "Initio Parfums Prives Addictive Vibration"
+    },
+    {
+      "name": "Kajal Faris"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Voile d'Ambre",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Chanel N°19",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Guerlain Shalimar Parfum Initial L'Eau",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Versense",
+      "brand": "Versace"
+    },
+    {
+      "name": "Idylle",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Roma",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Les Exclusifs de Chanel Coromandel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Belle en Rykiel",
+      "brand": "Sonia Rykiel"
+    },
+    {
+      "name": "Chanel No 5 Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Gucci Premiere",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Iris Noir",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Elixir Charnel Gourmand Coquin",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Tendre Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Must de Cartier",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Sweet Oriental Dream",
+      "brand": "Montale"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Havana Pour Elle",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Rose Nuit de Mai",
+      "brand": "L Occitane en Provence"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 83.3333,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 3,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

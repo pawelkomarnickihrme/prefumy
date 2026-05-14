@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Oasis of Flowers Parfois",
+  "brand": "Parfois",
+  "description": "Oasis of Flowers by Parfois is a Floral fragrance for women. This is a new fragrance. Oasis of Flowers was launched in 2024. Top note is Citruses; middle notes are Orange Blossom and Ylang Ylang; base note is Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101418.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Ylang Ylang"
+    ],
+    "baseNotes": [
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "TSU LANGE YOR Sage’s Rose"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Yves Rocher Vanille Noire"
+    },
+    {
+      "name": "Al Absar Hiyam"
+    },
+    {
+      "name": "Ghalati Eternal Passion"
+    },
+    {
+      "name": "Guerlain Vétiver Fauve"
+    },
+    {
+      "name": "Nusuk Saher"
+    },
+    {
+      "name": "Testament London Tea On A Cruise"
+    },
+    {
+      "name": "Kayali Fragrances Yum Boujee Marshmallow | 81"
+    },
+    {
+      "name": "AXE Gold (Oud Wood and Dark Vanilla)"
+    },
+    {
+      "name": "L'Occitane en Provence Néroli & Orchidée"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fleur de Patchouli",
+      "brand": "Zara"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Joyful",
+      "brand": "Escada"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

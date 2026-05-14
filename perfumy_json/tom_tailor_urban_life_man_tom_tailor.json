@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Urban Life Man Tom Tailor",
+  "brand": "Tom Tailor",
+  "description": "Urban Life Man by Tom Tailor is a Woody Aromatic fragrance for men. Urban Life Man was launched in 2015. Top notes are Lemon, Mandarin Orange and Bergamot; middle notes are Bay Leaf and Lavender; base notes are Patchouli, Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.31380.jpg",
+  "rating": 3.62,
+  "ratingCount": 29,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Mandarin Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Bay Leaf",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez for Him Bleu Noir"
+    },
+    {
+      "name": "Nest Balinese Coconut Perfume Oil"
+    },
+    {
+      "name": "Rouge Bunny Rouge Embers"
+    },
+    {
+      "name": "Atelier Cologne Cedrat Enivrant"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Aramis Aramis"
+    },
+    {
+      "name": "James Heeley Cardinal"
+    },
+    {
+      "name": "Rabanne 1 Million"
+    },
+    {
+      "name": "Marie Jeanne ローズ シソ (Rose Shiso)"
+    },
+    {
+      "name": "Yves Saint Laurent Kouros"
+    },
+    {
+      "name": "Giorgio Armani Armani Eau de Cèdre"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Bvlgari Man In Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Eau des Baux",
+      "brand": "L'Occitane en Provence"
+    },
+    {
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Armani Code Absolu",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Rochas Man",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Bvlgari Man Wood Essence",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Emporio Armani Stronger With You Intensely",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "L’Homme Idéal",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Intoxicated",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Avant Garde",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bad Boy Extreme",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "L’Homme Idéal Cool",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Prada L'Homme",
+      "brand": "Prada"
+    },
+    {
+      "name": "Midnight in Paris",
+      "brand": "Van Cleef & Arpels"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Fakhar Black",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 5,
+    "moderate": 11,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 9,
+    "male": 6,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 10,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 22.2222,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 94.4444,
+    "night": 22.2222,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 12,
+    "strong": 4,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Червона Рута Lviv Perfume Factory - Львівська парфумерна фабрика",
+  "brand": "Lviv Perfume Factory - Львівська парфумерна фабрика",
+  "description": "Червона Рута by Lviv Perfume Factory - Львівська парфумерна фабрика is a Floral Aldehyde fragrance for women. Червона Рута was launched in 1972. Top notes are Aldehydes, Green Accord, Bergamot and Orange; middle notes are Rose, Violet, Dried Fruits, Coumarin and Creamy Flowers; base notes are Vanilla, Vetiver, Oakmoss and Benzoin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83709.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Aldehydes",
+      "Green Accord",
+      "Bergamot",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Violet",
+      "Dried Fruits",
+      "Coumarin",
+      "Creamy Flowers"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Vetiver",
+      "Oakmoss",
+      "Benzoin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Paris Hilton Iconic"
+    },
+    {
+      "name": "Maison Martin Margiela Matcha Meditation"
+    },
+    {
+      "name": "Rasasi Fattan"
+    },
+    {
+      "name": "Maison Alhambra The Artist No. 2"
+    },
+    {
+      "name": "Chloé Nomade"
+    },
+    {
+      "name": "Zara Deep Temptation"
+    },
+    {
+      "name": "Lattafa Perfumes Ana Abiyedh Coral"
+    },
+    {
+      "name": "Zimaya Reverie Aqua"
+    },
+    {
+      "name": "French Avenue Atlantis Extrait"
+    },
+    {
+      "name": "Carolina Herrera CH Pasión for Him"
+    },
+    {
+      "name": "Victoria's Secret Buttery Sugary"
+    },
+    {
+      "name": "Cacharel LouLou"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Non Binary",
+      "brand": "The Greek Perfumer"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

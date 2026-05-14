@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Les Poupees Hana S. Cute",
+  "brand": "S. Cute",
+  "description": "Les Poupees Hana by S. Cute is a Floral Fruity fragrance for women. Les Poupees Hana was launched in 2013. Top notes are Citruses, Peach and Jasmine; middle notes are Rose, Magnolia and White Magnolia; base notes are Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18260.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Citruses",
+      "Peach",
+      "Jasmine"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Magnolia",
+      "White Magnolia"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Brioni Brioni Eau de Parfum Intense"
+    },
+    {
+      "name": "Donna Karan Cashmere & Palo Santo"
+    },
+    {
+      "name": "Maison Mataha Printemps Blanc"
+    },
+    {
+      "name": "Jacques Bogart One Man Show Oud Edition"
+    },
+    {
+      "name": "Adi Ale Van My Judgement Day - Elixirul Vecerniei"
+    },
+    {
+      "name": "La Rive Metaphor"
+    },
+    {
+      "name": "Cacharel Eden"
+    },
+    {
+      "name": "Prada Prada L'Homme Intense"
+    },
+    {
+      "name": "Dior Sauvage"
+    },
+    {
+      "name": "Mugler Angel"
+    },
+    {
+      "name": "Orebella Eternal Roots"
+    },
+    {
+      "name": "Fragrance du Bois Parisian"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Chloe Roses de Chloe",
+      "brand": "Chloe"
+    },
+    {
+      "name": "Miss Pucci",
+      "brand": "Emilio Pucci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

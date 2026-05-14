@@ -1,0 +1,140 @@
+{
+  "perfumeName": "Renaissance Signature Royale",
+  "brand": "Signature Royale",
+  "description": "Renaissance by Signature Royale is a Chypre Fruity fragrance for women and men. Renaissance was launched in 2022. Top notes are Bergamot, Pink Pepper and Cassis; middle notes are Spicy Notes, Patchouli and Lily-of-the-Valley; base notes are Amber and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77958.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Pink Pepper",
+      "Cassis"
+    ],
+    "heartNotes": [
+      "Spicy Notes",
+      "Patchouli",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Nishane Deziro"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Extreme"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2011"
+    },
+    {
+      "name": "Lattafa Perfumes Velvet Oud"
+    },
+    {
+      "name": "Rihanna RiRi"
+    },
+    {
+      "name": "Pomellato 67 Artemisia"
+    },
+    {
+      "name": "Gucci Fiori di Neroli"
+    },
+    {
+      "name": "DIME Beauty No. 1 Cologne"
+    },
+    {
+      "name": "Nishane Nefs"
+    },
+    {
+      "name": "Initio Parfums Prives Power Self"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Skin on Fire",
+      "brand": "Signature Royale"
+    },
+    {
+      "name": "Sunset Vibes",
+      "brand": "Signature Royale"
+    },
+    {
+      "name": "Albi",
+      "brand": "Signature Royale"
+    },
+    {
+      "name": "Éclat D'Amande",
+      "brand": "Signature Royale"
+    },
+    {
+      "name": "An Equestrian Series Pierce",
+      "brand": "French Avenue"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 3,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 3,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 75.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

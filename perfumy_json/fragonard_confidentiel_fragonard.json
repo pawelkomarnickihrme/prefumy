@@ -1,0 +1,227 @@
+{
+  "perfumeName": "Confidentiel Fragonard",
+  "brand": "Fragonard",
+  "description": "Confidentiel by Fragonard is a Aromatic Fougere fragrance for men. Confidentiel was launched in 2012. Top notes are Pepper, Grapefruit and Pink Pepper; middle notes are Incense and Magnolia; base notes are Sandalwood, Cedar and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16216.jpg",
+  "rating": 4.14,
+  "ratingCount": 28,
+  "notes": {
+    "topNotes": [
+      "Pepper",
+      "Grapefruit",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Incense",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cedar",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Mugler Alien Eau de Toilette"
+    },
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    },
+    {
+      "name": "Navitus Parfums Bake Me Happy"
+    },
+    {
+      "name": "Mancera Amore Caffè"
+    },
+    {
+      "name": "Bath & Body Works Waikiki Beach Coconut"
+    },
+    {
+      "name": "Chloé Chloé Le Parfum"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 Pink Boa"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 The Queen and the Viper"
+    },
+    {
+      "name": "Celine Black Tie"
+    },
+    {
+      "name": "Tova Beverly Hills Tova Nights"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Cedre",
+      "brand": "Fragonard"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Feminité du Bois",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "A*Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Eau des Baux",
+      "brand": "L'Occitane en Provence"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Acqua di Parma Blu Mediterraneo - Fico di Amalfi",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Eau de Vétyver",
+      "brand": "L'Occitane en Provence"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Vetiver",
+      "brand": "Fragonard"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Five O'Clock Au Gingembre",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Allure Homme",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "L'Occitan Eau de Toilette",
+      "brand": "L'Occitane en Provence"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Aventure",
+      "brand": "Galimard"
+    },
+    {
+      "name": "4711 Original Eau de Cologne",
+      "brand": "4711"
+    },
+    {
+      "name": "Vetiver",
+      "brand": "Fragonard"
+    },
+    {
+      "name": "Sevillian Neroli Eau de Cologne",
+      "brand": "Crabtree Evelyn"
+    },
+    {
+      "name": "Terre d Hermes",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Spice and Wood",
+      "brand": "Creed"
+    },
+    {
+      "name": "Citrus and Wood",
+      "brand": "Yardley"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 5,
+    "longLasting": 8,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 60.0,
+    "fall": 90.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 90.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 6,
+    "strong": 6,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "I highly recommend making a visit to the Fragonard museum in Paris. This scent for me is that rare treat that’s at the back of my cabinet that I forgot was in there. I like it for my in between days when I can’t decide what other scent to wear.",
+    "4/10",
+    "Tested on: daily wear I bought the 600ml aluminum flask. Sillage and longevity: People will get notice the neroli and grapefruit. The base camphor stays forever. But only skin range. For me this smells: Neroli: feels green. Smells like the classic cologne 4711. Boring. Pepper: masculines. The best part of this perfume. But very brief in the opening. I would like this more. Flower: soothing, white, soft, fragile, feminine. very brief. But add some uniqueness. Almost feels juxtaposed. And always found myself smiling when sniff this scent. Softness in this raw themed perfume. Grapefruit: citrus with caramel like sweetness. The caramel add some uniqueness. Camphor: just plain camphor balls. Boring. Fish: there's something fish like smell. Misteriously interesting. Seaweed: smell fishy If you like the Classic Cologne, you will love this version by Fragonard. I'm wearing this as everyday casual scent.",
+    "But so much more!! Any ladies of a \"certain age\"... don't be put of by the male tag!! This is Unisex. If you're looking for longevity this delivers... even on dry skin. Sexy.... and so reasonably priced! Give it a try... X",
+    "Tested on: daily wear I bought the 600ml aluminum flask. Sillage and longevity: People will get notice the neroli and grapefruit. The base camphor stays forever. But only skin range. For me this smells: Neroli: feels green. Smells like the classic cologne 4711. Boring. Pepper: masculines. The best part of this perfume. But very brief in the opening. I would like this more. Flower: soothing, white, soft, fragile, feminine. very brief. But add some uniqueness. Almost feels juxtaposed. And always found myself smiling when sniff this scent. Softness in this raw themed perfume. Grapefruit: citrus with caramel like sweetness. The caramel add some uniqueness. Camphor: just plain camphor balls. Boring. Fish: there's something fish like smell. Misteriously interesting. Seaweed: smell fishy If you like the Classic Cologne, you will love this version by Fragonard. I'm wearing this as everyday casual scent.",
+    "4/10"
+  ]
+}

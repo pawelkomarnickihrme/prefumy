@@ -1,0 +1,254 @@
+{
+  "perfumeName": "Rose Parade Nette",
+  "brand": "Nette",
+  "description": "Rose Parade by Nette is a Floral fragrance for women and men. Rose Parade was launched in 2023. Top notes are Rose, Rose Oil and Neroli; middle note is Ylang-Ylang; base notes are Ambertonic and Vanilla Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88789.jpg",
+  "rating": 3.71,
+  "ratingCount": 85,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Rose Oil",
+      "Neroli"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Ambertonic",
+      "Vanilla Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Anatole Lebreton Duende"
+    },
+    {
+      "name": "House of Dastan Five Senses"
+    },
+    {
+      "name": "Alberto Allegretti Universo Privato"
+    },
+    {
+      "name": "Glossier You"
+    },
+    {
+      "name": "Juliette Has A Gun Madeleine Impériale"
+    },
+    {
+      "name": "Byredo Vanille Antique"
+    },
+    {
+      "name": "Louis Vuitton Spell On You"
+    },
+    {
+      "name": "Phlur Vanilla Skin"
+    },
+    {
+      "name": "Initio Parfums Prives Rehab"
+    },
+    {
+      "name": "Argos Neptune's Trident"
+    },
+    {
+      "name": "Portals Parfums Cry Baby"
+    },
+    {
+      "name": "La Sultane de Saba Voyage sur la route des Épices"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vanilla | 28",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Coco Fleur",
+      "brand": "Nette"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Thé Vanille",
+      "brand": "Nette"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Yum Pistachio Gelato | 33",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Devotion",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Opening Night",
+      "brand": "Nette"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "La Forêt",
+      "brand": "Nette"
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Beach Walk",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Jazz Club",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Fenty",
+      "brand": "Fenty"
+    },
+    {
+      "name": "Fragrance 01 Taunt",
+      "brand": "DedCool"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Indigo",
+      "brand": "Nest"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Rose Goldea",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Orchidee Vanille",
+      "brand": "Van Cleef Arpels"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Rose Magnetic",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "French Leather",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Rose Goldea Blossom Delight",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Rose Goldea Blossom Delight Eau de Toilette",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Liquid Love",
+      "brand": "Penhaligon s"
+    },
+    {
+      "name": "Floral Rose Blackcurrant",
+      "brand": "COLABO"
+    },
+    {
+      "name": "Power Self",
+      "brand": "Initio Parfums Prives"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 9,
+    "moderate": 15,
+    "longLasting": 6,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 30,
+    "moreFemale": 6,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 5,
+    "fair": 11,
+    "goodQuality": 11,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 30.5556,
+    "spring": 100.0,
+    "summer": 77.7778,
+    "fall": 36.1111,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 86.1111,
+    "night": 36.1111,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 9,
+    "moderate": 19,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Love the jamminess at first. Super pretty. The dry down is very strong generic amber PERFUME with a touch of rose.",
+    "It's meh. 🤏😕 Don't get me wrong, it's a decent rose perfume but it's just another rose perfume. Doesn't last nearly as long as their other scents like Coco Fleur which I can still smell on my skin the next morning. Not very sweet, fairly photorealistic rose notes, not boozey or cloying, not muddy with other florals, but it doesn't really make a statement of its own in spite of the good balance. The discovery set this came from only produced a couple of winners and this wasn't one of them. 6/10 Just another rose perfume.",
+    "Rose Parade by Nette is so crisp and fresh, like opening the fridge at the grocery that is filled with cold roses, white and pink roses to be specific. This is so fresh and green and ozonic in the beginning and is a mood booster for joy and confidence. If you’re using it as a mood booster, you can justify the price. Otherwise, although I enjoy this pretty green type of rose fragrance, it doesn’t last on clothing or skin even if I overspray so that’s unfortunate. But very pretty and flirty!",
+    "This is a super fresh light easy to wear in the summer fragrance. It has a realistic rose note, and has this almost cold aspect to it that’s so unique. I think in the hot weather it’s perfect very subtle sweetness that doesn’t become diabetic. Overall simple but perfectly balanced.",
+    "Nice sweet and green Bulgarian rose. Girly, light and fresh in a trail. May be there is touch of blackberry in a very small amount just to make this perfume less linear. Doesn’t last long and feels like it has no serious base notes that make it good for layering with other perfumes. Nothing special, but still pleasant.",
+    "At first, it's a super jammy rose with neroli as back up. Over time, it becomes a luscious, moist rose. Very pretty, but not as long lasting as other Nette scents. It fades to an intimate pretty quickly, but does linger on skin quite a while. A nice iteration of rose! ETA: I tried this on paper later. It opens as a fizzy rose, with the neroli livening it up. It then gets deeper and I almost want to eat this rose. It smells moist, dewy, and luscious (I think it may be the ylang ylang rose combo). In the drydown it gets a little bit musky. The final drydown is musky, ambery rose. The paper allowed it to last longer and for me to get to the drydown. It's a beautiful, unique rose. All the benefits of a soliflore with none of the boredom.",
+    "Gorgeous, not to sweet, hints of green and tiniest bit of smoke but fruity opening. Just pretty. Pretty woman. Pretty girl. Pretty man.... wear it if you want someone to nuzzle into your bosom or someone else to lick you ;p Update - literally disappears like a whisper in the breeze so returned to Sephora. It smells a lot like the Dries Van Noten Rose however, which I also can't speak to the longevity of.",
+    "Gorgeous refreshing rose! This is the first time I've run into \"Ambertonic\" in a perfume's profile. Ambertonic is described as: deep dry amber-woody scent with sweet, musky, spicy and powdery undertones. Though that description would imply something warm and fuzzy, I'm just getting a very fresh, sweetened rose, a hint of spice, with an ozonic quality to it (which especially reveals itself more in the dry-down). It almost seems like there could be citrus, but there's none listed here. Rose Parade is an airy, yet bold pink rose. I highly recommend as a feminine spring/summer fragrance.",
+    "This is on sale on the brand's website 50% off.",
+    "Wow. This is a light summery fruity rose. Received in a sample pack and was very surprised how jammy and light at the same time this was. For sure will be buying a full bottle. Really you can wear it all year but summer and early fall would be ideal.",
+    "I picked this up on a recent trip to the US in a Nette sampler set that was great value. Put it on this morning, and my only wish was that I brought the vial to reapply. It was gone within a couple of hours, but it was lovely while it lasted. Its a very bright freshy rose, not jammy, with only the very faintest hint of white floral. What I can't figure out is where the almost ozonic freshness is coming from. A bit of a head scratcher. But I really like it. It's a unique rose to my nose. It gets a bit warmer and less fresh as it wears, but by noon there was barely a wisp of scent left. That alone would make me hesitate to invest in a full bottle. At $120 USD (closer to $170CAD for me) its steep for a scent with poor longevity.",
+    "On me, this opens with beautiful, fruity, almost lychee-like notes, but quickly dries down to a disappointingly generic powdery floral. Nothing special.",
+    "Forgive me as I try to explain this scent from memory. Very jammy rose; sugary and bright. It leans a tad more youthful but couldn't imagine someone in their teens wearing it. Maybe early to mid 20s. To my nose, this is more of a flirty or sexy rose, thanks to it being grounded by the ambertonic. One of the more unique rose scents IMO, and perfect for a first date so they have something sweet to remember you by.",
+    "Lovely! A fresh, bright rose scent. Smells similar to Bath and Body Works Ballet Slippers to me.",
+    "This is a very jammy rose. It has something sweet running through its true rose scent -- it must be the ylang ylang. It doesn't quite work for me, but maybe I'm trying it in the wrong season. I'll give it another go in the spring and summer.",
+    "Glad this is finally on Fragrantica. This is a lovely rose perfume that smells like a fresh picked rose. I love it so much!",
+    "fresh & pretty rose with something a bit grassy to it. A nice and pleasant scent that I enjoy even as someone who doesn’t typically like rose.",
+    "Forgive me as I try to explain this scent from memory. Very jammy rose; sugary and bright. It leans a tad more youthful but couldn't imagine someone in their teens wearing it. Maybe early to mid 20s. To my nose, this is more of a flirty or sexy rose, thanks to it being grounded by the ambertonic. One of the more unique rose scents IMO, and perfect for a first date so they have something sweet to remember you by.",
+    "Wow. This is a light summery fruity rose. Received in a sample pack and was very surprised how jammy and light at the same time this was. For sure will be buying a full bottle. Really you can wear it all year but summer and early fall would be ideal.",
+    "I picked this up on a recent trip to the US in a Nette sampler set that was great value. Put it on this morning, and my only wish was that I brought the vial to reapply. It was gone within a couple of hours, but it was lovely while it lasted. Its a very bright freshy rose, not jammy, with only the very faintest hint of white floral. What I can't figure out is where the almost ozonic freshness is coming from. A bit of a head scratcher. But I really like it. It's a unique rose to my nose. It gets a bit warmer and less fresh as it wears, but by noon there was barely a wisp of scent left. That alone would make me hesitate to invest in a full bottle. At $120 USD (closer to $170CAD for me) its steep for a scent with poor longevity.",
+    "Gorgeous refreshing rose! This is the first time I've run into \"Ambertonic\" in a perfume's profile. Ambertonic is described as: deep dry amber-woody scent with sweet, musky, spicy and powdery undertones. Though that description would imply something warm and fuzzy, I'm just getting a very fresh, sweetened rose, a hint of spice, with an ozonic quality to it (which especially reveals itself more in the dry-down). It almost seems like there could be citrus, but there's none listed here. Rose Parade is an airy, yet bold pink rose. I highly recommend as a feminine spring/summer fragrance.",
+    "Lovely! A fresh, bright rose scent. Smells similar to Bath and Body Works Ballet Slippers to me.",
+    "On me, this opens with beautiful, fruity, almost lychee-like notes, but quickly dries down to a disappointingly generic powdery floral. Nothing special."
+  ]
+}

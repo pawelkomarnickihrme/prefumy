@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Earth MegaCosm",
+  "brand": "MegaCosm",
+  "description": "Earth by MegaCosm is a Aromatic Green fragrance for women and men. Earth was launched in 2021. Top notes are Sicilian Lemon, Mandarin Orange, Pink Pepper, Black Currant and Pear; middle notes are Neroli, Rhubarb, Galbanum and Jasmine Sambac; base notes are Musk, Amber and Labdanum.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69080.jpg",
+  "rating": 3.86,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Sicilian Lemon",
+      "Mandarin Orange",
+      "Pink Pepper",
+      "Black Currant",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Neroli",
+      "Rhubarb",
+      "Galbanum",
+      "Jasmine Sambac"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber",
+      "Labdanum"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "d'Annam Pho Breakfast"
+    },
+    {
+      "name": "Byredo Animalique"
+    },
+    {
+      "name": "Stora Skuggan Monkeyflower"
+    },
+    {
+      "name": "Etat Libre d'Orange Exit The King"
+    },
+    {
+      "name": "Marc Jacobs Perfect"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion Intense"
+    },
+    {
+      "name": "Maison Crivelli Oud Stallion"
+    },
+    {
+      "name": "Nusuk Ana Al Awwal Golden"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Maison Crivelli Safran Secret"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "La Tulipe",
+      "brand": "Byredo"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Malachite Flower (Малахитовый Цветок)",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Chocolate Greedy",
+      "brand": "Montale"
+    },
+    {
+      "name": "Aqua Allegoria Flora Salvaggia",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "You Or Someone Like You",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Interlude Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Wrap Me in Dreams",
+      "brand": "Haute Fragrance Company HFC"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Aqua Allegoria Herba Fresca",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Issara",
+      "brand": "Parfums Dusita"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Lyric Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Good Girl Gone Bad",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Violet Shot",
+      "brand": "Olfactive Studio"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 3,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 3,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 28.5714,
+    "spring": 42.8571,
+    "summer": 100.0,
+    "fall": 42.8571,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 57.1429,
+    "night": 28.5714,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

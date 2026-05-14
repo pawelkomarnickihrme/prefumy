@@ -1,0 +1,133 @@
+{
+  "perfumeName": "The Wood for Men Giorgio Monti",
+  "brand": "Giorgio Monti",
+  "description": "The Wood for Men by Giorgio Monti is a Woody Floral Musk fragrance for men. Top notes are Caraway and Lemon; middle notes are Patchouli, Rose and Leather; base notes are Powdery Notes, Musk and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19296.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Caraway",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Rose",
+      "Leather"
+    ],
+    "baseNotes": [
+      "Powdery Notes",
+      "Musk",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Prada Prada Candy Kiss"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Donna"
+    },
+    {
+      "name": "Max Volmer Jezebel"
+    },
+    {
+      "name": "Jo Malone London Pomegranate Noir"
+    },
+    {
+      "name": "Rabanne Invictus Victory Elixir"
+    },
+    {
+      "name": "Parfums de Marly Nisean"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Profumum Roma Acqua e Zucchero"
+    },
+    {
+      "name": "Louis Vuitton Fantasmagory"
+    },
+    {
+      "name": "Versace The Dreamer"
+    },
+    {
+      "name": "Zara (Leather Fever)"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lolita Lempicka Au Masculin",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Sex Appeal",
+      "brand": "Jovan"
+    },
+    {
+      "name": "One Man Show",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Mr. Blass",
+      "brand": "Bill Blass"
+    },
+    {
+      "name": "Dehnal Oud",
+      "brand": "Reehat Al Atoor"
+    },
+    {
+      "name": "Jimmy Choo Man",
+      "brand": "Jimmy Choo"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

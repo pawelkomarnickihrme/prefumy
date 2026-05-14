@@ -1,0 +1,216 @@
+{
+  "perfumeName": "Fiori Notturni Nature's",
+  "brand": "Nature's",
+  "description": "Fiori Notturni by Nature's is a fragrance for women and men. Fiori Notturni was launched in 2021. Top notes are Lavender, Iris, Jasmine and Bergamot; middle notes are Vanilla, Sandalwood, Honey and Ylang-Ylang; base notes are White Musk, Vanilla, Tonka Bean and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70764.jpg",
+  "rating": 4.2,
+  "ratingCount": 30,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Iris",
+      "Jasmine",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Vanilla",
+      "Sandalwood",
+      "Honey",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Vanilla",
+      "Tonka Bean",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Givenchy Irresistible Nude Velvet"
+    },
+    {
+      "name": "Clean Sparkling Sugar"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male On Board"
+    },
+    {
+      "name": "Serge Lutens Nuit de Cellophane"
+    },
+    {
+      "name": "Comptoir Sud Pacifique Vanille Abricot"
+    },
+    {
+      "name": "PARIS CORNER Taskeen"
+    },
+    {
+      "name": "DS&Durga I Don’t Know What"
+    },
+    {
+      "name": "Xerjoff Alexandria II"
+    },
+    {
+      "name": "Sorce Stuck on You"
+    },
+    {
+      "name": "Argos Sacred Flame"
+    },
+    {
+      "name": "By Kilian Apple Brandy on the Rocks"
+    },
+    {
+      "name": "Imaginary Authors The Language Of Glaciers"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Devotion",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "White Musk",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Pepe Fondente",
+      "brand": "Nature's"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "La Danza delle Libellule",
+      "brand": "Nobile 1942"
+    },
+    {
+      "name": "Sunflowers",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Mirra",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Vaniglia e Zenzero del Madagascar",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Casmir",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Legni Fruttati",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Byzantium",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Frangipani",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Linfa d'Acero",
+      "brand": "Nature's"
+    },
+    {
+      "name": "Papavero d'Oriente",
+      "brand": "Nature's"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Vanille Soleil",
+      "brand": "Roger Gallet"
+    },
+    {
+      "name": "Midnight Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mon Guerlain Eau de Parfum Intense",
+      "brand": "Guerlain"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 10,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 9,
+    "moreFemale": 5,
+    "unisex": 7,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 6,
+    "goodQuality": 9,
+    "excellentQuality": 4,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 78.5714,
+    "spring": 64.2857,
+    "summer": 42.8571,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 64.2857,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 12,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

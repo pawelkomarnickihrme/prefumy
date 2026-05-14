@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Wave Etnia",
+  "brand": "Etnia",
+  "description": "Wave by Etnia is a Floral Woody Musk fragrance for women and men. Wave was launched during the 2020's. Top notes are Pomegranate, Papaya and Pineapple; middle notes are Hibiscus, Ylang Ylang and Lady of the Night Flower; base notes are Musk and Bamboo.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91607.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Pomegranate",
+      "Papaya",
+      "Pineapple"
+    ],
+    "heartNotes": [
+      "Hibiscus",
+      "Ylang Ylang",
+      "Lady of the Night Flower"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Bamboo"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Fragrance World ALLURE COUTURE"
+    },
+    {
+      "name": "Lush Cardamom Coffee"
+    },
+    {
+      "name": "Roja Dove Parfum De La Nuit"
+    },
+    {
+      "name": "Lattafa Perfumes Shahd"
+    },
+    {
+      "name": "Fragrance Du Bois Rude Oud"
+    },
+    {
+      "name": "Khadlaj Perfumes Lé Prestige Empress"
+    },
+    {
+      "name": "Assaf Miss Arrogate"
+    },
+    {
+      "name": "Floral Street Black Lotus"
+    },
+    {
+      "name": "Teo Cabanel Je Ne Sais Quoi"
+    },
+    {
+      "name": "Dior J'adore L'Or (2023)"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Royal Copenhagen 1775 Classic For Men"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,133 @@
+{
+  "perfumeName": "Eolia Eolie Parfums",
+  "brand": "Eolie Parfums",
+  "description": "Eolia by Eolie Parfums is a Floral Fruity Gourmand fragrance for women and men. Eolia was launched in 2018. Top notes are Grapefruit, Bergamot and Violet; middle notes are Green Apple, Raspberry and Patchouli; base notes are White Musk, Amber and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79285.jpg",
+  "rating": 4.57,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Bergamot",
+      "Violet"
+    ],
+    "heartNotes": [
+      "Green Apple",
+      "Raspberry",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Amber",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue"
+    },
+    {
+      "name": "By Kilian Old Fashioned"
+    },
+    {
+      "name": "Bvlgari Omnia Crystalline Eau de Parfum (2024)"
+    },
+    {
+      "name": "Rabanne Olympéa Solar"
+    },
+    {
+      "name": "Tom Ford Fabulous"
+    },
+    {
+      "name": "Nusuk Mahab"
+    },
+    {
+      "name": "By / Rosie Jane Remi"
+    },
+    {
+      "name": "Aquolina Pink Sugar"
+    },
+    {
+      "name": "Starbucks România EAU de PSL"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Philosophy Fresh Cream"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Golden Cattleya",
+      "brand": "Olympic Orchids Artisan Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Nina",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "To Be Woman",
+      "brand": "Police"
+    },
+    {
+      "name": "Casablanca",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Buontalenti",
+      "brand": "Profumo di Firenze"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 3,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 3,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 60.0,
+    "summer": 60.0,
+    "fall": 60.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

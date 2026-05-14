@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Velvet Castano Linea De Bella",
+  "brand": "Linea De Bella",
+  "description": "Velvet Castano by Linea De Bella is a Woody Aromatic fragrance for women and men. Top notes are Bergamot, Tarragon, Lavender, Thyme, Lemon, Mint and Mandarin Orange; middle notes are Coriander, Cedarwood, Violet, Sage and Brazilian Rosewood; base notes are Tonka Bean, Patchouli, Labdanum, Vetiver, Sandal, Amber and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92241.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Tarragon",
+      "Lavender",
+      "Thyme",
+      "Lemon",
+      "Mint",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Coriander",
+      "Cedarwood",
+      "Violet",
+      "Sage",
+      "Brazilian Rosewood"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Patchouli",
+      "Labdanum",
+      "Vetiver",
+      "Sandal",
+      "Amber",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chambre52 Contre Ta Peau"
+    },
+    {
+      "name": "Le Monde Gourmand Fraise Fouettée"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "Baruti Chai"
+    },
+    {
+      "name": "Byredo Tobacco Mandarin"
+    },
+    {
+      "name": "Nasomatto Sadonaso"
+    },
+    {
+      "name": "Lattafa Perfumes Tharwah Silver"
+    },
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Comme des Garcons Comme des Garcons Series 3 Incense: Zagorsk"
+    },
+    {
+      "name": "BDK Parfums Impadia"
+    },
+    {
+      "name": "Reminiscence Le Patchouli"
+    },
+    {
+      "name": "Layer+ Musky"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

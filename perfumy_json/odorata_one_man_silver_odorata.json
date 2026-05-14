@@ -1,0 +1,108 @@
+{
+  "perfumeName": "One Man Silver Odorata",
+  "brand": "Odorata",
+  "description": "One Man Silver by Odorata is a Woody Aromatic fragrance for men. One Man Silver was launched in 2017. Top notes are Lemon and Bergamot; middle notes are Black Pepper and Nutmeg; base notes are Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71383.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Black Pepper",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Montblanc Femme Individuelle"
+    },
+    {
+      "name": "Sol de Janeiro Summer é Amor"
+    },
+    {
+      "name": "Nest Wild Poppy"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "DS&Durga I Don’t Know What"
+    },
+    {
+      "name": "Rasasi Hawas for Him"
+    },
+    {
+      "name": "Panier des Sens Precious Jasmine"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Jean Paul Gaultier Scandal Le Parfum"
+    },
+    {
+      "name": "Etat Libre d'Orange Rien Intense Incense"
+    },
+    {
+      "name": "Thin Wild Mercury Zuma, 1975"
+    },
+    {
+      "name": "French Avenue Sweet Paradise"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

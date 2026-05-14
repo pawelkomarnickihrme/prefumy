@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Vetyver And Grapefruit Thom Browne",
+  "brand": "Thom Browne",
+  "description": "Vetyver And Grapefruit by Thom Browne is a fragrance for women and men. Vetyver And Grapefruit was launched in 2019. Top notes are Grapefruit, Citron and Petitgrain; middle notes are Wormwood, Rhubarb and Ginger; base notes are Vetiver, Suede and Magnolia.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.57792.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Citron",
+      "Petitgrain"
+    ],
+    "heartNotes": [
+      "Wormwood",
+      "Rhubarb",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Suede",
+      "Magnolia"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Filippo Sorcinelli ENEA"
+    },
+    {
+      "name": "FOMOWA Paris Moonwalk SeaCoco"
+    },
+    {
+      "name": "Dark Tales Yaga"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Bath & Body Works Covered In Roses"
+    },
+    {
+      "name": "Amouage Jubilation 40 Man"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Armaf Legesi Homme"
+    },
+    {
+      "name": "Mugler Angel"
+    },
+    {
+      "name": "Prada Paradigme"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "it smells like photorealistic grapefruit. v simple but delightful"
+  ]
+}

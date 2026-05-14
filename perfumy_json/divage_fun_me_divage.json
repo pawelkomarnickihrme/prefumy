@@ -1,0 +1,195 @@
+{
+  "perfumeName": "Fun Me! Divage",
+  "brand": "Divage",
+  "description": "Fun Me! by Divage is a Floral Fruity fragrance for women. Fun Me! was launched in 2013. Top notes are Lime, Pineapple and Litchi; middle notes are Cinnamon and Cherry; base notes are Coconut and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.32802.jpg",
+  "rating": 3.48,
+  "ratingCount": 21,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Pineapple",
+      "Litchi"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Cherry"
+    ],
+    "baseNotes": [
+      "Coconut",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Mataha Escapade Gourmande"
+    },
+    {
+      "name": "Serge Lutens Sa Majeste la Rose"
+    },
+    {
+      "name": "Roja Dove Elysium Noir"
+    },
+    {
+      "name": "Nasomatto Blamage"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Avon Today Tomorrow Always Radiance"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Floraïku One Umbrella for Two"
+    },
+    {
+      "name": "Geparlys Parfums Bleu Royal"
+    },
+    {
+      "name": "Rabanne Million Gold For Her"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    },
+    {
+      "name": "Ralph Lauren Polo"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Secret d'Essences Neroli",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "So Elixir",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "FlowerParty",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Love Me!",
+      "brand": "Divage"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Kenzo Amour",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Outspoken by Fergie",
+      "brand": "Avon"
+    },
+    {
+      "name": "Marina De Bourbon",
+      "brand": "Princesse Marina De Bourbon"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Quelques Notes d’Amour",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Voile d'Ambre",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "John Galliano",
+      "brand": "John Galliano"
+    },
+    {
+      "name": "Nina",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Poison Girl",
+      "brand": "Dior"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Tonka Cola",
+      "brand": "Mancera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 3,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 16.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,134 @@
+{
+  "perfumeName": "Toross Cindy C.",
+  "brand": "Cindy C.",
+  "description": "Toross by Cindy C. is a fragrance for men. Top notes are Bergamot, Lemon, Lime, Orange and Water Notes; middle notes are Rosemary, Jasmine, Patchouli and Labdanum; base notes are Cedar, Tonka Bean, Amber, Leather, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22514.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Lime",
+      "Orange",
+      "Water Notes"
+    ],
+    "heartNotes": [
+      "Rosemary",
+      "Jasmine",
+      "Patchouli",
+      "Labdanum"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Tonka Bean",
+      "Amber",
+      "Leather",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Kayali Fragrances Eden Sparkling Lychee | 39 Eau de Parfum"
+    },
+    {
+      "name": "Maison Alhambra Delilah"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Mancera Red Tobacco"
+    },
+    {
+      "name": "Tom Ford Tobacco Oud"
+    },
+    {
+      "name": "By Kilian Moonlight in Heaven"
+    },
+    {
+      "name": "Guerlain L’Homme Idéal"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "PARIS CORNER December Ambar"
+    },
+    {
+      "name": "Roja Dove Aoud Extraordinaire"
+    },
+    {
+      "name": "Davidoff Cool Water Intense"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Spicebomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Hugo Energise",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Eau de Lacoste L.12.12. White",
+      "brand": "Lacoste Fragrances"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Eterna",
+      "brand": "Vicky Martin Berrocal"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

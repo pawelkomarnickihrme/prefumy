@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Strahil Evterpa",
+  "brand": "Evterpa",
+  "description": "Strahil by Evterpa is a Aromatic fragrance for men. Top notes are Lemon and Bergamot; middle notes are Sage, Galbanum and Pink Pepper; base notes are Cedar and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36293.jpg",
+  "rating": 2.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Sage",
+      "Galbanum",
+      "Pink Pepper"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nusuk Al Mukhtalif Signature"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '76"
+    },
+    {
+      "name": "Le Labo Gaiac 10 Tokyo"
+    },
+    {
+      "name": "The Dua Brand Dua Boy"
+    },
+    {
+      "name": "Coty Emeraude"
+    },
+    {
+      "name": "Byredo Black Saffron"
+    },
+    {
+      "name": "Atyab Al Marshoud Marshoud 4 White"
+    },
+    {
+      "name": "Avon Christian Lacroix Rouge"
+    },
+    {
+      "name": "Hot Topic The Twilight Saga Edward & Bella"
+    },
+    {
+      "name": "Michael Malul London South Slope"
+    },
+    {
+      "name": "L'Artisan Parfumeur Ode à l'Oudh"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

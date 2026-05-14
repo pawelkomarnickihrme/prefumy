@@ -1,0 +1,220 @@
+{
+  "perfumeName": "Grape Cake Avon",
+  "brand": "Avon",
+  "description": "Grape Cake by Avon is a Floral fragrance for women. Grape Cake was launched in 2013. Top notes are Raisin, Litchi and Star Anise; middle notes are Orchid, Freesia and Violet; base notes are Sandalowood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34269.jpg",
+  "rating": 4.0,
+  "ratingCount": 61,
+  "notes": {
+    "topNotes": [
+      "Raisin",
+      "Litchi",
+      "Star Anise"
+    ],
+    "heartNotes": [
+      "Orchid",
+      "Freesia",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Sandalowood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Courrèges Slogan"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Parfums de Marly Valaya"
+    },
+    {
+      "name": "Afnan Rare Reef"
+    },
+    {
+      "name": "Areej Le Doré Oud Luwak II"
+    },
+    {
+      "name": "Juliette Has A Gun Juliette"
+    },
+    {
+      "name": "Le Labo Aldehyde 44 Dallas"
+    },
+    {
+      "name": "Jo Malone London Blackberry & Bay"
+    },
+    {
+      "name": "Maison Martin Margiela By the Fireplace"
+    },
+    {
+      "name": "Pierre Guillaume Paris Le Musc & La Peau 4.1"
+    },
+    {
+      "name": "Parfums de Marly Delina"
+    },
+    {
+      "name": "Guerlain Cherry Oud"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Berry Pop!",
+      "brand": "Avon"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Secret Fantasy",
+      "brand": "Avon"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Far Away Infinity",
+      "brand": "Avon"
+    },
+    {
+      "name": "Cherry Mousse",
+      "brand": "Avon"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Humor 1",
+      "brand": "Natura"
+    },
+    {
+      "name": "Luna",
+      "brand": "Natura"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Frescor de Açaí",
+      "brand": "Natura"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Pure Seduction",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Royal Revolution",
+      "brand": "Katy Perry"
+    },
+    {
+      "name": "Avon Luck for Her",
+      "brand": "Avon"
+    },
+    {
+      "name": "Pure XS For Her",
+      "brand": "Rabanne"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Make Me Wonder",
+      "brand": "Avon"
+    },
+    {
+      "name": "Alrehab Grapes",
+      "brand": "Al Rehab"
+    },
+    {
+      "name": "Cassis Delicatesse",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Kiss Me Roxo Impulso",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Grape Nectarine",
+      "brand": "Fresh Line"
+    },
+    {
+      "name": "Sweethearts 4EVER SWEET",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Grape Pearls",
+      "brand": "The House of Oud"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 8,
+    "weak": 20,
+    "moderate": 7,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 16,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 6,
+    "excellentQuality": 11,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 43.75,
+    "spring": 71.875,
+    "summer": 53.125,
+    "fall": 59.375,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 28.125,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 18,
+    "moderate": 18,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

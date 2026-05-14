@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Le Violet Parfois",
+  "brand": "Parfois",
+  "description": "Le Violet by Parfois is a Chypre Floral fragrance for women. This is a new fragrance. Le Violet was launched in 2024. Top notes are Pink Pepper and Damask Plum; middle notes are Magnolia and Rose; base notes are Amber, Patchouli and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101406.jpg",
+  "rating": 4.67,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Damask Plum"
+    ],
+    "heartNotes": [
+      "Magnolia",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Leonard Léonard de Léonard"
+    },
+    {
+      "name": "Nishane Kredo"
+    },
+    {
+      "name": "Zara 002: ASTRAL VEIL"
+    },
+    {
+      "name": "Ulyka Parfums Nota Vanilla"
+    },
+    {
+      "name": "Armaf Private Key To My Success"
+    },
+    {
+      "name": "Issey Miyake A Drop d'Issey Essentielle"
+    },
+    {
+      "name": "Atelier Rebul Parfum Artisanal Elixir 4"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Serge Lutens Écrin de Fumée"
+    },
+    {
+      "name": "Trudon 45°"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Feuille de The",
+      "brand": "Roger Gallet"
+    },
+    {
+      "name": "White Musk",
+      "brand": "Al Rehab"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

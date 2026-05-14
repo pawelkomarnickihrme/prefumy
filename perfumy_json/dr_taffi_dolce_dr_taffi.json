@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Dolce Dr. Taffi",
+  "brand": "Dr. Taffi",
+  "description": "Dolce by Dr. Taffi is a Floral Woody Musk fragrance for women and men. Top notes are Peach and Bergamot; middle notes are Lily-of-the-Valley, Cyclamen and Rose; base notes are Citron, White Musk, Vanilla and Woody Notes. \"Soft and powdery. Bolgheri rose petals and peach; precious woods of sandalwood and cedar. Irresistible scent of vanilla.\" Brand Website.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56568.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Cyclamen",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Citron",
+      "White Musk",
+      "Vanilla",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Akro Ink"
+    },
+    {
+      "name": "Penhaligon's Daphne Bouquet"
+    },
+    {
+      "name": "Ariana Grande Moonlight Body Mist"
+    },
+    {
+      "name": "Demeter Fragrance Sweet Pea"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Voyage"
+    },
+    {
+      "name": "Maison Martin Margiela Lipstick On"
+    },
+    {
+      "name": "Marc-Antoine Barrois Ganymede"
+    },
+    {
+      "name": "Penhaligon's Juniper Sling"
+    },
+    {
+      "name": "Givenchy Gentleman Society Eau de Parfum Ambrée"
+    },
+    {
+      "name": "Nusuk Falak"
+    },
+    {
+      "name": "Floral Street Black Lotus"
+    },
+    {
+      "name": "Tom Ford Noir de Noir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Incandessence",
+      "brand": "Avon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

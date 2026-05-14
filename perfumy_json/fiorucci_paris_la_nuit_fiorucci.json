@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Paris La Nuit Fiorucci",
+  "brand": "Fiorucci",
+  "description": "Paris La Nuit by Fiorucci is a Oriental Floral fragrance for women. Paris La Nuit was launched in 2015. Top notes are Tangerine and Lime; middle notes are Litchi, Strawberry and Red Rose; base notes are Patchouli, Praline, Vanilla and Incense.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56269.jpg",
+  "rating": 3.88,
+  "ratingCount": 17,
+  "notes": {
+    "topNotes": [
+      "Tangerine",
+      "Lime"
+    ],
+    "heartNotes": [
+      "Litchi",
+      "Strawberry",
+      "Red Rose"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Praline",
+      "Vanilla",
+      "Incense"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Floris Elite"
+    },
+    {
+      "name": "Imaginary Authors The Soft Lawn: Edition 2.0"
+    },
+    {
+      "name": "Armaf Odyssey BA HA MAS"
+    },
+    {
+      "name": "Tom Ford Oud Wood Intense"
+    },
+    {
+      "name": "Naomi Goodsir Nuit de Bakélite"
+    },
+    {
+      "name": "Marissa Zappas The Sun Card"
+    },
+    {
+      "name": "Victorinox Swiss Army Swiss Army Altitude"
+    },
+    {
+      "name": "Portals Parfums Faerie Soirée"
+    },
+    {
+      "name": "WIDIAN London"
+    },
+    {
+      "name": ".Oddity Dead Air"
+    },
+    {
+      "name": "Portals Parfums Light Shower"
+    },
+    {
+      "name": "Initio Parfums Prives Addictive Vibration"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Far Away Glamour",
+      "brand": "Avon"
+    },
+    {
+      "name": "Crazy Choices",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "New Acqua Fresca",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Coffee Duo Woman",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Far Away Rebel",
+      "brand": "Avon"
+    },
+    {
+      "name": "Far Away Infinity",
+      "brand": "Avon"
+    },
+    {
+      "name": "Glamour",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Cecita",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Una Blush",
+      "brand": "Natura"
+    },
+    {
+      "name": "Céu de Baunilha",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Love Lily",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Cuide-se Bem Nuvem",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Egeo Choc",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Anais Anais",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "212",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Gabriela Sabatini",
+      "brand": "Gabriela Sabatini"
+    },
+    {
+      "name": "Egeo Vanilla Vibe",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Pur Blanca My Essence",
+      "brand": "Avon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "La Nuit Tresor",
+      "brand": "Lancome"
+    },
+    {
+      "name": "La Luna",
+      "brand": "Ciclo Cosmeticos"
+    },
+    {
+      "name": "Adriane Galisteu Style",
+      "brand": "Jequiti"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 87.5,
+    "spring": 37.5,
+    "summer": 12.5,
+    "fall": 87.5,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 25.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 6,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

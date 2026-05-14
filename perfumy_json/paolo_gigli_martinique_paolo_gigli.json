@@ -1,0 +1,196 @@
+{
+  "perfumeName": "Martinique Paolo Gigli",
+  "brand": "Paolo Gigli",
+  "description": "Martinique by Paolo Gigli is a Floral Green fragrance for women and men. Top notes are Bergamot and Lemon; middle notes are Rose, Jasmine and Lily-of-the-Valley; base notes are Vanilla, Patchouli and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.15678.jpg",
+  "rating": 4.0,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Patchouli",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Paris Hilton Iconic"
+    },
+    {
+      "name": "Dolce&Gabbana The One for Men Eau de Parfum"
+    },
+    {
+      "name": "By Kilian Love Eau Fraîche"
+    },
+    {
+      "name": "Maison Martin Margiela By the Fireplace"
+    },
+    {
+      "name": "Memo Paris Argentina"
+    },
+    {
+      "name": "Who is Elijah His | Her"
+    },
+    {
+      "name": "Serge Lutens Santal Majuscule"
+    },
+    {
+      "name": "Pineward Perfumes Nocturnis"
+    },
+    {
+      "name": "Parfum d'Empire Un Bel Amour D’été"
+    },
+    {
+      "name": "John Varvatos Artisan"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Bath & Body Works Mineral Co Aquamarine"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Eau du Soir",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Badgley Mischka",
+      "brand": "Badgley Mischka"
+    },
+    {
+      "name": "Honour Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Ibitira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Traversee du Bosphore",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Jubilation 25 Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Asmar",
+      "brand": "SoOud"
+    },
+    {
+      "name": "Yvresse (Champagne)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Oud & Bergamot",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "1881",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "Lua",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Ubar",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Cuir Béluga",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Knowing",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Back to Black",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "La Tulipe",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Sensual Orchid",
+      "brand": "Laurent Mazzone Parfums"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

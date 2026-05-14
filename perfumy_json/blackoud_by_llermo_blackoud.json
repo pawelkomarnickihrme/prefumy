@@ -1,0 +1,111 @@
+{
+  "perfumeName": "By Llermo Blackoud",
+  "brand": "Blackoud",
+  "description": "By Llermo by Blackoud is a Woody Spicy fragrance for women and men. Top notes are Rhubarb, Coffee, Mandarin and Cardamom; middle notes are Mango, Amber and Ginger; base notes are Peach, Ambergris and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96397.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Rhubarb",
+      "Coffee",
+      "Mandarin",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Mango",
+      "Amber",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Peach",
+      "Ambergris",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Diptyque L'Eau Papier"
+    },
+    {
+      "name": "Abercrombie & Fitch First Instinct Blue"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Maison Alhambra Tonic Ice"
+    },
+    {
+      "name": "Snif Gentle Reminder"
+    },
+    {
+      "name": "Al-Rehab Choco Musk"
+    },
+    {
+      "name": "Atelier des Ors Novae Vanilla"
+    },
+    {
+      "name": "Creed Centaurus"
+    },
+    {
+      "name": "Laboratorio Olfattivo Vanagloria"
+    },
+    {
+      "name": "Parfums de Marly Valero"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Parfum"
+    },
+    {
+      "name": "Fragrance World Irish Coffee"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Narcos is",
+      "brand": "Vertus"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 4,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

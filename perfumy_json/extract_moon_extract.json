@@ -1,0 +1,132 @@
+{
+  "perfumeName": "Moon Extract",
+  "brand": "Extract",
+  "description": "Moon by Extract is a fragrance for men. Moon was launched in 2022. Top notes are Melon, Mint and Lime; middle notes are Green Apple, White Cedar Extract and Coffee; base notes are Amber and Woodsy Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84622.jpg",
+  "rating": 4.14,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Melon",
+      "Mint",
+      "Lime"
+    ],
+    "heartNotes": [
+      "Green Apple",
+      "White Cedar Extract",
+      "Coffee"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Woodsy Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "By Kilian Rolling in Love"
+    },
+    {
+      "name": "PARIS CORNER Khair Fusion"
+    },
+    {
+      "name": "Fragrance World Varakh Gold"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Honor & Glory"
+    },
+    {
+      "name": "Xerjoff Dama Bianca"
+    },
+    {
+      "name": "PARIS CORNER Khair Confection"
+    },
+    {
+      "name": "Lorenzo Villoresi Aura Maris"
+    },
+    {
+      "name": "Lattafa Perfumes Ana Abiyedh Rouge"
+    },
+    {
+      "name": "Thin Wild Mercury Chateau, 1970"
+    },
+    {
+      "name": "Caron Oud Excelsa"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Mira",
+      "brand": "Extract"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Light Blue",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Blue Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Light Blue pour Homme",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 4,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 60.0,
+    "summer": 80.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,217 @@
+{
+  "perfumeName": "Honeysuckle Splash Estée Lauder",
+  "brand": "Estée Lauder",
+  "description": "Honeysuckle Splash by Estée Lauder is a Floral fragrance for women. Honeysuckle Splash was launched in 2000. Top notes are Neroli and Mandarin Orange; middle notes are Honeysuckle and White Rose; base note is Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20607.jpg",
+  "rating": 4.36,
+  "ratingCount": 25,
+  "notes": {
+    "topNotes": [
+      "Neroli",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Honeysuckle",
+      "White Rose"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "English Laundry English Laundry Signature for him"
+    },
+    {
+      "name": "Tom Ford Grey Vetiver"
+    },
+    {
+      "name": "d'Annam Vietnamese Coffee"
+    },
+    {
+      "name": "Amouage Memoir Man"
+    },
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    },
+    {
+      "name": "Louis Vuitton eLVes"
+    },
+    {
+      "name": "Bogue MEM"
+    },
+    {
+      "name": "Demeter Fragrance Baihao Yinzhen Tea"
+    },
+    {
+      "name": "Parfums de Marly Oriana"
+    },
+    {
+      "name": "Angelos Créations Olfactives Irida"
+    },
+    {
+      "name": "Bath & Body Works Winter Candy Apple"
+    },
+    {
+      "name": "PARIS CORNER Perseviron Fig Hug"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "L'Air du Temps",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Rive Gauche",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Paris",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Diorissimo",
+      "brand": "Dior"
+    },
+    {
+      "name": "White Linen",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Anais Anais",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Madame Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Knowing",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Infusion d'Iris",
+      "brand": "Prada"
+    },
+    {
+      "name": "Tendre Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Honey Blossom",
+      "brand": "Avon"
+    },
+    {
+      "name": "Le Chevrefeuille",
+      "brand": "Goutal"
+    },
+    {
+      "name": "Kate Spade",
+      "brand": "Kate Spade"
+    },
+    {
+      "name": "Orange Blossom",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Sexual",
+      "brand": "Michel Germain"
+    },
+    {
+      "name": "Aegea Blossom",
+      "brand": "Aerin"
+    },
+    {
+      "name": "Neroli Portofino",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 11.1111,
+    "spring": 77.7778,
+    "summer": 22.2222,
+    "fall": 11.1111,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 3,
+    "strong": 6,
+    "enormous": 7,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

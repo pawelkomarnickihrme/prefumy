@@ -1,0 +1,145 @@
+{
+  "perfumeName": "Everett House of Mammoth",
+  "brand": "House of Mammoth",
+  "description": "Everett by House of Mammoth is a Citrus fragrance for women and men. Everett was created by Benjamin Esposito and Michael Nordstrand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100432.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Acqua di Parma Osmanthus Eau de Parfum"
+    },
+    {
+      "name": "Snif Gentle Reminder"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Elie Saab Le Parfum in White"
+    },
+    {
+      "name": "Snif Hazel Split"
+    },
+    {
+      "name": "Bohoboco Coffee White Flowers"
+    },
+    {
+      "name": "Al Wataniah Khayaali"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Oud Satin Mood"
+    },
+    {
+      "name": "LR Pseudonym"
+    },
+    {
+      "name": "Elie Saab Le Parfum Royal"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum Reserve Privée"
+    },
+    {
+      "name": "Miguel Matos Electric Dreams"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Jazz Club",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Slow Explosions",
+      "brand": "Imaginary Authors"
+    },
+    {
+      "name": "O, Unknown!",
+      "brand": "Imaginary Authors"
+    },
+    {
+      "name": "Telegrama",
+      "brand": "Imaginary Authors"
+    },
+    {
+      "name": "Salvador Dali Pour Homme",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Noir Extreme",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Encre Noire A L'Extreme",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Whispered Myths",
+      "brand": "Imaginary Authors"
+    },
+    {
+      "name": "A Whiff of Waffle Cone",
+      "brand": "Imaginary Authors"
+    },
+    {
+      "name": "In Love With Everything",
+      "brand": "Imaginary Authors"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Divin Enfant",
+      "brand": "Etat Libre d Orange"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

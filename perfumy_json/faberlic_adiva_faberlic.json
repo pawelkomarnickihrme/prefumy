@@ -1,0 +1,228 @@
+{
+  "perfumeName": "Adiva Faberlic",
+  "brand": "Faberlic",
+  "description": "Adiva by Faberlic is a Floral Fruity fragrance for women. Top notes are Pink Pepper, Carnation, Peach and Apricot; middle notes are Egyptian Jasmine, White Lily and Rose; base notes are Orris, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27081.jpg",
+  "rating": 4.12,
+  "ratingCount": 34,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Carnation",
+      "Peach",
+      "Apricot"
+    ],
+    "heartNotes": [
+      "Egyptian Jasmine",
+      "White Lily",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Orris",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Kayali Fragrances Fleur Majesty Rose Royale | 31"
+    },
+    {
+      "name": "Parfum d'Empire Un Bel Amour D’été"
+    },
+    {
+      "name": "Bath & Body Works Milk Bar Birthday Cake"
+    },
+    {
+      "name": "PARIS CORNER Khair Pistachio"
+    },
+    {
+      "name": "Hiram Green Slowdive"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "ÄRIÂZ Rizz"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Aqua Celestia Cologne Forte"
+    },
+    {
+      "name": "Elizabeth Arden White Tea Eau de Parfum"
+    },
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    },
+    {
+      "name": "Zara N°01 White Flower Posy"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "So Elixir Purple Eau de Parfum",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Dali Parfum de Toilette",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Ange ou Demon",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Vanille Noire",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Champs Elysees Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "L'Eau par Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Kenzo Amour",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Kaori",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "O Feerique Sensuelle",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Rare Pearls",
+      "brand": "Avon"
+    },
+    {
+      "name": "Baiser Vole",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Romance",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Miss Rocaille",
+      "brand": "Caron"
+    },
+    {
+      "name": "Jessica McClintock",
+      "brand": "Jessica McClintock"
+    },
+    {
+      "name": "La Religieuse",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "First Dream of the Year",
+      "brand": "Floraiku"
+    },
+    {
+      "name": "Gucci Rush 2",
+      "brand": "Gucci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 18.1818,
+    "spring": 63.6364,
+    "summer": 54.5455,
+    "fall": 81.8182,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 27.2727,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 5,
+    "strong": 2,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Best jasmine! <3 I miss Adiva so much.."
+  ]
+}

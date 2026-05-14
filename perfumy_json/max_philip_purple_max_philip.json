@@ -1,0 +1,223 @@
+{
+  "perfumeName": "Purple Max Philip",
+  "brand": "Max Philip",
+  "description": "Purple by Max Philip is a Oriental fragrance for women and men. Purple was launched in 2020. Top notes are Calabrian bergamot, Sicilian Orange and Sicilian Lemon; middle note is Fruits; base notes are White Musk, Madagascar Vanilla and Amber. Inspired by Max Philip’s love of fine eastern woody scents, this ultra-sensual interpretation captures distinctive blend of rich fruity flavors paired with warm woody lush. Exotic blend of apple and melon give way to a smoky blend of dry wood. The addition of lemon and blooming Lilly of the Valley gives a sophisticated spin that is raw yet refined.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66449.jpg",
+  "rating": 3.17,
+  "ratingCount": 23,
+  "notes": {
+    "topNotes": [
+      "Calabrian bergamot",
+      "Sicilian Orange",
+      "Sicilian Lemon"
+    ],
+    "heartNotes": [
+      "Fruits"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Madagascar Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dame Perfumery Pineapple Musk"
+    },
+    {
+      "name": "Xerjoff Yacht Club de Monaco"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Clive Christian Town & Country"
+    },
+    {
+      "name": "Miller Harris La Feuille"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Nasomatto Duro"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Vetyver"
+    },
+    {
+      "name": "Xerjoff Torino25"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Cherry",
+      "brand": "Max Philip"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Santal Blanc",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Maroon",
+      "brand": "Max Philip"
+    },
+    {
+      "name": "Pink",
+      "brand": "Max Philip"
+    },
+    {
+      "name": "Aqua Allegoria Pamplelune",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Roses Musk",
+      "brand": "Montale"
+    },
+    {
+      "name": "Roses Vanille",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Delox",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Mango",
+      "brand": "Max Philip"
+    },
+    {
+      "name": "Peach",
+      "brand": "Max Philip"
+    },
+    {
+      "name": "Beige",
+      "brand": "Max Philip"
+    },
+    {
+      "name": "Blackberry",
+      "brand": "Max Philip"
+    },
+    {
+      "name": "Aqua Allegoria Herba Fresca",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "Flora by Gucci Gorgeous Gardenia",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Good Girl Gone Bad",
+      "brand": "By Kilian"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Erba Pura",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Erba Gold",
+      "brand": "Sospiro Perfumes"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Not A Perfume Superdose",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "Pink Me Up",
+      "brand": "Atelier des Ors"
+    },
+    {
+      "name": "Amber Oud Gold Edition Extreme Pure Perfume",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Kajal Eau de Parfum",
+      "brand": "Kajal"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 2,
+    "longLasting": 3,
+    "eternal": 3,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 4,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 80.0,
+    "summer": 40.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 3,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

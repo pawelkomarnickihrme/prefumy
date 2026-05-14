@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Erato (Эрато) Odoratika",
+  "brand": "Odoratika",
+  "description": "Erato (Эрато) by Odoratika is a Floral Fruity Gourmand fragrance for women. Erato (Эрато) was launched in 2018. Top notes are Iris and Plum; middle notes are Iris and Gardenia; base notes are Iris, Orris Root, Peach, Whipped Cream, Vanilla, Boronia, White Musk, Sandalwood and Labdanum.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51136.jpg",
+  "rating": 4.5,
+  "ratingCount": 16,
+  "notes": {
+    "topNotes": [
+      "Iris",
+      "Plum"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Gardenia"
+    ],
+    "baseNotes": [
+      "Iris",
+      "Orris Root",
+      "Peach",
+      "Whipped Cream",
+      "Vanilla",
+      "Boronia",
+      "White Musk",
+      "Sandalwood",
+      "Labdanum"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tabac Tabac Wild Ride"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Vyrao Witchy Woo"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Bjork and Berries White Forest"
+    },
+    {
+      "name": "Etat Libre d'Orange Frustration"
+    },
+    {
+      "name": "Matiere Premiere Neroli Oranger"
+    },
+    {
+      "name": "Jo Levin OdeJo"
+    },
+    {
+      "name": "Badar Oriental Rida"
+    },
+    {
+      "name": "Lattafa Perfumes Al Nashama Caprice"
+    },
+    {
+      "name": "Parfum d'Empire Mal-Aimé"
+    },
+    {
+      "name": "Creed Absolu Aventus 2025"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Purple Velvet (Фиолетовый Бархат)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "9 Chrysanthemums (9 Хризантем)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Florissantia",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Reflection (Отражение)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "White Moon (Белая Луна)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Petals In The Grass (Лепестки B Траве)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "The Dark River (Тёмная Река)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Marrakech (Марракеш)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Interlude Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Spring In The City (Городская Весна)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Russian Matrioshka Русская Матрешка",
+      "brand": "Ladanika"
+    },
+    {
+      "name": "Dragon's Well (Колодец Дракона)",
+      "brand": "Odoratika"
+    },
+    {
+      "name": "Shadow Gardens Темные Аллеи",
+      "brand": "Ladanika"
+    },
+    {
+      "name": "Baba Yaga Баба Яга",
+      "brand": "Ladanika"
+    },
+    {
+      "name": "Ladanika Ладаника",
+      "brand": "Ladanika"
+    },
+    {
+      "name": "Kalinka-Malinka (Калинка-Малинка)",
+      "brand": "Ladanika"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "On The Banks Of The Nile (На Берега Нила...)",
+      "brand": "Odoratika"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Ouris",
+      "brand": "SoOud"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 5,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 5,
+    "strong": 3,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

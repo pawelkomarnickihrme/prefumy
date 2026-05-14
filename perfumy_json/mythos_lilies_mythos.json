@@ -1,0 +1,171 @@
+{
+  "perfumeName": "Lilies Mythos",
+  "brand": "Mythos",
+  "description": "Lilies by Mythos is a Floral fragrance for women. Top notes are Ylang-Ylang, Bergamot and Orange Blossom; middle notes are Lily, Jasmine and Carnation; base note is Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36860.jpg",
+  "rating": 4.0,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Ylang-Ylang",
+      "Bergamot",
+      "Orange Blossom"
+    ],
+    "heartNotes": [
+      "Lily",
+      "Jasmine",
+      "Carnation"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Natura Ilía Completa"
+    },
+    {
+      "name": "Avatim Sublime Lume"
+    },
+    {
+      "name": "VÛRV Royce Black"
+    },
+    {
+      "name": "Lattafa Perfumes Art Of Nature II"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Infinite Beauty Little Black Dress"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Flirt"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Atralia Absolute Chill"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Nuit d'Orchidee",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Nahema",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Today",
+      "brand": "Avon"
+    },
+    {
+      "name": "Midnight Rain",
+      "brand": "La Prairie"
+    },
+    {
+      "name": "Midnight Poison Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "Néroli & Orchidée",
+      "brand": "L'Occitane en Provence"
+    },
+    {
+      "name": "Gabrielle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Ellen Tracy",
+      "brand": "Ellen Tracy"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Nuit Fabuleuse",
+      "brand": "Leonard"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 33.3333,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

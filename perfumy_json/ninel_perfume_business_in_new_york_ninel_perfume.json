@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Business in New York Ninel Perfume",
+  "brand": "Ninel Perfume",
+  "description": "Business in New York by Ninel Perfume is a Floral fragrance for women. Business in New York was launched in 2016. Top notes are Peony and Lily-of-the-Valley; middle notes are Jasmine and Iris Flower; base notes are Gardenia and Lilac.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45869.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Peony",
+      "Lily-of-the-Valley"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Iris Flower"
+    ],
+    "baseNotes": [
+      "Gardenia",
+      "Lilac"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "By / Rosie Jane Dulce"
+    },
+    {
+      "name": "Michael Kors Michael Kors Pour Homme"
+    },
+    {
+      "name": "Guerlain Shalimar Eau de Parfum"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "G Parfums Cocporn"
+    },
+    {
+      "name": "Le Labo Poudre D’Orient"
+    },
+    {
+      "name": "The Body Shop White Musk"
+    },
+    {
+      "name": "Chanel Comète"
+    },
+    {
+      "name": "Zara Supreme Vanilla"
+    },
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Donna Blooming Flowers",
+      "brand": "Sergio Tacchini"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 100.0,
+    "summer": 40.0,
+    "fall": 40.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

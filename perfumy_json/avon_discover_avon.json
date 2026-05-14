@@ -1,0 +1,88 @@
+{
+  "perfumeName": "Discover Avon",
+  "brand": "Avon",
+  "description": "Discover by Avon is a Citrus Aromatic fragrance for men. Discover was launched during the 1990's.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82183.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Coco Mademoiselle"
+    },
+    {
+      "name": "Sol de Janeiro Rio Radiance"
+    },
+    {
+      "name": "Calvin Klein Euphoria"
+    },
+    {
+      "name": "Who is Elijah Rebel Rose"
+    },
+    {
+      "name": "Cirque du Soleil L'eau de Parfum"
+    },
+    {
+      "name": "Bvlgari Jasmin Noir"
+    },
+    {
+      "name": "Yves Rocher Voile d'Ocre"
+    },
+    {
+      "name": "Dries Van Noten Rock the Myrrh"
+    },
+    {
+      "name": "Dries Van Noten Soie Malaquais"
+    },
+    {
+      "name": "d'Annam Vietnamese Coffee"
+    },
+    {
+      "name": "Jo Malone London Wood Sage & Sea Salt"
+    },
+    {
+      "name": "Penhaligon's AIUla"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

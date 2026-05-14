@@ -1,0 +1,197 @@
+{
+  "perfumeName": "Capri Yodeyma",
+  "brand": "Yodeyma",
+  "description": "Capri by Yodeyma is a Chypre fragrance for men. Capri was launched in 2020. Top note is Orange; middle note is Rosemary; base note is Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76606.jpg",
+  "rating": 3.83,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Orange"
+    ],
+    "heartNotes": [
+      "Rosemary"
+    ],
+    "baseNotes": [
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Coach Coach Wild Rose"
+    },
+    {
+      "name": "Ralph Lauren Polo 67 Eau de Parfum"
+    },
+    {
+      "name": "Pantheon Roma Z"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes-Benz Select Night"
+    },
+    {
+      "name": "Elie Saab Le Parfum Lumière"
+    },
+    {
+      "name": "Yves Saint Laurent Y Elixir"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Floral Street Chypre Sublime"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Marshmallow"
+    },
+    {
+      "name": "Dark Tales Floating Candles"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle"
+    },
+    {
+      "name": "Memo Paris Ithaque"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Dolce&Gabbana Pour Homme (2012)",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "L'Homme Sport",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Chrome",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Nuit d’Issey Parfum",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "L’Homme Idéal",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme Fraiche",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Encre Noire Sport",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Guerlain Homme Eau de Parfum (2016)",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "L'Homme Idéal L'Intense",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Vibrant Leather Eau de Parfum",
+      "brand": "Zara"
+    },
+    {
+      "name": "L’Homme Idéal Cool",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Narciso Rodriguez for Him",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Ambré Eau Fraîche",
+      "brand": "Baldessarini"
+    },
+    {
+      "name": "Baldessarini Eau de Cologne Concentree",
+      "brand": "Baldessarini"
+    },
+    {
+      "name": "London for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Salvatore Ferragamo Pour Homme",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "Boucheron Pour Homme",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Declaration",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Pax",
+      "brand": "Lorenzo Pazzaglia"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Acqua di Parma Colonia",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Acqua di Parma Colonia Pura",
+      "brand": "Acqua di Parma"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 9,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 5,
+    "male": 5,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 4,
+    "excellentQuality": 6,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 10.0,
+    "spring": 90.0,
+    "summer": 100.0,
+    "fall": 60.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 90.0,
+    "night": 30.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 8,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Reminds me of a soapy, more synthetic ADP Colonia"
+  ]
+}

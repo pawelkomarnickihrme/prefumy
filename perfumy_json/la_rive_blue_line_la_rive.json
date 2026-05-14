@@ -1,0 +1,242 @@
+{
+  "perfumeName": "Blue Line La Rive",
+  "brand": "La Rive",
+  "description": "Blue Line by La Rive is a Citrus Aromatic fragrance for men. Top notes are Birch Leaf, Mandarin Orange and Bergamot; middle notes are Vetiver, Juniper, Violet Leaf, Pepper, Cedar and Sandalwood; base notes are Patchouli, Musk, Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33280.jpg",
+  "rating": 3.56,
+  "ratingCount": 61,
+  "notes": {
+    "topNotes": [
+      "Birch Leaf",
+      "Mandarin Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Vetiver",
+      "Juniper",
+      "Violet Leaf",
+      "Pepper",
+      "Cedar",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Musk",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zimaya Zahir Gold"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Afnan 9am pour Femme"
+    },
+    {
+      "name": "Lush Lord of Misrule Body Spray"
+    },
+    {
+      "name": "Clive Christian Matsukita"
+    },
+    {
+      "name": "Victoria's Secret Body by Victoria 2002"
+    },
+    {
+      "name": "Omnia Profumi Platino"
+    },
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    },
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Nautica Voyage",
+      "brand": "Nautica"
+    },
+    {
+      "name": "Explorer",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Blue Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Cedrat Boise",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Jaguar For Men Ultimate Power",
+      "brand": "Jaguar"
+    },
+    {
+      "name": "Gucci Guilty Absolute",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Blue Jeans",
+      "brand": "Versace"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Cool Play",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Eau de Lacoste L 12 12 Blue",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Light Blue pour Homme",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Light Blue Eau Intense Pour Homme",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Adidas Ice Dive",
+      "brand": "Adidas"
+    },
+    {
+      "name": "Yacht Man Blue",
+      "brand": "Myrurgia"
+    },
+    {
+      "name": "Whisky Vintage",
+      "brand": "Evaflor"
+    },
+    {
+      "name": "Kenzo Homme Eau de Parfum",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Oxygen",
+      "brand": "STR8"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 12,
+    "moderate": 28,
+    "longLasting": 3,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 11,
+    "moreMale": 15,
+    "male": 14,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 2,
+    "fair": 3,
+    "goodQuality": 9,
+    "excellentQuality": 23,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 86.1111,
+    "summer": 100.0,
+    "fall": 47.2222,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 41.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 16,
+    "moderate": 26,
+    "strong": 4,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Smells cheap asf obv but its okay for the price",
+    "Greetings, I am surprised to see so few reviews (none actually) of this cheap little fragrance. It is a sweet citrus soapy fougere with hints of lemon, pepper, cucumber (which is listed as birch) with some cedar, vanilla and a couple of green notes. This fragrance is very reminiscent of 90s fragrance making school - soapy, green, sweet and somewhat synthetic. It is a homage to several well known fragrances, such as Lacoste Cool Play, Dolce Gabbana Light Blue, and Adidas Ice Dive, STR8 BLUE/SILVER to a lesser extent. Very safe choice as a present, blind buy or a summer \"go getter\". This is more suitable for summer, spring and I see it as a Monday morning scent - it's quite happy and easy to wear. Longevity is good for 6+ hours, while sillage is below average as intended. Skin scent lingers for a few more hours. I have to rate it 8/10 for it's versatility and low price tag. For a price of 6 to 8 EUR it's a perfect summer/gym scent.",
+    "Greetings, I am surprised to see so few reviews (none actually) of this cheap little fragrance. It is a sweet citrus soapy fougere with hints of lemon, pepper, cucumber (which is listed as birch) with some cedar, vanilla and a couple of green notes. This fragrance is very reminiscent of 90s fragrance making school - soapy, green, sweet and somewhat synthetic. It is a homage to several well known fragrances, such as Lacoste Cool Play, Dolce Gabbana Light Blue, and Adidas Ice Dive, STR8 BLUE/SILVER to a lesser extent. Very safe choice as a present, blind buy or a summer \"go getter\". This is more suitable for summer, spring and I see it as a Monday morning scent - it's quite happy and easy to wear. Longevity is good for 6+ hours, while sillage is below average as intended. Skin scent lingers for a few more hours. I have to rate it 8/10 for it's versatility and low price tag. For a price of 6 to 8 EUR it's a perfect summer/gym scent.",
+    "Smells cheap asf obv but its okay for the price"
+  ]
+}

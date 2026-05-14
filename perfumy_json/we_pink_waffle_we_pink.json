@@ -1,0 +1,243 @@
+{
+  "perfumeName": "Waffle We Pink",
+  "brand": "We Pink",
+  "description": "Waffle by We Pink is a Aromatic Fruity fragrance for women. Waffle was launched in 2023. Top notes are Strawberry, Raspberry and Almond; middle notes are Butter, Peach Blossom and Violet; base notes are Vanilla, Musk and Praline.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93845.jpg",
+  "rating": 1.9,
+  "ratingCount": 99,
+  "notes": {
+    "topNotes": [
+      "Strawberry",
+      "Raspberry",
+      "Almond"
+    ],
+    "heartNotes": [
+      "Butter",
+      "Peach Blossom",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Praline"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Roja Dove Diaghilev"
+    },
+    {
+      "name": "Parfum d'Empire Ambre Russe"
+    },
+    {
+      "name": "Dior Sauvage"
+    },
+    {
+      "name": "Acqua di Parma Osmanthus Eau de Parfum"
+    },
+    {
+      "name": "Snif Gentle Reminder"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Elie Saab Le Parfum in White"
+    },
+    {
+      "name": "Snif Hazel Split"
+    },
+    {
+      "name": "Bohoboco Coffee White Flowers"
+    },
+    {
+      "name": "Al Wataniah Khayaali"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Oud Satin Mood"
+    },
+    {
+      "name": "LR Pseudonym"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Marshmallow",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Cookies",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Cuide-se Bem Deleite Delight",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Viagem Encantada",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Egeo Choc",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Choco",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Heaven",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Infinity",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Sorvetin",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Cheirosa '71",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Cheirosa '62",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "La Belle",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Red Mirage",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Pureblixx",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Devotion",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Idôle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Nina Rouge",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Egeo Cherry Blast",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Lolita",
+      "brand": "The Body Shop"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "CU See You",
+      "brand": "Estiara"
+    },
+    {
+      "name": "Vagabondo",
+      "brand": "Hilde Soliani"
+    },
+    {
+      "name": "I am Trash Les Fleurs du Dechet",
+      "brand": "Etat Libre d Orange"
+    },
+    {
+      "name": "Credo Athena",
+      "brand": "Martin Lion"
+    },
+    {
+      "name": "Death and Decay",
+      "brand": "Lush"
+    },
+    {
+      "name": "Filth",
+      "brand": "Aaron Terence Hughes"
+    },
+    {
+      "name": "Puta Mate",
+      "brand": "Nausea"
+    },
+    {
+      "name": "Stercus",
+      "brand": "Orto Parisi"
+    },
+    {
+      "name": "Burnt Hair",
+      "brand": "Boring Company"
+    },
+    {
+      "name": "Bucephalus XI",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Citron",
+      "brand": "Lulah"
+    },
+    {
+      "name": "Horse Sweat",
+      "brand": "TRIP TYCH"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 7,
+    "weak": 3,
+    "moderate": 8,
+    "longLasting": 6,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 21,
+    "moreFemale": 4,
+    "unisex": 6,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 16,
+    "overpriced": 1,
+    "fair": 4,
+    "goodQuality": 10,
+    "excellentQuality": 7,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 52.1739,
+    "summer": 13.0435,
+    "fall": 73.913,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 56.5217,
+    "night": 56.5217,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 10,
+    "moderate": 11,
+    "strong": 3,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "The good thing about this perfume is that last only 30 minutes."
+  ]
+}

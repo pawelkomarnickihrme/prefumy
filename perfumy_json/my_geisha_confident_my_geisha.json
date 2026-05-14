@@ -1,0 +1,217 @@
+{
+  "perfumeName": "Confident My Geisha",
+  "brand": "My Geisha",
+  "description": "Confident by My Geisha is a Woody fragrance for women and men. Confident was launched in 2021. Top notes are Saffron, Nutmeg, Tropical Fruit, Bergamot, Lavender and Magnolia; middle notes are Oud, Jasmine, Peony, Guava, Rose and Lily of the Valley; base notes are Patchouli, Virginia Cedar, Sandalwood, Musk and Cashmeran.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81830.jpg",
+  "rating": 3.63,
+  "ratingCount": 19,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Nutmeg",
+      "Tropical Fruit",
+      "Bergamot",
+      "Lavender",
+      "Magnolia"
+    ],
+    "heartNotes": [
+      "Oud",
+      "Jasmine",
+      "Peony",
+      "Guava",
+      "Rose",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Virginia Cedar",
+      "Sandalwood",
+      "Musk",
+      "Cashmeran"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Mataha Pêche Velours"
+    },
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Brown Girl Jane Carousel"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Mind Games Kingside"
+    },
+    {
+      "name": "Pineward Perfumes Mint Cocoa"
+    },
+    {
+      "name": "L'Atelier Parfum Tobacco Volute"
+    },
+    {
+      "name": "Imaginary Authors The Language Of Glaciers"
+    },
+    {
+      "name": "Serge Lutens Baptême du Feu"
+    },
+    {
+      "name": "Volaré Esta Oro"
+    },
+    {
+      "name": "Jessica Simpson Jessica Simpson (Signature)"
+    },
+    {
+      "name": "Maison Crivelli Oud Cadenza"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Invisible Power",
+      "brand": "My Geisha"
+    },
+    {
+      "name": "Morning in Grasse",
+      "brand": "My Geisha"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Fille en Aiguilles",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Invincible",
+      "brand": "My Geisha"
+    },
+    {
+      "name": "Foreplay",
+      "brand": "My Geisha"
+    },
+    {
+      "name": "Miss Dior Blooming Bouquet",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chanel No 5 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Emporio Armani Stronger With You Intensely",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Infinite Touch",
+      "brand": "My Geisha"
+    },
+    {
+      "name": "Hero Eau de Parfum",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Emporio Armani Stronger With You Amber",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Persian Dream",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Carnal Rose",
+      "brand": "My Geisha"
+    },
+    {
+      "name": "Le Male Elixir",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Splendida Patchouli Tentation",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Regio",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "4711 Acqua Colonia Blood Orange & Basil",
+      "brand": "4711"
+    },
+    {
+      "name": "Hindu Grass",
+      "brand": "Nasomatto"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Opulent Musk",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "The Most Wanted Parfum",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Zenobia",
+      "brand": "Tomavicci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 7,
+    "eternal": 4,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 3,
+    "unisex": 8,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 5,
+    "goodQuality": 7,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 63.6364,
+    "summer": 63.6364,
+    "fall": 90.9091,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 63.6364,
+    "night": 81.8182,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 8,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

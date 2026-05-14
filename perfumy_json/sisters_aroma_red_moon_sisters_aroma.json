@@ -1,0 +1,126 @@
+{
+  "perfumeName": "Red Moon Sister's Aroma",
+  "brand": "Sister's Aroma",
+  "description": "Red Moon by Sister's Aroma is a Woody Floral Musk fragrance for women and men. Red Moon was launched in 2023. Top notes are Mandarin Orange, Nutmeg, Cloves and Cumin; middle notes are Cedarwood, Lily of the Valley, Saffron and Violet; base notes are Amber, Musk and Moss. A provocative yet classic fragrance with notes of mandarin, musk, and moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91218.jpg",
+  "rating": 3.38,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Nutmeg",
+      "Cloves",
+      "Cumin"
+    ],
+    "heartNotes": [
+      "Cedarwood",
+      "Lily of the Valley",
+      "Saffron",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Victoria's Secret Midnight Magic"
+    },
+    {
+      "name": "Amouage Memoir Woman"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Maïssa Parfums Tobacco"
+    },
+    {
+      "name": "Lush Super Milk"
+    },
+    {
+      "name": "The Eyes Are Always There Abduction"
+    },
+    {
+      "name": "Maïssa Parfums Oud Sakura"
+    },
+    {
+      "name": "Afnan Highness White"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa 67"
+    },
+    {
+      "name": "Binaurale Supersolid"
+    },
+    {
+      "name": "The Merchant of Venice Queen of The Night"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Ganymede",
+      "brand": "Marc Antoine Barrois"
+    },
+    {
+      "name": "Bois Imperial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Encelade",
+      "brand": "Marc Antoine Barrois"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 5,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 5,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 25.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

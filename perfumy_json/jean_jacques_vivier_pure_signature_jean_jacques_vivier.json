@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Pure Signature Jean Jacques Vivier",
+  "brand": "Jean Jacques Vivier",
+  "description": "Pure Signature by Jean Jacques Vivier is a fragrance for women and men. Pure Signature was launched in 1988. Top notes are Lemon and Citruses; middle notes are Mint, Tarragon, Basil, Anise, Artemisia and Green Notes; base notes are Tonka Bean, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97869.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Mint",
+      "Tarragon",
+      "Basil",
+      "Anise",
+      "Artemisia",
+      "Green Notes"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Commodity Milk Orchid"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Fine'ry. Smoke & Leather"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Maison Martin Margiela Jazz Club"
+    },
+    {
+      "name": "Serge Lutens Vitriol d’œillet"
+    },
+    {
+      "name": "Plantes & Parfums Nuit d’Iris"
+    },
+    {
+      "name": "Matiere Premiere Radical Rose Extrait"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Bouquet | 27 Eau de Parfum"
+    },
+    {
+      "name": "Thomas de Monaco Ultima Storia"
+    },
+    {
+      "name": "Geo. F. Trumper Sandalwood Cologne"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

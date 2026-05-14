@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Nuit Sucrée Ylusia Parfums",
+  "brand": "Ylusia Parfums",
+  "description": "Nuit Sucrée by Ylusia Parfums is a Aromatic Spicy fragrance for women and men. This is a new fragrance. Nuit Sucrée was launched in 2024. The nose behind this fragrance is Manuel Alejandro. Top notes are Iris Pallida and Cinnamon; middle notes are Incense, Sugar Cane, Orris Root and Patchouli; base notes are Sandalwood, Ambergris, Vanilla, Heliotrope and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100949.jpg",
+  "rating": 4.67,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Iris Pallida",
+      "Cinnamon"
+    ],
+    "heartNotes": [
+      "Incense",
+      "Sugar Cane",
+      "Orris Root",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Ambergris",
+      "Vanilla",
+      "Heliotrope",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Azzaro Wanted"
+    },
+    {
+      "name": "Xerjoff Deified Tony Iommi Parfum"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Kerosene Broken Theories"
+    },
+    {
+      "name": "Akro Crush"
+    },
+    {
+      "name": "Khadlaj Perfumes Karus Blu Spice"
+    },
+    {
+      "name": "DEBAUCHERY DB01"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Davidoff Zino Davidoff"
+    },
+    {
+      "name": "Le Falconé Perfumes Risala For You"
+    },
+    {
+      "name": "Solinotes Vanille"
+    },
+    {
+      "name": "L'Artisan Parfumeur Tenebrae 26"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Rose d'Hiver",
+      "brand": "Ylusia Parfums"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 3,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 2,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 50.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 75.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 6,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

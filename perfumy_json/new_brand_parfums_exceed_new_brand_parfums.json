@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Exceed New Brand Parfums",
+  "brand": "New Brand Parfums",
+  "description": "Exceed by New Brand Parfums is a Aromatic Spicy fragrance for men. Exceed was launched in 2013. Top notes are Lavender and Bergamot; middle notes are Lily-of-the-Valley, Clove, Sandalwood and Nutmeg; base notes are Musk, Vetiver, Amber and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74010.jpg",
+  "rating": 3.86,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Clove",
+      "Sandalwood",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vetiver",
+      "Amber",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Hermès Elixir des Merveilles"
+    },
+    {
+      "name": "Parfums de Marly Castley"
+    },
+    {
+      "name": "Glossier You"
+    },
+    {
+      "name": "Diptyque L'Ombre dans l'Eau Solid Perfume"
+    },
+    {
+      "name": "Being Frenshe Palo Santo Sage Oil"
+    },
+    {
+      "name": "Initio Parfums Prives Can't Get Enough"
+    },
+    {
+      "name": "d'Annam Matcha Soft Serve"
+    },
+    {
+      "name": "Cerchi Nell’Acqua Risolatte"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Intense"
+    },
+    {
+      "name": "BDK Parfums Velvet Tonka"
+    },
+    {
+      "name": "Spiritica LYNCH aka smoked styrax"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Royal Oud Dello Yemen",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Magnolia Nera",
+      "brand": "Bottega Verde"
+    },
+    {
+      "name": "Toy Boy",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Evento Uomo",
+      "brand": "Roberto Capucci"
+    },
+    {
+      "name": "Délire Rouge",
+      "brand": "LPDO"
+    },
+    {
+      "name": "Fiore dell'Onda",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Persian Dream",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Mirra",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Patchouli",
+      "brand": "Reminiscence"
+    },
+    {
+      "name": "4711 Original Eau de Cologne",
+      "brand": "4711"
+    },
+    {
+      "name": "Charlie White",
+      "brand": "Revlon"
+    },
+    {
+      "name": "Lavanda Coldinava",
+      "brand": "Nicky Chini"
+    },
+    {
+      "name": "Aquamarina",
+      "brand": "Gandini 1896"
+    },
+    {
+      "name": "Charlie Blue",
+      "brand": "Revlon"
+    },
+    {
+      "name": "Rem",
+      "brand": "Reminiscence"
+    },
+    {
+      "name": "Gentleman (1974)",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Giorgio",
+      "brand": "Giorgio Beverly Hills"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Pino Silvestre Original",
+      "brand": "Pino Silvestre"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Red",
+      "brand": "Lacoste Fragrances"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 6,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 3,
+    "male": 2,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 83.3333,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 83.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

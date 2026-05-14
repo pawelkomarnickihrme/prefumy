@@ -1,0 +1,223 @@
+{
+  "perfumeName": "Shamrock Mine Perfume Lab",
+  "brand": "Mine Perfume Lab",
+  "description": "Shamrock by Mine Perfume Lab is a fragrance for women and men. Shamrock was launched in 2019. Top note is Citruses; middle notes are Honey, Whiskey and Jasmine; base notes are Vanilla and Sandalwood. \"Warm and enveloping, this fragrance becomes the emblem of mellifluous and liqueur scents. The notes of honey adorned by the whiskey give the perfume depth and body but, at the same time, make it caressing and sophisticated. To further articulate the olfactory pyramid, a base of sandalwood, musk and vanilla accompanied by the bitter-sweetness of top citrus fruits. A historical-geographical excursus towards the pristine lands of Ireland.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65969.jpg",
+  "rating": 4.02,
+  "ratingCount": 43,
+  "notes": {
+    "topNotes": [
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Honey",
+      "Whiskey",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent 6 place Saint Sulpice"
+    },
+    {
+      "name": "Jacques Bogart Furyo"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Heretic Parfum Poltergeist"
+    },
+    {
+      "name": "Diptyque Tam Dao Eau de Parfum"
+    },
+    {
+      "name": "Ard Al Zaafaran Oud 24 Hours"
+    },
+    {
+      "name": "Lattafa Perfumes Dynasty"
+    },
+    {
+      "name": "Etat Libre d'Orange Remarkable People"
+    },
+    {
+      "name": "Fine'ry. Without A Trace"
+    },
+    {
+      "name": "Meo Fusciuni Varanasi"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Xerjoff Lira"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Ani",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Vanilla Smoke",
+      "brand": "Mine Perfume Lab"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Vesevo",
+      "brand": "Mine Perfume Lab"
+    },
+    {
+      "name": "Narghile'",
+      "brand": "Mine Perfume Lab"
+    },
+    {
+      "name": "Acqua di Sale",
+      "brand": "Profumum Roma"
+    },
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Gris Charnel",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Arché",
+      "brand": "Mine Perfume Lab"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Apple Brandy on the Rocks",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Adam & Eve's Dress",
+      "brand": "Lorenzo Pazzaglia"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Layton",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Gris Charnel Extrait",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Bohemian Lime",
+      "brand": "Goldfield & Banks Australia"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "A Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Chocolat",
+      "brand": "Il Profvmo"
+    },
+    {
+      "name": "Queen by Queen Latifah",
+      "brand": "Queen Latifah"
+    },
+    {
+      "name": "Caveau des Innocents",
+      "brand": "Alkemia Perfumes"
+    },
+    {
+      "name": "Devotion",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 10,
+    "longLasting": 13,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 24,
+    "moreMale": 4,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 5,
+    "fair": 13,
+    "goodQuality": 10,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 92.0,
+    "spring": 36.0,
+    "summer": 12.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 68.0,
+    "night": 76.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 17,
+    "strong": 5,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Citrus and floral opening with boozy base Sweet dry down with jasmine notes Vanilla and spicy sandalwood in the background",
+    "EN. Discovering Mine Perfume Lab, an exclusive brand based in a small town near Naples, Italy, was an online adventure. Their unique approach to customer experience is commendable. The brand offers four different sets of samples, each accompanied by a 20% discount voucher. This innovative system essentially nullifies the cost of the set once you find your perfect scent. The simplicity of their packaging resonated with me. The minimalist design of the bottles and boxes, devoid of unnecessary frills, seemed to echo a silent pledge to nature conservation and recycling. It's a humble nod to our planet, a trait that I deeply appreciate. Upon receiving my order, I was pleased to find that the perfume had a long-lasting presence on my skin, a testament to the Italian craftsmanship. However, as I embarked on the olfactory journey, I found myself yearning for more complexity. The declared scent pyramid, which I had trusted to guide my purchase, seemed to fall short. The nuances were faint, almost elusive, leaving me with a scent that, while pleasant, did not quite meet my expectations for a perfume of this stature. IT. Scoprire Mine Perfume Lab, un marchio esclusivo con sede in un piccolo paese vicino a Napoli, Italia, è stata un'avventura online. Il loro approccio unico all'esperienza del cliente è lodevole. Il marchio offre quattro diversi set di campioni, ciascuno accompagnato da un buono sconto del 20%. Questo sistema innovativo annulla essenzialmente il costo del set una volta trovato il tuo profumo perfetto. La semplicità del loro imballaggio ha risuonato con me. Il design minimalista delle bottiglie e delle scatole, privo di fronzoli inutili, sembrava fare eco a un impegno silenzioso per la conservazione della natura e il riciclaggio. È un umile cenno al nostro pianeta, un tratto che apprezzo profondamente. Dopo aver ricevuto il mio ordine, sono stato lieto di scoprire che il profumo aveva una presenza di lunga durata sulla mia pelle, una testimonianza dell'artigianato italiano. Tuttavia, mentre mi imbarcavo nel viaggio olfattivo, mi sono ritrovato a desiderare una maggiore complessità. La piramide di profumo dichiarata, che avevo fiduciosamente guidato il mio acquisto, sembrava mancare. Le sfumature erano deboli, quasi elusive, lasciandomi con un profumo che, seppur piacevole, non soddisfaceva del tutto le mie aspettative per un profumo di questa statura.",
+    "One of my favourite citrus scents. Full-bodied, unique, great scent bubble and longevity (8+hrs skin, 72+hrs clothing..and counting). Upon first spray, it is a bright, realistic citrus mix, but with a good weight and solidity. Fresh and a bit green, with a touch of honey sweetness. No synthetic honey here (I'm thinking Ellis Brooklyn Bee, with its honey + rum), just a warm amber wildflower honey, hint of florals included. The honey note here smells like the texture of honey with a bit of the sugary crystalized bits. Realistic oily citrus, as if you had squeezed the peel. I'm not getting a straight or definitive lemon, lime, or orange--it feels like a blend. Perhaps including some variants like mandarin or meyer as well. I can't say much about the whiskey note, but this scent has never expressed as boozy on my skin. If I had to say, perhaps it lends some wet and warm wood whispers, alongside the sandalwood and vanilla. Or perhaps it sits alongside and tempers the top notes of the honey, bringing it a step deeper. Something with the jasmine and honey combo brings a tiny bit of an animalic hint to this. Not on every wear, and only if I'm paying closer attention. I wonder how this composition would have done if it were taken into a sexier direction. 5+ hours into the drydown, I get either one of two variations. 1) Beautiful musk, reminiscent of Narciso; 2) play-doh with a touch of musk. I haven't exactly pinpointed what factors determine the trajectory. Cold is my best guess, with colder weather (subzero) bringing out the musk. Another one of this house's compositions, Narghile, has a similar effect with the drydown base (with musk being prominent more often). There is definitely a solid backbone to this and the composition feels very full (hits all layers of smell at once at times). It's not something I can wear everyday or very easily, but I wish I could. Works really well on my fiance too (very unisex!). Though we oddly have similar skin chemistry, the citrus stands out more and projects on him massively (fills his studio when he wears it). This scent feels confident, calm, satisfied, but open. If it were flirting with you, which it could, it would be fun in earnest, with palpable consequence.",
+    "This is a gorgeous and unique \"green-amber\" scent! The blend is seamless and great quality- I was surprised to see that no green notes are listed given its name and opening, but maybe that's just a testament to the quality of the craft. I was a little disappointed with the dry-down as the \"greener\" aspects do fade and you're mostly left with the vanilla after around 3 hours. I wish it read green all the way down to the base! That being said, it's a gorgeous niche blend with decent performance and I'm yet to come across anything of this quality that smells similar. 8/10, would be higher if the \"green\" opening translated after a few hours.",
+    "This is a gorgeous and unique \"green-amber\" scent! The blend is seamless and great quality- I was surprised to see that no green notes are listed given its name and opening, but maybe that's just a testament to the quality of the craft. I was a little disappointed with the dry-down as the \"greener\" aspects do fade and you're mostly left with the vanilla after around 3 hours. I wish it read green all the way down to the base! That being said, it's a gorgeous niche blend with decent performance and I'm yet to come across anything of this quality that smells similar. 8/10, would be higher if the \"green\" opening translated after a few hours.",
+    "Citrus and floral opening with boozy base Sweet dry down with jasmine notes Vanilla and spicy sandalwood in the background",
+    "One of my favourite citrus scents. Full-bodied, unique, great scent bubble and longevity (8+hrs skin, 72+hrs clothing..and counting). Upon first spray, it is a bright, realistic citrus mix, but with a good weight and solidity. Fresh and a bit green, with a touch of honey sweetness. No synthetic honey here (I'm thinking Ellis Brooklyn Bee, with its honey + rum), just a warm amber wildflower honey, hint of florals included. The honey note here smells like the texture of honey with a bit of the sugary crystalized bits. Realistic oily citrus, as if you had squeezed the peel. I'm not getting a straight or definitive lemon, lime, or orange--it feels like a blend. Perhaps including some variants like mandarin or meyer as well. I can't say much about the whiskey note, but this scent has never expressed as boozy on my skin. If I had to say, perhaps it lends some wet and warm wood whispers, alongside the sandalwood and vanilla. Or perhaps it sits alongside and tempers the top notes of the honey, bringing it a step deeper. Something with the jasmine and honey combo brings a tiny bit of an animalic hint to this. Not on every wear, and only if I'm paying closer attention. I wonder how this composition would have done if it were taken into a sexier direction. 5+ hours into the drydown, I get either one of two variations. 1) Beautiful musk, reminiscent of Narciso; 2) play-doh with a touch of musk. I haven't exactly pinpointed what factors determine the trajectory. Cold is my best guess, with colder weather (subzero) bringing out the musk. Another one of this house's compositions, Narghile, has a similar effect with the drydown base (with musk being prominent more often). There is definitely a solid backbone to this and the composition feels very full (hits all layers of smell at once at times). It's not something I can wear everyday or very easily, but I wish I could. Works really well on my fiance too (very unisex!). Though we oddly have similar skin chemistry, the citrus stands out more and projects on him massively (fills his studio when he wears it). This scent feels confident, calm, satisfied, but open. If it were flirting with you, which it could, it would be fun in earnest, with palpable consequence.",
+    "EN. Discovering Mine Perfume Lab, an exclusive brand based in a small town near Naples, Italy, was an online adventure. Their unique approach to customer experience is commendable. The brand offers four different sets of samples, each accompanied by a 20% discount voucher. This innovative system essentially nullifies the cost of the set once you find your perfect scent. The simplicity of their packaging resonated with me. The minimalist design of the bottles and boxes, devoid of unnecessary frills, seemed to echo a silent pledge to nature conservation and recycling. It's a humble nod to our planet, a trait that I deeply appreciate. Upon receiving my order, I was pleased to find that the perfume had a long-lasting presence on my skin, a testament to the Italian craftsmanship. However, as I embarked on the olfactory journey, I found myself yearning for more complexity. The declared scent pyramid, which I had trusted to guide my purchase, seemed to fall short. The nuances were faint, almost elusive, leaving me with a scent that, while pleasant, did not quite meet my expectations for a perfume of this stature. IT. Scoprire Mine Perfume Lab, un marchio esclusivo con sede in un piccolo paese vicino a Napoli, Italia, è stata un'avventura online. Il loro approccio unico all'esperienza del cliente è lodevole. Il marchio offre quattro diversi set di campioni, ciascuno accompagnato da un buono sconto del 20%. Questo sistema innovativo annulla essenzialmente il costo del set una volta trovato il tuo profumo perfetto. La semplicità del loro imballaggio ha risuonato con me. Il design minimalista delle bottiglie e delle scatole, privo di fronzoli inutili, sembrava fare eco a un impegno silenzioso per la conservazione della natura e il riciclaggio. È un umile cenno al nostro pianeta, un tratto che apprezzo profondamente. Dopo aver ricevuto il mio ordine, sono stato lieto di scoprire che il profumo aveva una presenza di lunga durata sulla mia pelle, una testimonianza dell'artigianato italiano. Tuttavia, mentre mi imbarcavo nel viaggio olfattivo, mi sono ritrovato a desiderare una maggiore complessità. La piramide di profumo dichiarata, che avevo fiduciosamente guidato il mio acquisto, sembrava mancare. Le sfumature erano deboli, quasi elusive, lasciandomi con un profumo che, seppur piacevole, non soddisfaceva del tutto le mie aspettative per un profumo di questa statura."
+  ]
+}

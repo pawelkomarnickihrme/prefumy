@@ -1,0 +1,208 @@
+{
+  "perfumeName": "Waterfall Orientica",
+  "brand": "Orientica",
+  "description": "Waterfall by Orientica is a Aromatic Aquatic fragrance for women and men. Waterfall was launched in 2018. Top notes are Bergamot, Water Notes, Clary Sage and Green Apple; middle notes are Lavender, Nutmeg, Orange Blossom and Geranium; base notes are Cedar, Ambergris, Musk and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55938.jpg",
+  "rating": 3.67,
+  "ratingCount": 21,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Water Notes",
+      "Clary Sage",
+      "Green Apple"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Nutmeg",
+      "Orange Blossom",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Ambergris",
+      "Musk",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Louis Vuitton Matière Noire"
+    },
+    {
+      "name": "Zara Ancestral Papyrus"
+    },
+    {
+      "name": "Etat Libre d'Orange Tilda Swinton Like This"
+    },
+    {
+      "name": "Arabiyat Prestige Mahd Al Dhahab"
+    },
+    {
+      "name": "Kenzo Flower by Kenzo"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Initio Parfums Prives Blessed Baraka"
+    },
+    {
+      "name": "Juliette Has A Gun Musc Invisible"
+    },
+    {
+      "name": "Mancera Cedrat Boise"
+    },
+    {
+      "name": "Ralph Lauren Polo Blue"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Kenzo Homme Eau de Toilette Intense",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Qaa'ed",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Sauvage Eau de Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Hayaati Gold Elixir",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Tobacco Leaf",
+      "brand": "Just Jack"
+    },
+    {
+      "name": "Sunrise On The Red Sand Dunes",
+      "brand": "Zara"
+    },
+    {
+      "name": "Théorème Homme",
+      "brand": "Rue Broca"
+    },
+    {
+      "name": "Ana Abiyedh Rouge",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Legesi Homme",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Carlisle",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Dolce Amalfi",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Safran Colognise",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Instant Crush",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Greenley",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Tonka Cola",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Majd Al Sultan",
+      "brand": "Asdaaf"
+    },
+    {
+      "name": "Bade'e Al Oud Oud for Glory",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Qaa'ed Al Shabaab",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Kenzo Jungle Homme",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Green Lover",
+      "brand": "Lolita Lempicka"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Dynamit for Her",
+      "brand": "Rammstein"
+    },
+    {
+      "name": "Oceania Parfum",
+      "brand": "Roja Dove"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 6,
+    "longLasting": 11,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 5,
+    "male": 7,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 5,
+    "excellentQuality": 11,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 38.4615,
+    "spring": 76.9231,
+    "summer": 76.9231,
+    "fall": 30.7692,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 30.7692,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 15,
+    "strong": 6,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

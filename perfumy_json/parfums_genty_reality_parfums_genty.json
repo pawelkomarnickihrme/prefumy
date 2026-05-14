@@ -1,0 +1,127 @@
+{
+  "perfumeName": "Reality Parfums Genty",
+  "brand": "Parfums Genty",
+  "description": "Reality by Parfums Genty is a Woody Aromatic fragrance for men. Top notes are Sea water, Blood Orange and Aldehydes; middle notes are Cedar, Pepper and Neroli; base notes are Amber, Vetiver, Musk, Vanilla and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24057.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Sea water",
+      "Blood Orange",
+      "Aldehydes"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "Pepper",
+      "Neroli"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vetiver",
+      "Musk",
+      "Vanilla",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Cra-yon The Dusk Daze"
+    },
+    {
+      "name": "Parfums de Marly Galloway"
+    },
+    {
+      "name": "Lush Cardamom Coffee"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Lush Lust"
+    },
+    {
+      "name": "Day Three Midnight Raspberry"
+    },
+    {
+      "name": "JAFRA Meet Me In Dubai"
+    },
+    {
+      "name": "Rayhaan Tiger"
+    },
+    {
+      "name": "Merit Retrospect"
+    },
+    {
+      "name": "Burberry My Burberry Blush"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Armaf Club de Nuit Precieux I"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Karma",
+      "brand": "Lush"
+    },
+    {
+      "name": "Le Parfum",
+      "brand": "Elie Saab"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Jeux de Peau",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Givenchy Play Eau de Toilette",
+      "brand": "Givenchy"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

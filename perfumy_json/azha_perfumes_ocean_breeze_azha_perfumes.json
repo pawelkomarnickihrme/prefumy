@@ -1,0 +1,246 @@
+{
+  "perfumeName": "Ocean Breeze Azha Perfumes",
+  "brand": "Azha Perfumes",
+  "description": "Ocean Breeze by Azha Perfumes is a Citrus Aromatic fragrance for men. Top notes are Lemon and Mandarin; middle note is Lavender; base notes are Musk and Cedarwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99989.jpg",
+  "rating": 4.12,
+  "ratingCount": 25,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Mandarin"
+    ],
+    "heartNotes": [
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedarwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Dior Addict Eau de Parfum (2014)"
+    },
+    {
+      "name": "Lattafa Perfumes Ana Abiyedh Rouge"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Orto Parisi Cuoium"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Florence by Mills Wildy Me"
+    },
+    {
+      "name": "Glossier You"
+    },
+    {
+      "name": "TUMI Utopia"
+    },
+    {
+      "name": "Boucheron Iris de Syracuse"
+    },
+    {
+      "name": "Lattafa Perfumes Qaed Al Fursan Untamed"
+    },
+    {
+      "name": "Aaron Terence Hughes Electric Fever"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "9pm",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Hawas Ice",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Khamrah Qahwa",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Touch for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Starwalker",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Hawas for Him",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Amber Oud Aqua Dubai",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Nitro Elixir",
+      "brand": "Dumont"
+    },
+    {
+      "name": "Hawas Fire",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Spicebomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Odyssey Homme",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Détour Noir",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Maahir Legacy",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Lalique Pour Homme",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Acqua di Gio Profondo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Liam Blue Shine",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Jorge di Profondo",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Polo Blue",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "3600 Red for Men",
+      "brand": "Perry Ellis"
+    },
+    {
+      "name": "Jake",
+      "brand": "Hollister"
+    },
+    {
+      "name": "Playboy Malibu",
+      "brand": "Playboy"
+    },
+    {
+      "name": "Tres Nuit Lyric",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Suqraat",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Aromatic Watermelon",
+      "brand": "Dossier"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 14,
+    "longLasting": 5,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 6,
+    "moreMale": 13,
+    "male": 6,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 7,
+    "excellentQuality": 14,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 56.5217,
+    "summer": 100.0,
+    "fall": 13.0435,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 86.9565,
+    "night": 17.3913,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 14,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "w gym frag",
+    "best gym fragrance",
+    "A very nice citrus/musk/aquatic type perfume. Performance moderate. Inexpensive and quite pleasant. Nice silage.",
+    "A blind buy that I got mostly to see how is the quality of this fairly new middle eastern brand, Azha. I really like aquatic citrus fragrances. I don't expect strong sillage, or a long lasting performance out of them, especially if they are cheap. But what I really want, is a good, clean and bright overall feel. Unfortunately, many clone brand citrus scents I have tried, have had a pungent and sharp smelling off notes, that has made them unpleasant to wear. So how is Azha's Ocean Breeze? It has those quite expected downsides a cheap citrus fragrance often has. It has quite weak performance and it's sillage is intimate. But what is important, it actually does smell good. There are no unpleasant off notes, that I have encountered with some other Arabian brand's fragrances of this type. With Ocean Breeze, you don't have to wear it 30 minutes to some stingy off smell to evaporate. You don't have to feel bad even when you stick your nose to the scent, to notice some pungent, almost rotten under notes in the fragrance. Ocean Breeze does it's core job well. It an easy to wear, pleasant citrus scent. Price is low, presentation is actually quite nice, it smells all in all good, despite of not having too good of a performance. Yes. I like this one. Encourages me to give other scents from this brand a try. It's not a world beater, but in that around 20€ price range, this is one of the better ones I have tried.",
+    "Right out the box, really nice and fresh summer scent. The mandarin and citrus giving a beautiful citrus but fruity refreshing smell and feel of being by the sea. Only problem is the performance. Lasts like 30 min and for it to project u have to do like 20 sprays. Scent: 9/10 Performance: 4 Would I buy again? Hell no. Bought for $24 CAD so it is a cheapie.",
+    "Ocean Breeze is the name and the name fits. Very nice, basic marine scent for men for the summertime or any season, when you need something lighter and office friendly. Doesn't look or smell cheap, but the price is low. Heavy bottle with a magnetic cap. PS. thank you for correcting the name of the fragrance!",
+    "I bought this fragrance on notino for €15 100ml and wore it during the summer. Imma be honest out of my 25 fragrances I've never gotten this much compliments wearing a fragrance. The weird thing is I can wear stronger fragrances that smell good and get no compliments but immediately when I spray azha perfumes odeon breeze BAM! wow are you wearing a perfume you smell so nice what is it😈. Anyways I was around women all summer so this is definitely complement worthy , even my older cousins were asking about it ect . Lastly the opening is very very citrusy like very pungentn then around 3 minutes later the citruses calm down and it's a buetiful mix between citrus musk and sea salt it has a really good smoothness that gives it a kinda creamy smell not in a sweet way but just like nice smelling non sweet non shower gel creaminess it's really hard to explain. In total for the price,compliments and just deviousness this is definitely getting a solid 8.25. Already used over 50ml in just 3 months last summer. Last few months I been letting it take a break and pulled out the sexy warm fragrances but this is definitely a solid blind buy and a good gift with a freshness that's not overused e.i those shower gel freshies Solid good cheap and long lasting freshie with crazy compliments",
+    "Fresh and sweet marine scent. It reminds me of the original scent of Gillette shaving foam. Smells nice but nothing special.",
+    "\"If you can imagine a deodorant vibe fregrance this si it.\" For this price it's a pleasant, fresh soapy cent, and the unique magnetic cap ads a luxurious feel to it. The downside is, I can't smell any of that citrusy opening, the soapy deodorant smell takes all the credit. The longevity and the projection is really cheap.",
+    "The name is Ocean Breeze. It smells good, but nothing unique or a specific character. A nice summer fragrance. A good buy for less than $20. Longevity is mediocre.",
+    "Wrong name - there is Ocean Breeze on the picture, not Dark Knight.",
+    "A blind buy that I got mostly to see how is the quality of this fairly new middle eastern brand, Azha. I really like aquatic citrus fragrances. I don't expect strong sillage, or a long lasting performance out of them, especially if they are cheap. But what I really want, is a good, clean and bright overall feel. Unfortunately, many clone brand citrus scents I have tried, have had a pungent and sharp smelling off notes, that has made them unpleasant to wear. So how is Azha's Ocean Breeze? It has those quite expected downsides a cheap citrus fragrance often has. It has quite weak performance and it's sillage is intimate. But what is important, it actually does smell good. There are no unpleasant off notes, that I have encountered with some other Arabian brand's fragrances of this type. With Ocean Breeze, you don't have to wear it 30 minutes to some stingy off smell to evaporate. You don't have to feel bad even when you stick your nose to the scent, to notice some pungent, almost rotten under notes in the fragrance. Ocean Breeze does it's core job well. It an easy to wear, pleasant citrus scent. Price is low, presentation is actually quite nice, it smells all in all good, despite of not having too good of a performance. Yes. I like this one. Encourages me to give other scents from this brand a try. It's not a world beater, but in that around 20€ price range, this is one of the better ones I have tried.",
+    "Fresh and sweet marine scent. It reminds me of the original scent of Gillette shaving foam. Smells nice but nothing special.",
+    "I bought this fragrance on notino for €15 100ml and wore it during the summer. Imma be honest out of my 25 fragrances I've never gotten this much compliments wearing a fragrance. The weird thing is I can wear stronger fragrances that smell good and get no compliments but immediately when I spray azha perfumes odeon breeze BAM! wow are you wearing a perfume you smell so nice what is it😈. Anyways I was around women all summer so this is definitely complement worthy , even my older cousins were asking about it ect . Lastly the opening is very very citrusy like very pungentn then around 3 minutes later the citruses calm down and it's a buetiful mix between citrus musk and sea salt it has a really good smoothness that gives it a kinda creamy smell not in a sweet way but just like nice smelling non sweet non shower gel creaminess it's really hard to explain. In total for the price,compliments and just deviousness this is definitely getting a solid 8.25. Already used over 50ml in just 3 months last summer. Last few months I been letting it take a break and pulled out the sexy warm fragrances but this is definitely a solid blind buy and a good gift with a freshness that's not overused e.i those shower gel freshies Solid good cheap and long lasting freshie with crazy compliments",
+    "Right out the box, really nice and fresh summer scent. The mandarin and citrus giving a beautiful citrus but fruity refreshing smell and feel of being by the sea. Only problem is the performance. Lasts like 30 min and for it to project u have to do like 20 sprays. Scent: 9/10 Performance: 4 Would I buy again? Hell no. Bought for $24 CAD so it is a cheapie.",
+    "A very nice citrus/musk/aquatic type perfume. Performance moderate. Inexpensive and quite pleasant. Nice silage."
+  ]
+}

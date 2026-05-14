@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Phoenix Magic Espirito Bird",
+  "brand": "Espirito Bird",
+  "description": "Phoenix Magic by Espirito Bird is a Oriental Spicy fragrance for women and men. Phoenix Magic was launched in 2024. Top notes are Grapefruit, Bergamot, Lavender and Green Notes; middle notes are Cinnamon, Spices, Leather and Rose; base notes are Sandal, Leather and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94924.jpg",
+  "rating": 2.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Bergamot",
+      "Lavender",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Spices",
+      "Leather",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Sandal",
+      "Leather",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "OUAI Melrose Place"
+    },
+    {
+      "name": "Kayali Fragrances Vanilla Candy Rock Sugar | 42"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Lush Super Milk"
+    },
+    {
+      "name": "Fugazzi Sugardaddy"
+    },
+    {
+      "name": "Rasasi Maa Arwaak"
+    },
+    {
+      "name": "Ataraxia Perfumery Spinal Fluid"
+    },
+    {
+      "name": "Les Liquides Imaginaires Beaute du Diable"
+    },
+    {
+      "name": "Dior Hypnotic Poison"
+    },
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Being Frenshe Cashmere Vanilla Oil"
+    },
+    {
+      "name": "Armaf Club de Nuit Bling"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

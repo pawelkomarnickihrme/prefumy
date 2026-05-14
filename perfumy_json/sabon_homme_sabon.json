@@ -1,0 +1,103 @@
+{
+  "perfumeName": "Homme Sabon",
+  "brand": "Sabon",
+  "description": "Homme by Sabon is a Woody Aquatic fragrance for men. Top notes are Citruses and Pepper; middle note is Water Lily; base note is Virginia Cedar. Homme is an elegant refreshing fragrance, suitable for both day and evening occasions. Top notes: citrus and pepper. Notes: water lily. Base: cedar. The fragrance is available as EDT.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.10761.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Citruses",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Water Lily"
+    ],
+    "baseNotes": [
+      "Virginia Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Amouage Honour 43 Woman"
+    },
+    {
+      "name": "Lattafa Perfumes Tharwah Gold"
+    },
+    {
+      "name": "Ulta Beauty Vanilla Velour"
+    },
+    {
+      "name": "Maison Alhambra Luminous Vivid"
+    },
+    {
+      "name": "Dior Sauvage Eau de Parfum"
+    },
+    {
+      "name": "Versace Versace Pour Homme Dylan Blue"
+    },
+    {
+      "name": "Armaf Odyssey Mandarin Sky Elixir"
+    },
+    {
+      "name": "Miu Miu Miu Miu L’Eau Bleue"
+    },
+    {
+      "name": "Yves de Sistelle Ivanhoe"
+    },
+    {
+      "name": "Asdaaf Ameerat Al Arab Prive Rose"
+    },
+    {
+      "name": "Jessica McClintock Jess"
+    },
+    {
+      "name": "Kayali Fragrances Yum Pistachio Gelato | 33"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

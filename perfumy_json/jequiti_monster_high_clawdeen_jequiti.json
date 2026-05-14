@@ -1,0 +1,143 @@
+{
+  "perfumeName": "Monster High Clawdeen Jequiti",
+  "brand": "Jequiti",
+  "description": "Monster High Clawdeen by Jequiti is a Floral Fruity fragrance for women. Monster High Clawdeen was launched in 2015. Top notes are Apple Blossom, Pear and Watery Notes; middle notes are Plum and Cassis; base notes are Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36183.jpg",
+  "rating": 4.22,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Apple Blossom",
+      "Pear",
+      "Watery Notes"
+    ],
+    "heartNotes": [
+      "Plum",
+      "Cassis"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Cuir Intense"
+    },
+    {
+      "name": "Xerjoff Deified Tony Iommi Parfum"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Montana Montana Black Edition"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Creed Delphinus"
+    },
+    {
+      "name": "Guerlain Insolence Eau de Parfum"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Amber Infusion"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Egeo Dolce",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Monster High Draculaura",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Monster Cleo de Nile",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Patricia Abravanel",
+      "brand": "Jequiti"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Nina Fantasy",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Spectral Doorway",
+      "brand": "DS Durga"
+    },
+    {
+      "name": "Pompoos With Love for Men",
+      "brand": "Harald Gloockler"
+    },
+    {
+      "name": "Neroli Essence VI",
+      "brand": "Samam"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 75.0,
+    "fall": 25.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

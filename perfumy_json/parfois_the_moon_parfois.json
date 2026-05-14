@@ -1,0 +1,100 @@
+{
+  "perfumeName": "The Moon Parfois",
+  "brand": "Parfois",
+  "description": "The Moon by Parfois is a Woody fragrance for women. This is a new fragrance. The Moon was launched in 2024. Top notes are Ylang Ylang, Bergamot and Grapefruit; middle notes are Tobacco, Jasmine and Patchouli; base notes are Incense, Vanilla and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101398.jpg",
+  "rating": 2.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Ylang Ylang",
+      "Bergamot",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Tobacco",
+      "Jasmine",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Incense",
+      "Vanilla",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "WIDIAN Yasat"
+    },
+    {
+      "name": "Jo Malone London Cypress & Grapevine Cologne Intense"
+    },
+    {
+      "name": "Phlur Coconut Skin"
+    },
+    {
+      "name": "Guerlain Tobacco Honey"
+    },
+    {
+      "name": "Orto Parisi Megamare"
+    },
+    {
+      "name": "Phlur Vanilla Skin"
+    },
+    {
+      "name": "O Boticário Zaad"
+    },
+    {
+      "name": "Phlur Caramel Skin"
+    },
+    {
+      "name": "City Rhythm Miami Tropical Confessions"
+    },
+    {
+      "name": "Omanluxury Royal Incense"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

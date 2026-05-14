@@ -1,0 +1,188 @@
+{
+  "perfumeName": "Bolero Avon",
+  "brand": "Avon",
+  "description": "Bolero by Avon is a fragrance for women. Bolero was launched in 1934.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39953.jpg",
+  "rating": 4.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "AvonPur Blanca"
+    },
+    {
+      "name": "AvonToday"
+    },
+    {
+      "name": "AvonFar Away"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Arancia Rossa",
+      "brand": "Laboratorio Olfattivo"
+    },
+    {
+      "name": "Shalimar Millésime Vanilla Planifolia",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Le Grand Jeu",
+      "brand": "Voyages Imaginaires"
+    },
+    {
+      "name": "Amor Amor Sunshine",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Khamrah Qahwa",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Van Py Rhum",
+      "brand": "Lorenzo Pazzaglia"
+    },
+    {
+      "name": "La Nuit Trésor Intense",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Cognac Cafe",
+      "brand": "Galleria Parfums"
+    },
+    {
+      "name": "Boss The Scent Private Accord for Her",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Gloria",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Sui Dreams",
+      "brand": "Anna Sui"
+    },
+    {
+      "name": "Viva la Juicy",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Jour de Casbah",
+      "brand": "Avon"
+    },
+    {
+      "name": "Vanille",
+      "brand": "Outremer"
+    },
+    {
+      "name": "Vanilla Diorama",
+      "brand": "Dior"
+    },
+    {
+      "name": "Supreme Vanilla",
+      "brand": "Zara"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Vanille",
+      "brand": "Solinotes"
+    },
+    {
+      "name": "Sunset Hour",
+      "brand": "Goldfield & Banks Australia"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "J ai Ose",
+      "brand": "Parfums J ai Ose"
+    },
+    {
+      "name": "Bolero",
+      "brand": "Mutis Nueva Granada"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 4,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

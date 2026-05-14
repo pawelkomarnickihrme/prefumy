@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Anytime CIEL Parfum",
+  "brand": "CIEL Parfum",
+  "description": "Anytime by CIEL Parfum is a Floral Fruity fragrance for women. Anytime was launched in 2020. Top notes are Lemon, Orange, Peach and Strawberry; middle notes are Red Berries, White Flowers and Violet; base notes are Sweet Notes and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64149.jpg",
+  "rating": 3.88,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Orange",
+      "Peach",
+      "Strawberry"
+    ],
+    "heartNotes": [
+      "Red Berries",
+      "White Flowers",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Sweet Notes",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Body Fantasies Vanilla"
+    },
+    {
+      "name": "Rabanne Million Gold Elixir"
+    },
+    {
+      "name": "Zoologist Perfumes Tyrannosaurus Rex"
+    },
+    {
+      "name": "Omanluxury Caden"
+    },
+    {
+      "name": "Calvin Klein CK One"
+    },
+    {
+      "name": "Davidoff Davidoff Cool Water Women Ice Fresh"
+    },
+    {
+      "name": "Versace Versace Woman"
+    },
+    {
+      "name": "Amouage Outlands"
+    },
+    {
+      "name": "Versace Red Jeans"
+    },
+    {
+      "name": "Anatoline Sardis"
+    },
+    {
+      "name": "Dior Oud Ispahan"
+    },
+    {
+      "name": "Imaginary Authors Bull's Blood 2nd Edition"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "In Love",
+      "brand": "CIEL Parfum"
+    },
+    {
+      "name": "Insight",
+      "brand": "CIEL Parfum"
+    },
+    {
+      "name": "One More",
+      "brand": "CIEL Parfum"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

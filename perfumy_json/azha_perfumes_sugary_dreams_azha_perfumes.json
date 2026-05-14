@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Sugary Dreams Azha Perfumes",
+  "brand": "Azha Perfumes",
+  "description": "Sugary Dreams by Azha Perfumes is a fragrance for women. Top notes are Syrup, Chocolate and Toffee; middle notes are Cinnamon, Orris and Tonka Bean; base notes are Sandalwood, Vanilla, Praline and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100000.jpg",
+  "rating": 3.67,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Syrup",
+      "Chocolate",
+      "Toffee"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Orris",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vanilla",
+      "Praline",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Swiss Arabian Bakhoor Al Arais"
+    },
+    {
+      "name": "Elizabeth and James Nirvana Black"
+    },
+    {
+      "name": "Strangers Parfumerie Oliver"
+    },
+    {
+      "name": "Clive Christian Cosmos Flower"
+    },
+    {
+      "name": "Geoffrey Beene Grey Flannel"
+    },
+    {
+      "name": "Prada Luna Rossa Black"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Armaf Blue Sky"
+    },
+    {
+      "name": "Memo Paris Sintra"
+    },
+    {
+      "name": "Hind Al Oud Emarati Musk"
+    },
+    {
+      "name": "Amouage Love Tuberose"
+    },
+    {
+      "name": "Boadicea the Victorious Blue Sapphire"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eclaire",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Angham",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Cream Velvet",
+      "brand": "Khadlaj Perfumes"
+    },
+    {
+      "name": "Khair Confection",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Victoria",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Mayar Cherry Intense",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Teriaq Intense",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Taskeen Lactéa Divina",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Musamam White Intense",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Bade'e Al Oud Sublime",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Nebras",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Khamrah Qahwa",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Choco Musk Eau de Parfum",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Khair Pistachio",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Marshmallow Blush",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Marshmallows",
+      "brand": "Ellis Brooklyn"
+    },
+    {
+      "name": "Coconut Lagoon",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "The Kingdom For Women",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Riqqa",
+      "brand": "Ard Al Zaafaran"
+    },
+    {
+      "name": "Angels Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Artisan Ethnique",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "December Vanilla",
+      "brand": "PARIS CORNER"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 6,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 60.0,
+    "summer": 20.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

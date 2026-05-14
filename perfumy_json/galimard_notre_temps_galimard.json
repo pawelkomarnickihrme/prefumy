@@ -1,0 +1,207 @@
+{
+  "perfumeName": "Notre Temps Galimard",
+  "brand": "Galimard",
+  "description": "Notre Temps by Galimard is a Floral Woody Musk fragrance for women. Top notes are Bergamot and Orange; middle notes are Ylang-Ylang, Jasmine and Rose; base notes are Precious Woods and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22752.jpg",
+  "rating": 4.2,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Precious Woods",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Snif Hot Cakes"
+    },
+    {
+      "name": "Initio Parfums Prives Paragon"
+    },
+    {
+      "name": "Initio Parfums Prives Side Effect"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Foresta Magica"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Lalique Amethyst"
+    },
+    {
+      "name": "Omanluxury Mariya"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Dark Leather"
+    },
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Printemps Japonais",
+      "brand": "Galimard"
+    },
+    {
+      "name": "Chamade",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "J'ai Osé",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Les Exclusifs de Chanel Beige",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Chanel No 19 Poudre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mitsouko Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Paloma Picasso",
+      "brand": "Paloma Picasso"
+    },
+    {
+      "name": "Chloé Innocence",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Enchanted Forest",
+      "brand": "The Vagabond Prince"
+    },
+    {
+      "name": "Soleil de Jeddah",
+      "brand": "Stéphane Humbert Lucas 777"
+    },
+    {
+      "name": "Mitsouko Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "White Linen",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Mahora",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "K de Krizia",
+      "brand": "Krizia"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "L Air du Temps",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Mitsouko Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Chanel No 5 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Une Fleur de Cassie",
+      "brand": "Frederic Malle"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

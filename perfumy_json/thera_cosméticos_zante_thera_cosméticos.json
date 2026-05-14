@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Zante Thera Cosméticos",
+  "brand": "Thera Cosméticos",
+  "description": "Zante by Thera Cosméticos is a Woody Aromatic fragrance for men. Zante was launched in 2012. The nose behind this fragrance is Mário Torri Neto. Top notes are Bergamot, Lemon, Green Apple, Lime and Fennel; middle notes are Juniper, Cardamom, Cumin and Coriander; base notes are Cedar, Patchouli, Sandalowood, Vetiver and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56885.jpg",
+  "rating": 3.29,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Green Apple",
+      "Lime",
+      "Fennel"
+    ],
+    "heartNotes": [
+      "Juniper",
+      "Cardamom",
+      "Cumin",
+      "Coriander"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli",
+      "Sandalowood",
+      "Vetiver",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jessica Simpson Fancy Nights"
+    },
+    {
+      "name": "Dame Perfumery Pineapple Musk"
+    },
+    {
+      "name": "Xerjoff Yacht Club de Monaco"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Clive Christian Town & Country"
+    },
+    {
+      "name": "Miller Harris La Feuille"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Nasomatto Duro"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Vetyver"
+    },
+    {
+      "name": "Xerjoff Torino25"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "UDV",
+      "brand": "Ulric de Varens"
+    },
+    {
+      "name": "Sikinos",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Club 6 Voyage",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Biografia Assinatura",
+      "brand": "Natura"
+    },
+    {
+      "name": "Mônaco",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Harã",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Egeo Bomb For Him Caramel",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Biografia Inspire",
+      "brand": "Natura"
+    },
+    {
+      "name": "Silver Black",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Homem Sagaz",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Cor.Agio",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Khabul",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Eros",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Origine Un",
+      "brand": "In The Box"
+    },
+    {
+      "name": "Kaiak Ultra Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Vodka Brasil Yellow",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Vodka Extreme",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Allure Homme Sport Eau Extreme",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Cuba Gold",
+      "brand": "Cuba Paris"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Silver Black",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Infalivel Pour Homme",
+      "brand": "Primacial"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 4,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 80.0,
+    "summer": 20.0,
+    "fall": 80.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 4,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

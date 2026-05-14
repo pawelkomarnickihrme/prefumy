@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Leon Florence",
+  "brand": "Florence",
+  "description": "Leon by Florence is a Oriental Floral fragrance for women and men. Top notes are Blood Orange, Mandarin Orange and Pear; middle notes are Orange Blossom, Jasmine Sambac, Gardenia, Peach and Honey; base notes are Patchouli, Beeswax, Caramel and Licorice.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.59520.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Blood Orange",
+      "Mandarin Orange",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Jasmine Sambac",
+      "Gardenia",
+      "Peach",
+      "Honey"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Beeswax",
+      "Caramel",
+      "Licorice"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Carolina Herrera Very Good Girl"
+    },
+    {
+      "name": "Alghabra Parfums Neva Winged Lions"
+    },
+    {
+      "name": "Zara Vanilla Collection 02: Unique, Hypnotic, Seductive"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Mancera Amore Caffè"
+    },
+    {
+      "name": "Zimaya Sharaf Divine"
+    },
+    {
+      "name": "Clue Perfumery Dandelion Butter"
+    },
+    {
+      "name": "Mango Linen Vanilla"
+    },
+    {
+      "name": "Body Fantasies Vanilla"
+    },
+    {
+      "name": "Mango Suede Cream"
+    },
+    {
+      "name": "Zara Supreme Vanilla"
+    },
+    {
+      "name": "Memo Paris Lalibela"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Dior Addict Eau de Toilette",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mojave Ghost",
+      "brand": "Byredo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

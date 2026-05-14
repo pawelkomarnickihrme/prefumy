@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Mukha Raydan",
+  "brand": "Raydan",
+  "description": "Mukha by Raydan is a Oriental Spicy fragrance for women and men. Mukha was launched during the 2010's. Top notes are Tobacco and Saffron; middle notes are Peru Balsam, Tolu Balsam and Labdanum; base notes are Castoreum, Vanilla, Musk, Cypriol Oil or Nagarmotha and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90916.jpg",
+  "rating": 4.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Tobacco",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Peru Balsam",
+      "Tolu Balsam",
+      "Labdanum"
+    ],
+    "baseNotes": [
+      "Castoreum",
+      "Vanilla",
+      "Musk",
+      "Cypriol Oil or Nagarmotha",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Oud Satin"
+    },
+    {
+      "name": "Chloé Cedrus"
+    },
+    {
+      "name": "Yves Saint Laurent L'Homme Le Parfum"
+    },
+    {
+      "name": "Dior Dior Homme Cologne 2022"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Yves Saint Laurent Y Le Parfum 2025"
+    },
+    {
+      "name": "Phlur Cashmere Skin"
+    },
+    {
+      "name": "Sorce Moon Magic"
+    },
+    {
+      "name": "Diptyque Eau Rose"
+    },
+    {
+      "name": "Gucci Gucci Bloom Profumo Di Fiori"
+    },
+    {
+      "name": "Creed Royal Water"
+    },
+    {
+      "name": "Phlur Vanilla Skin"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Chan Chan",
+      "brand": "Botanicae"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 6,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 5,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 3,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 75.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 4,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

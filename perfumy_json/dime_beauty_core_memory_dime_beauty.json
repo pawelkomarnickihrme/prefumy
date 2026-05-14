@@ -1,0 +1,203 @@
+{
+  "perfumeName": "Core Memory DIME Beauty",
+  "brand": "DIME Beauty",
+  "description": "Core Memory by DIME Beauty is a Floral fragrance for women. Top notes are Bergamot, Apple, Grapefruit and Mandarin; middle notes are Bluebell, Juniper, Rosemary, Rose and Jasmine; base notes are Bamboo and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99184.jpg",
+  "rating": 4.36,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Apple",
+      "Grapefruit",
+      "Mandarin"
+    ],
+    "heartNotes": [
+      "Bluebell",
+      "Juniper",
+      "Rosemary",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Bamboo",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Estée Lauder Beyond Paradise"
+    },
+    {
+      "name": "Roja Dove Slytherin"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum"
+    },
+    {
+      "name": "Jul et Mad Paris Stilettos on Lex"
+    },
+    {
+      "name": "Pierre Guillaume Paris Musc Maori 04"
+    },
+    {
+      "name": "Maison Alhambra Jubilant Noir"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Amyris Homme"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    },
+    {
+      "name": "The 7 Virtues Cherry Ambition"
+    },
+    {
+      "name": "Bon Parfumeur 401 cedar, candied plum, vanilla"
+    },
+    {
+      "name": "Tkliwi Nihilisci ᴇ́ʟᴀɴ ᴠɪᴛᴀʟ ʀᴏᴜɢᴇ"
+    },
+    {
+      "name": "Frederic Malle French Lover"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "You",
+      "brand": "Glossier"
+    },
+    {
+      "name": "Burberry Her",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Mojave Ghost",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Blanche Bête",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Cloud Pink",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Not Another Cherry",
+      "brand": "Fine'ry."
+    },
+    {
+      "name": "Mod Vanilla",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Whipped Almond",
+      "brand": "Mix:Bar"
+    },
+    {
+      "name": "Vanilla Vibes",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "Burberry Brit",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Awake",
+      "brand": "Akro"
+    },
+    {
+      "name": "Sun Fruit",
+      "brand": "Ellis Brooklyn"
+    },
+    {
+      "name": "Daisy Love",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "11 11",
+      "brand": "Lake & Skye"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Myrrh & Tonka",
+      "brand": "Jo Malone London"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Light Blue",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Shiyaaka Blue",
+      "brand": "Khadlaj Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 4,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 71.4286,
+    "summer": 71.4286,
+    "fall": 42.8571,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 42.8571,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

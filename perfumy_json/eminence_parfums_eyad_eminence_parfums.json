@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Eyad Eminence Parfums",
+  "brand": "Eminence Parfums",
+  "description": "Eyad by Eminence Parfums is a fragrance for women and men. This is a new fragrance. Eyad was launched in 2024. Top notes are Geranium, Bergamot and Iris; middle notes are Tonka Bean, White Rose and Jasmine; base notes are Patchouli, Amberwood and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91793.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Geranium",
+      "Bergamot",
+      "Iris"
+    ],
+    "heartNotes": [
+      "Tonka Bean",
+      "White Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amberwood",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Kayali Fragrances Maldives in a Bottle Ylang Coco | 20 Eau de Parfum"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Victoria's Secret Bare Sueded Vanilla"
+    },
+    {
+      "name": "Les Liquides Imaginaires Blanche Bête"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Fragrance World ALLURE COUTURE"
+    },
+    {
+      "name": "Lush Cardamom Coffee"
+    },
+    {
+      "name": "Roja Dove Parfum De La Nuit"
+    },
+    {
+      "name": "Lattafa Perfumes Shahd"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

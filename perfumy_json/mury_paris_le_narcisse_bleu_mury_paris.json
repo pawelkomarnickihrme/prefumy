@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Le Narcisse Bleu Mury Paris",
+  "brand": "Mury Paris",
+  "description": "Le Narcisse Bleu by Mury Paris is a Floral fragrance for women and men. Le Narcisse Bleu was launched in 1925. Top notes are Aldehydes, Bergamot, Jasmine and Tuberose; middle notes are Narcissus, Leather, Iris, Patchouli and Vetiver; base notes are Benzoin, Vanilla, Labdanum, Musk and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.43444.jpg",
+  "rating": 4.45,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [
+      "Aldehydes",
+      "Bergamot",
+      "Jasmine",
+      "Tuberose"
+    ],
+    "heartNotes": [
+      "Narcissus",
+      "Leather",
+      "Iris",
+      "Patchouli",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Benzoin",
+      "Vanilla",
+      "Labdanum",
+      "Musk",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ibraheem AlQurashi Dominican Tobacco"
+    },
+    {
+      "name": "Jo Malone London Honeysuckle & Davana"
+    },
+    {
+      "name": "Miu Miu Miutine"
+    },
+    {
+      "name": "French Avenue Vulcan Sable"
+    },
+    {
+      "name": "PARIS CORNER Mehwish"
+    },
+    {
+      "name": "Aurora Scents Vanilla Espresso"
+    },
+    {
+      "name": "Michael Malul London West Loop"
+    },
+    {
+      "name": "Lalique Encre Noire A L'Extreme"
+    },
+    {
+      "name": "Omanluxury Caden"
+    },
+    {
+      "name": "The 7 Virtues Candied Lychee"
+    },
+    {
+      "name": "Givenchy Gentleman Society Eau de Parfum Ambrée"
+    },
+    {
+      "name": "Chloé Love"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Joy",
+      "brand": "Jean Patou"
+    },
+    {
+      "name": "La Fille de Berlin",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Vol de Nuit",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Bal à Versailles",
+      "brand": "Jean Desprez"
+    },
+    {
+      "name": "Fracas",
+      "brand": "Robert Piguet"
+    },
+    {
+      "name": "Jicky",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Bandit",
+      "brand": "Robert Piguet"
+    },
+    {
+      "name": "Opium Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Bellodgia Extrait",
+      "brand": "Caron"
+    },
+    {
+      "name": "Parfum Sacre",
+      "brand": "Caron"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Blonde",
+      "brand": "Versace"
+    },
+    {
+      "name": "Carnal Flower",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Tabac Blond",
+      "brand": "Caron"
+    },
+    {
+      "name": "Paris",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Fille d'Eve",
+      "brand": "Nina Ricci"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Femme Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Amour Amour",
+      "brand": "Jean Patou"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 25.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

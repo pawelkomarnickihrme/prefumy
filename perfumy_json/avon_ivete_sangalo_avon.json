@@ -1,0 +1,228 @@
+{
+  "perfumeName": "Ivete Sangalo Avon",
+  "brand": "Avon",
+  "description": "Ivete Sangalo by Avon is a Floral Fruity fragrance for women. Ivete Sangalo was launched in 2014. Top notes are Bellini, Nectarine, Peach and Violet Leaves; middle notes are Turkey Red Rose, Orchid and Jasmine; base notes are Praline, Vanilla, Sandalowood, Vetiver and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34195.jpg",
+  "rating": 3.97,
+  "ratingCount": 62,
+  "notes": {
+    "topNotes": [
+      "Bellini",
+      "Nectarine",
+      "Peach",
+      "Violet Leaves"
+    ],
+    "heartNotes": [
+      "Turkey Red Rose",
+      "Orchid",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Praline",
+      "Vanilla",
+      "Sandalowood",
+      "Vetiver",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "House Of Sillage Whispers of Admiration"
+    },
+    {
+      "name": "Lattafa Perfumes Peace & Love"
+    },
+    {
+      "name": "Diptyque Do Son Eau de Parfum"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Aaron Terence Hughes Requiem"
+    },
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Men"
+    },
+    {
+      "name": "Tom Ford Myrrhe Mystère"
+    },
+    {
+      "name": "Giorgio Armani Lumières"
+    },
+    {
+      "name": "Zimaya Tiramisu Caramel"
+    },
+    {
+      "name": "Dior Diorella"
+    },
+    {
+      "name": "Le Chameau Tasmeem Paris Blu"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Femme",
+      "brand": "Avon"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Luiza Brunet Poderosa",
+      "brand": "Avon"
+    },
+    {
+      "name": "Far Away Infinity",
+      "brand": "Avon"
+    },
+    {
+      "name": "Far Away Gold",
+      "brand": "Avon"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Attraction",
+      "brand": "Avon"
+    },
+    {
+      "name": "Avon Luck for Her",
+      "brand": "Avon"
+    },
+    {
+      "name": "Outspoken by Fergie",
+      "brand": "Avon"
+    },
+    {
+      "name": "Alpha",
+      "brand": "Avon"
+    },
+    {
+      "name": "Insensatez",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Cecita",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Morena Flor",
+      "brand": "Avon"
+    },
+    {
+      "name": "Gabriela Sabatini",
+      "brand": "Gabriela Sabatini"
+    },
+    {
+      "name": "Surreal Garden",
+      "brand": "Avon"
+    },
+    {
+      "name": "Surreal Ocean",
+      "brand": "Avon"
+    },
+    {
+      "name": "Eliana Glamour",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Myriad",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Doce Balanço",
+      "brand": "Avon"
+    },
+    {
+      "name": "Prelude S.",
+      "brand": "Eudora"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Sheer Beauty",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Dazzle",
+      "brand": "Paris Hilton"
+    },
+    {
+      "name": "Heiress",
+      "brand": "Paris Hilton"
+    },
+    {
+      "name": "Lollipop Bling Mine Again",
+      "brand": "Mariah Carey"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Ruby Rush",
+      "brand": "Paris Hilton"
+    },
+    {
+      "name": "Luscious Pink",
+      "brand": "Mariah Carey"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 2,
+    "moderate": 10,
+    "longLasting": 9,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 4,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 28.0,
+    "spring": 72.0,
+    "summer": 84.0,
+    "fall": 36.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 11,
+    "strong": 7,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,233 @@
+{
+  "perfumeName": "Fico Nature's",
+  "brand": "Nature's",
+  "description": "Fico by Nature's is a fragrance for women and men. Top notes are Lemon, Fig and Cardamom; middle notes are Jasmine, Ylang-Ylang and Orange Blossom; base notes are Cashmere Wood, Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69588.jpg",
+  "rating": 4.0,
+  "ratingCount": 45,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Fig",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Ylang-Ylang",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Cashmere Wood",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Fragrance World John Gustav Homme Le Parfum"
+    },
+    {
+      "name": "Khadlaj Perfumes Island"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Oriflame Giordani Gold White Original"
+    },
+    {
+      "name": "Bohoboco Wet Cherry Liquor"
+    },
+    {
+      "name": "Les Liquides Imaginaires Fortis"
+    },
+    {
+      "name": "Jovoy Paris Fire At Will"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    },
+    {
+      "name": "Zimaya Ramsh Diva"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Comme des Garcons Black Eau de Toilette"
+    },
+    {
+      "name": "Ibraheem AlQurashi Blue Oud"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Pepe Fondente",
+      "brand": "Nature's"
+    },
+    {
+      "name": "Byzantium",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Mémoire d’une Odeur",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Vaniglia e Zenzero del Madagascar",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "White Musk",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Devotion",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Meharées",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Fior di Loto",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Ambraliquida",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Just Cavalli",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Hammam",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Iris Bianco",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Fiore del Dragone",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Violetta Mannara",
+      "brand": "Strega Del Castello"
+    },
+    {
+      "name": "CocoMint",
+      "brand": "Helan"
+    },
+    {
+      "name": "Bouquet d'Oro",
+      "brand": "L'Erbolario"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Eau de Soleil Blanc",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Terracotta Le Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Colors de Benetton Original",
+      "brand": "Benetton"
+    },
+    {
+      "name": "Beach Walk",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Fleur d Orchidee",
+      "brand": "Karl Lagerfeld"
+    },
+    {
+      "name": "Colors de Benetton",
+      "brand": "Benetton"
+    },
+    {
+      "name": "Etoile de Rem",
+      "brand": "Reminiscence"
+    },
+    {
+      "name": "Tiare",
+      "brand": "L Erbolario"
+    },
+    {
+      "name": "Narciso Eau de Parfum Ambree",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Womanity",
+      "brand": "Mugler"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 10,
+    "moderate": 9,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 12,
+    "moreFemale": 6,
+    "unisex": 7,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 7,
+    "goodQuality": 9,
+    "excellentQuality": 7,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 4.16667,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 95.8333,
+    "night": 16.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 8,
+    "moderate": 13,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Rambla Del Mar House Of James",
+  "brand": "House Of James",
+  "description": "Rambla Del Mar by House Of James is a fragrance for women and men. Rambla Del Mar was launched in 2020. The nose behind this fragrance is Justin James.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89058.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Black Opium"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Pride Edition"
+    },
+    {
+      "name": "Moth and Rabbit Perfumes Melancholia"
+    },
+    {
+      "name": "Oakcha Night Whispers"
+    },
+    {
+      "name": "Elyon Dubai Aria"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods Elixir"
+    },
+    {
+      "name": "Dior New Look 2024"
+    },
+    {
+      "name": "Nishane Hundred Silent Ways"
+    },
+    {
+      "name": "Essential Parfums The Musc"
+    },
+    {
+      "name": "Goldfield & Banks Australia Tales of Amber"
+    },
+    {
+      "name": "D’ORSAY Tonka Hysteria"
+    },
+    {
+      "name": "Ex Nihilo The Irreverents"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

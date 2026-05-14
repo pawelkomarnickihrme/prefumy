@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Il Sativa ILMIN Parfums",
+  "brand": "ILMIN Parfums",
+  "description": "Il Sativa by ILMIN Parfums is a Citrus Aromatic fragrance for women and men. Il Sativa was launched in 2020. Top notes are cannabis, Bay Leaf, Bergamot and Lemon; middle notes are Jasmine, Patchouli, Black Pepper and Cardamom; base notes are White Musk, Oakmoss, Amber and Incense.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68116.jpg",
+  "rating": 4.12,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "cannabis",
+      "Bay Leaf",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Patchouli",
+      "Black Pepper",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Oakmoss",
+      "Amber",
+      "Incense"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ellis Brooklyn Myth"
+    },
+    {
+      "name": "Armaf Hunter Men"
+    },
+    {
+      "name": "Versace Crystal Noir"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Diptyque Orphéon Eau de Parfum"
+    },
+    {
+      "name": "Cave Sunset Caramel"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '59"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Bouquet | 27 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Niche",
+      "brand": "Bharara"
+    },
+    {
+      "name": "Oud Saffron",
+      "brand": "Orientica Premium"
+    },
+    {
+      "name": "Rayhaan Elixir",
+      "brand": "Rayhaan"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Liquid Brun",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Club de Nuit Precieux I",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Exclusive Azure Fantasy",
+      "brand": "Orientica Premium"
+    },
+    {
+      "name": "Jasoor",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Odyssey Mandarin Sky",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Shaheen Gold",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Tobacco Touch",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Woody Oud",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Nebras",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Nitro Red",
+      "brand": "Dumont"
+    },
+    {
+      "name": "Royal Amber",
+      "brand": "Orientica Premium"
+    },
+    {
+      "name": "Bade'e Al Oud Amethyst",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Egeo Choc",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Odyssey Homme White Edition",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Drugs",
+      "brand": "Victorine"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 2,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

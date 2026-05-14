@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Dans La Nuit Maison Du Miel",
+  "brand": "Maison Du Miel",
+  "description": "Dans La Nuit by Maison Du Miel is a Woody Floral Musk fragrance for women and men. This is a new fragrance. Dans La Nuit was launched in 2024. Top notes are Raspberry and Lemon; middle notes are Rose de Mai and Oud; base notes are Cashmeran, Cedarwood, Amber, Musk and Guaiac Wood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91462.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Rose de Mai",
+      "Oud"
+    ],
+    "baseNotes": [
+      "Cashmeran",
+      "Cedarwood",
+      "Amber",
+      "Musk",
+      "Guaiac Wood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior J'adore L'Or (2023)"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Royal Copenhagen 1775 Classic For Men"
+    },
+    {
+      "name": "Laboratory Perfumes Gorse"
+    },
+    {
+      "name": "Initio Parfums Prives Can't Get Enough"
+    },
+    {
+      "name": "Kenzo Rêve Lotus"
+    },
+    {
+      "name": "Samam Kiss & Sea Nicotine"
+    },
+    {
+      "name": "French Avenue Royal Blend Nero"
+    },
+    {
+      "name": "TSU LANGE YOR Sage’s Rose"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Yves Rocher Vanille Noire"
+    },
+    {
+      "name": "Al Absar Hiyam"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Melon Blanc",
+      "brand": "Maison Du Miel"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 25.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 4,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

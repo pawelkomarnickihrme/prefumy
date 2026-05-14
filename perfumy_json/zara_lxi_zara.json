@@ -1,0 +1,198 @@
+{
+  "perfumeName": "LXI Zara",
+  "brand": "Zara",
+  "description": "LXI by Zara is a Floral Fruity fragrance for women. LXI was launched in 2014. Top notes are Pomelo, Grapefruit and Pear; middle notes are Rose and Ylang-Ylang; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.38043.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Pomelo",
+      "Grapefruit",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "North Stag Neuf IX77"
+    },
+    {
+      "name": "Jusbox London Hall"
+    },
+    {
+      "name": "Swiss Arabian Rose and Patchouli"
+    },
+    {
+      "name": "Room 1015 Love-O-Matic"
+    },
+    {
+      "name": "Massimo Dutti Black Evening"
+    },
+    {
+      "name": "Lush Salty"
+    },
+    {
+      "name": "Reef Perfumes REEF 36"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Divine Spirituelle"
+    },
+    {
+      "name": "Ariana Grande R.E.M. Cherry Eclipse"
+    },
+    {
+      "name": "Grandeur Iconic Nuit Pour Homme"
+    },
+    {
+      "name": "Goldfield & Banks Australia Mystic Bliss"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Jardins de Bagatelle",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Ostara",
+      "brand": "Penhaligon's"
+    },
+    {
+      "name": "Seville a l'Aube",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Infusion d'Iris Eau de Toilette",
+      "brand": "Prada"
+    },
+    {
+      "name": "Midnight in Paris",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Ambre Gris",
+      "brand": "Pierre Balmain"
+    },
+    {
+      "name": "La Chasse aux Papillons",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Carnal Flower",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Orange Blossom",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chamade",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Valentino Donna",
+      "brand": "Valentino"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fashionably London",
+      "brand": "Zara"
+    },
+    {
+      "name": "Eau du Soir",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Dom Rosa",
+      "brand": "Les Liquides Imaginaires"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

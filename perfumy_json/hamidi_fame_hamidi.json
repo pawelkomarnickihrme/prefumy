@@ -1,0 +1,126 @@
+{
+  "perfumeName": "Fame Hamidi",
+  "brand": "Hamidi",
+  "description": "Fame by Hamidi is a fragrance for women and men. Fame was launched in 2023. Top notes are Cognac and Saffron; middle notes are Cinnamon and Tonka Bean; base notes are Vanilla, Praline and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88254.jpg",
+  "rating": 4.0,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Cognac",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Praline",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "By Kilian Princess"
+    },
+    {
+      "name": "BORNTOSTANDOUT® No Labels"
+    },
+    {
+      "name": "Burberry Hero Parfum Intense"
+    },
+    {
+      "name": "Prada Infusion de Santal Chai"
+    },
+    {
+      "name": "Mercedes-Benz Sign Your Power"
+    },
+    {
+      "name": "Glossier You Fleur"
+    },
+    {
+      "name": "Les Bains Guerbois 1979 New Wave"
+    },
+    {
+      "name": "Lattafa Perfumes Yara"
+    },
+    {
+      "name": "Gulf Orchid Mango Ice"
+    },
+    {
+      "name": "Guerlain Flacon Tortue"
+    },
+    {
+      "name": "Viktor&Rolf Good Fortune"
+    },
+    {
+      "name": "Aromatix X French Avenue Forbidden Fruit"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Angels Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Kismet Angel",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Fame Intense",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Kismet Magic",
+      "brand": "Maison Alhambra"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 4,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 4,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

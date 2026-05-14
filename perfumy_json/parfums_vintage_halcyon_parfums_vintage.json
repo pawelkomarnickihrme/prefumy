@@ -1,0 +1,103 @@
+{
+  "perfumeName": "Halcyon Parfums Vintage",
+  "brand": "Parfums Vintage",
+  "description": "Halcyon by Parfums Vintage is a Oriental Vanilla fragrance for women and men. Halcyon was launched in 2021.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68914.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tiziana Terenzi Lyncis"
+    },
+    {
+      "name": "Diptyque Oud Palao Eau de Parfum"
+    },
+    {
+      "name": "Estée Lauder Pleasures Intense"
+    },
+    {
+      "name": "Bath & Body Works Butterfly"
+    },
+    {
+      "name": "Maison Crivelli Hibiscus Mahajád"
+    },
+    {
+      "name": "Fine'ry. Smoke & Leather"
+    },
+    {
+      "name": "PARIS CORNER Mango Jugoso"
+    },
+    {
+      "name": "Twist Red Velvet No.4"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Cobalt Parfum Electrique"
+    },
+    {
+      "name": "Maison Crivelli Oud Cadenza"
+    },
+    {
+      "name": "Maison Francis Kurkdjian L'Homme À la Rose"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Aphrodisiac Kingly",
+  "brand": "Kingly",
+  "description": "Aphrodisiac by Kingly is a Oriental fragrance for women and men. Top notes are Peach and Grapefruit; middle notes are Magnolia and Jasmine; base notes are Ambergris, Musk and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101964.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Magnolia",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Musk",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Fragrance World Lush Cherry"
+    },
+    {
+      "name": "Ellis Brooklyn Apres"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Toilette"
+    },
+    {
+      "name": "CONCRETED Sesame Shower"
+    },
+    {
+      "name": "Jul et Mad Paris Stairway To Heaven"
+    },
+    {
+      "name": "Lattafa Perfumes Victoria"
+    },
+    {
+      "name": "Britney Spears Candied Fantasy"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Les EAUX Primordiales Ambre Superfluide"
+    },
+    {
+      "name": "Jo Malone London Ginger Biscuit Cologne (2023)"
+    },
+    {
+      "name": "Les EAUX Primordiales Ambre Supermassive"
+    },
+    {
+      "name": "Rasasi Hawas Kobra"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Extreme Passion",
+      "brand": "Lorenzo Pazzaglia"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

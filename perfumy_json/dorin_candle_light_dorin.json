@@ -1,0 +1,128 @@
+{
+  "perfumeName": "Candle Light Dorin",
+  "brand": "Dorin",
+  "description": "Candle Light by Dorin is a Floral Fruity fragrance for women. Candle Light was launched in 1998. Top notes are Freesia, Apple, Basil, Black Currant, Ozonic notes and Cyclamen; middle notes are Hazelnut, Rose, Geranium and Jasmine; base notes are Sandalwood, Cedar and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52546.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Freesia",
+      "Apple",
+      "Basil",
+      "Black Currant",
+      "Ozonic notes",
+      "Cyclamen"
+    ],
+    "heartNotes": [
+      "Hazelnut",
+      "Rose",
+      "Geranium",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cedar",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Diptyque Lilyphéa"
+    },
+    {
+      "name": "Vilhelm Parfumerie Chimilka"
+    },
+    {
+      "name": "Hermès Un Jardin Sur Le Nil"
+    },
+    {
+      "name": "Mugler Angel Nova"
+    },
+    {
+      "name": "John Varvatos John Varvatos XX"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum Boisée"
+    },
+    {
+      "name": "D’ORSAY Holy Berry"
+    },
+    {
+      "name": "Dior J'adore L'Or (2023)"
+    },
+    {
+      "name": "Diptyque Orphéon Eau de Parfum"
+    },
+    {
+      "name": "Le Labo The Noir 29"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Kayali Fragrances Oudgasm Milky Musk Oud | 30"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Cherie Cherie",
+      "brand": "Stephanie de Bruijn Parfum sur Mesure"
+    },
+    {
+      "name": "Yria",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Une Fleur de Chanel",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

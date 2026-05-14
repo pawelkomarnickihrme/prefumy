@@ -1,0 +1,131 @@
+{
+  "perfumeName": "Attractive White Code Água de Cheiro",
+  "brand": "Água de Cheiro",
+  "description": "Attractive White Code by Água de Cheiro is a Oriental Floral fragrance for women. Attractive White Code was launched in 2020. Attractive White Code was created by Edison Fujita and Carmita Magalhães. Top notes are Bergamot, Raspberry, Cassis and Almond; middle notes are Rose, Jasmine and Tuberose; base notes are Musk, Amber, Tonka Bean and Cacao.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71021.jpg",
+  "rating": 5.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Raspberry",
+      "Cassis",
+      "Almond"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Tuberose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber",
+      "Tonka Bean",
+      "Cacao"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Arabiyat Sugar Chocolate Ganache"
+    },
+    {
+      "name": "Lalique Lalique Le Parfum"
+    },
+    {
+      "name": "Zara Sunrise on the Red Sand Dunes Intense"
+    },
+    {
+      "name": "Kayali Fragrances Vanilla Candy Rock Sugar | 42"
+    },
+    {
+      "name": "By Kilian Love Don't Be Shy"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Paris Hilton Just Me"
+    },
+    {
+      "name": "Glossier You"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Hugo Boss The Collection Magnetic Musk"
+    },
+    {
+      "name": "Byredo Gypsy Water"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Attractive",
+      "brand": "Água de Cheiro"
+    },
+    {
+      "name": "Relic Gold",
+      "brand": "Água de Cheiro"
+    },
+    {
+      "name": "Sexy Attractive",
+      "brand": "Água de Cheiro"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 4,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 33.3333,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 5,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Milano for Men Emmanuelle Jane",
+  "brand": "Emmanuelle Jane",
+  "description": "Milano for Men by Emmanuelle Jane is a Woody Spicy fragrance for men. Top notes are Bergamot, Pink Pepper and elemi; middle notes are Lavender and Geranium; base notes are Patchouli, Labdanum, Vetiver and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50737.jpg",
+  "rating": 4.17,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Pink Pepper",
+      "elemi"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Labdanum",
+      "Vetiver",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Michela Mezzetti Parfums Lick Me"
+    },
+    {
+      "name": "Mancera Velvet Vanilla"
+    },
+    {
+      "name": "Lattafa Perfumes Al Azal"
+    },
+    {
+      "name": "Diptyque Eau Capitale Eau de Parfum"
+    },
+    {
+      "name": "English Laundry Crown"
+    },
+    {
+      "name": "Atelier des Ors Lune Feline"
+    },
+    {
+      "name": "Nobile 1942 Il Colore del Vento"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium Over Red"
+    },
+    {
+      "name": "Filippo Sorcinelli Quickie and Coffee"
+    },
+    {
+      "name": "Anfar London Midnight Homme Intense"
+    },
+    {
+      "name": "Elizabeth Taylor White Diamonds"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Saint Honoré"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "ZENITH BLUE",
+      "brand": "French Avenue"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 3,
+    "male": 2,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Linden Library of Flowers",
+  "brand": "Library of Flowers",
+  "description": "Linden by Library of Flowers is a Floral fragrance for women. Linden was launched in 2013. Top note is Lime (Linden) Blossom; middle note is Narcissus; base notes are Honey and Clover.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18740.jpg",
+  "rating": 4.04,
+  "ratingCount": 48,
+  "notes": {
+    "topNotes": [
+      "Lime (Linden) Blossom"
+    ],
+    "heartNotes": [
+      "Narcissus"
+    ],
+    "baseNotes": [
+      "Honey",
+      "Clover"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Iris Patchouli"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    },
+    {
+      "name": "Marc Jacobs Daisy Love"
+    },
+    {
+      "name": "By Kilian Angel's Share On The Rocks"
+    },
+    {
+      "name": "Maison Alhambra Desirable Addiction"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "BORNTOSTANDOUT® No Labels"
+    },
+    {
+      "name": "Parfums de Marly Sedley"
+    },
+    {
+      "name": "Rammstein Kokain Gold"
+    },
+    {
+      "name": "Nest Indigo"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Tilleul",
+      "brand": "D’ORSAY"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Aqua Allegoria Mandarine Basilic",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Un Jardin Sur Le Toit",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Eau d'Hadrien",
+      "brand": "Goutal"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "French Lilac",
+      "brand": "Pacifica"
+    },
+    {
+      "name": "Wild Bluebell",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "La Chasse aux Papillons",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Cologne of the Missions",
+      "brand": "Le Couvent Maison de Parfum"
+    },
+    {
+      "name": "Balenciaga Paris",
+      "brand": "Balenciaga"
+    },
+    {
+      "name": "Baiser Vole",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Dark Amber & Ginger Lily",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "French Lime Blossom",
+      "brand": "Jo Malone London"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Mimosaique",
+      "brand": "Nicolai Parfumeur Createur"
+    },
+    {
+      "name": "Willow and Water",
+      "brand": "Library of Flowers"
+    },
+    {
+      "name": "Central Park West",
+      "brand": "Bond No 9"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 2,
+    "moderate": 8,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 5,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 7.69231,
+    "spring": 100.0,
+    "summer": 30.7692,
+    "fall": 23.0769,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 15.3846,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 10,
+    "strong": 6,
+    "enormous": 7,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

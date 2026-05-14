@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Sailor Neptune Primaniacs",
+  "brand": "Primaniacs",
+  "description": "Sailor Neptune by Primaniacs is a Aromatic Aquatic fragrance for women. Sailor Neptune was launched in 2020. Top notes are Lime, Mint and Dried Apple Crisp; middle notes are Lavender, Geranium, Lily-of-the-Valley, Neroli and Sea Notes; base notes are Patchouli, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.60842.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Mint",
+      "Dried Apple Crisp"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Geranium",
+      "Lily-of-the-Valley",
+      "Neroli",
+      "Sea Notes"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Hypnotic Poison"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Candy"
+    },
+    {
+      "name": "Patek Maison Prismé Vert"
+    },
+    {
+      "name": "Bill Blass Nude"
+    },
+    {
+      "name": "Dior J'adore"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Eau de Parfum"
+    },
+    {
+      "name": "Gallagher Fragrances Bergamust"
+    },
+    {
+      "name": "Riiffs Perfumes Vendôme"
+    },
+    {
+      "name": "Amouage Lilac Love"
+    },
+    {
+      "name": "Xerjoff Via Cavour I"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Victoria Beckham Beauty Portofino'97"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Sailor Pluto",
+      "brand": "Primaniacs"
+    },
+    {
+      "name": "Sailor Saturn",
+      "brand": "Primaniacs"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

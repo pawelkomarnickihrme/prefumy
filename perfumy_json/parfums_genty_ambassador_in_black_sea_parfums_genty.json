@@ -1,0 +1,129 @@
+{
+  "perfumeName": "Ambassador in Black Sea Parfums Genty",
+  "brand": "Parfums Genty",
+  "description": "Ambassador in Black Sea by Parfums Genty is a Citrus Gourmand fragrance for men. Top notes are Lemon, Lime and Bergamot; middle notes are Nutmeg, Black Currant, Galbanum, Jasmine and Cardamom; base note is Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51073.jpg",
+  "rating": 3.57,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Lime",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Black Currant",
+      "Galbanum",
+      "Jasmine",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Infinite Beauty Little Black Dress"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Flirt"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Atralia Absolute Chill"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Risala Elite Aroosat Al Arab"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Admiral Andreyevskiy Flag",
+      "brand": "Sergio Nero"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fields at Nightfall 2020",
+      "brand": "Zara"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 4,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

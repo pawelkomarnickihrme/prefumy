@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Emotion Bi-es",
+  "brand": "Bi-es",
+  "description": "Emotion by Bi-es is a Floral fragrance for women. Top notes are Brazilian Orange and Bergamot; middle notes are Violet, Hawthorn and Neroli; base notes are Vanilla, Musk and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30378.jpg",
+  "rating": 2.67,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Brazilian Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Hawthorn",
+      "Neroli"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Goutal Encens Flamboyant"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Eau de Toilette"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Renaissance"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "BDK Parfums Vanille Caviar"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Dirty Rice"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Jorum Studio Healing Berry"
+    },
+    {
+      "name": "Pierre Guillaume Paris L'Eau Guerriere 20"
+    },
+    {
+      "name": "Chanel Allure Homme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Divine",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Incandessence",
+      "brand": "Avon"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Memoir Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Tumulte",
+      "brand": "Christian Lacroix"
+    },
+    {
+      "name": "Sui Dreams",
+      "brand": "Anna Sui"
+    },
+    {
+      "name": "Sunshine Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Venezia",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Stella (2014)",
+      "brand": "Stella McCartney"
+    },
+    {
+      "name": "Reveal",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Fate Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Sun Moon Stars",
+      "brand": "Karl Lagerfeld"
+    },
+    {
+      "name": "Sultan",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Love Potion",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Far Away Rebel",
+      "brand": "Avon"
+    },
+    {
+      "name": "Ayurveda",
+      "brand": "Tesori d'Oriente"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Ex cla ma tion",
+      "brand": "Coty"
+    },
+    {
+      "name": "Ex cla ma tion Eau",
+      "brand": "Coty"
+    },
+    {
+      "name": "Armani Code Luna",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 80.0,
+    "summer": 40.0,
+    "fall": 60.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

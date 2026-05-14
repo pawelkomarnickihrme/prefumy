@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Hotel Lobby Side Story",
+  "brand": "Side Story",
+  "description": "Hotel Lobby by Side Story is a Aromatic Fruity fragrance for women and men. Hotel Lobby was launched in 2022. Hotel Lobby was created by Jacques Chabert and Argeville. Top notes are Fig Leaf and Oud; middle notes are Cypriol, Patchouli and Pepper; base notes are Sandalwood, Vanilla and Coconut. Hotel Lobby by Side Story is a fragrance designed for both women and men. The scent features a blend of fig leaf and oud in the top notes, cypriol, patchouli, and pepper in the heart notes, and a base of coconut, sandalwood, and vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95270.jpg",
+  "rating": 4.0,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Fig Leaf",
+      "Oud"
+    ],
+    "heartNotes": [
+      "Cypriol",
+      "Patchouli",
+      "Pepper"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vanilla",
+      "Coconut"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Michael Malul London Ocean Noir"
+    },
+    {
+      "name": "Abel Nurture"
+    },
+    {
+      "name": "Chanel Chanel No 5 Eau de Parfum"
+    },
+    {
+      "name": "Yusuf Bhai Tar"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Nishane Hundred Silent Ways"
+    },
+    {
+      "name": "Dossier Gourmand Vanilla"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Bath & Body Works Vanilla Bean Noel"
+    },
+    {
+      "name": "Atelier Cologne Orange Sanguine"
+    },
+    {
+      "name": "Boy Smells Cowboy Kush (2025)"
+    },
+    {
+      "name": "Bond No 9 Liberty Island"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "The Voice Of The Snake Eau de Parfum",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Gris Charnel Extrait",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Alexandria III",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Comme des Garcons 2",
+      "brand": "Comme des Garcons"
+    },
+    {
+      "name": "Interlude Black Iris",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Iris Malikhân",
+      "brand": "Maison Crivelli"
+    },
+    {
+      "name": "Vanille Havane",
+      "brand": "Les Indemodables"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Ombré Leather Parfum",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "The Ghost In The Shell",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Torino21",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Le Beau Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Starlight",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Vibrato",
+      "brand": "Sospiro Perfumes"
+    },
+    {
+      "name": "Hufflepuff™ Parfum",
+      "brand": "House Of Sillage"
+    },
+    {
+      "name": "À cœur perdu. L.B.",
+      "brand": "D’ORSAY"
+    },
+    {
+      "name": "Sur tes levres. E.Q.",
+      "brand": "D’ORSAY"
+    },
+    {
+      "name": "The Omniscient Mr Thompson",
+      "brand": "Penhaligon's"
+    },
+    {
+      "name": "White Rice",
+      "brand": "d'Annam"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Te Dire Oui V H",
+      "brand": "D ORSAY"
+    },
+    {
+      "name": "Santal Blond",
+      "brand": "Atelier Materi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 80.0,
+    "summer": 20.0,
+    "fall": 80.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

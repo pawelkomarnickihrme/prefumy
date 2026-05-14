@@ -1,0 +1,203 @@
+{
+  "perfumeName": "Henley Milton Lloyd",
+  "brand": "Milton Lloyd",
+  "description": "Henley by Milton Lloyd is a Aromatic Spicy fragrance for men. Top notes are Bergamot, Cardamom, Galbanum and Black Pepper; middle notes are Lily, Jasmine, Nutmeg and Cloves; base notes are Musk, Woody Notes and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.23971.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Cardamom",
+      "Galbanum",
+      "Black Pepper"
+    ],
+    "heartNotes": [
+      "Lily",
+      "Jasmine",
+      "Nutmeg",
+      "Cloves"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Woody Notes",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Boy Smells Woodphoria (2025)"
+    },
+    {
+      "name": "Chloé Jasminum Sambac"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Calvin Klein CK One Shock For Her"
+    },
+    {
+      "name": "Ariana Grande Thank U Next 2.0"
+    },
+    {
+      "name": "Zimaya Zahir Gold"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Afnan 9am pour Femme"
+    },
+    {
+      "name": "Lush Lord of Misrule Body Spray"
+    },
+    {
+      "name": "Clive Christian Matsukita"
+    },
+    {
+      "name": "Victoria's Secret Body by Victoria 2002"
+    },
+    {
+      "name": "Omnia Profumi Platino"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Gentleman (1974)",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Xeryus Rouge",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Tsar",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Quorum",
+      "brand": "Antonio Puig"
+    },
+    {
+      "name": "Yatagan",
+      "brand": "Caron"
+    },
+    {
+      "name": "Armani Code",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "212 Sexy Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Light Blue pour Homme",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Polo Blue",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Joop! Homme",
+      "brand": "Joop!"
+    },
+    {
+      "name": "Jazz",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Chrome Legend",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Escape for Men",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Chrome",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Legend",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Jaguar Classic Black",
+      "brand": "Jaguar"
+    },
+    {
+      "name": "Malizia Uomo Vetyver",
+      "brand": "Malizia"
+    },
+    {
+      "name": "Chanel N°19",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dunhill Edition",
+      "brand": "Alfred Dunhill"
+    },
+    {
+      "name": "Life Threads Silver",
+      "brand": "La Prairie"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

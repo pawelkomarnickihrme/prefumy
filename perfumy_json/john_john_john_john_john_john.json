@@ -1,0 +1,185 @@
+{
+  "perfumeName": "John John John John",
+  "brand": "John John",
+  "description": "John John by John John is a Oriental fragrance for men. John John was launched in 2021. Top notes are Orange Blossom, Bergamot and Mandarin Orange; middle notes are Rose, Lavender and Jasmine; base notes are Musk, Amber and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78947.jpg",
+  "rating": 4.57,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Lavender",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Narciso Rodriguez Musc Noir For Her"
+    },
+    {
+      "name": "PARIS CORNER Minya Caramel Dulce"
+    },
+    {
+      "name": "The Saltworks Company Oud Bazaar"
+    },
+    {
+      "name": "Les Indemodables Musc Des Sables"
+    },
+    {
+      "name": "Khadlaj Perfumes Cream Velvet"
+    },
+    {
+      "name": "The Saltworks Company Ko Meme"
+    },
+    {
+      "name": "Hermès Hermessence Agar Ebene"
+    },
+    {
+      "name": "Chanel Bleu de Chanel"
+    },
+    {
+      "name": "Ahmed Al Maghribi Leather"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighra'a"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighraa"
+    },
+    {
+      "name": "Kayali Fragrances Vanilla Candy Rock Sugar | 42"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "CK be",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "212 VIP Black",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Toy Boy",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Angel Nova",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Manga Rosa e Água de Coco",
+      "brand": "Natura"
+    },
+    {
+      "name": "Club de Nuit Milestone",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Phantom",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Black",
+      "brand": "John John"
+    },
+    {
+      "name": "Miss Dior Eau de Parfum (2021)",
+      "brand": "Dior"
+    },
+    {
+      "name": "Invictus Parfum",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Ferrari Black",
+      "brand": "Ferrari"
+    },
+    {
+      "name": "Tommy",
+      "brand": "Tommy Hilfiger"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Neroli Portofino",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Acqua Neroli",
+      "brand": "Clean"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 8,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 10,
+    "moreMale": 3,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 6,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 72.7273,
+    "spring": 100.0,
+    "summer": 90.9091,
+    "fall": 90.9091,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 7,
+    "strong": 6,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Eternelle I Profumi di Firenze",
+  "brand": "I Profumi di Firenze",
+  "description": "Eternelle by I Profumi di Firenze is a Oriental Floral fragrance for women and men. Top notes are Bergamot, Grass, Cardamom and Black Pepper; middle notes are Rose, Violet and Ylang-Ylang; base notes are Sandalwood, Patchouli, Guaiac Wood, Vetiver and Honey.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55315.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Grass",
+      "Cardamom",
+      "Black Pepper"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Violet",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Guaiac Wood",
+      "Vetiver",
+      "Honey"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hermès Terre d'Hermes Eau Tres Fraiche"
+    },
+    {
+      "name": "Parfums de Marly Delina Exclusif"
+    },
+    {
+      "name": "Avon Honey Bee"
+    },
+    {
+      "name": "Nusuk Al Mukhtalif Signature"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '76"
+    },
+    {
+      "name": "Le Labo Gaiac 10 Tokyo"
+    },
+    {
+      "name": "The Dua Brand Dua Boy"
+    },
+    {
+      "name": "Coty Emeraude"
+    },
+    {
+      "name": "Byredo Black Saffron"
+    },
+    {
+      "name": "Atyab Al Marshoud Marshoud 4 White"
+    },
+    {
+      "name": "Avon Christian Lacroix Rouge"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Slowdive",
+      "brand": "Hiram Green"
+    },
+    {
+      "name": "Tobacco Honey",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Gelsomino (2023)",
+      "brand": "Santa Maria Novella"
+    },
+    {
+      "name": "L'Iris",
+      "brand": "Santa Maria Novella"
+    },
+    {
+      "name": "Cellar Feels",
+      "brand": "Curionoir"
+    },
+    {
+      "name": "Jaipur Chai",
+      "brand": "Ineke"
+    },
+    {
+      "name": "Colorado",
+      "brand": "American Perfumer"
+    },
+    {
+      "name": "Bengale Rouge",
+      "brand": "Papillon Artisan Perfumes"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "A*Men Pure Havane",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Ô de Lancôme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chanel No 5 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Au Coeur du Désert",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Un Jardin Sur Le Toit",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Orange X Santal",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Mousse Illuminee",
+      "brand": "Rogue Perfumery"
+    },
+    {
+      "name": "4711 Original Eau de Cologne",
+      "brand": "4711"
+    },
+    {
+      "name": "Five O'Clock Au Gingembre",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Legno di Rosa",
+      "brand": "Erbario Toscano"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

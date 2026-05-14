@@ -1,0 +1,128 @@
+{
+  "perfumeName": "Luccas Neto Aventureira Vermelha Jequiti",
+  "brand": "Jequiti",
+  "description": "Luccas Neto Aventureira Vermelha by Jequiti is a Floral fragrance for women. Luccas Neto Aventureira Vermelha was launched in 2022. The nose behind this fragrance is Francisca Perez Areias. Top notes are Strawberry, Bergamot and Mandarin Orange; middle notes are White Lily, Freesia and Orchid; base notes are Vanilla, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76502.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Strawberry",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "White Lily",
+      "Freesia",
+      "Orchid"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Y Elixir"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Floral Street Chypre Sublime"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Marshmallow"
+    },
+    {
+      "name": "Dark Tales Floating Candles"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle"
+    },
+    {
+      "name": "Memo Paris Ithaque"
+    },
+    {
+      "name": "Tom Ford Tuscan Leather"
+    },
+    {
+      "name": "Riiffs Perfumes Privè Platinum Silver"
+    },
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Guerlain L'instant Magic Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Erba Pura",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Aguas de Lichia",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Fan Your Flames",
+      "brand": "Nishane"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 80.0,
+    "summer": 100.0,
+    "fall": 80.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

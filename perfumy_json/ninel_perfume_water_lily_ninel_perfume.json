@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Water Lily Ninel Perfume",
+  "brand": "Ninel Perfume",
+  "description": "Water Lily by Ninel Perfume is a Floral Fruity fragrance for women. Water Lily was launched in 2014. Top notes are Bergamot, Grapefruit, Lemon, Orange and Mandarin Orange; middle notes are Water Lily, Jasmine, Osmanthus and Orange Blossom; base notes are Musk, Tonka Bean, Cedar, Vetiver and Benzoin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.45866.jpg",
+  "rating": 3.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Grapefruit",
+      "Lemon",
+      "Orange",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Water Lily",
+      "Jasmine",
+      "Osmanthus",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Tonka Bean",
+      "Cedar",
+      "Vetiver",
+      "Benzoin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "Ninel PerfumeImperatrice"
+    },
+    {
+      "name": "Ninel PerfumeNinel No. 19"
+    },
+    {
+      "name": "Ninel PerfumeNinel No. 28"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 50.0,
+    "summer": 25.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

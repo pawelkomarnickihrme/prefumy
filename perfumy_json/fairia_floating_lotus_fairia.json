@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Floating Lotus Fairia",
+  "brand": "Fairia",
+  "description": "Floating Lotus by Fairia is a fragrance for women and men. Top notes are Kaffir Lime, Lemongrass and Bergamot; middle notes are Lotus, Orchid and Cyclamen; base notes are Moss, Frankincense and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91595.jpg",
+  "rating": 2.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Kaffir Lime",
+      "Lemongrass",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lotus",
+      "Orchid",
+      "Cyclamen"
+    ],
+    "baseNotes": [
+      "Moss",
+      "Frankincense",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lush Cardamom Coffee"
+    },
+    {
+      "name": "Roja Dove Parfum De La Nuit"
+    },
+    {
+      "name": "Lattafa Perfumes Shahd"
+    },
+    {
+      "name": "Fragrance Du Bois Rude Oud"
+    },
+    {
+      "name": "Khadlaj Perfumes Lé Prestige Empress"
+    },
+    {
+      "name": "Assaf Miss Arrogate"
+    },
+    {
+      "name": "Floral Street Black Lotus"
+    },
+    {
+      "name": "Teo Cabanel Je Ne Sais Quoi"
+    },
+    {
+      "name": "Dior J'adore L'Or (2023)"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Royal Copenhagen 1775 Classic For Men"
+    },
+    {
+      "name": "Laboratory Perfumes Gorse"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Blanche",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Lotus Bamboo",
+      "brand": "Mary Kay"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,100 @@
+{
+  "perfumeName": "So & So Yves de Sistelle",
+  "brand": "Yves de Sistelle",
+  "description": "So & So by Yves de Sistelle is a Floral Fruity Gourmand fragrance for women. Top notes are Apple, Red Berries and Peach; middle notes are Rose, Jasmine and Praline; base notes are Sandalwood, Vanilla, Amber and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19774.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Red Berries",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Praline"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vanilla",
+      "Amber",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giorgio Armani Acqua di Giò Profondo"
+    },
+    {
+      "name": "Hiram Green Hyde"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Fragrance World Genuine Man Giovany Reserve"
+    },
+    {
+      "name": "Fugazzi Vanilla Haze"
+    },
+    {
+      "name": "Roja Dove Lost In Paris"
+    },
+    {
+      "name": "Byredo Eyes Closed"
+    },
+    {
+      "name": "Dolce&Gabbana Velvet Sicily"
+    },
+    {
+      "name": "Frederic Malle Carnal Flower Hair Mist"
+    },
+    {
+      "name": "Burberry Hero Parfum Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Fire On Ice"
+    },
+    {
+      "name": "Chabaud Maison de Parfum Lait Concentré"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

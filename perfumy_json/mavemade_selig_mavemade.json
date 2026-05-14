@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Selig Mavemade",
+  "brand": "Mavemade",
+  "description": "Selig by Mavemade is a Floral fragrance for women and men. Selig was launched in 2021. The nose behind this fragrance is Philippine Courtière. Top note is Rose; middle note is Lilac; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69953.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Rose"
+    ],
+    "heartNotes": [
+      "Lilac"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Loewe Esencia pour Homme"
+    },
+    {
+      "name": "Zara Tonka Mystique"
+    },
+    {
+      "name": "Givenchy Organza"
+    },
+    {
+      "name": "Francesca Bianchi Angel's Dust"
+    },
+    {
+      "name": "Dior Rouge Trafalgar Esprit De Parfum"
+    },
+    {
+      "name": "Keiko Mecheri Peau de Peche"
+    },
+    {
+      "name": "Parfums de Marly Delina Exclusif"
+    },
+    {
+      "name": "Tom Ford Costa Azzurra"
+    },
+    {
+      "name": "Montale Roses Musk"
+    },
+    {
+      "name": "Creed Viking Cologne"
+    },
+    {
+      "name": "Lacoste Fragrances Lacoste Original"
+    },
+    {
+      "name": "Gulf Orchid Banana Split"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "You Or Someone Like You",
+      "brand": "Etat Libre d Orange"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

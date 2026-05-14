@@ -1,0 +1,107 @@
+{
+  "perfumeName": "Summer of Love Hawaii Tom Tailor",
+  "brand": "Tom Tailor",
+  "description": "Summer of Love Hawaii by Tom Tailor is a Floral Fruity fragrance for women. Summer of Love Hawaii was launched in 2012. Top notes are Pineapple and Red Fruits; middle notes are Apple, Peach, Rose and Violet; base notes are Musk, Sandalwood and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65990.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Pineapple",
+      "Red Fruits"
+    ],
+    "heartNotes": [
+      "Apple",
+      "Peach",
+      "Rose",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Carolina Herrera Good Girl Blush"
+    },
+    {
+      "name": "Louis Vuitton Myriad"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Parfums de Marly Herod"
+    },
+    {
+      "name": "PARIS CORNER Mehwish"
+    },
+    {
+      "name": "Juliette Has A Gun Juliette"
+    },
+    {
+      "name": "Room 1015 Love-O-Matic"
+    },
+    {
+      "name": "Ariana Grande Ari"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Heretic Parfum Dita Von Teese Scandalwood"
+    },
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Lush Lord of Misrule"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

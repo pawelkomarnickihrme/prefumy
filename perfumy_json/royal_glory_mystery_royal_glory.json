@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Mystery Royal Glory",
+  "brand": "Royal Glory",
+  "description": "Mystery by Royal Glory is a Oriental Floral fragrance for women and men. Mystery was launched in 2021. Top notes are Saffron, Lemon and Sage; middle notes are Rose, Jasmine and Magnolia; base notes are Agarwood (Oud), Patchouli and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73993.jpg",
+  "rating": 3.75,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Lemon",
+      "Sage"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Patchouli",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Kokorico"
+    },
+    {
+      "name": "Maison des Animaux Fragrances Bohème"
+    },
+    {
+      "name": "Dior Oud Ispahan"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "French Avenue Vulcan Feu"
+    },
+    {
+      "name": "Jo Malone London Vetiver & Golden Vanilla"
+    },
+    {
+      "name": "BMW Fragrances Bergamood"
+    },
+    {
+      "name": "Hermès Barénia Intense"
+    },
+    {
+      "name": "Kate Spade Walk On Air"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum Rouge Ultime"
+    },
+    {
+      "name": "Michael Malul London American Novelist"
+    },
+    {
+      "name": "Amouage Myths Woman"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Escentric 02",
+      "brand": "Escentric Molecules"
+    },
+    {
+      "name": "Opus Magnum",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Viking",
+      "brand": "Creed"
+    },
+    {
+      "name": "Chimaera",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "L'Homme Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Good Girl Gone Bad",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Tobacco Mandarin",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Royal Night",
+      "brand": "The Woods Collection"
+    },
+    {
+      "name": "Royal Water",
+      "brand": "Creed"
+    },
+    {
+      "name": "Maahir Black Edition",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Reflection 45 Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "1 Million Elixir",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Opus XIV – Royal Tobacco",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Search",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Aqua Allegoria Herba Fresca",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "This is Her! Vibes of Freedom",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "Eau de Memo",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Sense of Humor",
+      "brand": "State of Mind"
+    },
+    {
+      "name": "Terroni",
+      "brand": "Orto Parisi"
+    },
+    {
+      "name": "VOODOO",
+      "brand": "MiN NEW YORK"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Blue Sapphire",
+      "brand": "Boadicea the Victorious"
+    },
+    {
+      "name": "Majalis",
+      "brand": "The Spirit of Dubai"
+    },
+    {
+      "name": "Fil d Or No2",
+      "brand": "Laurent Mazzone Parfums"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 5,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 5,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 2,
+    "fair": 3,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 85.7143,
+    "spring": 28.5714,
+    "summer": 28.5714,
+    "fall": 85.7143,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 28.5714,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 4,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,226 @@
+{
+  "perfumeName": "Marrakesh Regalien",
+  "brand": "Regalien",
+  "description": "Marrakesh by Regalien is a Aromatic fragrance for women and men. Marrakesh was launched in 2019. Marrakesh was created by MG Gulcicek and Firmenich. Top notes are Coriander, Cedar Needles, Petitgrain and Lemon; middle notes are Lavender, Cumin and Jasmine; base notes are Amber, Incense, Cedar and Patchouli. Powerful, sensual and pure. Oriental spicy fragrance with many facets and layers. Spicy, intense, at times gourmand, at times even fresh… Perfection in harmony.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69329.jpg",
+  "rating": 4.37,
+  "ratingCount": 70,
+  "notes": {
+    "topNotes": [
+      "Coriander",
+      "Cedar Needles",
+      "Petitgrain",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Cumin",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Incense",
+      "Cedar",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Louis Vuitton Les Sables Roses"
+    },
+    {
+      "name": "Hugo Boss Boss in Motion"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez For Her Musc Nude"
+    },
+    {
+      "name": "Narciso Rodriguez All Of Me Intense"
+    },
+    {
+      "name": "Armaf Hunter Intense"
+    },
+    {
+      "name": "Diptyque L'Eau Papier"
+    },
+    {
+      "name": "Narciso Rodriguez All Of Me"
+    },
+    {
+      "name": "Atyab Al Marshoud Khisla Violet Hair Mist"
+    },
+    {
+      "name": "Lattafa Perfumes Ajwad Pink to Pink"
+    },
+    {
+      "name": "Giardini Di Toscana Blu Indaco"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Eau de Parfum Radiante"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Oud for Greatness",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Megamare",
+      "brand": "Orto Parisi"
+    },
+    {
+      "name": "African Leather",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Au Coeur du Désert",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Ani",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Beach Hut Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Jubilation XXV Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Side Effect",
+      "brand": "Initio Parfums Prives"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "02 L Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Au Coeur du Desert",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "ennui noir",
+      "brand": "Filippo Sorcinelli"
+    },
+    {
+      "name": "Vision",
+      "brand": "Morph"
+    },
+    {
+      "name": "Black Cashmere",
+      "brand": "Donna Karan"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 3,
+    "longLasting": 22,
+    "eternal": 13,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 12,
+    "moreMale": 16,
+    "male": 12,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 8,
+    "fair": 13,
+    "goodQuality": 11,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 90.9091,
+    "summer": 33.3333,
+    "fall": 93.9394,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 48.4848,
+    "night": 81.8182,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 10,
+    "strong": 25,
+    "enormous": 4,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "Decadent. A presence. Evening attire, candlelight, cold weather - there's something very nostalgic about this fragrance. I'm picturing old stone castles adorned for yule balls. This fragrance stirs opulent and mysterious. It's unisex, but a man in evening attire? Wow.",
+    "BANGEEEEEERRRR. super super rich and addictive. never smelled something like this before. smells like a rich sheikh you know. super nice amber and that incense note. this is yummm. lighter version and more wearable then L'Air De Desert from Tauer for sure. nice longevity 8/10. projection 7-8. overall 9.1 for me.",
+    "a bland woody ambery perfume with some coffee notes actually. Doesnt stand out from the rest, albeit smells good and of quality ingredients",
+    "Straightforward clon of L'Air De Desert from Tauer. A really nice one but it is more expensive and lighter than the original and additionally lacks the soul of LADM so I can not find a reason to buy this one instead of LADM.",
+    "I have a version of extrait in a black bottle, bought blind, the flavor turned out to be as I imagined, although not the first time I got used to it. I am not familiar with Andy Tauer, but it is true that at first after spraying it is associated with hot sand (I think it is the abundance of spices combined with lemon give such an effect), then gradually changes and goes into a very pleasant amber. As for firmness, on my skin it is not outstanding, after 5 hours it is barely distinguishable, and it is necessary to renew, but on clothes it keeps well. In general, the fragrance is quite calm and does not strain at all, you want to listen to it and smell it from your hand, even a lot of pshiks will hardly suffocate. The more I use it, the more I like it, it has taken a place on my shelf.",
+    "It's awesome. Very similar to Desert Air. I can't say about Heart, I haven't tried it. Persistent, exactly the same as Air, enveloping in everything, you want to breathe it. You can't hear the notes separately, because it doesn't fall apart. Sometimes the Air even falls apart)), but this one is new to me, so far I've noticed only good things about it.",
+    "I am surprised that no one has written a review before on this beautiful creature. In the gray landscape of modern perfumery Marrakesh is a scent that stands out, based on the notes stated by Fragrnatica it should be very similar to Tauer's L'Air du Desert, and indeed there is a resemblance. But it is as if Tauer's masterpiece is only one of three components of this fragrance, and the other two are Carbonara by Pazzaglia and Interlude by Amouage. The scent opens very intense, right away hitting you with a hint of fruity gummy candy, but it does so subtly (unlike Carbonara...). And at the same time there is that spiceiness that recalls the Tauer averting the risk of cloying. In the drydown then the fruity notes fade further to give way to an amber, slightly smoky undertone that reminds me so much of Amouage's blue bottle. In this scent there is an idea, there is an evolution, there is performance. For me it may even fit....",
+    "a bland woody ambery perfume with some coffee notes actually. Doesnt stand out from the rest, albeit smells good and of quality ingredients",
+    "Decadent. A presence. Evening attire, candlelight, cold weather - there's something very nostalgic about this fragrance. I'm picturing old stone castles adorned for yule balls. This fragrance stirs opulent and mysterious. It's unisex, but a man in evening attire? Wow.",
+    "BANGEEEEEERRRR. super super rich and addictive. never smelled something like this before. smells like a rich sheikh you know. super nice amber and that incense note. this is yummm. lighter version and more wearable then L'Air De Desert from Tauer for sure. nice longevity 8/10. projection 7-8. overall 9.1 for me."
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Amphorae 48 Xerjoff",
+  "brand": "Xerjoff",
+  "description": "Amphorae 48 by Xerjoff is a fragrance for women and men. Amphorae 48 was launched in 2022. Top notes are Amalfi Lemon, Grapefruit and Calabrian bergamot; middle notes are Geranium, Bulgarian Rose and Osmanthus; base notes are Singapore Patchouli, Cedar, Madagascar Vanilla and Siam Benzoin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76178.jpg",
+  "rating": 3.0,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Amalfi Lemon",
+      "Grapefruit",
+      "Calabrian bergamot"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Bulgarian Rose",
+      "Osmanthus"
+    ],
+    "baseNotes": [
+      "Singapore Patchouli",
+      "Cedar",
+      "Madagascar Vanilla",
+      "Siam Benzoin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Anfar London Midnight Homme Intense"
+    },
+    {
+      "name": "Elizabeth Taylor White Diamonds"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Saint Honoré"
+    },
+    {
+      "name": "Lush Turmeric Latte Perfume"
+    },
+    {
+      "name": "Etat Libre d'Orange The Ghost In The Shell"
+    },
+    {
+      "name": "Etat Libre d'Orange Secretions Magnifiques"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Khadlaj Perfumes Fursan White"
+    },
+    {
+      "name": "Valentino Valentino Uomo Born In Roma Intense"
+    },
+    {
+      "name": "Lush Snow Fairy"
+    },
+    {
+      "name": "Nasomatto Baraonda"
+    },
+    {
+      "name": "Pierre Guillaume Paris Arabian Horse 3.1"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Gingerbread Whorehouse Perfume Oil",
+      "brand": "Possets Perfume"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

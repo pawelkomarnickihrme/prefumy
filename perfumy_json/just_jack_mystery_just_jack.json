@@ -1,0 +1,140 @@
+{
+  "perfumeName": "Mystery Just Jack",
+  "brand": "Just Jack",
+  "description": "Mystery by Just Jack is a Woody Aromatic fragrance for men. Top note is Saffron; middle notes are Vanilla and Rose; base notes are Oud and Chocolate.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82847.jpg",
+  "rating": 4.29,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Vanilla",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Oud",
+      "Chocolate"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Black Opium Over Red"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Maksim Perfume Cologne d'Agar"
+    },
+    {
+      "name": "Sora Dora Brocéliande"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Victoria's Secret Tease Sugar Fleur"
+    },
+    {
+      "name": "Dior Poison"
+    },
+    {
+      "name": "Fragrance World Elysia Pista Sundae"
+    },
+    {
+      "name": "Reef Perfumes Volcano"
+    },
+    {
+      "name": "Dior Miss Dior Blooming Bouquet (2023)"
+    },
+    {
+      "name": "Fragrance World Oud Wonder"
+    },
+    {
+      "name": "Amouage Guidance"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Oud Bouquet Eau de Parfum",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Oud Bouquet",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Bade e Al Oud Amethyst",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Opulent Oud",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Raghba Wood Intense",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Black Prestigium",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Shaghaf Oud",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "A Men",
+      "brand": "Mugler"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 5,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 2,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 4,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

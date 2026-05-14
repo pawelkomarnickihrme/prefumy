@@ -1,0 +1,128 @@
+{
+  "perfumeName": "Oriental Elixir Blackoud",
+  "brand": "Blackoud",
+  "description": "Oriental Elixir by Blackoud is a Woody Spicy fragrance for women and men. Top notes are Bergamot, Lemon and Mandarin; middle notes are Violet, Orris Root, Rose, Ylang Ylang and Patchouli; base notes are Leather, Guaiac Wood, Amber, Sandalwood and Madagascar Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96402.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Mandarin"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Orris Root",
+      "Rose",
+      "Ylang Ylang",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Guaiac Wood",
+      "Amber",
+      "Sandalwood",
+      "Madagascar Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jo Malone London Rose Water & Vanilla Cologne (2023)"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Extreme"
+    },
+    {
+      "name": "Acqua di Parma Quercia Eau de Parfum"
+    },
+    {
+      "name": "Bvlgari Rose Essentielle"
+    },
+    {
+      "name": "Marc Jacobs Marc Jacobs Men"
+    },
+    {
+      "name": "Zara Zara Seoul 532-8 Sinsa Dong Gangnam-Gu"
+    },
+    {
+      "name": "Lattafa Perfumes Qaed Al Fursan"
+    },
+    {
+      "name": "Ahmed Al Maghribi Laathani"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Versace Eros Energy"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue pour Homme"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Aoud Blue Notes",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Le Male Jean Paul Cool",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

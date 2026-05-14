@@ -1,0 +1,226 @@
+{
+  "perfumeName": "Miss Fenjal Classic Fenjal",
+  "brand": "Fenjal",
+  "description": "Miss Fenjal Classic by Fenjal is a Chypre Floral fragrance for women. Miss Fenjal Classic was launched during the 2010's. Top notes are Bergamot and Orange; middle notes are Rose and Jasmine; base notes are Patchouli and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48074.jpg",
+  "rating": 4.16,
+  "ratingCount": 92,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sorce Ephemera"
+    },
+    {
+      "name": "Lush Super Fairy"
+    },
+    {
+      "name": "DedCool Milk"
+    },
+    {
+      "name": "Nishane Nefs"
+    },
+    {
+      "name": "Santa Maria Novella Acqua di Sicilia"
+    },
+    {
+      "name": "Alfred Ritchy Nassau"
+    },
+    {
+      "name": "Fragrance World Soir"
+    },
+    {
+      "name": "Santa Maria Novella Acqua Della Regina"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Roja Dove Qatar"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Oud Candy"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Lovely",
+      "brand": "Sarah Jessica Parker"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Sun",
+      "brand": "Jil Sander"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Vanderbilt",
+      "brand": "Gloria Vanderbilt"
+    },
+    {
+      "name": "Casmir",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Roma",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "1881",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Felce Azzurra",
+      "brand": "Paglieri"
+    },
+    {
+      "name": "Bubble Bath",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Arcipelago Women",
+      "brand": "Acqua dell Elba"
+    },
+    {
+      "name": "Paglieri Essenza Autentica",
+      "brand": "Paglieri"
+    },
+    {
+      "name": "1962",
+      "brand": "Floris"
+    },
+    {
+      "name": "Tiger s Nest",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Habit Rouge Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "White Soul",
+      "brand": "Ted Lapidus"
+    },
+    {
+      "name": "Prada L Homme",
+      "brand": "Prada"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 10,
+    "moderate": 15,
+    "longLasting": 11,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 14,
+    "moreFemale": 10,
+    "unisex": 13,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 14,
+    "excellentQuality": 15,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 48.6486,
+    "spring": 78.3784,
+    "summer": 67.5676,
+    "fall": 75.6757,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 43.2432,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 14,
+    "moderate": 20,
+    "strong": 7,
+    "enormous": 6,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

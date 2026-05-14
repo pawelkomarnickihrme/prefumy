@@ -1,0 +1,193 @@
+{
+  "perfumeName": "Squeal Marquay",
+  "brand": "Marquay",
+  "description": "Squeal by Marquay is a Floral fragrance for women. Top notes are elemi, Honeysuckle, Peony and Magnolia; middle notes are Pepper, Heliotrope and Lavender; base notes are Amber, Vanilla and Orchid.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33106.jpg",
+  "rating": 4.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "elemi",
+      "Honeysuckle",
+      "Peony",
+      "Magnolia"
+    ],
+    "heartNotes": [
+      "Pepper",
+      "Heliotrope",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla",
+      "Orchid"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nishane Nefs"
+    },
+    {
+      "name": "Santa Maria Novella Acqua di Sicilia"
+    },
+    {
+      "name": "Alfred Ritchy Nassau"
+    },
+    {
+      "name": "Fragrance World Soir"
+    },
+    {
+      "name": "Santa Maria Novella Acqua Della Regina"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Roja Dove Qatar"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Oud Candy"
+    },
+    {
+      "name": "Victoria's Secret Pure Seduction"
+    },
+    {
+      "name": "Tom Ford Oud Wood Parfum"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '62"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "L'Amour",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Coco Mademoiselle Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Lady Vengeance",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "Balenciaga Paris",
+      "brand": "Balenciaga"
+    },
+    {
+      "name": "Reem Acra Eau de Parfum",
+      "brand": "Reem Acra"
+    },
+    {
+      "name": "Patchouli Intense",
+      "brand": "Nicolai Parfumeur Createur"
+    },
+    {
+      "name": "Mentha Religiosa",
+      "brand": "Roos & Roos"
+    },
+    {
+      "name": "L’Ombre Dans L’Eau Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Narciso Rouge",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Le Baiser Du Dragon",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Mirror Mirror Collection - Miroir des Joyaux",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Pure Musc For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Eau des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Voile d'Ambre",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Coriandre",
+      "brand": "Jean Couturier"
+    },
+    {
+      "name": "Yria",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Woman",
+      "brand": "GianMarco Venturi"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

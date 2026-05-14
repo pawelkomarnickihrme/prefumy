@@ -1,0 +1,201 @@
+{
+  "perfumeName": "J'Attire Theatre des Parfums",
+  "brand": "Theatre des Parfums",
+  "description": "J'Attire by Theatre des Parfums is a Woody Aromatic fragrance for women and men. The nose behind this fragrance is Bertrand Duchaufour. Top notes are Green Apple, Gooseberry, Red Berries, Cardamom, Star Anise, Lavender and Cedar; middle notes are Cloves, White Sandalwood, Honey, White Cedar Extract and Celery; base notes are Tonka Bean, Tobacco, Amber, Haitian Vetiver, Musk and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65103.jpg",
+  "rating": 4.3,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Green Apple",
+      "Gooseberry",
+      "Red Berries",
+      "Cardamom",
+      "Star Anise",
+      "Lavender",
+      "Cedar"
+    ],
+    "heartNotes": [
+      "Cloves",
+      "White Sandalwood",
+      "Honey",
+      "White Cedar Extract",
+      "Celery"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Tobacco",
+      "Amber",
+      "Haitian Vetiver",
+      "Musk",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Viktor&Rolf Flowerbomb Ruby Orchid"
+    },
+    {
+      "name": "Diptyque Oyedo Eau de Toilette"
+    },
+    {
+      "name": "Snif Tart Deco"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel"
+    },
+    {
+      "name": "DedCool Sunlit Blooms"
+    },
+    {
+      "name": "Matteo Parfums Lovers' Dew"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Intense"
+    },
+    {
+      "name": "Montale Soleil de Capri"
+    },
+    {
+      "name": "Comptoir Sud Pacifique Vanille Abricot"
+    },
+    {
+      "name": "Sorce Vampire Wife"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Circe",
+      "brand": "Fresh Line"
+    },
+    {
+      "name": "Aromatherapy Revitalise Therapy",
+      "brand": "Avon"
+    },
+    {
+      "name": "Gold Immortals",
+      "brand": "Ex Nihilo"
+    },
+    {
+      "name": "Cuir d'Orient",
+      "brand": "Sous le Manteau"
+    },
+    {
+      "name": "Mon Guerlain Sparkling Bouquet",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Annicke 2",
+      "brand": "EIGHT & BOB"
+    },
+    {
+      "name": "Or de Calambac",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Trésor Midnight Rose",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "This is Her! Art 4 All",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "Poésie du Chaos",
+      "brand": "Theatre des Parfums"
+    },
+    {
+      "name": "Sunshine",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "Let You Love Me",
+      "brand": "Blumarine"
+    },
+    {
+      "name": "Nina Soleil",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "El Primer Deseo",
+      "brand": "Fakoshima"
+    },
+    {
+      "name": "Le Vent Stellaire",
+      "brand": "Theatre des Parfums"
+    },
+    {
+      "name": "Dacha",
+      "brand": "Alfred Ritchy"
+    },
+    {
+      "name": "Fils de Joie",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "This is Her",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "La Vie Est Belle Glitter",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "La Fille de Berlin",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 6,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 2,
+    "fair": 3,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 40.0,
+    "summer": 80.0,
+    "fall": 60.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 3,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

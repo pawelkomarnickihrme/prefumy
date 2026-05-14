@@ -1,0 +1,196 @@
+{
+  "perfumeName": "I Love Petals Zara",
+  "brand": "Zara",
+  "description": "I Love Petals by Zara is a Floral Fruity fragrance for women. I Love Petals was launched in 2017. Top note is Bergamot; middle note is Peony; base note is Iris.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46184.jpg",
+  "rating": 3.71,
+  "ratingCount": 24,
+  "notes": {
+    "topNotes": [
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Peony"
+    ],
+    "baseNotes": [
+      "Iris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Adi Ale Van Hai Hui Flower Power Extrait"
+    },
+    {
+      "name": "Zara Rose Gourmand For Her"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Tom Ford Soleil de Feu"
+    },
+    {
+      "name": "Lattafa Perfumes Maharjan Gold"
+    },
+    {
+      "name": "Nishane Nanshe"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Mauboussin Mauboussin Homme"
+    },
+    {
+      "name": "Victoria's Secret Bare"
+    },
+    {
+      "name": "Rasasi Shuhrah Pour Femme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Versense",
+      "brand": "Versace"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Kenzo Amour",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Pleasures",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Yellow Diamond",
+      "brand": "Versace"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Gabrielle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Rumeur 2 Rose",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Love",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Chloé Roses de Chloé",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Miss Dior Blooming Bouquet",
+      "brand": "Dior"
+    },
+    {
+      "name": "Daisy Eau So Fresh",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Ange Ou Demon Le Secret",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Paris",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Marvellous Flowers",
+      "brand": "L Occitane en Provence"
+    },
+    {
+      "name": "Delicious Blossom 2017",
+      "brand": "zara"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 10.0,
+    "spring": 60.0,
+    "summer": 70.0,
+    "fall": 30.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 30.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 5,
+    "strong": 4,
+    "enormous": 6,
+    "mostVoted": "enormous"
+  },
+  "review": [
+    "any opinions?"
+  ]
+}

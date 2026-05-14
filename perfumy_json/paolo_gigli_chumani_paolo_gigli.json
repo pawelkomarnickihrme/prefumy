@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Chumani Paolo Gigli",
+  "brand": "Paolo Gigli",
+  "description": "Chumani by Paolo Gigli is a Oriental Woody fragrance for women and men. Chumani was launched in 2022. Top notes are Herbal Notes and Incense; middle notes are Cedar, Cypriol Oil or Nagarmotha and Caramel; base notes are Vetiver, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74883.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Herbal Notes",
+      "Incense"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "Cypriol Oil or Nagarmotha",
+      "Caramel"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Molton Brown Re-charge Black Pepper Eau de Parfum"
+    },
+    {
+      "name": "Maison Violet Compliment"
+    },
+    {
+      "name": "Lush Yog Nog"
+    },
+    {
+      "name": "Louis Vuitton City Of Stars"
+    },
+    {
+      "name": "Etat Libre d'Orange The Ghost In The Shell"
+    },
+    {
+      "name": "Molton Brown Mesmerising Oudh Accord & Gold Eau de Parfum"
+    },
+    {
+      "name": "Khadlaj Perfumes Shiyaaka Snow"
+    },
+    {
+      "name": "Molton Brown Wild Mint & Lavandin"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Glossier You"
+    },
+    {
+      "name": "Armaf Club De Nuit Urban Elixir"
+    },
+    {
+      "name": "Goldfield & Banks Australia Pacific Rock Flower"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

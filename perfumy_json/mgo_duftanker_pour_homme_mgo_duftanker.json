@@ -1,0 +1,217 @@
+{
+  "perfumeName": "Pour Homme MGO Duftanker",
+  "brand": "MGO Duftanker",
+  "description": "Pour Homme by MGO Duftanker is a fragrance for men. The nose behind this fragrance is Hans Georg Staudt. Top notes are Basil, Allspice, Petitgrain, Clary Sage, Lavender, Cinnamon and Oregano; middle notes are Spruce, Nutmeg, Vetiver, Hay, Black Pepper, Cloves, Jasmine, Patchouli and Rose Geranium; base notes are Galbanum, Himalayan Cedar, Oakmoss, Sandalwood, Olibanum, Tonka Bean and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63958.jpg",
+  "rating": 4.64,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [
+      "Basil",
+      "Allspice",
+      "Petitgrain",
+      "Clary Sage",
+      "Lavender",
+      "Cinnamon",
+      "Oregano"
+    ],
+    "heartNotes": [
+      "Spruce",
+      "Nutmeg",
+      "Vetiver",
+      "Hay",
+      "Black Pepper",
+      "Cloves",
+      "Jasmine",
+      "Patchouli",
+      "Rose Geranium"
+    ],
+    "baseNotes": [
+      "Galbanum",
+      "Himalayan Cedar",
+      "Oakmoss",
+      "Sandalwood",
+      "Olibanum",
+      "Tonka Bean",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Luxodor Ottoman Shahzada"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Le Parfum"
+    },
+    {
+      "name": "Chabaud Maison de Parfum Ile Mythique"
+    },
+    {
+      "name": "Rochas Moustache Eau de Parfum"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle Intense"
+    },
+    {
+      "name": "Louis Vuitton Cosmic Cloud"
+    },
+    {
+      "name": "Billie Eilish Eilish"
+    },
+    {
+      "name": "Glossier You Fleur"
+    },
+    {
+      "name": "Montale White Musk"
+    },
+    {
+      "name": "Fragrance Du Bois Minuit et Demi"
+    },
+    {
+      "name": "Louis Vuitton Attrape-Rêves"
+    },
+    {
+      "name": "Guerlain Fève Gourmande"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Musk Khabib",
+      "brand": "Bortnikoff"
+    },
+    {
+      "name": "Promise",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Reflection Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Full Incense",
+      "brand": "Montale"
+    },
+    {
+      "name": "Mousse Illuminee",
+      "brand": "Rogue Perfumery"
+    },
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Epic Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Ambre Loup",
+      "brand": "Rania J"
+    },
+    {
+      "name": "Sticky Fingers",
+      "brand": "Francesca Bianchi"
+    },
+    {
+      "name": "Cuir Velours",
+      "brand": "Naomi Goodsir"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Khaox",
+      "brand": "Darkbeat Parfums"
+    },
+    {
+      "name": "Bon Monsieur",
+      "brand": "Rogue Perfumery"
+    },
+    {
+      "name": "Alexandria II",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Overture Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Ambre Tabac",
+      "brand": "Daniel Josier"
+    },
+    {
+      "name": "Absolu Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Althaïr",
+      "brand": "Parfums de Marly"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Patou pour Homme",
+      "brand": "Jean Patou"
+    },
+    {
+      "name": "Memoir Man",
+      "brand": "Amouage"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 7,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 2,
+    "male": 3,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 4,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 30.0,
+    "spring": 80.0,
+    "summer": 40.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 5,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "What an interesting scent, right of the bat the opening reminds me of something in the same realm as Memoir Man by Amouage. As the scent goes on, I conceptualize this foggy forest which a mysterious aura is lingering about. There is definietly something mystical in this fragrance. The name suggests it would be something much more ordinairy than what it actually is. I hope I would wear it if I owned a bottle, can not confirm with certainty tho. Very green, pine-y, forest, deep, dark green, interesting, brown, woody. Like a witch hut lol"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "perfumeName": "Bonjour Henry Jacques",
+  "brand": "Henry Jacques",
+  "description": "Bonjour by Henry Jacques is a Oriental fragrance for women and men. Top notes are Chamomile and Mandarin Orange; middle notes are Ylang-Ylang, Orange Blossom and Egyptian Jasmine; base notes are Berry Fruits, White Musk and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62496.jpg",
+  "rating": 4.86,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Chamomile",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Orange Blossom",
+      "Egyptian Jasmine"
+    ],
+    "baseNotes": [
+      "Berry Fruits",
+      "White Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff Torino25"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Reef Perfumes Titan"
+    },
+    {
+      "name": "Louis Vuitton Moon Tale"
+    },
+    {
+      "name": "Ralph Lauren Romance"
+    },
+    {
+      "name": "EIGHT & BOB Le Pari d'Honfleur"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Guerlain Épices Exquises"
+    },
+    {
+      "name": "Alkemia Perfumes Chocolat Noir"
+    },
+    {
+      "name": "Roja Dove Burlington 1819"
+    },
+    {
+      "name": "Penhaligon's The Favourite"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Oud Satin Mood Extrait de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Roi Sans Equipage",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Aude",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Xantos Black",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Cuba",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Merveilleuse De HJ",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Rose Bulgare Composee",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Whidia",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Blue Vanille",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Mr. H",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Elixir Charnel Gourmand Coquin",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Heron Preston",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Musk Oil White",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Musk Oil Gardenia",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Side Effect",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Millésime Impérial",
+      "brand": "Creed"
+    },
+    {
+      "name": "Rose Soleil",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "No. 11 de Sacha",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "1995",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Ulysse Bleu Men",
+      "brand": "Henry Jacques"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

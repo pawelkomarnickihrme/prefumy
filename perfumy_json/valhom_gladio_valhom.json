@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Gladio Valhom",
+  "brand": "Valhom",
+  "description": "Gladio by Valhom is a Woody Spicy fragrance for men. Gladio was launched in 2020. Top notes are Indonesian Nutmeg, Black Pepper, Red Berries and Geranium; middle notes are Leather, Indonesian Patchouli Leaf, Cinnamon and Guatemalan Cardamom; base notes are Guaiac Wood, Texas Cedar, Australian Sandalwood and Animal notes. \"An intense masculine fragrance, it's magnetic. The leather heart intensified by the pungent and spicy top notes unfolds its strong and woody character in the attractive base notes. The perfect scent for \"modern conquerors\".\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61269.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Indonesian Nutmeg",
+      "Black Pepper",
+      "Red Berries",
+      "Geranium"
+    ],
+    "heartNotes": [
+      "Leather",
+      "Indonesian Patchouli Leaf",
+      "Cinnamon",
+      "Guatemalan Cardamom"
+    ],
+    "baseNotes": [
+      "Guaiac Wood",
+      "Texas Cedar",
+      "Australian Sandalwood",
+      "Animal notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "d'Annam Matcha Soft Serve"
+    },
+    {
+      "name": "Cerchi Nell’Acqua Risolatte"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Intense"
+    },
+    {
+      "name": "BDK Parfums Velvet Tonka"
+    },
+    {
+      "name": "Spiritica LYNCH aka smoked styrax"
+    },
+    {
+      "name": "Dior Dior Homme Sport 2021"
+    },
+    {
+      "name": "Guerlain Spiritueuse Double Vanille"
+    },
+    {
+      "name": "Nishane Nanshe"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "PARIS CORNER Confidential"
+    },
+    {
+      "name": "Bon Parfumeur 403 Myrrh Shadow"
+    },
+    {
+      "name": "Osma Perfumes Bonsoir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Eshu",
+      "brand": "Prin"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

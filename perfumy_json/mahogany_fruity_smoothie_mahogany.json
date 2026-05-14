@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Fruity Smoothie Mahogany",
+  "brand": "Mahogany",
+  "description": "Fruity Smoothie by Mahogany is a Citrus Gourmand fragrance for women. Fruity Smoothie was launched in 2022. Top notes are Grapefruit, Orange, Green Apple and Plum; middle notes are Passionfruit, Violet Leaf, Hibiscus and Peony; base notes are Sugar, Peach Cream, Custard and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77443.jpg",
+  "rating": 4.0,
+  "ratingCount": 19,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Orange",
+      "Green Apple",
+      "Plum"
+    ],
+    "heartNotes": [
+      "Passionfruit",
+      "Violet Leaf",
+      "Hibiscus",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Sugar",
+      "Peach Cream",
+      "Custard",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Byredo Reine de Nuit 2019"
+    },
+    {
+      "name": "Heretic Parfum Dirty Vanilla"
+    },
+    {
+      "name": "Burberry London for Men"
+    },
+    {
+      "name": "Heretic Parfum Voodoo Lily"
+    },
+    {
+      "name": "Floraïku Sand and Skin"
+    },
+    {
+      "name": "Chambre52 Tobacco Memories"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Initio Parfums Prives High Frequency"
+    },
+    {
+      "name": "Jul et Mad Paris Aqua Sextius"
+    },
+    {
+      "name": "Arabian Oud Zumorod"
+    },
+    {
+      "name": "Nest Madagascar Vanilla"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vanilla Cupcake",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "212 VIP Rosé",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Crepe Suzette",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Frescor de Maracujá",
+      "brand": "Natura"
+    },
+    {
+      "name": "Humor 5",
+      "brand": "Natura"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "212 VIP Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Limão Siciliano",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Cheirosa '71",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "La Vie Est Belle L'Eau de Parfum Intense",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Una Instinct",
+      "brand": "Natura"
+    },
+    {
+      "name": "Kenzo Amour",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Ilía Secreto",
+      "brand": "Natura"
+    },
+    {
+      "name": "La Vie Est Belle Intensément",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Ralph",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Luz de Amburana",
+      "brand": "L Occitane Au Bresil"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 5,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 7,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 3,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 44.4444,
+    "spring": 77.7778,
+    "summer": 66.6667,
+    "fall": 55.5556,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 6,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,217 @@
+{
+  "perfumeName": "Le Protocole Royale Maïssa Parfums",
+  "brand": "Maïssa Parfums",
+  "description": "Le Protocole Royale by Maïssa Parfums is a Floral Aquatic fragrance for women and men. Le Protocole Royale was launched in 2020. Top notes are Raspberry, Sea Notes and Bergamot; middle notes are Cyclamen, Patchouli, Bulgarian Rose, Geranium, Green Notes and Magnolia; base notes are Ambroxan, Musk, Amber and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68584.jpg",
+  "rating": 3.6,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Sea Notes",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Cyclamen",
+      "Patchouli",
+      "Bulgarian Rose",
+      "Geranium",
+      "Green Notes",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Musk",
+      "Amber",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Oud"
+    },
+    {
+      "name": "Lou De Pre Amber Flame"
+    },
+    {
+      "name": "Perris Monte Carlo Santal du Pacifique"
+    },
+    {
+      "name": "Borouj Modernity"
+    },
+    {
+      "name": "Snif Heal the Way by Alex Elle"
+    },
+    {
+      "name": "Serge Lutens Dans Le Bleu Qui Pétille"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum"
+    },
+    {
+      "name": "Armaf Club De Nuit Maleka"
+    },
+    {
+      "name": "The Unleashed Apothecary Musk Vernaculaire"
+    },
+    {
+      "name": "MAISON ASRAR Majesty"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Bruno Banani Loyal Man"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "66 Avenue",
+      "brand": "Maïssa Parfums"
+    },
+    {
+      "name": "Soir d'Afrique",
+      "brand": "Maïssa Parfums"
+    },
+    {
+      "name": "Cataliya",
+      "brand": "Maïssa Parfums"
+    },
+    {
+      "name": "Symphonie d'Amour",
+      "brand": "Maïssa Parfums"
+    },
+    {
+      "name": "Maïssa",
+      "brand": "Maïssa Parfums"
+    },
+    {
+      "name": "Clémentine California",
+      "brand": "Atelier Cologne"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "L'Envol de Cartier Eau de Parfum",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Side Effect",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "L’Homme Idéal Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Carlisle",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Jawhara",
+      "brand": "Maïssa Parfums"
+    },
+    {
+      "name": "Tango",
+      "brand": "Masque Milano"
+    },
+    {
+      "name": "Herod",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Portofino",
+      "brand": "Maïssa Parfums"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Silence Eloquent",
+      "brand": "Antinomie"
+    },
+    {
+      "name": "Noir de Noir",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Narciso Rodriguez for Her Eau de Parfum",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Noire De Mai",
+      "brand": "Veronique Gabai"
+    },
+    {
+      "name": "Patchouli Leaves",
+      "brand": "Montale"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 5,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 4,
+    "unisex": 4,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 2,
+    "fair": 3,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 83.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 5,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

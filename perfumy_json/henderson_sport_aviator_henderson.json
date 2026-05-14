@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Sport Aviator Henderson",
+  "brand": "Henderson",
+  "description": "Sport Aviator by Henderson is a Oriental Floral fragrance for men. Sport Aviator was launched during the 2010's. Top notes are Bergamot, Mandarin Orange, Lemon and Pink Pepper; middle notes are Iris, Cashmeran and Rose; base notes are Vetiver, Patchouli, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42017.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Mandarin Orange",
+      "Lemon",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Cashmeran",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Patchouli",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "HendersonClassic Voyage"
+    },
+    {
+      "name": "HendersonSport Marina"
+    },
+    {
+      "name": "HendersonExecutive Nouvelle Formule"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "A Men Pure Havane",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Tiffany Co",
+      "brand": "Tiffany"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,107 @@
+{
+  "perfumeName": "Invitation Blue Emper",
+  "brand": "Emper",
+  "description": "Invitation Blue by Emper is a Woody Aromatic fragrance for men. Top notes are Bergamot, Lemon, Coriander and Neroli; middle notes are Peppermint, Lavender, Geranium and Teak Wood; base notes are Amber, Oakmoss, Musk and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22151.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Coriander",
+      "Neroli"
+    ],
+    "heartNotes": [
+      "Peppermint",
+      "Lavender",
+      "Geranium",
+      "Teak Wood"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Oakmoss",
+      "Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "The Body Shop You, Me & Bubble Tea"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Hanae Mori Hanae by Hanae Mori"
+    },
+    {
+      "name": "Kerosene Followed"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Portals Parfums Cry Baby"
+    },
+    {
+      "name": "Victoria's Secret Very Sexy Now 2017"
+    },
+    {
+      "name": "Aromatix X French Avenue Magnetiq"
+    },
+    {
+      "name": "Glossier You Rêve"
+    },
+    {
+      "name": "Le Labo Rose 31"
+    },
+    {
+      "name": "Nishane EGE / ΑΙΓΑΙΟ"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,143 @@
+{
+  "perfumeName": "Agua Fresca Yodeyma",
+  "brand": "Yodeyma",
+  "description": "Agua Fresca by Yodeyma is a Aromatic Green fragrance for men. Agua Fresca was launched in 2020. Top note is Green Tea; middle note is Nutmeg; base note is Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76603.jpg",
+  "rating": 4.2,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Green Tea"
+    ],
+    "heartNotes": [
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xyrena Scam (The First Unscented Perfume)"
+    },
+    {
+      "name": "Tom Ford Azure Lime"
+    },
+    {
+      "name": "Lush Dirty"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Lattafa Perfumes Afeef"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Pour Homme Summer Vibes"
+    },
+    {
+      "name": "Lanvin Avant Garde"
+    },
+    {
+      "name": "Les Liquides Imaginaires Beaute du Diable"
+    },
+    {
+      "name": "Bvlgari Baciami"
+    },
+    {
+      "name": "Better World Fragrance House Summer Mink"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Twice Pour Homme",
+      "brand": "Iceberg"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Bogart",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Midnight Oud",
+      "brand": "Ard Al Zaafaran"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Blue Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Furyo",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Cool Water Intense",
+      "brand": "Davidoff"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 5,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 33.3333,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

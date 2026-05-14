@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Platinum Crystal Royal Cosmetic",
+  "brand": "Royal Cosmetic",
+  "description": "Platinum Crystal by Royal Cosmetic is a Citrus Aromatic fragrance for men. Top notes are Sea Notes, Grapefruit, Mandarin Orange, Bergamot, Orange and Lemon; middle notes are Green Notes, Nutmeg, Jasmine and Rose; base notes are Oakmoss, Cedar, White Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27107.jpg",
+  "rating": 2.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Sea Notes",
+      "Grapefruit",
+      "Mandarin Orange",
+      "Bergamot",
+      "Orange",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Green Notes",
+      "Nutmeg",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Cedar",
+      "White Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Commodity Milk +"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Revlon Charlie Red"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Sisley Eau du Soir"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "PARIS CORNER North Stag Expressions IV QUATRE"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Phlur Beach Skin"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "L Eau d Issey Pour Homme",
+      "brand": "Issey Miyake"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 3,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 5,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

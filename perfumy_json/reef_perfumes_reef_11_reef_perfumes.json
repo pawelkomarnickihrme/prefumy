@@ -1,0 +1,223 @@
+{
+  "perfumeName": "Reef 11 Reef Perfumes",
+  "brand": "Reef Perfumes",
+  "description": "Reef 11 by Reef Perfumes is a fragrance for women and men. Top note is Pink Pepper; middle note is Jasmine; base note is Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89364.jpg",
+  "rating": 3.95,
+  "ratingCount": 42,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jeroboam Kun Amo"
+    },
+    {
+      "name": "Dior Sauvage"
+    },
+    {
+      "name": "Navitus Parfums Ambrosia Imperiale"
+    },
+    {
+      "name": "SpongeBob Squarepants Squidward"
+    },
+    {
+      "name": "Saltair Salt Water Vanilla"
+    },
+    {
+      "name": "Adopt Parfums Cubana"
+    },
+    {
+      "name": "Dior Dioriviera"
+    },
+    {
+      "name": "Kayali Fragrances Musk 12"
+    },
+    {
+      "name": "Chris Collins African Rooibos Intens"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Jean Patou 1000"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Reef 33",
+      "brand": "Reef Perfumes"
+    },
+    {
+      "name": "Hacivat",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Ani",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Abaya Arabs",
+      "brand": "Reef Perfumes"
+    },
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "9pm",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Summer Yellow",
+      "brand": "Reef Perfumes"
+    },
+    {
+      "name": "Spicebomb Extreme",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Erba Pura",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Le Male Elixir",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Le Parfum",
+      "brand": "Elie Saab"
+    },
+    {
+      "name": "Reef 31",
+      "brand": "Reef Perfumes"
+    },
+    {
+      "name": "Ameer Al Oudh Intense Oud",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "The Most Wanted Parfum",
+      "brand": "Azzaro"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Armani Prive Rouge Malachite",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Supreme Bouquet Le Vestiaire des Parfums",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Rosso Radice",
+      "brand": "Giardini Di Toscana"
+    },
+    {
+      "name": "Dior Addict Eau de Toilette",
+      "brand": "Dior"
+    },
+    {
+      "name": "The One for Men Eau de Parfum",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "MYSLF Le Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Blue Talisman Extrait de Parfum",
+      "brand": "Ex Nihilo"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Midnight Poison",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 10,
+    "longLasting": 17,
+    "eternal": 3,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 10,
+    "moreFemale": 8,
+    "unisex": 16,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 3,
+    "fair": 10,
+    "goodQuality": 13,
+    "excellentQuality": 4,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 81.4815,
+    "spring": 100.0,
+    "summer": 81.4815,
+    "fall": 85.1852,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 81.4815,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 12,
+    "strong": 16,
+    "enormous": 3,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

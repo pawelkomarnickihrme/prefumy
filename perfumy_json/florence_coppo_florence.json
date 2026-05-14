@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Coppo Florence",
+  "brand": "Florence",
+  "description": "Coppo by Florence is a Oriental fragrance for women and men. Top notes are Agarwood (Oud), Rose, Patchouli, Jasmine and Iris; middle notes are Amberwood and Ambergris; base notes are Amber and Saffron.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.59522.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Agarwood (Oud)",
+      "Rose",
+      "Patchouli",
+      "Jasmine",
+      "Iris"
+    ],
+    "heartNotes": [
+      "Amberwood",
+      "Ambergris"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Saffron"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Carolina Herrera Very Good Girl"
+    },
+    {
+      "name": "Alghabra Parfums Neva Winged Lions"
+    },
+    {
+      "name": "Zara Vanilla Collection 02: Unique, Hypnotic, Seductive"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Mancera Amore Caffè"
+    },
+    {
+      "name": "Zimaya Sharaf Divine"
+    },
+    {
+      "name": "Clue Perfumery Dandelion Butter"
+    },
+    {
+      "name": "Mango Linen Vanilla"
+    },
+    {
+      "name": "Body Fantasies Vanilla"
+    },
+    {
+      "name": "Mango Suede Cream"
+    },
+    {
+      "name": "Zara Supreme Vanilla"
+    },
+    {
+      "name": "Memo Paris Lalibela"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Dkhoon Amber",
+      "brand": "Dkhoon Emirates"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

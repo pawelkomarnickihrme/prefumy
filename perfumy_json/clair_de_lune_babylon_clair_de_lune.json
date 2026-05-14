@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Babylon Clair de Lune",
+  "brand": "Clair de Lune",
+  "description": "Babylon by Clair de Lune is a fragrance for women and men. This is a new fragrance. Babylon was launched in 2024. Top notes are Saffron, Leather and Guaiac Wood; middle notes are Cocoa, Rose, Tonka Bean and Sandalwood; base notes are Dark Chocolate, Brown sugar, Vanilla, Oud and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99082.jpg",
+  "rating": 3.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Leather",
+      "Guaiac Wood"
+    ],
+    "heartNotes": [
+      "Cocoa",
+      "Rose",
+      "Tonka Bean",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Dark Chocolate",
+      "Brown sugar",
+      "Vanilla",
+      "Oud",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Orientica Premium Amber Noir"
+    },
+    {
+      "name": "Pacifica Montana Sky"
+    },
+    {
+      "name": "Jean Paul Gaultier La Belle Le Parfum"
+    },
+    {
+      "name": "Memo Paris African Rose"
+    },
+    {
+      "name": "Dior Miss Dior Blooming Bouquet Roller Pearl"
+    },
+    {
+      "name": "Lush Pumpkin Spice"
+    },
+    {
+      "name": "Guerlain Oud Nude"
+    },
+    {
+      "name": "Armaf Club De Nuit Intense Man Extrait"
+    },
+    {
+      "name": "Diptyque Rose Roche"
+    },
+    {
+      "name": "Lattafa Perfumes Sakeena"
+    },
+    {
+      "name": "Valentino Notte d'Oro"
+    },
+    {
+      "name": "Chanel Coco Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Resala",
+      "brand": "Arabian Oud"
+    },
+    {
+      "name": "Shaghaf Oud",
+      "brand": "Swiss Arabian"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

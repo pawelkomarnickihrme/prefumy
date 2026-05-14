@@ -1,0 +1,285 @@
+{
+  "perfumeName": "Saffira La Rive",
+  "brand": "La Rive",
+  "description": "Saffira by La Rive is a Oriental Vanilla fragrance for women. This is a new fragrance. Saffira was launched in 2024. Top notes are Bergamot, Sicilian Lemon and Orange; middle note is Fruits; base notes are Vanilla, White Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100904.jpg",
+  "rating": 3.68,
+  "ratingCount": 133,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Sicilian Lemon",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Fruits"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "White Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Comme des Garcons Comme des Garcons Series 3 Incense: Zagorsk"
+    },
+    {
+      "name": "BDK Parfums Impadia"
+    },
+    {
+      "name": "Reminiscence Le Patchouli"
+    },
+    {
+      "name": "Layer+ Musky"
+    },
+    {
+      "name": "Afnan 9pm"
+    },
+    {
+      "name": "Athena Fragrances Smokey Plum"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Diptyque Eau des Sens Eau de Toilette"
+    },
+    {
+      "name": "Alexander McQueen McQueen Eau de Parfum"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Women"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eclaire",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Byzantium",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Una Blush",
+      "brand": "Natura"
+    },
+    {
+      "name": "Signature",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Sun",
+      "brand": "Jil Sander"
+    },
+    {
+      "name": "Le Beau Paradise Garden",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Erba Pura",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Erba Pura Magica",
+      "brand": "Sospiro Perfumes"
+    },
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Durrat Al Aroos",
+      "brand": "Al Wataniah"
+    },
+    {
+      "name": "Ana Abiyedh",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Philos Pura",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Herbal Aquatica",
+      "brand": "Montale"
+    },
+    {
+      "name": "Royal Amber",
+      "brand": "Orientica Premium"
+    },
+    {
+      "name": "Amber Oud Gold Edition",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Erba Pura",
+      "brand": "Sospiro Perfumes"
+    },
+    {
+      "name": "La Yuqawam Jasmine Wisp",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Anarch",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Lili Fantasy",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "Club de Nuit Sillage",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Dahab",
+      "brand": "Kajal"
+    },
+    {
+      "name": "Mefisto",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Woody Cedarwood Patchouli",
+      "brand": "COLABO"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 17,
+    "moderate": 42,
+    "longLasting": 29,
+    "eternal": 6,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 25,
+    "moreFemale": 31,
+    "unisex": 40,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 2,
+    "fair": 8,
+    "goodQuality": 19,
+    "excellentQuality": 67,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 38.0952,
+    "spring": 100.0,
+    "summer": 92.0635,
+    "fall": 60.3175,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 95.2381,
+    "night": 38.0952,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 16,
+    "moderate": 47,
+    "strong": 23,
+    "enormous": 6,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "I have the original Sospiro Erba pura (2018 batch). I don't know the Xerjoff and Magica editions. It's by far the cheapest Erba pura clone I've ever come across and I quickly bought it. It brings the fruity notes of the original perfume smoothly, but it's much more linear and synthetic compared to the original. There's no trace of the woody, creamy base notes, but for those who like the Erba pura vibe and don't vomit from it, these buttons are easily worth it.",
+    "Good one for those who can’t tolerate the intensity of Erba Pura but like the scent in general. It smells to me like an anti-freeze solution that transforms into a fruity bubble gum. I mean, in a good way. Doesn’t smell luxurious though. I think that it is the density, intensity and fresh yet syrupy nuances that make EP to stand out, which is missing in Saffira, although the scent is definitely recognisable. More wearable.",
+    "This is interesting. I get a citrusy scent with a powder touch. Leans masculine on my skin. This is not your usual cleaning product citrus scent, it’s a bit heavier. It still smells a bit cheap, but nothing really terrible, it’s actually nice.",
+    "Raramente mulher elogia outra aqui na minha terra, mas foi com esse aí que ganho algumas exclamação como \"Humm, que cheiro bom é esse?\", ou \"Nossa, quem está cheirosa assim? (Por aqui isso e o máximo do elogio🤣) Que grata surpresa! Delicioso, fresco e pelo valor acho que ele exala muito bem! Na minha pele dura umas 6-7 horas fácil. Na roupa só lavando: gruda muuuito! Perfeito para dias quentes! A gente se sente limpa e fresca! Quem sua muito ele certamente não vai durar, mas nada que uma reaplicação não resolva!",
+    "Opens up a bit fresher than Erba Pura,but after a while it's a 100% Erba Pura .",
+    "Erba Pura? I haven't smelled it yet, but this one is of an excellent quality for the low price and it doesn't smell cheap. Sillage is good and the fragrance can last on me actually about 24 hours! Oud-like, sweet, very turquoise, uplifting, fruity, oriental. Great fragrance!",
+    "Good fragrance. Projects good. Last over 8 hours. Extremely good price value. The only downside is, that it smells bit synthetic. But smells 85% close to erba Pura. I really like the peach note. Warning: try it first. Not a safe blind buy even though the price is very cheap..you can give it a try if you like erba Pura",
+    "At least to my nose after a few seconds it starts to smell exactly like that cheap, chemical-smelling soap from school. Can't wear it now because it reminds me of my school's bathroom...",
+    "ok so this surprised me in a crazy way. I have erba pura. i decided to try this because it is one of my favourite perfumes. And when i tell you they smell almost identical.. Crazy part is, this one despite being cheap has a beast mode performance on me! 4 days after wearing it. 4 showers after. I can still smell on my hair and on the air. I loved this so much.",
+    "Nagyon olcsón szereztem be egy 90 ml kellemes nyári illat amit sokan az Erba Pura dupként említenek nos az inspiráló illatot én drágának tartom de ezt ezért az árért szívesen elfujkálom nyáron télen nem is éreztem",
+    "This is the ONLY La Rive frag I own and, boy, oh boy, am I happy I haven't spent almost 200$ on Erba Pura. Saffira does the job beautifully 👌 and last almost as long on my skin as the real deal. A true gem indeed.",
+    "Simplesmente perfeito. Comprei às cegas e que grata surpresa! Fixou super bem na minha pele, exala frescor, elegância e é perfeito para aqueles dias quentes para ficar muito cheirosa e rende muitos elogios. A La Rive me conquistou com essa fragrância!",
+    "I don't know if The store I tested this in had a bad bottle as a tester or it doesn't work with my skin, but this is like sharper worse version of La Rive's elegant woman. Reminds me of duck toilet cleaner, so it's a easy pass.",
+    "It's okayyy for it's price. I see it more towards a woman or feminine with a hint of masculine vibe or a young male that want to walk \"unseen\". Smells fruity, and a little hint of vanilla and musk. A little sweet, but very faint. Could smell like an expensive hand soap. There is something citrucy, maybe lemon/orange, kind of like a fruity vanilla juice. I like it as a daily perfume that dosen’t make you nauseous. Or for very hot summer days or crowded spaces. As the perfume is pretty light and intimate. After 2 hours after spraying a looot on my skin... it just remains a very faint trace of the fruitines and opens more of a lemon zest. Very softly after 2 hours it starts vanishing... BUT a very soft vanilla+musk stays until next day even after showering if you smell directly to the skin. A very goodish performance, if you ask me, for a perfume that was only 7.26$/6.98€ in dm...",
+    "dragut, pacat ca nu dureaza mai mult, ca intensitate... asa si asa , nu puternic , ci moderat...",
+    "Pretty straight forward of what it tries to be, an Erba Pura clone, and does it pretty well in this price range. I have no idea why the note pyramid lists all those notes, it smells mostly tropical like, mango and fruits standing out the most. Definitely unisex, you can't go wrong with it being around 10$ for 90ml, great summer scent.",
+    "This can't be a women's fragrance. Reminds me of Stronger with you intensely. 🫢",
+    "It smells so good but the lasting power is 0 You smell good for the first half hour and then it becomes very faint , but ok for the price",
+    "Pretty straight forward of what it tries to be, an Erba Pura clone, and does it pretty well in this price range. I have no idea why the note pyramid lists all those notes, it smells mostly tropical like, mango and fruits standing out the most. Definitely unisex, you can't go wrong with it being around 10$ for 90ml, great summer scent.",
+    "ok so this surprised me in a crazy way. I have erba pura. i decided to try this because it is one of my favourite perfumes. And when i tell you they smell almost identical.. Crazy part is, this one despite being cheap has a beast mode performance on me! 4 days after wearing it. 4 showers after. I can still smell on my hair and on the air. I loved this so much.",
+    "Good fragrance. Projects good. Last over 8 hours. Extremely good price value. The only downside is, that it smells bit synthetic. But smells 85% close to erba Pura. I really like the peach note. Warning: try it first. Not a safe blind buy even though the price is very cheap..you can give it a try if you like erba Pura",
+    "Erba Pura? I haven't smelled it yet, but this one is of an excellent quality for the low price and it doesn't smell cheap. Sillage is good and the fragrance can last on me actually about 24 hours! Oud-like, sweet, very turquoise, uplifting, fruity, oriental. Great fragrance!",
+    "Simplesmente perfeito. Comprei às cegas e que grata surpresa! Fixou super bem na minha pele, exala frescor, elegância e é perfeito para aqueles dias quentes para ficar muito cheirosa e rende muitos elogios. A La Rive me conquistou com essa fragrância!",
+    "At least to my nose after a few seconds it starts to smell exactly like that cheap, chemical-smelling soap from school. Can't wear it now because it reminds me of my school's bathroom...",
+    "I don't know if The store I tested this in had a bad bottle as a tester or it doesn't work with my skin, but this is like sharper worse version of La Rive's elegant woman. Reminds me of duck toilet cleaner, so it's a easy pass."
+  ]
+}

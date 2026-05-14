@@ -1,0 +1,227 @@
+{
+  "perfumeName": "Wildwhite Rockford",
+  "brand": "Rockford",
+  "description": "Wildwhite by Rockford is a Woody Aromatic fragrance for men. Wildwhite was launched in 2015. Top notes are Mint, Bergamot and White Pepper; middle notes are Pine Tree, Lavender and Eucalyptus; base notes are Moss, Texas Cedar, Sandalwood, Musk and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.32561.jpg",
+  "rating": 3.86,
+  "ratingCount": 35,
+  "notes": {
+    "topNotes": [
+      "Mint",
+      "Bergamot",
+      "White Pepper"
+    ],
+    "heartNotes": [
+      "Pine Tree",
+      "Lavender",
+      "Eucalyptus"
+    ],
+    "baseNotes": [
+      "Moss",
+      "Texas Cedar",
+      "Sandalwood",
+      "Musk",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Sisley Eau du Soir"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "PARIS CORNER North Stag Expressions IV QUATRE"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Phlur Beach Skin"
+    },
+    {
+      "name": "Poesie Amaterasu"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Zoologist Perfumes Bat Edition 2020"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "H24",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Kenzo Homme Eau de Toilette Intense",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Patchouli Leaves",
+      "brand": "Monotheme Venezia"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Millennials",
+      "brand": "Tonino Lamborghini"
+    },
+    {
+      "name": "Blue Jeans",
+      "brand": "Versace"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "UDV",
+      "brand": "Ulric de Varens"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Aqva Amara",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Néroli Intense",
+      "brand": "Jeanne en Provence"
+    },
+    {
+      "name": "Acqua di Sale",
+      "brand": "Profumum Roma"
+    },
+    {
+      "name": "Megamare",
+      "brand": "Orto Parisi"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Legni Mediterranei For Men",
+      "brand": "Giardino Dei Sensi"
+    },
+    {
+      "name": "Boss Bottled Unlimited",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Plus Plus Masculine",
+      "brand": "Diesel"
+    },
+    {
+      "name": "Legend",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Proraso Green After Shave",
+      "brand": "Proraso"
+    },
+    {
+      "name": "Fierce",
+      "brand": "Abercrombie Fitch"
+    },
+    {
+      "name": "Marshoud 4 White",
+      "brand": "Atyab Al Marshoud"
+    },
+    {
+      "name": "Blue Gin",
+      "brand": "Mizensir"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 10,
+    "moderate": 14,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 8,
+    "male": 19,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 5,
+    "goodQuality": 6,
+    "excellentQuality": 16,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 71.4286,
+    "fall": 42.8571,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 95.2381,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 9,
+    "moderate": 12,
+    "strong": 3,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

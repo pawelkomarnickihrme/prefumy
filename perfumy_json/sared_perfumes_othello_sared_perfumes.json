@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Othello Sared Perfumes",
+  "brand": "Sared Perfumes",
+  "description": "Othello by Sared Perfumes is a Oriental Floral fragrance for women and men. Othello was launched in 2021. Top notes are Ylang-Ylang, Nutmeg and Rose; middle notes are Saffron, Violet and Peony; base notes are Oud, Amber and Vanilla. Othello opens with the delicate sweetness of Ylang Ylang and a symphony of Nutmeg that rounds off with a velvety-soft smoothness. Powdery floral tones of Violet and Peony come into a bespoke blend that evokes the feeling of vintage sensations. Warm hints of Musk and Oriental linger underneath like the warmth of skin, on top of which a note of the creamy sweetness of Vanilla and tender touch of Oud.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95865.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Ylang-Ylang",
+      "Nutmeg",
+      "Rose"
+    ],
+    "heartNotes": [
+      "Saffron",
+      "Violet",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Oud",
+      "Amber",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Honor & Glory"
+    },
+    {
+      "name": "Dior Ambre Nuit"
+    },
+    {
+      "name": "Omanluxury Nasaj"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Van Sea"
+    },
+    {
+      "name": "Enrico Coveri Enrico Coveri Pour Homme"
+    },
+    {
+      "name": "PARIS CORNER Factory Edition: Camp Fire"
+    },
+    {
+      "name": "Rare Beauty Rare"
+    },
+    {
+      "name": "Chanel Paris – Venise"
+    },
+    {
+      "name": "Régime des Fleurs Cacti"
+    },
+    {
+      "name": "Lattafa Perfumes Eternal Oud"
+    },
+    {
+      "name": "Milano Fragranze Brera"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 25.0,
+    "summer": 25.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 25.0,
+    "night": 50.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

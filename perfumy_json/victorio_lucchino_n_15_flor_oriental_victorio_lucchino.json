@@ -1,0 +1,233 @@
+{
+  "perfumeName": "N° 15 Flor Oriental Victorio & Lucchino",
+  "brand": "Victorio & Lucchino",
+  "description": "N° 15 Flor Oriental by Victorio & Lucchino is a Floral fragrance for women. N° 15 Flor Oriental was launched in 2021. Top notes are Bergamot, Mandarin Orange and Pear; middle notes are Coffee, Orange Blossom, Orchid and Jasmine; base notes are Praline, Vanilla, Sandalwood and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70836.jpg",
+  "rating": 4.33,
+  "ratingCount": 67,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Mandarin Orange",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Coffee",
+      "Orange Blossom",
+      "Orchid",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Praline",
+      "Vanilla",
+      "Sandalwood",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Natura Essencial Ato"
+    },
+    {
+      "name": "Lattafa Perfumes Ansaam Gold"
+    },
+    {
+      "name": "Profumum Roma Vanitas"
+    },
+    {
+      "name": "Victoria's Secret Coconut Passion"
+    },
+    {
+      "name": "PARIS CORNER Khair Felicity"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Commodity Milk Orchid"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "Thomas Kosmala Après l’Amour"
+    },
+    {
+      "name": "Lattafa Perfumes Dynasty"
+    },
+    {
+      "name": "Sarah Baker Perfumes Peach's Revenge"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Absolutely"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Idôle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Scandal",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "N° 16 Flor Exótica",
+      "brand": "Victorio & Lucchino"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Nº 3",
+      "brand": "Victorio & Lucchino"
+    },
+    {
+      "name": "Nina",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Liz",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "212 VIP Rosé",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Prada Paradoxe",
+      "brand": "Prada"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Isolda Cajueiro",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Grace Midnight",
+      "brand": "Hinode"
+    },
+    {
+      "name": "Black Opium Eau de Toilette 2018",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Diva",
+      "brand": "Eudora"
+    },
+    {
+      "name": "La Victorie Intense",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Luna Forca",
+      "brand": "Natura"
+    },
+    {
+      "name": "Cocoa Beans",
+      "brand": "Monotheme Venezia"
+    },
+    {
+      "name": "Dance Red Midnight",
+      "brand": "Shakira"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 18,
+    "moderate": 13,
+    "longLasting": 5,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 28,
+    "moreFemale": 8,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 13,
+    "excellentQuality": 21,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 92.3077,
+    "spring": 51.2821,
+    "summer": 23.0769,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 87.1795,
+    "night": 74.359,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 13,
+    "moderate": 21,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "As a person with a sweet tooth myself, somedays I like smelling of chocolate and coffee. Surprisingly, It lasts ~6h on my skin, even when many parfums don't. It's nice to wear on a day to day basis.",
+    "I love it, the more I smell it the more I like it. That combination of pear, sandalwood, vanilla..., is usually a winner for me. Here I also smell the coffee and I think the orange blossom, a very rich white floral scent. It smells like perfume, it doesn't look like it cost you less than 10€, but.... The but is the duration. It was a bit weird, because the first day I used it I went out in the evening, around 19:00 -drenched in it, it must be said- and it lasted until I came back, until almost 23:00. And well, someone may think, 4 hours is not much, but for a cologne of 9 and some euros? However, the other times I've worn it, it has lasted a breath.... I don't know why. The other day I wore it with Viva la Juicy Sucré, and together they are: de-li-cio-sas. Maybe with another one, it seems to last a little longer. The packaging is beautiful, the design of the box, the bottle.... The composition doesn't seem so bad, it doesn't have BHT. It's gorgeous for what it's worth.... If only it lasted a little longer.....",
+    "In my opinion, a shameless imitation of Black Opium at a laughable price. Although it lacks the nuances of BO, it is not bad for what it offers. The trail is noticeable at first, but it is a perfume that soon becomes very skin-deep. Although Black Opium today, it is not like to rocket .... I speak with full knowledge of the facts because I own both. For me, a very close scent and with better performance than BO, is Café Tonka from Les Senteurs Gourmands. But if you are looking for a gourmand very similar to that one, and you don't mind reapplying... it is a good option at an unbeatable price.",
+    "It's very similar to Black Opium EDT, a delight. But they're not the same. The top note is the most reminiscent of BO, it's citrusy and you can feel the orange blossom straight away. But the vanilla comes in right away, making the fragrance sweet right from the start. It's reminiscent of BO, without being so intense and sweet. The coffee isn't as noticeable here and this fragrance is more tart than BO. If you're a fan of sweet perfumes, a cozy vanilla floral and want a pleasant fragrance to wear during the day without causing fainting spells, Flor Oriental is ideal for you. Not only is it not cloying, but it also comes in a 150ml bottle for less than 200 reais. There's no better value for money, right? The box and bottle are beautiful. Anyone would love to receive one of these as a gift. It's also a great choice for a signature perfume. Close to the skin, a hugging scent and the expected duration for an EDT. For those who love Black Opium as much as I do and want a version or one with the same vibe, but more wearable on a daily basis without spending a fortune, this is an excellent option.",
+    "It has a sweet citrus top note, reminds me of Black Opium but with more acid part. I think it's versatile but really lousy duration. I don't usually wear perfumes very long, but in this case with 5 sprays after 1 hour I only notice it on my wrist and only slightly. It's not worth the money, but the scent is rich."
+  ]
+}

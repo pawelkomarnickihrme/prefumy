@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Cetrella Lucertolablu",
+  "brand": "Lucertolablu",
+  "description": "Cetrella by Lucertolablu is a Citrus fragrance for women and men. Cetrella was launched in 2022. Top notes are Water Notes, Orange, Lemon, Bergamot and Green Notes; middle notes are Red Thyme, Pink Pepper, Myrtle, Peony and Olive; base notes are Mastic or Lentisque, Ginger, Driftwood, Natural Musk and Olive Tree.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78449.jpg",
+  "rating": 2.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Water Notes",
+      "Orange",
+      "Lemon",
+      "Bergamot",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Red Thyme",
+      "Pink Pepper",
+      "Myrtle",
+      "Peony",
+      "Olive"
+    ],
+    "baseNotes": [
+      "Mastic or Lentisque",
+      "Ginger",
+      "Driftwood",
+      "Natural Musk",
+      "Olive Tree"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Imaginary Authors A City On Fire"
+    },
+    {
+      "name": "Giorgio Armani My Way Parfum"
+    },
+    {
+      "name": "Parfums de Marly Castley"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "Vyrao Ludeaux"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    },
+    {
+      "name": "Obvious Himalayan Spell"
+    },
+    {
+      "name": "Salvatore Ferragamo Signorina Misteriosa"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Diptyque Kyoto"
+    },
+    {
+      "name": "Demeter Fragrance Rain"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

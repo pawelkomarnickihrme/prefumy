@@ -1,0 +1,129 @@
+{
+  "perfumeName": "Air Extract",
+  "brand": "Extract",
+  "description": "Air by Extract is a fragrance for men. Air was launched in 2022. Top notes are Bergamot, Lime and Tarragon; middle notes are Carambola (Star Fruit), Pink Pepper, Violet and Sage; base notes are Ambergris, Cedar and Palisander Rosewood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87965.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lime",
+      "Tarragon"
+    ],
+    "heartNotes": [
+      "Carambola (Star Fruit)",
+      "Pink Pepper",
+      "Violet",
+      "Sage"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Cedar",
+      "Palisander Rosewood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Prada Prada L'Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Jasmine Musc"
+    },
+    {
+      "name": "Dior Tobacolor"
+    },
+    {
+      "name": "Nasomatto Narcotic Venus"
+    },
+    {
+      "name": "Cartier Pur Lilas"
+    },
+    {
+      "name": "The Woods Collection Dusk"
+    },
+    {
+      "name": "Gucci A Floral Verse"
+    },
+    {
+      "name": "Tauer Perfumes 06 Incense Rose"
+    },
+    {
+      "name": "Versace Eros Najim"
+    },
+    {
+      "name": "Afnan Turathi Blue"
+    },
+    {
+      "name": "MAISON ASRAR Faris Al Arab"
+    },
+    {
+      "name": "Mancera Xplicit Vanilla"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Chrome Sport",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Victory 45 47 for Women",
+      "brand": "President Trump"
+    },
+    {
+      "name": "Vento Alpino",
+      "brand": "Vadige"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

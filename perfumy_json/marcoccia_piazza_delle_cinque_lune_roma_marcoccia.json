@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Piazza delle Cinque Lune Roma Marcoccia",
+  "brand": "Marcoccia",
+  "description": "Piazza delle Cinque Lune Roma by Marcoccia is a fragrance for women and men. Top notes are Lemon, Lavender, Nutmeg, Rosemary and Bergamot; middle notes are Basil, Lavender, Orange Blossom, Jasmine and Cloves; base notes are Patchouli and Aromatic Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78499.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Lavender",
+      "Nutmeg",
+      "Rosemary",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Basil",
+      "Lavender",
+      "Orange Blossom",
+      "Jasmine",
+      "Cloves"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Aromatic Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Fugazzi Goudh"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Banoffi"
+    },
+    {
+      "name": "Imaginary Authors A City On Fire"
+    },
+    {
+      "name": "Giorgio Armani My Way Parfum"
+    },
+    {
+      "name": "Parfums de Marly Castley"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "Vyrao Ludeaux"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    },
+    {
+      "name": "Obvious Himalayan Spell"
+    },
+    {
+      "name": "Salvatore Ferragamo Signorina Misteriosa"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Diptyque Kyoto"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

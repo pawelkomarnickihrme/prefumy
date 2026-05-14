@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Podium Trendy Evaflor",
+  "brand": "Evaflor",
+  "description": "Podium Trendy by Evaflor is a Floral Woody Musk fragrance for women. Top notes are Bergamot and Big Strawberry; middle notes are Lily-of-the-Valley, Freesia and Rose; base notes are Cedar, Sandalwood, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22265.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Big Strawberry"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Freesia",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Sandalwood",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Parfums de Marly Valero"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Tocca Stella"
+    },
+    {
+      "name": "Aaron Terence Hughes Supernova"
+    },
+    {
+      "name": "Massimo Dutti Black Evening"
+    },
+    {
+      "name": "BDK Parfums Oud Abramad"
+    },
+    {
+      "name": "Naomi Goodsir Iris Cendre"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium Over Red"
+    },
+    {
+      "name": "Liz Claiborne Mambo for Men"
+    },
+    {
+      "name": "d'Annam Strawberry Mochi"
+    },
+    {
+      "name": "Atralia Elixir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

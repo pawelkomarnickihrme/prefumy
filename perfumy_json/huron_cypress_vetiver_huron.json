@@ -1,0 +1,199 @@
+{
+  "perfumeName": "Cypress + Vetiver Huron",
+  "brand": "Huron",
+  "description": "Cypress + Vetiver by Huron is a fragrance for men. Cypress + Vetiver was launched in 2023. Top notes are Tea, Bergamot and Juniper; middle notes are Fir, Vetiver, Patchouli and Cypress; base notes are Musk, Moss, Cashmeran and Woody Notes. Huron Eau de Parfum offers a bolder, more premium form of fine fragrance that maximizes character and complexity. It is designed to provide a perfect balance of strength and subtlety that lasts all day. This fragrance is available in various scent options, each crafted with a unique blend of notes for a distinctive olfactory experience.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99899.jpg",
+  "rating": 4.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Tea",
+      "Bergamot",
+      "Juniper"
+    ],
+    "heartNotes": [
+      "Fir",
+      "Vetiver",
+      "Patchouli",
+      "Cypress"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Moss",
+      "Cashmeran",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Labo The Matcha 26"
+    },
+    {
+      "name": "Zara Sunkissed Banana"
+    },
+    {
+      "name": "French Connection UK Friction for Her"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "Demeter Fragrance This Is Not A Pipe"
+    },
+    {
+      "name": "Orientica Premium Melodie de Orientica"
+    },
+    {
+      "name": "Bath & Body Works Butterfly"
+    },
+    {
+      "name": "Amouage Overture Man"
+    },
+    {
+      "name": "Tom Ford Oud Voyager"
+    },
+    {
+      "name": "Zoologist Perfumes Penguin"
+    },
+    {
+      "name": "Guerlain Mitsouko Eau de Toilette"
+    },
+    {
+      "name": "Byredo Rouge Chaotique"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Prada L'Homme",
+      "brand": "Prada"
+    },
+    {
+      "name": "Herrera For Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Valentino Uomo Born in Roma",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Bleu de Chanel Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Acqua di Giò Absolu",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Sauvage Eau de Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Carlisle",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Allure Homme Sport Eau Extreme",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Molecule 01",
+      "brand": "Escentric Molecules"
+    },
+    {
+      "name": "Born in Roma Extradose Uomo",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Boss The Scent Elixir For Him",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Ameer Al Oudh Intense Oud",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Eternity For Men",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Beau De Jour Eau de Parfum",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Forbidden Plum",
+      "brand": "Alexandria Fragrances"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Greymist",
+      "brand": "Pineward Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 2,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

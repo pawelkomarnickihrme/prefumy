@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Jardim de Giverny Mahogany",
+  "brand": "Mahogany",
+  "description": "Jardim de Giverny by Mahogany is a Floral Fruity fragrance for women. Top notes are Pear, Black Currant and Apple; middle notes are Lily-of-the-Valley, Violet, Jasmine and Plum; base notes are White Peach, Woody Notes and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25011.jpg",
+  "rating": 4.05,
+  "ratingCount": 20,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Black Currant",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Violet",
+      "Jasmine",
+      "Plum"
+    ],
+    "baseNotes": [
+      "White Peach",
+      "Woody Notes",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Calvin Klein My Euphoria"
+    },
+    {
+      "name": "Commodity Milk +"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Revlon Charlie Red"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Sisley Eau du Soir"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "PARIS CORNER North Stag Expressions IV QUATRE"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Jardin des Roses",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mel das Flores",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Narciso Rodriguez for Her Eau de Parfum",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Eaudemoiselle de Givenchy",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Uma Tarde na Toscana",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "My Burberry",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Miss Dior (2012)",
+      "brand": "Dior"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Ange ou Demon",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Rose The One",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Royal English Daisy",
+      "brand": "Yardley"
+    },
+    {
+      "name": "Flora by Gucci Gorgeous Gardenia",
+      "brand": "Gucci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 4,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 71.4286,
+    "summer": 100.0,
+    "fall": 14.2857,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 85.7143,
+    "night": 14.2857,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 5,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

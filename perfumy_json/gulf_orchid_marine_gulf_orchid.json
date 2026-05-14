@@ -1,0 +1,126 @@
+{
+  "perfumeName": "Marine Gulf Orchid",
+  "brand": "Gulf Orchid",
+  "description": "Marine by Gulf Orchid is a Woody Aromatic fragrance for women and men. This is a new fragrance. Marine was launched in 2024. Top notes are Aquatic notes, Lavender, Citrus and Galbanum; middle notes are Lily of the Valley, Orange Blossom and Geranium; base notes are Tonka, Oakmoss, Vetiver and Musk. Marine by Gulf Orchid embodies the crisp elegance of open waters. It opens with sparkling citrus and galbanum, complemented by the calm of lavender. The floral heart features geranium and orange blossom, while the base is anchored by oakmoss and vetiver, offering a balance of power and serenity.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101784.jpg",
+  "rating": 4.2,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Aquatic notes",
+      "Lavender",
+      "Citrus",
+      "Galbanum"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Orange Blossom",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Tonka",
+      "Oakmoss",
+      "Vetiver",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Sunkissed Banana"
+    },
+    {
+      "name": "French Connection UK Friction for Her"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "Demeter Fragrance This Is Not A Pipe"
+    },
+    {
+      "name": "Orientica Premium Melodie de Orientica"
+    },
+    {
+      "name": "Bath & Body Works Butterfly"
+    },
+    {
+      "name": "Amouage Overture Man"
+    },
+    {
+      "name": "Tom Ford Oud Voyager"
+    },
+    {
+      "name": "Zoologist Perfumes Penguin"
+    },
+    {
+      "name": "Guerlain Mitsouko Eau de Toilette"
+    },
+    {
+      "name": "Byredo Rouge Chaotique"
+    },
+    {
+      "name": "Les Senteurs Gourmandes Prune Jasmin"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "XS",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Acqua di Gio Profondo",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

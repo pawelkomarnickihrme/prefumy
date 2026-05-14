@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Lavande Charrier Parfums",
+  "brand": "Charrier Parfums",
+  "description": "Lavande by Charrier Parfums is a Floral fragrance for women. Top notes are Lavender, Citruses, Sage and Orange Blossom; middle notes are Lavender, Coriander and Chamomile; base notes are Vanilla and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63300.jpg",
+  "rating": 3.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Citruses",
+      "Sage",
+      "Orange Blossom"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Coriander",
+      "Chamomile"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Extreme 2025"
+    },
+    {
+      "name": "Al Haramain Perfumes Belle"
+    },
+    {
+      "name": "Squishmallows Pink Possibilities"
+    },
+    {
+      "name": "By Kilian Apple Brandy on the Rocks"
+    },
+    {
+      "name": "Initio Parfums Prives Rehab"
+    },
+    {
+      "name": "PARIS CORNER Prodigy"
+    },
+    {
+      "name": "Orientica Premium Velvet Gold"
+    },
+    {
+      "name": "Bois 1920 Classic Paradise"
+    },
+    {
+      "name": "Marc-Antoine Barrois Tilia"
+    },
+    {
+      "name": "Jean Paul Gaultier La Belle"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

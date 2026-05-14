@@ -1,0 +1,247 @@
+{
+  "perfumeName": "MM Molinard",
+  "brand": "Molinard",
+  "description": "MM by Molinard is a Woody Aromatic fragrance for women and men. MM was launched in 2022. Top notes are Floral Notes and Water Notes; middle notes are Agarwood (Oud), Cedar and Patchouli; base notes are Vetiver, Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75868.jpg",
+  "rating": 3.69,
+  "ratingCount": 45,
+  "notes": {
+    "topNotes": [
+      "Floral Notes",
+      "Water Notes"
+    ],
+    "heartNotes": [
+      "Agarwood (Oud)",
+      "Cedar",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Black Opium"
+    },
+    {
+      "name": "Argos Sacred Flame"
+    },
+    {
+      "name": "Mugler A*Men Fantasm"
+    },
+    {
+      "name": "Zadig & Voltaire This is Her"
+    },
+    {
+      "name": "Imaginary Authors In Love With Everything"
+    },
+    {
+      "name": "Scentsation Luscious"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Marc-Antoine Barrois Tilia"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Seduction"
+    },
+    {
+      "name": "Imaginary Authors Untamable"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    },
+    {
+      "name": "Jessica Simpson Fancy Nights"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Osmanthus Eau de Parfum",
+      "brand": "Molinard"
+    },
+    {
+      "name": "Intense Cafe",
+      "brand": "Montale"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Musc Noir For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Gucci Guilty Absolute",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Boudicca Wode",
+      "brand": "The Beautiful Mind Series"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Painter",
+      "brand": "Genyum"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum Rouge",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Plus Plus Masculine",
+      "brand": "Diesel"
+    },
+    {
+      "name": "Dolce Gabbana Pour Homme 2012",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Field Notes From Paris",
+      "brand": "Ineke"
+    },
+    {
+      "name": "Allure Homme",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Oud Save The Queen",
+      "brand": "Atkinsons"
+    },
+    {
+      "name": "Viride",
+      "brand": "Orto Parisi"
+    },
+    {
+      "name": "Cuir Eau de Parfum",
+      "brand": "Molinard"
+    },
+    {
+      "name": "Fiddah",
+      "brand": "Kajal"
+    },
+    {
+      "name": "Wake Up World",
+      "brand": "Parle Moi de Parfum"
+    },
+    {
+      "name": "1888",
+      "brand": "Xerjoff"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 4,
+    "moderate": 10,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 4,
+    "moreMale": 9,
+    "male": 9,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 6,
+    "goodQuality": 3,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 84.6154,
+    "spring": 61.5385,
+    "summer": 46.1538,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 46.1538,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 14,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "I cant really pick out any of the notes. It is well blended into its own thing, very unique. it leans masculine",
+    "(EDIT. I bought a full bottle in the end. Longevity much better (3-6 hours). Upgraded my rating to a 4. Not the first time samples have seemed different to the real fragrance This smells lovely but is so so weak. I'm not normally someone who complains about longevity as I'm a heavy sprayer on my hair which means that even fragrances that others call shortlived I have few problems with. But this one really has week sillage and longevity. Even with me using 1 whole ml from my Molinard dabber sample bottle. And I've repeatedly tried it using the other 1ml in one go but with same result. Very disappointing as it would have been a buy with better strength and performance. Without me reading notes listing's how I would describe the fragrance would be incense and amber. I have samples of others in the series too and my favorite is Madrigal, a patchouli Barbershop scent that has no longevity issues",
+    "Wow I took a blind buy chance on this one and I’m glad I did! This scent is gorgeous! I never smelt anything like this. So I cannot compare it to anything. If I had to I’d say it slightly gives me boss bottled vibes. But definitely more interesting. I’d say it’s just about perfectly unisex maybe leaning male more a tad. I get almost a fresh vanilla musky oud scent with the florals making it morn interesting but not enough to make it feminine. Give this a shot I promise you won’t be disappointed. If you want to try something different from a high quality company pull the trigger. This will definitely garner compliments. 9/10. Edit: yeah definitely gives me Hugo boss bottled vibes. Not 100% but in that ball park. Definitely a niche twist version. Also seems to fully dry down into a Plus Plus Masculine by Diesel sort of vibes. Very interesting. Still worth a pick up even if you own both those imo. Edit: Also reminds me of Wake up world by Parle Moi De Parfum.",
+    "Mmmm... It's \"masculine\", which I'm not enthusiastic about. This must come from the aquatic head and cedar heart. The oud is underlying, moderately dosed: for once, it's good to have an oud to look for in the orchestra, rather than a thundering oud. Still, the result is more original and \"classy\" than the slew of aromatic woody masculines in blue or black bottles.",
+    "Wow I took a blind buy chance on this one and I’m glad I did! This scent is gorgeous! I never smelt anything like this. So I cannot compare it to anything. If I had to I’d say it slightly gives me boss bottled vibes. But definitely more interesting. I’d say it’s just about perfectly unisex maybe leaning male more a tad. I get almost a fresh vanilla musky oud scent with the florals making it morn interesting but not enough to make it feminine. Give this a shot I promise you won’t be disappointed. If you want to try something different from a high quality company pull the trigger. This will definitely garner compliments. 9/10. Edit: yeah definitely gives me Hugo boss bottled vibes. Not 100% but in that ball park. Definitely a niche twist version. Also seems to fully dry down into a Plus Plus Masculine by Diesel sort of vibes. Very interesting. Still worth a pick up even if you own both those imo. Edit: Also reminds me of Wake up world by Parle Moi De Parfum.",
+    "(EDIT. I bought a full bottle in the end. Longevity much better (3-6 hours). Upgraded my rating to a 4. Not the first time samples have seemed different to the real fragrance This smells lovely but is so so weak. I'm not normally someone who complains about longevity as I'm a heavy sprayer on my hair which means that even fragrances that others call shortlived I have few problems with. But this one really has week sillage and longevity. Even with me using 1 whole ml from my Molinard dabber sample bottle. And I've repeatedly tried it using the other 1ml in one go but with same result. Very disappointing as it would have been a buy with better strength and performance. Without me reading notes listing's how I would describe the fragrance would be incense and amber. I have samples of others in the series too and my favorite is Madrigal, a patchouli Barbershop scent that has no longevity issues"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "perfumeName": "Folhas Cítricas Natura",
+  "brand": "Natura",
+  "description": "Folhas Cítricas by Natura is a Aromatic Fougere fragrance for men. Folhas Cítricas was launched in 2004. Top notes are Lemon, Watery Notes, Cedar Needles, Pear, Orange, Lavender, Mandarin Orange and Pomelo; middle notes are Clove Leaf, Lily-of-the-Valley, Geranium, Cardamom, False Jasmine, Nutmeg and Iso E Super; base notes are Moss, Amber Xtreme, Vetiver, Musk, Patchouli and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71521.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Watery Notes",
+      "Cedar Needles",
+      "Pear",
+      "Orange",
+      "Lavender",
+      "Mandarin Orange",
+      "Pomelo"
+    ],
+    "heartNotes": [
+      "Clove Leaf",
+      "Lily-of-the-Valley",
+      "Geranium",
+      "Cardamom",
+      "False Jasmine",
+      "Nutmeg",
+      "Iso E Super"
+    ],
+    "baseNotes": [
+      "Moss",
+      "Amber Xtreme",
+      "Vetiver",
+      "Musk",
+      "Patchouli",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Puredistance Puredistance M No. 03"
+    },
+    {
+      "name": "Yves Saint Laurent L'Homme Le Parfum"
+    },
+    {
+      "name": "Victoria's Secret Rocket Pop"
+    },
+    {
+      "name": "Phlur Soft Spot"
+    },
+    {
+      "name": "Victoria's Secret Bare Sueded Vanilla"
+    },
+    {
+      "name": "Victoria's Secret Pure Seduction Untamed"
+    },
+    {
+      "name": "Givenchy Gentleman Society Eau de Parfum Ambrée"
+    },
+    {
+      "name": "Boy Smells Coco Cream"
+    },
+    {
+      "name": "Armaf Yum Yum"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Bath & Body Works All Eyes On Her"
+    },
+    {
+      "name": "Bath & Body Works Pink Obsessed"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Frutas Tropicais",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

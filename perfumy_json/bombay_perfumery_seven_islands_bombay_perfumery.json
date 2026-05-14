@@ -1,0 +1,139 @@
+{
+  "perfumeName": "Seven Islands Bombay Perfumery",
+  "brand": "Bombay Perfumery",
+  "description": "Seven Islands by Bombay Perfumery is a Aromatic Fruity fragrance for women. Seven Islands was launched in 2016. Top notes are Orange Blossom and Grapefruit; middle notes are Jasmine, Peach, Violet and Olibanum; base notes are Tonka Bean, Vanilla, Musk, Oakmoss and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.43729.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Peach",
+      "Violet",
+      "Olibanum"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vanilla",
+      "Musk",
+      "Oakmoss",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "ÄRIÂZ Rizz"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Aqua Celestia Cologne Forte"
+    },
+    {
+      "name": "Elizabeth Arden White Tea Eau de Parfum"
+    },
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    },
+    {
+      "name": "Zara N°01 White Flower Posy"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Truefitt & Hill Sandalwood"
+    },
+    {
+      "name": "Capsule Parfums Troupe"
+    },
+    {
+      "name": "Le Labo The Noir 29"
+    },
+    {
+      "name": "Masque Milano Montecristo"
+    },
+    {
+      "name": "Oros Oros Donna"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Moire",
+      "brand": "Bombay Perfumery"
+    },
+    {
+      "name": "Clinique Happy Heart 2003",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Coco Noir",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Gina",
+      "brand": "Gina Liano"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

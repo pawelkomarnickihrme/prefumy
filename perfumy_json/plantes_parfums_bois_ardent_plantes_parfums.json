@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Bois Ardent Plantes & Parfums",
+  "brand": "Plantes & Parfums",
+  "description": "Bois Ardent by Plantes & Parfums is a Woody Floral Musk fragrance for women and men. Top notes are Cypress, Bergamot and Pepper; middle notes are Vetiver, Cashmere Wood and Jasmine; base notes are Musk, Woody Notes and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65210.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Cypress",
+      "Bergamot",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Vetiver",
+      "Cashmere Wood",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Woody Notes",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "LoveShackFancy Secret Crush"
+    },
+    {
+      "name": "PARIS CORNER AZM"
+    },
+    {
+      "name": "Brown Girl Jane Chalet"
+    },
+    {
+      "name": "Rook Perfumes RSX: Misk"
+    },
+    {
+      "name": "Tom Ford Fabulous"
+    },
+    {
+      "name": "Philosophy Pure Grace Eau de Parfum"
+    },
+    {
+      "name": "Creation Lamis Everyone"
+    },
+    {
+      "name": "Parfums de Marly Castley"
+    },
+    {
+      "name": "Routine Paris Games Song"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "d'Annam Princess of China"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Elixir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

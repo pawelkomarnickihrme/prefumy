@@ -1,0 +1,105 @@
+{
+  "perfumeName": "Clan Beary",
+  "brand": "Beary",
+  "description": "Clan by Beary is a fragrance for women and men. Clan was launched in 2022. Top note is Rose; middle note is Sandalwood; base note is Agarwood (Oud).",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79347.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Rose"
+    ],
+    "heartNotes": [
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mancera Black Gold"
+    },
+    {
+      "name": "BDK Parfums Crème de Cuir"
+    },
+    {
+      "name": "Vilhelm Parfumerie Dear Polly"
+    },
+    {
+      "name": "Boadicea the Victorious Ardent"
+    },
+    {
+      "name": "Charli D'Amelio Born Dreamer"
+    },
+    {
+      "name": "Toskovat' Amaretto In The Melting Room"
+    },
+    {
+      "name": "By Kilian Incense Oud"
+    },
+    {
+      "name": "Juliette Has A Gun Mmmm..."
+    },
+    {
+      "name": "Skylar Double Dates"
+    },
+    {
+      "name": "Rasasi Hawas Malibu"
+    },
+    {
+      "name": "Kerosene Broken Theories"
+    },
+    {
+      "name": "Dior Poison Girl"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

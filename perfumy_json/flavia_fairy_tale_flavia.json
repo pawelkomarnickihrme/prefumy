@@ -1,0 +1,241 @@
+{
+  "perfumeName": "Fairy Tale Flavia",
+  "brand": "Flavia",
+  "description": "Fairy Tale by Flavia is a fragrance for women and men. Top notes are Spicy Notes, Cognac, Woody Notes and Sweet Notes; middle notes are Cinnamon and Tonka Bean; base notes are Vanilla, Sandalwood and Praline.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.85214.jpg",
+  "rating": 3.83,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Spicy Notes",
+      "Cognac",
+      "Woody Notes",
+      "Sweet Notes"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood",
+      "Praline"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Juliette Has A Gun Lust for Sun"
+    },
+    {
+      "name": "Versace Crystal Noir Eau de Toilette"
+    },
+    {
+      "name": "House of Brandt Everveil"
+    },
+    {
+      "name": "Etat Libre d'Orange Frustration"
+    },
+    {
+      "name": "Juicy Couture Just Moi"
+    },
+    {
+      "name": "Khadlaj Perfumes Island"
+    },
+    {
+      "name": "Victorinox Swiss Army Swiss Army"
+    },
+    {
+      "name": "Aromatix X French Avenue Magnetiq"
+    },
+    {
+      "name": "Lattafa Perfumes Khaltaat Al Arabia Royal Blends"
+    },
+    {
+      "name": "Le Monde Gourmand Chai Épicé"
+    },
+    {
+      "name": "Maison Alhambra Baroque Rouge 540"
+    },
+    {
+      "name": "Xerjoff P.33"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Tiramisu Speculoos",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Green Lover",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Cherry Cola",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Hayaati",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Adam Levine for Women",
+      "brand": "Adam Levine"
+    },
+    {
+      "name": "Meow",
+      "brand": "Katy Perry"
+    },
+    {
+      "name": "Dangerous Woman",
+      "brand": "Bruno Banani"
+    },
+    {
+      "name": "A*Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Guess by Marciano for Men",
+      "brand": "Guess"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Odyssey Limoni Fresh",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Montaigne Coco",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Essential",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Yara Tous",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "London for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Aqua Allegoria Mandarine Basilic",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Emir Fire Your Desire",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Angels Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Kismet Angel",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Sharaf Blend",
+      "brand": "Zimaya"
+    },
+    {
+      "name": "Maasai Mara",
+      "brand": "Parfums Berdoues"
+    },
+    {
+      "name": "Angels Share Anniversary Edition",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Kismet Magic",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Safeer",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Angels Share x French Montana",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Sand Desert At Sunset",
+      "brand": "Zara"
+    },
+    {
+      "name": "Golden Elixir Reserve",
+      "brand": "Riiffs Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 5,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 5,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 25.0,
+    "summer": 12.5,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 62.5,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 6,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Watercolors Perfumer's Workshop",
+  "brand": "Perfumer's Workshop",
+  "description": "Watercolors by Perfumer's Workshop is a Floral Green fragrance for women. Watercolors was launched in 1995. Top notes are Apple and Green Notes; middle note is Rose;",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30314.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Rose"
+    ],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jorum Studio Gorseland"
+    },
+    {
+      "name": "Jousset Parfums Accident À La Vanille"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '39"
+    },
+    {
+      "name": "Mind Games Opera Mate"
+    },
+    {
+      "name": "MDCI Parfums Cio Cio San"
+    },
+    {
+      "name": "Montblanc Extreme Leather"
+    },
+    {
+      "name": "Solinotes Vanille"
+    },
+    {
+      "name": "French Avenue Atlantis Extrait"
+    },
+    {
+      "name": "Montale Intense Cafe"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Rayhaan Pacific Aura"
+    },
+    {
+      "name": "Zimaya Sharaf The Club"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Rose Alcane",
+      "brand": "Aether"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 33.3333,
+    "summer": 66.6667,
+    "fall": 33.3333,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Darknet Shirley May",
+  "brand": "Shirley May",
+  "description": "Darknet by Shirley May is a Woody Aromatic fragrance for men. Top notes are Lavender, Cedar, Vetiver, Ginger and Sandalwood; middle notes are Anise, Cardamom and Cinnamon; base notes are Musk and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25751.jpg",
+  "rating": 4.17,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Cedar",
+      "Vetiver",
+      "Ginger",
+      "Sandalwood"
+    ],
+    "heartNotes": [
+      "Anise",
+      "Cardamom",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "BDK Parfums Tubereuse Imperiale"
+    },
+    {
+      "name": "Philosophy Snow Angel"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    },
+    {
+      "name": "Van Cleef & Arpels Orchidée Vanille"
+    },
+    {
+      "name": "Aquolina Pink Sugar Red Velvet"
+    },
+    {
+      "name": "Ledda 20 Bourbon Brûlée"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Drakkar Noir",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Ombré Leather (2018)",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Emporio Armani Stronger With You Absolutely",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Tuxedo",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Noir Extreme",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Brut Special Reserve",
+      "brand": "Brut Parfums Prestige"
+    },
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bogart Pour Homme",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Jovan Musk for Men",
+      "brand": "Jovan"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Zino Davidoff",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Sex Appeal",
+      "brand": "Jovan"
+    },
+    {
+      "name": "Brut Sport Style",
+      "brand": "Brut Parfums Prestige"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Drakkar Noir",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Prince Noir",
+      "brand": "Brocard"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 4,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 8,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 7,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 88.8889,
+    "night": 55.5556,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 6,
+    "strong": 2,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

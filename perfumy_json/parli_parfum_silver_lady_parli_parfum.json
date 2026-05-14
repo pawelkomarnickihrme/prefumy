@@ -1,0 +1,107 @@
+{
+  "perfumeName": "Silver Lady Parli Parfum",
+  "brand": "Parli Parfum",
+  "description": "Silver Lady by Parli Parfum is a fragrance for women. Silver Lady was launched in 2015. Top notes are Black Currant, Litchi and Pear; middle notes are Hyacinth, Freesia and Cranberry; base notes are Musk, Amber, Sandalwood and Passion Flower.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50549.jpg",
+  "rating": 3.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Black Currant",
+      "Litchi",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Hyacinth",
+      "Freesia",
+      "Cranberry"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber",
+      "Sandalwood",
+      "Passion Flower"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Infinite Beauty Little Black Dress"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Flirt"
+    },
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Atralia Absolute Chill"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Risala Elite Aroosat Al Arab"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 3,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

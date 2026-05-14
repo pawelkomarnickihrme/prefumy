@@ -1,0 +1,195 @@
+{
+  "perfumeName": "Trust Flormar",
+  "brand": "Flormar",
+  "description": "Trust by Flormar is a Chypre Fruity fragrance for women. Trust was launched in 2010. Top notes are Ginger, Orange and Pear; middle notes are Jasmine, Saffron, Rose and Plum; base notes are Patchouli and Vetiver. Trust fragrance for women features top notes of orange, pear and ginger, middle notes of jasmine, plum, rose and saffron, and base notes of patchouli and vetiver. Available as EDP.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.12476.jpg",
+  "rating": 4.0,
+  "ratingCount": 16,
+  "notes": {
+    "topNotes": [
+      "Ginger",
+      "Orange",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Saffron",
+      "Rose",
+      "Plum"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Fahrenheit"
+    },
+    {
+      "name": "Omanluxury Khanjar"
+    },
+    {
+      "name": "Strangers Parfumerie Red Lime Soda"
+    },
+    {
+      "name": "Kajal Masa"
+    },
+    {
+      "name": "Ex Nihilo Scarlet Sands"
+    },
+    {
+      "name": "Davidoff Relax"
+    },
+    {
+      "name": "Bath & Body Works Gingham Glow"
+    },
+    {
+      "name": "French Avenue Spicy Amber"
+    },
+    {
+      "name": "Jean Paul Gaultier Scandal Intense"
+    },
+    {
+      "name": "Chloé Nomade Absolu de Parfum"
+    },
+    {
+      "name": "Carner Barcelona Danzatoria"
+    },
+    {
+      "name": "Lattafa Perfumes Opulent Dubai"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Naomi Campbell",
+      "brand": "Naomi Campbell"
+    },
+    {
+      "name": "Treselle Seduction",
+      "brand": "Avon"
+    },
+    {
+      "name": "Play For Her",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Midnight Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dream Angels Heavenly",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Trésor Midnight Rose",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Touch",
+      "brand": "Flormar"
+    },
+    {
+      "name": "Amor Amor Forbidden Kiss",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Love Potion",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Nina",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Agent Provocateur",
+      "brand": "Agent Provocateur"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Idole d Armani",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 37.5,
+    "summer": 62.5,
+    "fall": 37.5,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 12.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Oud For Elixir Aura de Arabia",
+  "brand": "Aura de Arabia",
+  "description": "Oud For Elixir by Aura de Arabia is a Aromatic fragrance for women and men. Oud For Elixir was launched in 2023. Top notes are Saffron, Nutmeg and Lavender; middle note is Agarwood (Oud); base notes are Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79544.jpg",
+  "rating": 1.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Nutmeg",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Agarwood (Oud)"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "By Kilian Love Don't Be Shy"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighraa"
+    },
+    {
+      "name": "Aurora Scents Atmosphere"
+    },
+    {
+      "name": "Davidoff Cool Water Reborn for Her"
+    },
+    {
+      "name": "Atkinsons Gold Fair In Mayfair"
+    },
+    {
+      "name": "Le Monde Gourmand Chai Épicé"
+    },
+    {
+      "name": "Mind Games French Defense"
+    },
+    {
+      "name": "Boucheron Iris de Syracuse"
+    },
+    {
+      "name": "Hermès Terre d'Hermes Parfum"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Hugo Boss Boss Number One"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Oud for Greatness",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Haltane",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Supremacy in Oud",
+      "brand": "Afnan"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

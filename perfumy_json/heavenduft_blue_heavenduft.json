@@ -1,0 +1,106 @@
+{
+  "perfumeName": "Blue HeavenDuft",
+  "brand": "HeavenDuft",
+  "description": "Blue by HeavenDuft is a fragrance for men. Blue was launched in 2020. The nose behind this fragrance is Tausif Shaikh. Top notes are Watermelon, Water Notes, Lavender and Bergamot; middle notes are Lotus and Jasmine; base notes are Sandalwood, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68971.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Watermelon",
+      "Water Notes",
+      "Lavender",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lotus",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Maison Crivelli Safran Secret"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Tiziana Terenzi Lyncis"
+    },
+    {
+      "name": "Diptyque Oud Palao Eau de Parfum"
+    },
+    {
+      "name": "Estée Lauder Pleasures Intense"
+    },
+    {
+      "name": "Bath & Body Works Butterfly"
+    },
+    {
+      "name": "Maison Crivelli Hibiscus Mahajád"
+    },
+    {
+      "name": "Fine'ry. Smoke & Leather"
+    },
+    {
+      "name": "PARIS CORNER Mango Jugoso"
+    },
+    {
+      "name": "Twist Red Velvet No.4"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

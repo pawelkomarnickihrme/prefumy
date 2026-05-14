@@ -1,0 +1,147 @@
+{
+  "perfumeName": "Café Noir Pour Homme Cafe Parfums",
+  "brand": "Cafe Parfums",
+  "description": "Café Noir Pour Homme by Cafe Parfums is a Woody Aromatic fragrance for men. Café Noir Pour Homme was launched in 2017. Top notes are Incense, Myrhh and Mandarin Orange; middle notes are Clove, Bay Leaf, Lavender and Mint; base notes are Patchouli, Cedar, Leather and Egyptian balsam.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62586.jpg",
+  "rating": 3.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Incense",
+      "Myrhh",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Clove",
+      "Bay Leaf",
+      "Lavender",
+      "Mint"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Cedar",
+      "Leather",
+      "Egyptian balsam"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Francis Kurkdjian Aqua Media Cologne Forte"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Eau de Parfum"
+    },
+    {
+      "name": "Kylie Cosmetics Caramel Cloud"
+    },
+    {
+      "name": "Fragrance World Creme of Clouds"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "French Avenue Fierte"
+    },
+    {
+      "name": "Dior Poison Girl"
+    },
+    {
+      "name": "Demeter Fragrance Fuzzy Sweater"
+    },
+    {
+      "name": "PARIS CORNER Marshmallow Blush"
+    },
+    {
+      "name": "Memo Paris Marfa"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "By Corel Perfumes Dialma"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Solo Loewe",
+      "brand": "Loewe"
+    },
+    {
+      "name": "King of Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Cassius",
+      "brand": "Jeanne d'Urfé"
+    },
+    {
+      "name": "The Icon",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Superman",
+      "brand": "Al Rehab"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

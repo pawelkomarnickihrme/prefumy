@@ -1,0 +1,145 @@
+{
+  "perfumeName": "Leo Empatheia",
+  "brand": "Empatheia",
+  "description": "Leo by Empatheia is a Woody Spicy fragrance for women and men. This is a new fragrance. Leo was launched in 2024. Leo was created by Andrée Pons and César Mijangos. Top notes are Lemon, Mandarin and Bergamot; middle notes are Lemon Blossom, Pink Pepper and Orange Blossom; base notes are Red Cedar, Juniper, Musk and Cypress.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97538.jpg",
+  "rating": 4.0,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Mandarin",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lemon Blossom",
+      "Pink Pepper",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Red Cedar",
+      "Juniper",
+      "Musk",
+      "Cypress"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Memo Paris Ithaque"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Maison Martin Margiela When the Rain Stops"
+    },
+    {
+      "name": "Chopard Nuit des Rois"
+    },
+    {
+      "name": "Lush Lust"
+    },
+    {
+      "name": "Xerjoff Hayat"
+    },
+    {
+      "name": "Rasasi Shuhrah Pour Homme"
+    },
+    {
+      "name": "Ariana Grande Sweet Like Candy"
+    },
+    {
+      "name": "Clean H2Eau Waterfall"
+    },
+    {
+      "name": "Gucci Gucci Bloom Profumo Di Fiori"
+    },
+    {
+      "name": "Laboratorio Olfattivo Tonkade"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Piscis",
+      "brand": "Empatheia"
+    },
+    {
+      "name": "Escorpio",
+      "brand": "Empatheia"
+    },
+    {
+      "name": "Acuario",
+      "brand": "Empatheia"
+    },
+    {
+      "name": "Sagitario",
+      "brand": "Empatheia"
+    },
+    {
+      "name": "Capricornio",
+      "brand": "Empatheia"
+    },
+    {
+      "name": "Tauro",
+      "brand": "Empatheia"
+    },
+    {
+      "name": "Phloria",
+      "brand": "Phlur"
+    },
+    {
+      "name": "Solar Power",
+      "brand": "Phlur"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 40.0,
+    "spring": 80.0,
+    "summer": 40.0,
+    "fall": 80.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

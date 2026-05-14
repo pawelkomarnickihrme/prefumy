@@ -1,0 +1,500 @@
+{
+  "perfumeName": "Dama Bianca Xerjoff",
+  "brand": "Xerjoff",
+  "description": "Dama Bianca by Xerjoff is a Floral Woody Musk fragrance for women. Dama Bianca was launched in 2012. Top notes are Kumquat and Lime; middle notes are Violet, Italian Iris, Lilac, Egyptian Jasmine and Lily-of-the-Valley; base notes are Vanilla, Malt, White Musk, Ambrette (Musk Mallow), Sandalwood and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.15555.jpg",
+  "rating": 4.1,
+  "ratingCount": 4887,
+  "notes": {
+    "topNotes": [
+      "Kumquat",
+      "Lime"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Italian Iris",
+      "Lilac",
+      "Egyptian Jasmine",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Malt",
+      "White Musk",
+      "Ambrette (Musk Mallow)",
+      "Sandalwood",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nasomatto Black Afgano"
+    },
+    {
+      "name": "Borouj Perlador"
+    },
+    {
+      "name": "Initio Parfums Prives Rehab"
+    },
+    {
+      "name": "Theodoros Kalotinis Cinnamon Rolls"
+    },
+    {
+      "name": "Parfums de Marly Pegasus"
+    },
+    {
+      "name": "Theodoros Kalotinis Lemon Tart"
+    },
+    {
+      "name": "Louis Vuitton L’Immensité"
+    },
+    {
+      "name": "Lattafa Perfumes Layaan"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "Xerjoff Dama Bianca"
+    },
+    {
+      "name": "Maison Crivelli Oud Maracujá"
+    },
+    {
+      "name": "Hermès Terre d’Hermès Intense"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Bouquet Ideale",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Orchidée Vanille",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Dolce Amalfi",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Delina Exclusif",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Sunshine Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Vanilla | 28",
+      "brand": "Kayali Fragrances"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Junoon Noir",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Cheirosa 40",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Ishraq",
+      "brand": "Orientica"
+    },
+    {
+      "name": "Nuit et Confidences",
+      "brand": "Goutal"
+    },
+    {
+      "name": "Floranilla",
+      "brand": "Maison Tahite Officine Creative Profumi"
+    },
+    {
+      "name": "FAYORA",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Vanilla Blend",
+      "brand": "Zielinski Rozen"
+    },
+    {
+      "name": "Vanilla Woods",
+      "brand": "The 7 Virtues"
+    },
+    {
+      "name": "True Vanilla",
+      "brand": "Library of Flowers"
+    },
+    {
+      "name": "173 Candy",
+      "brand": "Michael Malul London"
+    },
+    {
+      "name": "Golden Dust",
+      "brand": "Sunnamusk"
+    },
+    {
+      "name": "Captain Black",
+      "brand": "Elixirs Of Eden"
+    },
+    {
+      "name": "Beautiful Bella",
+      "brand": "Julianna s Perfume"
+    },
+    {
+      "name": "Trussardi Donna Eau de Toilette",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Cloudbreath",
+      "brand": "Maison des Animaux Fragrances"
+    },
+    {
+      "name": "By Night White",
+      "brand": "Profumi del Forte"
+    },
+    {
+      "name": "Gourmand",
+      "brand": "Bottega Profumiera"
+    },
+    {
+      "name": "Gentle Fluidity Gold",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Vanilla Romance",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Martha s Vineyard",
+      "brand": "City Rhythm"
+    }
+  ],
+  "pros": [
+    "Soft, ethereal scent",
+    "Creamy, powdery and milky vanilla",
+    "Fluffy vanilla which was very pleasant",
+    "Gorgeous boozy malty vanilla",
+    "Softest, fluffiest sweet scent ever smelled"
+  ],
+  "cons": [
+    "Expensive and not easy to find",
+    "Vanilla scent in a mix of something strange",
+    "Lasting power is disappointing",
+    "No development in fragrance",
+    "Not easy to smell after a few minutes"
+  ],
+  "longevity": {
+    "veryWeak": 118,
+    "weak": 244,
+    "moderate": 954,
+    "longLasting": 525,
+    "eternal": 133,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1451,
+    "moreFemale": 249,
+    "unisex": 93,
+    "moreMale": 13,
+    "male": 12,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 321,
+    "overpriced": 637,
+    "fair": 534,
+    "goodQuality": 72,
+    "excellentQuality": 27,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 53.2357,
+    "spring": 99.1453,
+    "summer": 65.0794,
+    "fall": 80.4029,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 37.2405,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 455,
+    "moderate": 1182,
+    "strong": 343,
+    "enormous": 174,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "The violet in this is done well. I prefer the violet in this to Insolence and Celeste. I personally quite enjoy the kumquat in the opening. There’s an ever so slight screechiness with the lime but only when I really dive my nose into my skin. The opening is spring in a bottle. That elegant yet loud, floral fruitiness verrrryyyyyy quickly alters and tames itself. Which is both a good and a bad thing. After just an hour of wear, I’m left with an intimate vanilla powder scent. Beautiful, but there’s nothing else. And at that point it’s a year round fragrance. I could see this being a wedding fragrance, but certainly not mine.",
+    "I bought a sample from a sample shop i use online. I’d never smelt it before but when i first sprayed it i was shocked my the smell it was nothing like the notes, not one hint of vanilla, just this overbearing alcoholic, clean sharp scent, almost sour. I’m wondering if they put in the wrong perfume into the bottle because it was unexpected but everything else i ordered was fine and i've used the website before and never had issues so maybe it is just the perfume.",
+    "The moment I heard the name, I wanted to love this perfume. I sprayed it, and for the first 20 minutes I was genuinely in heaven - the scent was ultra-feminine, soft, divine, even a little sexy. But then it turned sharp and sour on my skin, with this unpleasant, almost vomit-y undertone. Total disaster. I ended up washing my arm.",
+    "Hmmm. I love the bottle, name and the smell fits the concept. But I don’t think it’s for me. Something is turning me off, maybe the kumquat or malt. I am also a bit sad to see so expensive perfumes using bht. I know it’s ok in moderation. But I always taught that bht is used in cheaper mass produced perfumes.",
+    "It’s so strange. The kumquat is a strange combination with the vanilla and the malt is throwing everything off. I can’t bring myself to enjoy this perfume. I’ll try again in cooler weather.",
+    "I don’t own many perfumes and my goal is to build a well thought out, minimalist capsule wardrobe of up to 6 parfumes maximum. This is one of those that have made the cut and that will always be part of my rotation as a beautiful, cozy daily scent. It is so special, I can’t get enough of it.",
+    "I found this offensive and very much not my kind of smell.",
+    "Get Junoon noir, it’s much better and cheaper.",
+    "smells like one of those white floral perfumes my grandma probably bought in the 90s for special occasions, the kind that went bad after spending years in the sun. maybe my nose just isn’t fancy enough to call this ‘vintage classy’; to me it’s more like that oddly familiar scent of a spoiled old perfume. idk it’s annoying",
+    "This perfume is good definitely up there but I wouldn't buy a whole bottle. I find a lot of lilac scents smell like generic floral or rotten, and this one actually strikes a better balance. My fiancee described it as \"a good wedding scent\" , and I agree with that. Sweet and slighly gourmand smelling, quite powdery too. I feel i'm missing the citrus notes, but my sense of smell is worse than most, so I think others may pick it up. I agree with others that I wish it smelled more complex.",
+    "I really wanted to like it because of the bottle and the notes, but the kumquat note is too strong for me. It sickens me and smells like when you scoop out the guts of a pumpkin for halloween. I don't understand how other people smell past the kumquat. It mixes in a weird way with citrus and powdery vanilla.",
+    "smells like eucalptyus and citrus more than vanilla, need to test it out on my skin to judge update: dry down is beautiful but i hate the initial spray, WHERE'S the powdery notes?!",
+    "Muuuuito vintage. Tem cheiro de maquiagem em pó de avó.",
+    "Feminine, sweet, and powdery with hints of vanilla. On my skin, the citruses really take over the opening. However, as it dries down it gets softer and more powdery. Interestingly, when I wore this recently, my brother asked me if I was wearing Sol De Janeiro 40 lol. I guess most people find them to be similar, which I can kind of see. Nonetheless, this perfume is well blended and is a great compliment getter.",
+    "Its ok. Was hoping for more powdery. A little less sweet. And not as floral. The vanilla is ok and its a light vanilla. I dont dislike this fragrance in any way but I want something more from it. Certainly wearable, and you wont offend anyone with this. Makes me think of marble white halls for some reason. Husband thinks it smells like candy on me. I said yeah maybe in a necco wafer kind of way. And he doesnt know what a necco wafer is. Age gaps are fun.",
+    "Smelled it in-stores and I instantly didn't want it anymore. The kumquat didn't go well with the powdery notes, it smelled somewhat sour and just didn't sit well on my skin",
+    "A soft powdery floral everyday scent, cozy and comforting. Notes harmoniously balanced, non-offensive or distracting, with medium projection and longevity. It doesn't stand out so loud that people around will follow your scent trail to ask what you are wearing, but personally while I wear it I feel its soft embrace throughout the day, a comforting fluffy iris/violet/vanilla cloud that feels reassuring",
+    "Boring, weak, unnoticeable, nothing special, and it doesn’t even last long or stand out no one would notice it if you had it on I myself don’t smell it at all after 30 minutes of spraying on skin and clothes. But I think the vanilla in it is comforting and soft but I ended up giving it away. I just didn’t enjoy it wasn’t special enough to keep.",
+    "Very sweet and powdery. I love violet and vanilla notes so this is right up my street. I’m working through a small sample but it is immediately on my want list. I must have this. Edit: I bought it 🙄",
+    "It is unusual, and somewhat comforting, but it also smells very herbal-medicinal to me, which I'm just not a fan of. An interesting perfume, unlike anything else, but it's a bit weird... like most of the Xerjoff perfumes, IMO.",
+    "رائحة بمنتهى الرقة والنعومة بأسلوب شاعري يجمع بين البساطة والفخامة... الجمال الكلاسيكي البسيط والمتقن… النقاء والهدوء، رائحة تدوم بلطف دون أن تكون طاغية… التوازن بين الافتتاحية الحمضية، القلب الزهري، والقاعدة الكريمية… افتتاحية العطر تبدأ بنفحات منعشة و رقيقة من الكومكوات والليمون، تشبه أشعة الشمس المتسللة بين قطرات الندى في الصباح، تنبض بالحيوية دون أن تكون صاخبة… بعد تلاشي الانتعاش الأولي، يكشف قلب العطر عن توليفة زهرية متألقة تعطي هالة حالمة تأخذك إلى حديقة ساحرة…. رائحة البنفسج برقيها الناعم، إلى جانب لمسات بودرية من السوسن، تتكامل مع الليلك، والياسمين الغني، وزنابق الوادي النقية… اما قاعدة العطر تجسد روعة الانسجام بين الدفء والنعومة، تتألق الفانيلا الكريمية مع الشعير الحلو بلمسة غنية، في حين يضيف خشب الصندل عمق مخملي، و يضيف المسك الأبيض طابع النظافة المريحة و شعور بالاحتواء والدفء... كنز عطري يستحق الاكتشاف لعشاق العطور البودرية الناعمة الممزوجة بحلاوة هادئة… follow me on instagram @by.zeinaa",
+    "Probably unhelpful but I did NOT like dama bianca or erba pura. Adore lira and italica. Take that for what you will. Something about the first two was just off to my nose. Extremely synthetic and the notes clashed. I think one smelled like dirty fruit water and the other plastic?",
+    "I have Fayora, Jewel Avri, and SDJ Cheirosa 40 — which are all likened to either being dupes or having similar dna to Dama Bianca— but NOTHING smells like this! I do agree that they remind me of Dama Bianca, but you’re getting a cousin, not a dupe. This has to be one of the most ethereally beautiful feminine scents I’ve ever come across! I purchased a decant because I was unsure of what I was getting but this is truly full bottle worthy!",
+    "Definitely regret blind-buying a FB. Synthetic, sharp and screechy notes of lilac and lily-of-the-valley, a weird malt note and some vanilla. Overly sweet and cloying, with no fresh notes to balance it out. Not much else to say, I was \"influenced\" :((",
+    "It is sweet and boring, not worth the money.",
+    "It is sweet on its own way however it’s not what I was expecting it to be. I was hopeful that it would be a creamy fragrance, but I found it quite the opposite the lime note is quite sharp and not to my taste. A little disappointed after seeing how hyped it was.",
+    "I hate this. It’s cloying and oily. Not ‘new car smell’, but it has the same melted plastic feeling I get from being stuck in one. Especially one with those useless, tree-shaped air fresheners that do nothing but make the situation worse and even more solidifying in the pit of your throat. Smells familiar, I can’t pinpoint it exactly so I’ll list things that are close, eating an entire stick of strawberry ChapStick. Cheap hairspray. Scented nail polish remover. Thrift store candle wax. Melted dolls. I want this to be my first scrubber after so long, but I’m going to give it until the dry down to improve. Hopefully.",
+    "I received a compliment in Walmart today from this perfume. Lol.",
+    "the initial spray is way sweeter than i expected!!! as it dries down i smell a little more of the vanilla and florals as if it became creamier. i can barely smell it after that but i really liked what was there, it smelled delicious",
+    "Dama Bianca opens with strong, what i can imagine being kumquat note (which i havent smelled before in anything). It has kinda bitter smell to my nose. Gladly it mellows out towards dry down, and all the floraly middle notes come to shine. Far dry down is more vanilla mixed with other notes, but it maintains its airy and almost fresh quality. Dama bianca is very feminine, airy, floral/vanilla scent. With malt note listed this reminds me of fresh beer kinda scent. This is not as sweet as i would have expected. Dry down is my favourite part of this scent with soft vanilla. I can imagine summer fields with lots of different type of flowers when i use this fragrance. This is definitely unique scent! Not something designer houses would make. Not safe blind buy!",
+    "I heard so much about this fragrance so I got a sample. Save your money and just rub nail polish remover on your wrists. Awful!!!! One blessing is that it's so soft and fleeting because ... yuck!!! Likely the worst scent I've ever smelled.",
+    "I’m so disappointed 😢 I was SO excited to finally try this after all the hype. On my skin I get the faintest aura of cucumber salad and plastic and even then I have to dig my nose into my arm to smell anything. Maybe I am noseblind to the notes. If your skin turns this into an ethereal fairy princess scent I am doing a happy dance for you, so please enjoy this scent on my behalf! Definitely don’t blind buy! 🥒",
+    "Fragrance Review #3 Fell in love with this fragrance, as soon as I smelled it, I knew I had to get a bottle. The opening on this is genuinely so beautiful and unique. Smells like a sophisticated bag of skittles in the opening, dries down to a nice powdery vanilla. I'd say it lasts around 6 hours (performing) and lasts as a skin scent for 9-10 hours. This is considered a very feminine fragrance, but I love with stuff as a man, definitely top 3 in my collection just off smell. If you're looking for a summer/spring time vanilla that won't offend anyone, smells good, but also unique, I highly highly recommend. Overall: 9/10",
+    "The sillage and longevity is very disappointing, at least on my skin. Even more disappointing because I do enjoy the fragrance and it disappears so quickly. Maybe others have more luck with this one.",
+    "This fragrance is ethereal. I can just imagine an angel would smell like Dama Bianca. It opens with a soft citrus that quickly melts into a delicate heart of violet and lilac and settles into a warm, musky embrace. Clean but not sharp, it embodies an angelic femininity that feels timeless and sophisticated. The notes here have been blended so seamlessly. It's quite unique and just smells so elegant. I can easily see this becoming my signature scent.",
+    "Super powdery vanilla with prominent violet notes. Smells like a garden fairy.",
+    "The best way that I can describe this scent is enchanting. While I was slightly overwhelmed at first by the opening citrus notes, as it sat on the skin it really transformed. The citrus notes on top make it have a gentile brightness, while the violet starts to peak through. The last thing to hit your nose is a warm welcoming vanilla that really seals the deal for me. While there is a strong presence of florals in this scent, it remains very youthful and classy at the same time. Overall, this is one of those scents that began to make me question whether or not I even needed to ever purchase a perfume again.",
+    "Pissy rotten lilac bouquet and apple juice. Lots of apple juice. \"Ethereal wedding scent\" my ass lol. Marketing is a powerful tool.",
+    "If “sophisticatedly clean” were a term, it would perfectly describe Dama Bianca! The first time I wore it (just a white T-shirt at a casual dinner) I couldn’t stop thinking to myself “I just smell good, and that’s all there is to it”. At first, I could barely smell anything, but it really starts to shine from the middle notes onward. I love the blend of violet and iris - overall, a masterpiece in its category. I just wish the performance was better and it lasted longer without showering in it.",
+    "Oh wow, I love it. I'm normally not the biggest fan of Xerjoff perfumes. They can smell a little unblended to my liking, but this is brilliant. That dry smoky malt note is really the star of the show. It creates such a stunning base for all the other notes. Like a warm furry malt carpet. I love it.",
+    "The fragrance that shattered all my preconceived notions. I used to roll my eyes at vanilla-based perfumes — “too common”, avoided powdery scents — “too matronly”, and stayed away from anything overly feminine. And then...BOOM: I find my signature scent in a composition that’s primarily powdery-vanilla and unmistakably designed for women. I adore how it evolves on my skin: It starts off sparkling with citrus, then within minutes I'm awash in nostalgia from the violet notes. At the same time, a clean, delicate floral freshness emerges thanks to the white flowers, eventually giving way to a sensual base of amber, woods, and vanilla. The only note I detect from start to finish is the malt — for me, it adds to that nostalgic yet completely unique atmosphere, holding together something elusive and hard to define. Very subtly, it’s like high-quality beer spilled on and soaked into a cedarwood table. All of this blends into an ethereal, gentle, slightly melancholic, sparklingly fragile, and special fragrance. The soft projection and sillage — which some might consider a downside — I see as a strength. I prefer skin-close scents in general, but this perfume especially benefits from not bursting through doors or leaving a loud trail behind. It just quietly envelops you in a soft, angelic aura. It’s ambivalent — part of me wants to shout it from the rooftops and make everyone smell it when I wear it, but at the same time, I want to keep it to myself and my inner circle, because it feels so intimate. Longevity is about 6–7 hours on my skin, and days on clothing. Bonus points — or rather, a gold star — for the design, which perfectly matches the essence of what’s inside the bottle.",
+    "I’m just not sure what to make of this. Strangely nostalgic, it reminds me of the 90’s, think it is because to me it smells a bit like Vanilla Fields, which was heavily featured in my teenage rotation, mixed with some other frags from that era (NafNaf..? Oilily..? Something along those lines). That is what keeps me from hating it I guess because this is specific fragrance just so not my thing. Too sweet, too floral and cleaner like.",
+    "I was 'influenced' and bought a 30ml bottle of this. Certainly not paying any more for the larger bottles. Way overpriced. Thankfully though, I'm actually very happy with this lovely fragrance. It smells very rich and sophisticated, like something a wealthy, gorgeous woman would wear to work. The top notes gave me a slight hesitation. I don't like kumquat and mixed with lime then all the florals...sounded a bit 'sickly'. But I gave in and am glad to have purchased a small bottle. It sits quite close to the skin and isn't a very strong fragrance, but it has lasted at least 3 hours on my skin so far. It's just so girly, fresh and uplifting. Perfect for those times you want a fragrance on that isn't going to upset anyone but makes you feel a bit special. Now to suss out a dupe...🤷🏼♀️...at these prices can't blame me.",
+    "As a male I find this to be a very lovely safe vanilla and floral scent. Really hard to dislike and it isn't very strong if you are concerned about that.",
+    "The hype and hope was so strong, I went and sampled it twice, because I couldn't believe what I was smelling. But the second time confirmed that this is a vanillic citrusy awfulness, paired with a strong alley-urine odor. Maybe I was getting some warm beer from the malt? The sugared lime and kumquat was so overwhelming at first, it also reminded me of tequila and some cleaning product. It was a mess, an instant scrubber. It almost made me nauseous.",
+    "I imagine a cloud from a Disney movie could smell that way. It’s such a fluffy perfume! Almost feel like I can touch it, it’s so soft and warm. Don’t get me wrong though - it’s not juvenile (but mind that I’m 40 and still love Disney ;)), it just gives me associations with childhood memories. Comforting and „hug-like” scent :) I smell mostly vanilla paired with violet, don’t get much citruses or other notes. Vanilla is milky, and violet is soft and pretty. I definitely recommend Dama Bianca if you like fluffy, comforting perfumes, are a violet and/or vanilla enjoyer :)",
+    "Wow. Dama bianca is SWEET! I was not expecting that. I do love this composition (lime, kumquat & violets) - but I don’t think it’s worth it’s pricetag.",
+    "Save your money, the scent is nice but I sprayed so much and I Can BARLEY smell myself. It also reminds me of a body spray I used to wear. Such a disappointment",
+    "A lovely, pretty, powdery sweet fragrance. Perfectly unisex, office safe, very nice in hot temperatures. 6 ish hours persistency, moderate sillage My easy go to in summer. 8/10",
+    "First time I tried this, I did not smell anything at all. And I went back to the store bc of everything ive heard and read about it, and sprayed a couple of sprays. This time I really enjoyed the fragnance. It is pretty and beautiful, though i found it a little bit too sweet/cloying. Maybe its the komquat? Taht i find stayed for hours. I did not find this angelic or soft, as I expected, but a rather young and sweet smell, but refined. High quality, but for a young playful girl kind of. I will try it again. Id love something similar, but a sweetness that is a little bit less sweet, and more soft-sweet and airy. Will try again though . Sprayed about 3-4 sprays, and it lasted me about 6 hours",
+    "When I first sprayed it in the store I didn't smell anything at all and I thought I was anosmic to it, but many youtubera were raving about it and I bought a sample. And wow, immediate love (even though I usually don't like floral notes, I am into gourmands). And people who say this is how they imagine angels would smell like - totally agree!! At least on my skin, it is soo soft and beautiful, I can't get enough of it. Fruits + creaminess gives off a slight yoghurt vibe to my nose.",
+    "i have tried to spray this on my skin many a time after acquiring a sample at a nearby neiman marcus. it is a very linear, powdery, lime, kumquat, violet fragrance. there must be a word for when a fragrance smells exactly as it does from the bottle to your skin- in this case, i would use that word. it hums consistently and moderately until it is gone. i have heard many reviews of this fragrance as one that evokoes the image of the princess, the medieval fantasy, the beautiful atmosphere. perhaps it is that i do not appreciate violet as a note, but these comparisons did not come to mind by the smell of dama bianca. in the cave of my mind, i image fancy bathroom tiles, then a bathroom where someone has placed a reed diffuser that has a deceiving name such as jasmine ylang ylang, as it only smells of baby powder. as i have said, i have tried many times ot put this on skin, and have failed after smelling the bottle. for some reason, i anticipate my tastes changing at some later date- hopefully i will write again if this happens.",
+    "Dama Bianca is perfect for someone who loves powdery florals and soft vanilla, and wants to smell clean, comforting, and graceful. If you want to feel feminine, composed, and quietly radiant, Dama Bianca is your girl. ❤️",
+    "I blind bought this and it’s a lot sweeter - almost gourmand, than I expected. I’m not the biggest violet note lover but I am in love with this fragrance. It’s so soft, powdery, sweet and clean, it’s the perfect sweet fragrance for the warmer months - super sweet but doesn’t feel heavy.",
+    "I’m not a violet person so I’m not in love, but I can still appreciate the high quality this has and how stunningly blended it is for the people who love this scent profile. It’s baby powder soft and so SO smooth.",
+    "It honestly smells like what I expected from the notes...but another reviewer on here was right. It DOES smell like a cleaning product. Glad I just got a decant but it'll be interesting to see how I feel about it after a few wears.",
+    "This smells like those werther’s toffee sweets to me, vanilla edition",
+    "My husband came home wearing Cotton Candy Clouds from Bath and Body Works. I kept wondering why I was attracted to it. Then I realized, it smells like Dama Bianca, one of my favorites. I can spray Cotton Candy Clouds with abandon, instead of rationing it out like I do my tiny bottle of Dama Bianca. There's something lovely about Dama Bianca, it's like springtime and hope. I always feel special when I wear it. I think it's the malt, it makes it different.",
+    "Selling my 40/100ml partial bottle of this. PM for information",
+    "I was going to blind buy a bottle because I found a good deal online. But decided to get a sample first. So glad I did. This perfume smells like a medical gel/cream and a little bit of gasoline. There is something minty in it. It made me feel nauseous too. Definitely not a safe blind buy.",
+    "Dama Bianca is a truly beautiful fragrance. The dominant note is vanilla, which I absolutely love in a perfume. It smells soft, creamy, and powdery, yet it also has a clean and elegant feel to it. It’s noticeable but never overpowering — a scent that feels close to the skin in the best way. Unfortunately, the longevity is disappointing. On my skin, it lasts no more than 2 hours, which is quite poor considering the high price. I adore the scent, but I wish it performed better.",
+    "smells like eilish to me. its lovely but not unique and not worth the hype and money.",
+    "I was going to declutter this until the soapy violet finally disappears in the deep dry down, leaving a lovely vanilla musk.",
+    "Beautiful, sort of similar to Guerlain's Spiriteuse Vanille but less unisex. Honestly, I could see a man wearing this! It doesn't lean as far feminine as the votes would indicate. Very good, soft, almost honey-like vanilla. I could have sworn there was a smooth honey note in this. A great addition to the Xerjoff Casamorati line.",
+    "I hate most vanilla scents but this is stunning ♥️ the most beautiful scent in the most beautiful bottle, my jaw literally dropped when I unbox it.",
+    "After wearing this one for a while I find it sort of like Glossier You/Fleur de Peau with added vanilla. I smell the pink pepper, iris, violet, cedar and ambrette clearly. I also get a minty honey note throughout- I wonder if that's the malt note? This is so well blended it's hard to pick individual notes apart. Overall I'd classify it as a musky floriental that's like like a modern version of Lagerfeld's Sun, Moon and Stars. This is a compliment as that is a beautiful fragrance.",
+    "I have been looking for an ethereal, feminine fragrance... saw this recommended a lot as a vintage powdery light feminine scent.... it smells like cheap tub lotion. No Kumquat, Lime, or Sandalwood, no fresh notes... if there's any Lily of the Valley, this delicate note is drowned in plastic-y lotion.... I didn't want to leave a negative comment but this was not only disappointing, you can find a more affordable alternative at you local pharmacy with any generic body lotion :)",
+    "Dama Bianca feels surprisingly flat and uneventful. While the notes suggest something soft and romantic, the scent itself stays cold and transparent, never really opening up or evolving. It sits on the skin like a whisper you forget almost immediately—clean, distant, and emotionally detached. For something in this price range, I expected more depth and character",
+    "People love to hype stuff 🙄 this smells like cheap rum in the opening and sugar water on the dry down. It’s a no for me",
+    "Dama Bianca was love at first sniff for me. An airy and fluffy vanilla with just the perfect touch of fruits and florals. This really is what an angel would smell like. If I had to choose just one signature scent, it would be this. I do wish it projected just a bit more but this smells too heavenly for me to complain too much about that. This does smell similar to Cheirosa 40 if you’re looking for a less expensive option. I do like Dama Bianca better though.",
+    "Hear me out. I, too, wanted to find the perfect angelic scent, so heavenly and ethereal that it's flying on a cloud. You can definitely try to deceive yourself into thinking this perfume can do that for you, but although it does smell fresh, vanillic and powdery, it's in a deodorant, air freshener, hair spray kind of way. I expected something sweeter, but here I am trying to trick my mind into thinking that this sort of naphthalene ,cleaning product scent is angelic. Time will tell I guess.",
+    "I first came across this as one of the samples I got from my Italica purchase, then I enjoyed it but not to the point I wanted to own a bottle with this price point. Eventually after a year, I wanted to smell this again and got a decant. And to my surprise the decant I got was macerated to perfection and I instantly fell in love with it and got a bottle almost immediately! After maceration, this became the most beautiful fragrance! It’s so delicate, feminine and angelic! I recently came across influencers describing it with one word and I definitely agree! It’s ethereal!!! It’s so fluffy, and it feels like I’m in this beautiful bubble! It’s so beautiful that I’ve decided this is soooo going to be the fragrance I’m going to get married in, whenever that’s going to be! Now this is my top 1 fragrance!",
+    "I’ve blind bought a few fragrances based on TikTok hype, including this one. I’ve had quite a few blind by fails. This fragrance is so beautiful and so incredible and my favorite blind buy to date. I am absolutely obsessed with this fragrance. It is absolutely gorgeous soft flowery vanilla. The longevity could be better, but the fragrance is just beautiful.",
+    "Smells like beer and powdered sugar",
+    "this is vs bare vanilla eau de parfum™️ also the only time my bf of 2 years has ever ever pointed out or complimented the perfume i was wearing. i thought it was just a simple beautiful sweet vanilla scent but there's something about this that makes men go feral. 'delicious' as he said while inhaling my entire aura..which btw is very out of character for him just to emphasize how potent this is.. this will be staying in my collection forever. you just can't go wrong with this pretty, grown up vanilla. i had a sample first, but an extremely safe blind buy for anyone who likes vanilla. this would be an amazing luxury gift. gorgeous bottle too!!",
+    "This is such an easy every day scent for me. Completely inoffensive and mass appealing I find myself reaching for this so often in the spring and summer",
+    "I would expect from this fragrance house stellar and high quality ingredients and formulations, unfortunatly the fragrances I have tried have a very punchy synthetic note in them. I cant quite pin point what it is but it comes off very screechy. For this one in particular its strange. I like it but then that synthetic note comes through. I find this to be very boozey. Its sort of giving a clean fresh vanilla which to me is strange as vanilla fragrances are usually deep sometimes syrupy its a strange combination. I dont hate it its just sort of weird.I do however think this would be nice to layer with a deeper vanilla to help balance out that synthetic note in it. That being said a perfume should still be able to stand alone and smell fabulous on its own. I had high hopes for this one as its been hyped online, this one unfortunately has missed the mark for me.",
+    "I hate white florals. Not a huge iris fan. Powdery accords annoy me. And yet, this is a beautiful and perfectly blended fragrance. From the opening to the heart to the close, nothing is done with a heavy hand. The citrus opening is barely detectable to my nose, so I don't get anything tart or overly bright from the citrus. After it dries down to the florals, there are no accords that would make it too mature from the white florals or sharp from the iris or overly powdery from the purples. Towards the end of the fragrance, it mellows down to a creamy woodiness that is as refined as it is relaxed. At no point does my nose sense anything synthetic. Dama is beautiful for what it is and is not.",
+    "Very original fragrance! It's special to me, because it's not generic at all and I can't imagine anyone would hate it. It's so creamy and delicate and feminine. Very soft, intimate, but still the sillage is very good.",
+    "The powder in this is an assault on the senses. I bought this as a blind buy because it was recommended to me as an ethereal sweet citrus fragrance. The kumquat note dies immediately after spraying. What you are left with is a bomb of vanilla powdery musk with a strong presence of iris in the background. It very instantly becomes nauseating to the wearer. That said, this perfume for some reason maintains a lot of compliments, and head turns in a good way. It seeks attention from men, which makes sense since this is a strongly feminine scent.",
+    "I have to admit I did this to myself. What was I thinking when I read violet, iris and lilac? That I am gonna get a woody, soft vanilla… yeah I was thinking that but what I got was nausea, headache, and maybe two new allergies unlocked. This is not ethereal. This is a weapon of mass, floral destruction. I kept waiting for the woody and musky notes to kick in but I got stuck somewhere in the jasmine.",
+    "Started off so great but turned so sugary and cloying. Struggling with a headache from it now. Also has an odd note as some have mentioned. Not sure if this is the malt note? Was really hopeful this would be a vanilla I could wear without getting ill. The search continues… oh and I’m on hour 4 of wearing this thing and I think it’s getting stronger. Must shower!",
+    "Nice fragrance, not what I expected. I expected beautiful floral vanilla, ethereal and cloud like. It's actually a vanilla cigar...not bad , a sort of sexy elevated more wearable Tom Ford Tobacco vanille.",
+    "Uninteresting straightforward warm vanilla. As someone who doesn't enjoy pure vanilla, it just chokes me.",
+    "This is one of the best perfumes I ever smelt and I had to immediately buy it! Lasts all day, and turns into the most warming and comforting vanilla powdery scent.",
+    "I reviewed Junoon noir a couple weeks ago saying that it smelled like mosquito repellent to me. I don't know what exactly it is in it - there is that one loud flowery-sweet-and-sour note that I just can't tolerate. I received a sample of Dama Bianca after Junoon. I actually ordered Dama Bianca first, but the order got lost (for more than a month), and in the process many of travel sprays leaked. I could smell that awful Junoon note in Dama Bianca without even spraying it, so I just put it away. However, \"curiosity killed the cat\" lol and gave it a try today. I could still smell that sharp \"floral\" note rightway. But omg! the dry down is different, it is so much more well blended and not as loud as Junoon. It's a soft sweet vanilla scent with some campfire smokiness. This is not my first time being disappointed with \"dupes\". So, I guess it's better not to waste money on litres of dupes you will not like in the end, when you can just save up and go with a smaller size original that you actually enjoy. Nevertheless, I still don't love Dama Bianca. It's good, very feminine and soft, but I can still smell that note that is just \"off\" for me. I guess if you like absolutely everything about Dama Bianca, and want a much louder and maybe even a little bit \"vulgar\" copy of it, go with Junoon.",
+    "Dama Bianca is a very nostalgic sort of scent for me. Musky, cedary/santal vanilla with a unique lilac, iris and violet accord. I love this one! Sometimes it reminds me of Lagerfeld Sun, Moon, and Stars!",
+    "The bottle is so pretty. The name immediately drew me in as I'm really craving some white dresses in my wardrobe. You know, elegant, soft, almost otherworldly spring vibes. I smell beer. I don't know if something is wrong with me, with the tester in the store, or with God, but this is just wrong :( After a couple of hours I actually start to feel the heavenly creaminess everyone's talking about but the malt note is just not sitting well on my skin. Sad.",
+    "AMAZING, clearly show stopping,can't even understand how a human being can be able to create this masterpiece",
+    "On my skin it’s really beautiful, the purple flowers really shine I had a couple ladies stop me the other day while I was testing it, to ask me what fragrance I’m wearing! 👍🏼 very elegant scent! A love!❤️",
+    "This is my 2nd review of this fragrance after receiving a 5ml decant: I like the lime opening and I love that the lime is not gourmand or foody at all. The lime is fresh and clean and starts the thing off nicely. The citrus immediately gives way however, to the florals that come right out and say \"this fragrance is about us\"! I am getting the spring flowers: Violet and Iris and the Lilac and the Lily of the valley and eventually the Jasmine. Its not soapy to my nose, thank goodness, but it is decidedly floral. Its hard to say if I am picking up any of the vanilla - but I already wear a ton of vanilla fragrances, so I am sure that my skin just smells vanilla-y and because its not the main feature here, its not apparent on me as much. I like the musky floral combo. Its spring-like and ethereal and I could see this not being ok if over sprayed or used in the hot weather. Most of the florals used in Dama Bianca only bloom in the spring, so that has got to tell you something about its usage in my opinion. It is very early spring here where I live and I have crocus blooming in the snow outside at the moment, and this fragrance makes reasonable sense to wear today. I don't know about other days, and I don't know that I need a full bottle of it, but I am enjoying wearing it today in this cold fresh air. Oh, and it doesn't last long at all, but projects well while its here. It only lasted 2 hours on my skin",
+    "I am editing my original review after purchasing a 100ml bottle of Dama Bianca. I've applied the fragrance regularly over the course of several days now. I initially reviewed the fragrance after using a sizable decant sample. Dama Bianca is a pretty, fruity-woody-floral-vanilla fragrance with an interesting yeast-y, malt-like accord. The iris flower gives the fragrance a pretty, powdery soft nuance. The balance of the many notes is well-done. IMHO, Dama Blanca is definitely a fragrance with mixed florals at its core. The opening is clearly an unusual citrus blast of kumquat and lime, I suppose. The middle development is exactly as described in the notes: a medley of gentle purple and white florals. The base is vanilla, wood, musk and malt. Malt gives the fragrance a thicker, yeast-like dry-down. Feminine, ethereal, ephemeral, veil-like, wispy. I love the fragrance's allure. I just wish it had greater performance both in projection and longevity. And now that I own a full-bottle , I'm realizing over-spraying is the enemy. When applied lightly, the perfume's performance is nice. Over-applying turns the fragrance into a suffocating, floral mess. Not sure I'm loving it as much as I did when sampling.",
+    "Unfortunately this smells like bathroom cleaner to me.",
+    "Personally didnt like the iris in this. This was a blind buy.",
+    "its nice but not for the price. if u like this scent profile I would recommend La Vie Est Belle L'elixir. its much nicer than this and Celeste",
+    "Am I the only one who s annoyed by the strong iris note ?",
+    "I bought a sample of this about a month ago and didn’t know how I felt about it at first, but I had just revisited it today and immediately bought a full sized bottle. It is delicious. It’s so sweet and feminine, with a hint of florals. I think it could honestly be an all year scent but is best suited for spring and daytime wear. It’s just such a beautiful scent and im in love with it. It’s so easy to layer as well. I put my sample on probably about 7 hours ago and I can still clearly smell it. It was one of those dabber things though so there isn’t enough on my skin to comment on sillage. I can’t wait until my bottle comes because I know it will become my signature.",
+    "Bright and sweet, with a gorgeous powdery fresh floral under the surface. I used a dabber, and found the sweetness overpowering, I wonder what it would be like with a spritz.",
+    "This is sweet and beautiful and powdery... and then its a bit too sweet for me, a bit more beautiful than I am probably presenting, and more powdery than I can really handle. I like this a lot, but then I don't. I only explored it from a .7ml dabber but I bet if it was sprayed it would be even more sweet and powdery and then it would get onto everything and be overwhelming but i am curious, and so I will try a 5ml to try it again, just to see.",
+    "I actually tested this with a dabbing vial, and like the reviewer before me said, even though it’s nice, something about the sweet notes—or maybe the purple flowers—hit me right in the gut. I KNOW I’ll get nauseated if I wear it.",
+    "The opening is gorgeous and powdery. Then i don't know what happens, (maybe i don't like the lilac and purple flowers?) It made me so nauseous because it is sweet and cloying. Wish it smelled as ethereal as I hoped",
+    "I love how Dama Bianca smells! I love this scent category and the similar perfumes that this is compared to. However, you have to use it like a body spray. The first time I wore it out, I sprayed it about 6 times and I did not feel like the sillage was there and I couldn't smell it on myself a few hours later. The price isn't outrageous, it's similar to a designer perfume. However, for how loved this perfume is, I wish it was a bit stronger!",
+    "This fragrance reminds me of a much more subtle Biblioteque without the leather notes. This is not what I expected at all based on influencer reviews (angelic, ethereal, Bridgerton-like). To my nose, this opens as a bright citrus and transforms into a very sweet, candied violet and vanilla fragrance. Yes, it does get powdery, but more in a powdered sugar way. I can see how some people may love it, but it’s not for me.",
+    "I could not get into this one. Beautifully crafted of course, this is one of the perfumes that made me think I don’t like violet/ purple florals (with the exception of Celeste now!). There’s something that reads aquatic/ cucumbery to my nose. Not my cup of tea, but a beautiful porcelain cup painted with delicate purple flowers, holding a chilled, sparkling cucumber limeade with a float of cream on top. Not my beloved Celeste, but at the same garden party for sure!",
+    "Almost wished I had sampled this before buying Gentle Fluidity Gold because I enjoy this one a little more. They don’t smell the same, but they give me the same feeling and versatility that could practically be used all year round. Dama Bianca is a fluffy citrusy vanilla that comes off very elegant and angelic as others have mentioned. It is very soft in character and in performance as well. I do wish it was stronger, but the softness is still enjoyable and cozy.",
+    "a perfume of joy!",
+    "This is too sweet for me, it made me nauseous. I don't understand the hype. A very thick and heavy fragrance. Scrubber.",
+    "I just found this for the price point was nothing special, sorry to those who love it but I just don’t see the hype about it, its so average, I myself much prefer Lira",
+    "This is my First Blind Buy... I only bought 30 ml but still..lets hope I will love it when it arrives. :) Update: I finally got my bottle and I am in love with Dama Bianca. So fluffy and angelic. All the ingredients were incorporated and blended seamlessly. It is so perfect for the summer and I can't wait to wear it. I think that I made a mistake buying the 30 ml bottle and not the 100 ml...",
+    "Beautifully blended, soft and uplifting, an instant favourite.",
+    "I really wanted to love Dama Bianca — the scent profile is gorgeous, soft, and dreamy, and the bottle is stunning. But the sillage and longevity were such a disappointment. It disappeared on my skin within minutes. As much as I wanted to own it, I couldn’t justify the price. Luckily, I found a dupe that’s way cheaper and performs way better!",
+    "Casamorati Dama Bianca is a soft, ethereal fragrance that feels like a delicate breeze through a dreamy garden. It opens with a citrusy touch, though the presence of kumquat and lime can vary—my sample had a brighter, zestier start, while my full bottle leans more muted, which is a bit disappointing. As it settles, powdery violet and delicate florals take center stage, wrapped in a creamy, musky vanilla base. It’s light yet lingering, feminine yet understated. It is a beautiful, airy scent that feels effortlessly elegant, perfect for those who love a gentle, powdery floral with a touch of whimsy.",
+    "This perfume is overrated . Worse blind buy ever. If you’re African, it smells like regular Nigerian soap. Underwhelming. Also it does not last at all. At all If you’re looking for sweet perfume, buy Kajal by Almaz",
+    "This is really lovely. I need to explore this more and report back but it is very special. Update: Yeah, I’m straight up obsessed with this. This is now in my top 3 fragrances of all time, with the other two being Blanche Bete and Scandal Absolu. This is really stunning, with purple flowers. So angelic and sexy at the same time. I need a full bottle of this, like, yesterday.",
+    "Dama Bianca drapes itself in pale lilac and vanilla-laced musk, its ethereal presence both delicate and curiously substantial. The lilac here is a key player on my skin. Not exactly a photorealistic bloom, but softened, powdered petals infused with violet's dewy whisper, its coumarinic sweetness folding into the scent. That quick glint of citrus in the opening is pretty too, tart kumquat lending a ghostly vibrance before fading into the pillowy expanse of orris. Not buttery but more starchy, this woody orris base stretches into the air like weightless threads, a nutty vanilla emerging below it. DB is not gourmand, its composition is more sweet nutty floral than outright confection, airy roundness swelling slightly against a base of white woods and ambrette’s musky, slightly fruity hum. A porcelain-toned abstraction of lilac fields and ground wheat, sifted through cold air.",
+    "Absolutely mesmerising scent. Soft vanilla, tonka, coffee-like nuances, creamy ylang, warm sweet bread, cream liqueur and jasmine. I’ve always been indifferent to this one on paper but trying it on skin for the first time was something else. Borderline gourmand and velvety soft.",
+    "I totally understand the hype behind this perfume, as it is a fantastic scent, but just soo not me. Powdery violets and vanilla stand out to me, quite sweet, I think I would have preferred this a bit less sweet (I do like some extremely sweet scents but more in the gourmand category, and I prefer my florals/musks a bit more toned down). Would make a good signature scent in my opinion, and it's appropriate basically anywhere at any time IMO.",
+    "this one really grew on me. It starts off as a beautiful floral medley with a softly sweet undertone. Soothing, calming pretty. This is what I imagine cherubs smell like, it feels like a renaissance painting. While this frag doesnt really evolve or change much on the skin, the vanilla kicks in later and is so beautiful. This is fantastic for layering. It works to sweeten up the most challenging of woody spicy leathery fragrances. After 4 skin tests and the longevity lasting around 6ish hours, I decided it was full bottle worthy (at half price). I don't think it deserves its 300+ price tag, but if you can find it on sale its worth picking up.",
+    "Dama Bianca is Jean Nate niche version. I’m here for it. I spent two days driving myself mad thinking this is so familiar and then it hit me, my Moms Jean Nate. I bought the small bottle to see if I was going to like it. Like? More like Obsessed! Dama Bianca is gorgeous!",
+    "Wow, this is the most beautiful perfume I have smelled in a long time. I bought it blindly because a lot of people with similar tastes to mine were saying good things about this one. It's a sweet scent, with a powdery, warm vanilla. I'm not a fan of violet, but in this perfume it is magnificent and beautifully well balanced. It has a side that reminds me of Givenchy's hot couture, but more elegant without the \"cigar ash\" side. (They are not similar) This perfume really has a unique and addictive side.",
+    "I knew I was going to love this before I sampled it. I may be bias as I am a huge fan of purple flowers and powdery scents but this is the loveliest fragrance I own at the moment. I did notice however that a fresh bottle is much more fruitier than bottles that's been macerating - in store this was much more vanilla heavy than my newly bought bottle. The kumquat and lime in the opening is just the perfect balance of sweet and bitter. Later it just turns into the most amazing powdery floral vanilla - ugh it's just the most gorgeous thing on this planet! Absolutely not a gourmand but the vanilla is so soft and airy without becoming too dusty. Sillage is moderate and it's a not-in-your-face type of fragrance. Lovely for spring and summer and I agree with others it's wedding scent worthy. Lasts on clothes forever and skin 4-6hrs. My boyfriend told me ''it's you but in a bottle'' and I bought it immediately.",
+    "I saw this on my tik tok and was a little skeptical bc I normally don’t like 1) powdery and 2) lemony/citrus scents and this perfume has notes of both. But I blind bought this perfume at like 2 AM and it’s literally my favorite perfume right now. It really is just the loveliest soft airy vanilla (not in a gourmand way) but in a soft floral way. It reminds me of pastel colors, little cherub angels, clouds, just very beautiful soft perfume. This was not what I expected bc I LOVE gourmands but it’s exceeded my expectations, it really is a “classy grown up vanilla” (but not in a grandma way). I don’t get the citrus notes at all. All I get is the lovely creamy vanilla and violet. The longevity and village on this is decent nothing noteworthy. The smell is phenomenal, dare I saw signature scent or wedding worthy. If anyone knows of perfumes with this vibe can you pls let me know.",
+    "This is not my usual type of fragrance, but I do like it. There’s something very nostalgic about it, but I can’t quite place what it’s reminding me of, my mum didn’t really wear perfume when I was young but it takes me to my childhood. It’s comforting, clean and airy.",
+    "i'm wear testing this and it kind of smells like a candle... might just get the dupe because the opening was so beautiful and fresh p.s it lasted over 6 hours with moderate projection but definitely got more resinous throughout my wear",
+    "I don't do fruity smells, nor violet smells, nor overly girly ones either, but this is such a unique twist on different notes and profiles, even has a kind of umame aspect to it, that I'm strangely drawn to it. It's simlar to Gently Fluidity but more fun and varied. A user below lamented that this perfume is like a carnival - this is spot on, but I would add a wise woman once sang \"Life is a carnival \". +4 for overall scent and performance, and an additional +1 for surprising me so",
+    "oh. my. god. i finally got my hands on this and as soon as i sprayed it, i immediately lost my mind. she's so pretty, and sweet, and creamy, and powdery. i'm hit with the fruity kumquat at the initial spray but it fades as it sits on my skin until i can mostly smell the vanilla. the florals are surprisingly not as strong as i expected them to be, they're just lingering there but they add such an elegant touch. absolutely heavenly. \"ethereal\" really is the best way to describe it.",
+    "How I love this scent! I mainly wear this in the warmer months and associate this with cold rosé and laughter in the sun, wearing a linen dress and sandals. This smells quite different in the winter, less joyful perhaps, but nevertheless so beautiful. Very feminine but neither girly nor karen-like.",
+    "Ok I allowed this to wear a bit longer. It really needs time to develop. This is truly such a unique scent. Now that the musks are more prominent against the florals and the heavy funk of the malt has subdued a bit, this has become surprisingly lovely. Definitely a spring scent.",
+    "Someone else already said it—I am getting major hairspray vibes from this scent!!! Not sure if it’s just the time of year, I’m waiting for the dry down to change my mind but it genuinely just reminds me of a hair salon or when my mom used to curl her hair back in the 90s. I’m getting none of the fruity or vanillic nuances from this at all. That being said there is something interesting and nostalgic about it and I keep sniffing, maybe time will change my mind.",
+    "Vanille Chantilly by tutti delices is a pretty decent dupe. That being said, I can't say I completely like either. Additionally, I'd say this is quite comparable to American cream by Lush. There is a similar play doh sugary vibe going on. I really like it in the air, especially in the opening - smells like powdered sugar on me. However, on closeup, I smell an unpleasant metallic, almost acidic musky undertone, feeling pretty ...cheap? Too bad, as I had high expectations.",
+    "So beautiful. Junoon noir by Alharamayn is a lot similar, but this one beats it by the fruity cumquat. A must have if you love powdery perfumes. I remember years ago hating powdery perfumes, but our olfactif sense changes as we get older i guess.",
+    "Smells like plastic dolls that are scented. Vanilla and plastic with a hint of play doh.",
+    "It's a beautiful smell, I truly do appreciate that. But it's the sort of thing I'd want as a soap that I could wash off, not a perfume that lasts hours on me. I found myself getting really annoyed with the sample, it just felt too powdery in a claustrophobic way. Unlike others, this lasted for ages on me.",
+    "This shit stink... people has said it smells like a woodland fairy... umm a dirt fairy. No.",
+    "To me this smells fruity and sweet. The fruity part resembles Norwegian apple jam. Not so sure I wanna smell like that. But its a pleasant perfume and a like for me.",
+    "I freaking love this perfume so much that I barely wear it. Lol the bottle is so cute but the actual smell of the juice is magical. I fell deeply inlove with this scent and I honestly just want to keep her forever and spray her only when a special someone comes around. Definitely an intimate fragrance , but so beautiful like everyone doesn't deserve to smell this on you. Tuh",
+    "A tender explosion of white musk, violets and vanilla at the start, enveloping you in a sweet powdery cloud. The subtle woody cedarwood and malt (??) blend with the lime top note to balance out the sweetness, creating a feeling of soft warm skin. The initial scent is powdery and gentle, while also being lightly sweet in a non-gourmand way. This would undoubtedly be one of my favourite perfumes if it wasn't for the abysmal longevity. I kept smelling my arm every 5 minutes after sampling it, and the perfume became a vague white musk skin scent within half an hour. 2 hours later and it's fully gone- I asked others to smell it too in order to make sure I didn't go noseblind, and none of them were able to make out any discernable scent. What a beauty she is, only to fully disappear right after her phenomenal arrival...",
+    "I looked at the note pyramid and thought oh wow, this is for me, I love violet, powder, and vanilla. But this is like a circus/carnival version. The notes are all hitting on a minor key, and don't blend very well. It has a strong glue/drying paint smell that makes this smell like I just entered a Sherwin Williams or an art and crafts store.",
+    "Unfortunately, this Dama Bianca was so faint that I do not know what to say. I must have sprayed it six times only to get an extremely subtle jasmine that faded within minutes. It mainly reeked of alcohol with each spray. I checked with my husband to see if I had gone nose blind. He also could not smell anything, so I sprayed it on him, thinking maybe my body chemistry was incompatible with Dama Bianca. Yet again, a smell of alcohol and then barely there powdery jasmine. I cannot certainly judge Dama Bianca because I'm not sure if I received a faulty batch or if this is how it smells. I am not one to douse myself or prefer overpowering scents, so I knew something was up when it took more than my 2 /3 sprays to get a whiff of anything besides alcohol. I would be open to trying it again to see if maybe I received a dud but if this is how it genuinely smells then I'd give it a 1/10 Husband's impression from the test on his wrist. It smells like a tic tac 😂",
+    "I’ve been looking for a good violet perfume due to the nostalgia I associate with violet flavored C. Howards candy. I tried both this fragrance, and Celeste at the same time. This perfume had a rounder, warmer field than Celeste, which I found really pleasant. I assume the kumquat is over powering the acidity of the lime. I also find the vanilla and Malt notes incredibly grounding, in what could otherwise be a very fluffy scent.",
+    "To me this is what I think Rapunzel would smell like. It smells like a princess would wear to tea party. It’s powdery, feminine, and sweet. There’s like one note in this throwing it off for me though. I think it’s the violets maybe",
+    "Another one that was so hyped up but fell flat for me. I’ll start by saying it is very pretty! It’s certainly a powdery vanilla scent but the violet is just as prominent and I think I’ve just learned that violet and I do not get along. I’m getting a bit of the same vibes as Giardini di Toscana’s Celeste which also did not work for me (at least in the opening). It warmed up a bit more throughout the day but the violet hangs around through the dry down. I do think it’s pretty and worth a try if you’re a fan of the notes!",
+    "I’m going to be brave and say this wasn’t my favorite. It’s overbearingly vanilla. It’s okay but I wouldn’t go out of my way to buy it. I would say it’s definitely a me issue though since everyone else LOVES it. My body makes sweet perfumes way sweeter. I love citrusy and powdery fragrances and I smell absolutely none in this. I think the bottle is gorgeous though.",
+    "I think this smell can be nice. I feel like lots of people would love this, But to me, it just smells a bit too much like a bathroom. And not in a way that I smell piss or something, but a scent I would want to put in my bathroom to make it smell better. I don't hate it, but it's just not for me.",
+    "a nagging but gentle italian nonna",
+    "I bought this because I love the Casamorati line from Xerjoff but I am yet to fall in love with it. I always thought I enjoyed violet and iris notes but my brain is saying no to this. I'm getting floor polish???? Very expensive french floor polish that they use in beautiful apartments in Paris but floor polish nonetheless. I like it better layered with Valaya or Sublime Vanille but I'm not excited to reach for it like I am with my other fragrances. Maybe my olfactory memory is wanting a more gourmand type of vanilla and it's just not giving that. It's a grown up, sophisticated, unsweetened vanilla with crushed heady flowers and maybe I just need to grow into it.",
+    "the strong malt note is what’s turning people away from this scent but i think it makes the scent very unique. that being said, from the reviews and insane hype i wasn’t expecting this kind of scent. ***i would NOT say this is a safe blind buy*** as its different from any gourmand i’ve tried, it’s probably not what you think it is. im telling you, get a sample first, im not getting a full bottle. 6/10 overall",
+    "Smells like straight up hairspray",
+    "beautiful but doesn’t last long..it is a “clean girl” scent. In the beginning it smells a lot like Ajax to me, then you get the florals and the creaminess.. it’s cozy and inviting. A powdery scent!",
+    "i’m so sad that i actually hated this. idk what everyone is hyping this up for. picture a moldy violet in a hot summer day with the tiniest hint of something sweet in the back and that is was this smells like.",
+    "The most elegant perfume my nose has ever smelled! This fragrance gives me the impression of a very elegant, gentle, beautiful, feminine lady! It’s very beautiful and airy! It’s like there’s a bubble that surrounds me when I wear it! It makes me feel so beautiful and I absolutely love this fragrance! This is soooo gonna be my wedding fragrance when that day comes!",
+    "I bought a sample of this since I want something similar to SDJ 40 but with lasting power. They have the same warm vibe with fruit and vanilla, but this is the more grown up version. Such an amazing, classy, beautiful fragrance. Need a full bottle!",
+    "Dama Bianca is pure elegance in a bottle! The violet and iris are so prominent, it's like walking through a beautiful spring garden. The vanilla and musk add a touch of sweetness and warmth that makes this fragrance truly unforgettable. It lasts all day on my skin and gets me compliments everywhere I go. Highly recommend!",
+    "I’m not keen on the kumquat in the opening but after this, it drys down to a beautiful comforting scent. My hubby commended that he liked this, but that it smelt of old ladies… so needless to say I won’t be buying this",
+    "Lol @ the reviews. It’s so funny how different and sometimes weird people’s noses are. Anywho - it’s a beautiful scent..a pretty girl scent, if you will. I’m in to more loud and rambunctious smells but I’m not mad that I bought this. It’s nice for bed. This is also a beautiful and feminine wedding scent for a bride.",
+    "This fragrance is totally lovely! Angelic, fresh, creamy, ethereal and just so beautiful 🥰 BUT I was really disappointed when I first tested this one.. I thought it smelled like a bathroom cleaner mixed with cat pee 😅 and I left my bottle on the shelf for some time.. and during that time, the juice developed in to something incredible! It lasts much longer on my skin (and clothes) and it smells just divine! I get compliments every time I wear Dama Bianca.",
+    "powdery sweet sandalwood. smells like being in a dusty antique store surrounded by plenty of older ladies. i don’t get any citrus at all",
+    "At first you get a lot of florals, muguet, heliotrope, iris, white and purple florals. Then in the dry down you are left with vanilla and sugar. Dama Bianca is okay, not special by any means, there are so much better vanillas on the market. 4/10.",
+    "more powdery version of sdj 40 imo. also way more elegant. cream coloured marble and glass slippers.",
+    "White chocolate. Silk.",
+    "I’m not a big fan of this. It’s very sweet but it has an air about it…as if it knows something you don’t while also lacking a full understanding of what exactly that thing may be. It’s still coming to know itself. I almost feel like the poster child for this fragrance would be a young mom or a serial monogamist. Something about Dama Bianca feels incomplete. Perhaps because I like a warm scent and this is more of a sparkling champagne. Fruity and fun at brunch.",
+    "Do not blind-buy this, especially if you prefer gourmands or perfumes that make a strong impression. It’s incredibly underwhelming—you can barely smell it. The opening feels artificial, and then it softens to the point of disappearing into nothingness. I ended up getting Lira instead. Not worth the hype.",
+    "My 5 ml sample of this has exploded in my bag making it smell delicious but making me feel sad so I thought I'd type up my review. This smells like a princess. It's so light and fluffy and airy but sweet. It opens up with that kumquat note which is a bit fruity but different, a bit more unique. It dries down a powdery vanilla. I think this makes a wonderful signature scent, perfect for all the seasons. I dont think the lasting power is the best, but as someone who gets headaches, it's not really a negative for me. I get the comparisons to Kayali's silk santal btu that dries down more perfumer-ey. Dont get me wrong, still beautiful and when comparing the price, I'll probably get that instead of this, but still less airy / unique / fluffy. If you're selling, message me ! UK",
+    "Oh, this perfume is… amazing. Not an usual choice for me, when i first smelled it i didnt really like it. But the second time it was different. I can feel a floral vanilla, very ladylike and elegant. I love love love it. The perfect way to describe it is “a purple vanilla fragrance” .",
+    "This is such a nice fragrance, I don't like citrus but this does citrus in such a pleasant way. Shame about longevity - layered with Molecule 04 helps to increase longevity on skin for a bit. Better longevity on clothes.",
+    "Isn't my favorite, but the more I wear it, the more I find myself enjoying it. Each wear reveals new nuances, making it feel more intriguing. It has a familiar quality, likely from its floral powdery combination, which evoke a classic vibe.",
+    "I have a 30ml bottle if someone is interested, I’m decluttering ！(from France)",
+    "After following the hype for this fragrance, I needed to try it - It’s not exactly what I was expecting. It opens up very powder-heavy with some fruitiness from the kumquat and a hint of sweetness from the vanilla. To my nose, it’s a little more mature and soapy than I would like. The sharpness fades away after about 2 hours and you’re left with a soft, musky vanilla scent, which I enjoy - but it is already very faint at that point.",
+    "This is really lovely, ladylike. A little more ladylike than I'm typically into, tbh, I usually like things with a smidge more oomph, but I do like it. Not at all getting weirdness (it's a little unique, but not weird in a bad way) or the sourness that some describe, though it also isn't your everyday floral. It is quite floral, but also quite sweet, sweeter than the notes suggest. The citrus cuts it a bit, but is not overwhelming for me. Maybe a touch soapy from the flowers, but not unpleasantly aldehydic, thank goodness. I really can't imagine this offending anyone, but maybe it just works on my skin. I find it a bit addictive. This could be nice to wear anytime, but especially in spring I think. Ethereal is a good descriptor as well. I tried it looking for a nice lilac perfume, because my mom loves them, and I think she might like it.",
+    "Oh my god, that malt note is incredible!!!! Mixed with the vanilla, orris, and florals, it smells like the most delicious sweet violet fizzy wine. Hard to say if this is for me or not, but I cannot stop smelling myself. Never smelled anything so “purple” in all my life! Definitely ethereal and efervescente, she’s giving faerie wine at summer solstice. ***update 1*** Wowwww, when I tell you that this fragrance becomes addictive...somehow it smells better and better each time I wear it! I was originally going to pass on buying a bottle, but now...now I'm pretty convinced that I might need one. I own so many vanilla fragrances, but none that hit quite the same as Dama Bianca. ***update 2*** Oops, I bought a bottle. 💜💖",
+    "I can appreciate this fragrance, but it is not for me. I’ve been testing it for the past week, thinking I could change my mind, but it’s just not meshing well with my skin. I will say that it’s interesting and I do want to keep sniffing my wrist, but the citrus notes are just too sour on me. My first thoughts are that it smells like a margarita and a vanilla cigar. Once that settles it’s a lot of powder. I like powder but I’m not finding that it blends well with the other notes here. My husband doesn’t smell any of the things I’ve mentioned but says it smells like old lady and flowers. I had a similar experience with Lira where I wanted to love it and something wasn’t sitting right on my skin.",
+    "I love it, shame that it barely last an hour. It smells so ethereal like a young princess adorn in gold with a pure heart.",
+    "I think it’s the kumquat and malt notes that are throwing this scent off for me. I went back to my room to find a perfume to layer it with, and I caught a whiff of a sour ale-like scent. I ended up layering it with J’adore to soften it.",
+    "A zesty powdery fragrance with lots of florals. I mostly get the violet and iris notes, hard for me to describe what I smell. To me I barely smell vanilla, the florals overpower the fragrance, the powdery notes balances it to make it smell a bit more ethereal. I don’t love it because I expected it to smell more angelic but it is still nice. I find in most fragrances it’s hard for me to smell vanilla unless there’s not much else in the notes. I think most people would like this fragrance, very fresh and great for spring.",
+    "Smells like baby powder mixed with whipped cream. While that combination sounds amazing to me, when I smell it I get nauseous. This one’s just not for me🤷🏼♀️",
+    "I am stunned by my reaction to this perfume! It’s an absolute hate from first sniff. The sourness is so much it’s like something has seriously gone off. But I do get the violet (which I actually love) and I understand how it’s meant to work together. It’s definitely out there with the wackiest perfumes I’ve smelled and I don’t think it’s meant to? All the reviews talk about its elegance etc…. What I get is an experimental scent that could easily be some no name indie brand. It’s so weird!",
+    "This is nothing like Love, Don't Be Shy. lol. There's no bubblegummy orange blossom. It's really similar, albeit lighter, to Aimez-Moi by Caron. Powdery violets with woods and vanilla. Kind of a vanilla powdered YSL Paris. I smell pronounced cedar and an almost honey note. It's quite complex.",
+    "To me it smells like Killian's Love don't be shy, which has a wee bit of sourness on my skin am not 100% happy with. It is my chemistry with this perfume am positive. So prefer Commodity Milk over this I have all three but Commodity is my favourite of the three. Don't fight me it is just on me. I blind bought all them. I like the excitement and risk by blind buying.",
+    "@Hansie - no, not at all. That Impulse Vanilla is a teenie penetrating vanilla. Dama Bianca is much more refined and well rounded, it‘s giving citrus, violet, jasmine, sandalwood, vanilla, powdery. I think I found a 90’s fragrance with a similar vibe: Armani - She",
+    "@anna1987 It's vanilla impulse",
+    "This perfume reminds me of the late 90‘s but can’t put my finger on a similar fragrance. It‘s unique and pleasant, love it.",
+    "Opens as a citrus candy, slightly powery then drydown to a creamy vanilla base. Easy to like but also very basic & boring. Very very similar to Blu Indaco but that one is much more complex and has a much nicer base.",
+    "This is hands down one of the most beautiful perfumes that ever existed. I've been enjoying it for over 6 months at this point and got a few girlfriends like it so much, they also got if for themselves. This is high level of perfumery 100%. It is very well blended, soft, airy, warm. Just dreamy! Opens up with a burst of citrus but kumquat makes it very unique and elegant in comparison to other fragrances with similar scent profiles. After a little while it becomes softer and more vanillic. Vanilla here is also creamy, soft and grown up. This is a great signature scent, can be worn any time of the year. Easy reach, when you just want to look pretty and put together. Safe blind buy. Highly recommend this!",
+    "Just arrived and OMG ! Best ever blind buy. To whom created Dama Bianca- you are genius!",
+    "Dama Bianca smells like lilac flowers, sprinkled with vanilla and freshly squeezed lime juice. The lilacs don't smell like lilacs on a lilac tree, in the garden. The lilac note smells like a lilac bouquet that's been sitting for 5 days in a moldy room, without opening the window.",
+    "It’s got this really soft, soapy kind of freshness, but also mixed with a milky vanilla scent. So I can’t say it’s purely sweet or fresh—it’s a blend of both. I was expecting something more special but still, it smells really comforting and pretty. It’s different from all the perfumes I’ve smelled so far. Yumuşak, sabunumsu bir ferahlığı var, ama aynı zamanda sütlü vanilyayla karışmış bir koku. Yani tamamen tatlı ya da ferah diyemiyorum, ikisi bir arada. Açıkçası yorumlardan dolayı beklentim çok yüksekti ve daha özel, beni hazırlıksız yakalayacak güzellikte bir şey bekliyordum ama yine de kokusu çok rahatlatıcı ve çook güzel, hem tatlı hem mis gibi diyebilirim. Şimdiye kadar kokladığım parfümlerden de baya farklı.",
+    "this leans too masculine for my taste.. the bottle is so pretty but the notes come together to play an aquatic male's cologne, there's something earthy and rough in this also. I don't love it",
+    "LIKE it, but doesnt feel like an expensive fragrance...",
+    "This is Perhaps the most overhyped fragrance. It smells so cheap. Literally has the scent of a body mist that you would buy it Victoria’s Secret or a cheap vanilla Roll on oil would smell better than this. At first spray it smells like alcohol which is a big turn off because that makes it smell even cheaper and then the dry down is this just artificial Splenda sweetener vanilla chocolate kind of scent. Smells like something you’d spray on a baby or a doll, just very juvenile. Not smelling like $300 niche scent.",
+    "Anyone remember the old school powdered Mr. Bubble? This smells like that to me, only in a grown-up version with some added vanilla and woods.",
+    "an objectively beautiful, girly, creamy lilac and kumquat that eventually gives way to an even more objectively beautiful powdery, slightly citrusy, designer-musky vanilla. unfortunately, kumquat makes me queasy, almost exactly like smelling a slightly too sweet margarita you know you have to dedicate yourself to finishing, and i have a genetic predisposition to lilac-induced headaches. i do really like the dry down but it’s so fancy, so much more so than i am that it feels like the perfume is wearing me. definitely a special fragrance but not *my* special fragrance.",
+    "What a lovely powdery lilac vanilla! This is a very unique and interesting, ultra feminine and yet everyday wearable fragrance. I might try Junoon Noir too before committing to a full bottle of DB. However, if price is not an issue, get this! Youthful, kind, lovely. Edit: Get Junoon Noir instead. I tried them both and while DB disappeard within 2 hours from my skin and clothes, Junoon Noir is still on my jacket after 2 WEEKS!",
+    "As a sweet lover I really dislike this. Smells like a freshly opened bottle of crown royal or other alcohol. Very alcoholic, not rubbing alcohol, drinking alcohol",
+    "I've had a 5mL decant for a while that I've used half of and have now destashed. I honestly really enjoy the dry down, it's a sweet, somehow both juicy and powdery, yummy vanilla. But the opening is very odd (I'm guessing it's the kumquat). Not unpleasant, but just too weird for me to want to smell of it. If I could skip the opening, I'd probably grab a bottle (I do love the dry down). This is not the summer vanilla I thought it would be; it's definitely sweet. I think I was expecting something like g water which is like 10% vanilla, whereas this is like 80% vanilla. Edit: cia0kie is right, it is very alcohol-y in the opening, maybe that's also why i don't like the opening. Edit 2: it's not just the fact that I don't like the opening that makes me not want to buy, it's the fact that by the time we get to the good part, the strength of the scent had faded a bit. And in order to have that good part be stronger/last longer, I'd have to overspray to start with, or top up, both of which involve smelling the opening more than I'd like .",
+    "I love this fragrance sooo much. Dama Bianca is a very unusual composition of purple florals with light vanilla- very soft, a white veil of delicate gossamer, and so very beautiful. It is in my top 10, perhaps even 5, of the hundreds of fragrances I've tried in my 47 years on earth. This unusual note combination works so beautifully- I get mostly vanilla, malt, iris and violet for the body of this fragrance; with a fresh wisp of rose and lime in the topnotes which do not linger, but adds interest. Dama Bianca is not overly sweet nor overly fruity, yet is unmistakeably female. DB is a skin scent, so if you're seeking attention this demure beauty is not for you. The longevity in my experience is 6-8 hours of a soft, sheer aura. I can't imagine this fragrance inducing a headache, as the notes are very natural smelling. To me DB smells like heaven. On to the comparisons to SDJ Cheirosa 40 body spray- I see how SDJ40 can \"remind\" one of Dama Bianca.... but SDJ40 is far from a dupe for it. The former is a much sweeter vanilla, with heavy synthetic amber qualities; having zero of the floral qualities nor a note of malt, like DB. I do have both.",
+    "This is a really nice perfume, kind of like a mexican wedding cookie or a lemon biscuit, but I'm not necessarily in love. I almost feel like real vanilla/cookie gourmands should be (trashier?), or (skankier?) than this? Like if I'm going to smell sweet, I don't know that pairing it with cleaner scents makes sense to my nose. I do love the kumquat accord, which leaves a beautiful tart freshness, so I'll continue to see how the sample makes me feel into fall/winter. Just not sure it's right for me. I also think a similar scent could be achieved by layering flowerbomb with vanilla rock candy... though I'm sure much airiness would be lost.",
+    "This is a very unique and original perfume, I smelled this in the store and immediately fell in love with it! I can smell sugared violets, a hint of freshness from the lime and the kumquat which after a few minutes turns into a more deep, woody vanilla type of scent. This is suitable for vanilla lovers but also if you like floral and fresh perfumes. The longevity is decent- up to 6h on my skin but the sillage can be very intimate in case you don't overspray. Suitable for all seasons and very fitting for formal occasions and also for the office since it is not overpowering. I would recommend sampling before you buy.",
+    "It is a very interesting perfume, I got a sample of it. I was looking for a scent for autumn/winter; I am usually a fruity/fresh/green scent person (think of Moschino Funny, D&G Light Blue, JM Sea Salt and Wood Sage, Floral Street's Electric Rhubarb) but wanted to try something different; this is a very warm, welcoming scent, the vanilla is definitely there but is not sickening (I love the smell of vanilla but not in all perfumes as they can give me nausea and headache), I think lime and one of the flowers (lilac?) help with it. I can imagine wearing this more often but not worth buying the whole bottle if you can get 5-10 ml samples; reading the reviews, I would recommend trying it first for sure before blind buying...it is a hit or miss",
+    "I finally gave this a chance despite my apprehension because I know I'm not a vanilla girl. It's very pretty but I have to report that it is, like I thought, not for me. Powdery vanilla with some sugared violet for sure, and I think I was expecting more freshness based on reviews. I feel like I cold only wear this in the winter to be honest",
+    "This one is so interesting! I had previously owned Junoon Noir and TBH it was never a good dupe for Dama Bianca IMHO. This feels much nicer, richer, and well-blended. I know, I know, it costs a pretty penny, but it is so worth it in my opinion. The opening is much more enjoyable than JN, and I can smell each phase of its development on my skin (top, heart, and base notes). I find JN sweeter and more linear. This lasts longer on me during the first half of Spring when the smell lingers all day long (it sticks well to clothes) and creates that sophisticated scent bubble that seems to capture most people's attention - it is not offensive, its projection gets down to an arm's length after the first hour, which is great for the office. It's my ladylike, sophisticated, effortless pretty fragrance, and I wear it when I want to feel more feminine and graceful. Love it!",
+    "My wonderful husband has been gleefully hinting for weeks that he had a Valentine's surprise for me. I was 95% certain it would be perfume but then he dropped the bomb that he'd ordered it from Lithuania. That removed all thought of perfume from my mind. What could he possibly have ordered from Lithuania?! Antiques? Jewelery? I was stumped. Then last night at 11:30 he was grinning like a chesire cat, insisting that he couldn't wait til Valentine's Day to give me my present. Obviously I eagerly relented. He pulls out this neatly wrapped, teal, package tied with a teal ribbon. I saved the ribbon but tore into the paper... I nearly cried tears of joy when I opened a brand new 100ml box of Dama Bianca in it's lovely velvet lined presentation box! When I first tested it months ago and fell in love with it's magical scent I didn't think he noticed... THAT glorious aroma of white wine spiked, white-hot chocolate that melts to powdery white irises, white parma violets mingled with vanilla malt and a hint of citrus?! His response? \"I know my Baby very well. And know what makes her happy.\" Turns out he had already made up his mind to get me a bottle well before I dropped any hints! So I will be wearing my beloved new present to dinner on Valentine's Day! I have the world's best husband. ♡",
+    "This might be the softest, fluffiest sweet scent I’ve ever smelled. It’s tipsy angels in flower crowns, giggling over a platter of powdered donuts. It’s a lazy morning with sweet cereal milk and puffy down blankets. It’s the melted white goo of a Rice Crispie treat before you mix the Rice Crispies in. It’s innocent, happy, and weightless—the smell of a softer world. There isn’t one single edge to this fragrance. Not even the lime has any sharpness. And if I hadn’t seen the notes list, I couldn’t tell you a single thing in it, except probably the vanilla, and even that is unusually rich and malty. (The color scheme of the bottle represents this fragrance perfectly.) This is definitely one of my favorites from the Casamorati line, though somewhat lacking in sillage.",
+    "This is one of the best fragrances I've ever had the pleasure of smelling. It smells like the most delicate floral mix with violet dominating, and a gorgeous boozy malty vanilla and a helping of powdery white musk. To put it simply, It smells like a more refined cologne of the missions mixed with a violet-iris-lipstick scent. It is pretty strong for such a soft, ethereal scent too. I just love it.",
+    "Xerjoff dama biyanca isn't easy to find comparing to others so today when I saw a tester of it in a perfume shop I couldn't wait to ask SA to test it on my skin. As soon as he sprayed it,I could smell this fluffy vanilla which was very pleasant.I knew that I will need a bottle.I can't describe scent development so I will edit as soon as I can give it a proper test,for now the only thing I can say is that it was different from what I had imagined.I imagined it to be a powdery Musky vanilla in the league of armani lei or Jil sander Jil.it IS a powdery Musky vanilla scent but it also has some gourmand facets.not gourmand in a foody way just sweet and delicious.citrus notes didn't show up on my skin.neither did violet.it felt very familiar and finally I remembered which perfume it's reminding me.le couvens des minimes cologne of the missions.call me crazy but these two are very similar to my nose.the same warm caramelized and cozy vanilla,they same smokey myrrh deliciousness but dama biyanca is softer,powdery and less intensely sweet.dama bianca seems to be a more feminine and classy sister I think I can name myself a xerjoff fan as I have and love lira,bouquet ideal,mefisto and granballo and now I'm loving dama biyanca and will save to buy it ASAP.I believe xerjoff has an amazing ability in creating great feminine sweet scents,makes them balanced,grownup,memorable and intresting If you'd like a soft but also longlasting veil of vanilla and powder,something delicious in a grown up way,comforting and cuddly give it a try Just one spray remained strong for a long time. Now after seven hour it's still there but lightly Edit: I finally bought it but forgot to edit my review.I still like it a lot. Dama Bianca is a combination of sweet,yummy and boozy vanilla+powder(I can't pickup violet or iris individually but I def can pickup tones of powder)+malt(I believe this is what makes it original)+musk/ambrette+soft,non-descript florals+creamy and subtle woody notes It's very pleasant,smooth,comforting,memorable,addictive and beautiful.I have a friend who believes it leans toward being masculine but I disagree as I find Dama Bianca a superfeminine peefume.one can match it with a white,beige and golden silk dress and if you're looking for a non-floral bride perfume,you have to give it a try. It's soft and gentle but I like the fact that it keeps it's strength for hours,unlike most of other perfumes which punch you in face when first sprayed and fade away into nothingness after an hour Highly recommended if sweet powdery boozy vanilla seems appealing to you داما بیانکا ترکیبی از وانیل+مالت(که بنظرم مسئول رایحه به یادموندنی این عطره)+پودر(من مقادیر زیادی پودر ازش میگیرم اما زنبق و بنفشه برام بصورت نت های مستقل قابل تشخیص نیستن)+مشک تمیز و لطیف هست و در پس زمینه روایح گلی و چوبی ملایم و خامه ای هم حضور دارن.من هیچ مرکباتی ازش نمیگیرم،فقط یه رایحه خوشمزه،پودری و مشروبی داما بیانکا گرم،دلنشین،آرامش بخش،فمینین و باکلاسه،با یه پیراهن حریر سفید،بژ و طلایی بخوبی ست میشه و اگه دنبال یه عطر عروس غیرگلی و متفاوت هستید گزینه عالی هست درمجموع عطر ملایمیه بااینحال ضعیف نیست و تا ساعتها قدرت اولیه ی خودش رو حفظ میکنه بنظر من برند زرجوف و ب ویژه لاین کازاموراتی پر از عطرهای زنانه فوق العاده ست که داما بیانکا یکی از اونهاسا",
+    "Dama Bianca is a glass of cognac with the dessert. Creamy, powdery and milky vanilla with a mixture of the boozy kumquat and malt. Absolutley delicious.",
+    "I have tried many Xerjoffs, trying to get the love that the whole fragrance influencer sphere seems to have for this brand. I just don't get it! Whenever I try their fragrances I think shower gel, body spray, even ambiance spray. I never get the feeling that this is a real perfume. I don't find any lift or development in them. I have smelt them on other people too and I just think it smells like they doused themselves in shower gel (the fruity ones). So this fragrance in particular is just a vanilla scent in a mix of something strange that smells like B vitamin tablets.",
+    "I'm sad to say this, I didn't like it. There's something about it that's just too funky, making me almost cringe away from my wrist. I'm actually quite shocked to see how many people like this. There is something there though, that makes me want to like it, but I just can't quite get there.",
+    "I was trying to figure out what odd note was sticking out like a sore thumb in this and making me recoil from it and I see malt is in this. Smells like scented feminine products or drawer liners lol. Can't understand the hype of this at all...",
+    "Plastic-y powdery vanilla. I don't understand the hype. Something about it is just off.",
+    "most reviews describe this fragrance as angelic, well maybe I’m no angel. Sadly turns into sour soap on my skin, almost like soy sauce."
+  ]
+}

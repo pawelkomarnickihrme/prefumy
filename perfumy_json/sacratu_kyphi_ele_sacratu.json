@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Kyphi Ele Sacratu",
+  "brand": "Sacratu",
+  "description": "Kyphi Ele by Sacratu is a Woody Aromatic fragrance for men. Kyphi Ele was launched in 2021. Kyphi Ele was created by Monisa Reis and Sandro Reis. Top notes are Juniper, Black Pepper and Mandarin Orange; middle notes are Cypress, Cedar, Sandalwood and Red Wine; base notes are Musk and Myrrh.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72775.jpg",
+  "rating": 4.1,
+  "ratingCount": 20,
+  "notes": {
+    "topNotes": [
+      "Juniper",
+      "Black Pepper",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Cypress",
+      "Cedar",
+      "Sandalwood",
+      "Red Wine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Myrrh"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dossier Woody Sandalwood"
+    },
+    {
+      "name": "Louis Varel Extreme Rose"
+    },
+    {
+      "name": "Montblanc Legend"
+    },
+    {
+      "name": "Lattafa Perfumes Ajwaa"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "One Direction Our Moment"
+    },
+    {
+      "name": "MAISON ASRAR Muharib"
+    },
+    {
+      "name": "Alexandria Fragrances Hafez's Cigar"
+    },
+    {
+      "name": "Armaf Dubai Nights Umbra"
+    },
+    {
+      "name": "Henry Rose Jake's House"
+    },
+    {
+      "name": "Armaf Odyssey Go Mango"
+    },
+    {
+      "name": "Diptyque L'Ombre Dans L'Eau Eau de Toilette"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Essencial Único",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "K Max",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Especiarias",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Essence",
+      "brand": "Natura"
+    },
+    {
+      "name": "Biografia Assinatura",
+      "brand": "Natura"
+    },
+    {
+      "name": "The Blend Cardamom",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Malbec Black",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Malbec X",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Maxximus IX",
+      "brand": "In The Box"
+    },
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Humor 6 Paz e Humor",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Verum",
+      "brand": "Natura"
+    },
+    {
+      "name": "Origine Un",
+      "brand": "In The Box"
+    },
+    {
+      "name": "Celebre Sua Força",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Quasar Brave",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Malbec",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Versus Pour Homme",
+      "brand": "In The Box"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dolce Gabbana Pour Homme Intenso",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Nazareno Gabrielli Pour Homme",
+      "brand": "Nazareno Gabrielli"
+    },
+    {
+      "name": "Bvlgari Man Wood Essence",
+      "brand": "Bvlgari"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 1,
+    "moderate": 6,
+    "longLasting": 3,
+    "eternal": 3,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 3,
+    "male": 10,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 4,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 5,
+    "excellentQuality": 5,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 83.3333,
+    "fall": 83.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 6,
+    "strong": 4,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

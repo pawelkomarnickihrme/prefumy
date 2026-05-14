@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Ferronia Panouge",
+  "brand": "Panouge",
+  "description": "Ferronia by Panouge is a Floral Fruity Gourmand fragrance for women. Top notes are Black Currant and Grapefruit; middle notes are Iris, Tonka Bean and Jasmine Sambac; base notes are Vanilla, Precious Woods, Musk and Sweet Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65048.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Black Currant",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Tonka Bean",
+      "Jasmine Sambac"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Precious Woods",
+      "Musk",
+      "Sweet Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Pour Homme Summer Vibes"
+    },
+    {
+      "name": "Lanvin Avant Garde"
+    },
+    {
+      "name": "Les Liquides Imaginaires Beaute du Diable"
+    },
+    {
+      "name": "Bvlgari Baciami"
+    },
+    {
+      "name": "Better World Fragrance House Summer Mink"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Bath & Body Works Inner Angel"
+    },
+    {
+      "name": "Rabanne 1 Million"
+    },
+    {
+      "name": "Guerlain L'Instant de Guerlain pour Homme EDP"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Caramel Dream"
+    },
+    {
+      "name": "Lush We Believe in Glinda"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Mauboussin Elixir Pour Elle",
+      "brand": "Mauboussin"
+    },
+    {
+      "name": "Dahlia Divin",
+      "brand": "Givenchy"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

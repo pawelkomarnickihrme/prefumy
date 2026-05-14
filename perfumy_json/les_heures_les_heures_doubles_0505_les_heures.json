@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Les Heures Doubles 05:05 Les Heures",
+  "brand": "Les Heures",
+  "description": "Les Heures Doubles 05:05 by Les Heures is a fragrance for women and men. This is a new fragrance. Les Heures Doubles 05:05 was launched in 2024. Top notes are Bergamot and Saffron; middle notes are Geranium, Cedar and Violet; base notes are Patchouli and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98051.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Cedar",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Britney Spears Pure Fantasy"
+    },
+    {
+      "name": "Santa Maria Novella Ambra"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "L'Epoque Parfums Delusions of Grandeur"
+    },
+    {
+      "name": "Dumont Nitro Intense"
+    },
+    {
+      "name": "L'Artisan Parfumeur Iris de Gris"
+    },
+    {
+      "name": "Khadlaj Perfumes Biscotti Date Toffee"
+    },
+    {
+      "name": "Habibi NY Velvet Royale"
+    },
+    {
+      "name": "Francesca Bianchi The Lover's Tale"
+    },
+    {
+      "name": "Indult Tihota"
+    },
+    {
+      "name": "Fragrance Du Bois Oud Vert Intense"
+    },
+    {
+      "name": "J-Scent Tender Peach"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Les Heures Doubles 06:06",
+      "brand": "Les Heures"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Gozo",
+      "brand": "Jeroboam"
+    },
+    {
+      "name": "Shades Wood",
+      "brand": "Armaf"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

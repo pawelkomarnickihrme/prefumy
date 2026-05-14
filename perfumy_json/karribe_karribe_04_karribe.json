@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Kar.ribe 04 Kar.ribe",
+  "brand": "Kar.ribe",
+  "description": "Kar.ribe 04 by Kar.ribe is a Floral Fruity fragrance for women. Kar.ribe 04 was launched in 2018. Top notes are Peach, Black Currant and Neroli; middle notes are Rose, Orange Blossom and Sage; base notes are Sandalwood, Vanilla and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52297.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Black Currant",
+      "Neroli"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Orange Blossom",
+      "Sage"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vanilla",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Pour Homme Summer Vibes"
+    },
+    {
+      "name": "Lanvin Avant Garde"
+    },
+    {
+      "name": "Les Liquides Imaginaires Beaute du Diable"
+    },
+    {
+      "name": "Bvlgari Baciami"
+    },
+    {
+      "name": "Better World Fragrance House Summer Mink"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Bath & Body Works Inner Angel"
+    },
+    {
+      "name": "Rabanne 1 Million"
+    },
+    {
+      "name": "Guerlain L'Instant de Guerlain pour Homme EDP"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Caramel Dream"
+    },
+    {
+      "name": "Lush We Believe in Glinda"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 3,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

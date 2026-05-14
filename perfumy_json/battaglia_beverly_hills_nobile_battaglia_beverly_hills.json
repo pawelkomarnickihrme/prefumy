@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Nobile Battaglia Beverly Hills",
+  "brand": "Battaglia Beverly Hills",
+  "description": "Nobile by Battaglia Beverly Hills is a Woody Spicy fragrance for men. Nobile was launched in 2023. Top notes are Bergamot, Tea Leaf, Mandarin, Pepper and Lemon; middle notes are Pimento and Sesame; base notes are White Musk, Vetiver and Cedar. Nobile by Battaglia Beverly Hills is a deep, robust, and wonderfully layered scent that is mysterious, distinct, and magnetic. It exudes an air of refinement and mystery, making it perfect for both everyday wear and special occasions.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93382.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Tea Leaf",
+      "Mandarin",
+      "Pepper",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Pimento",
+      "Sesame"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Vetiver",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Demeter Fragrance Chocolate Covered Cherries"
+    },
+    {
+      "name": "Essential Parfums Velvet Iris"
+    },
+    {
+      "name": "Lolita Lempicka Star Dust Midnight Fragrance"
+    },
+    {
+      "name": "Juliette Has A Gun Mmmm..."
+    },
+    {
+      "name": "Frederic Malle En Passant"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Toilette Intense"
+    },
+    {
+      "name": "Les EAUX Primordiales Musk Superfluide"
+    },
+    {
+      "name": "Aerin Lilac Path"
+    },
+    {
+      "name": "Cartier La Panthere"
+    },
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "Zimaya INEKAS LUNA"
+    },
+    {
+      "name": "Byredo Oud Immortel"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

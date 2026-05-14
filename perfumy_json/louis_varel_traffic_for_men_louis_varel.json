@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Traffic For Men Louis Varel",
+  "brand": "Louis Varel",
+  "description": "Traffic For Men by Louis Varel is a Aromatic Aquatic fragrance for men. Top notes are Bergamot, Sage and Apple; middle notes are Lavender, Sea Notes and Cedar; base notes are Amber, Tonka Bean and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51153.jpg",
+  "rating": 3.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Sage",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Sea Notes",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Tonka Bean",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bath & Body Works White Pumpkin & Chai"
+    },
+    {
+      "name": "Bath & Body Works Twilight Woods"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Banana Republic Tobacco & Tonka Bean"
+    },
+    {
+      "name": "Bath & Body Works Country Apple"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    },
+    {
+      "name": "Electimuss Vici Leather"
+    },
+    {
+      "name": "Bath & Body Works Cactus Blossom"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2011"
+    },
+    {
+      "name": "Sarah Jessica Parker Born Lovely"
+    },
+    {
+      "name": "Oakcha Torrid Day"
+    },
+    {
+      "name": "Hanae Mori HiM"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

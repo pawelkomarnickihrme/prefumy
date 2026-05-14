@@ -1,0 +1,169 @@
+{
+  "perfumeName": "Rose Stenders",
+  "brand": "Stenders",
+  "description": "Rose by Stenders is a fragrance for women and men. Rose was launched in 2016.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39856.jpg",
+  "rating": 3.5,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guess Guess Dare"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Givenchy Hot Couture"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Issey Miyake L'eau d'Issey"
+    },
+    {
+      "name": "Henry Rose Boys of Summer"
+    },
+    {
+      "name": "Nemat International Amber Fragrance Oil"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Unlimited"
+    },
+    {
+      "name": "Maison IRFÉ Marshmallow Musk"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Versense",
+      "brand": "Versace"
+    },
+    {
+      "name": "Clandestine Clara",
+      "brand": "Penhaligon's"
+    },
+    {
+      "name": "Cheap & Chic",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Raindrops",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Adam Levine for Women",
+      "brand": "Adam Levine"
+    },
+    {
+      "name": "Nomade",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "L'eau d'Issey",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Rare Pearls",
+      "brand": "Avon"
+    },
+    {
+      "name": "Sergio Tacchini Donna",
+      "brand": "Sergio Tacchini"
+    },
+    {
+      "name": "Jeanne Lanvin",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Cherries",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Shea",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "British Rose",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "Clémentine California",
+      "brand": "Atelier Cologne"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Noche de Rosas",
+      "brand": "Adolfo Dominguez"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 80.0,
+    "summer": 60.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

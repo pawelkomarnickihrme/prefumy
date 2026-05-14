@@ -1,0 +1,212 @@
+{
+  "perfumeName": "Unitas Memoize London",
+  "brand": "Memoize London",
+  "description": "Unitas by Memoize London is a fragrance for women and men. Unitas was launched in 2022. Top notes are Pink Pepper, Saffron, Cinnamon and Nutmeg; middle notes are Rose, Egyptian Jasmine and Davana; base notes are Guaiac Wood, Tobacco, Vanilla, Incense, Amber, Musk, Cypriol Oil or Nagarmotha, Vetiver and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71613.jpg",
+  "rating": 3.64,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Saffron",
+      "Cinnamon",
+      "Nutmeg"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Egyptian Jasmine",
+      "Davana"
+    ],
+    "baseNotes": [
+      "Guaiac Wood",
+      "Tobacco",
+      "Vanilla",
+      "Incense",
+      "Amber",
+      "Musk",
+      "Cypriol Oil or Nagarmotha",
+      "Vetiver",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "House of Brandt London Fog"
+    },
+    {
+      "name": "Natura Vôvó"
+    },
+    {
+      "name": "Dior Dior Homme 2020"
+    },
+    {
+      "name": "Jimmy Choo Jimmy Choo Man Ice"
+    },
+    {
+      "name": "Maison Martin Margiela Matcha Meditation"
+    },
+    {
+      "name": "Gulf Orchid Cookie Bite"
+    },
+    {
+      "name": "Gulf Orchid Vanilla Addiction"
+    },
+    {
+      "name": "Estée Lauder Beautiful Belle Love"
+    },
+    {
+      "name": "Eudora Eudora H Energy"
+    },
+    {
+      "name": "Chanel Pour Monsieur Eau de Parfum"
+    },
+    {
+      "name": "Memoirs Of A Perfume Collector Tales from Zanzibar"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Sunshine Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Wulóng Chá",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Fabulous",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Enchanted Forest",
+      "brand": "The Vagabond Prince"
+    },
+    {
+      "name": "Cacao Porcelana",
+      "brand": "Atelier Materi"
+    },
+    {
+      "name": "Rose d'Isparta",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Spicebomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Boemia",
+      "brand": "Granado"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "Un Jardin Apres la Mousson",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Eau des Baux",
+      "brand": "L'Occitane en Provence"
+    },
+    {
+      "name": "Virgin Island Water 2007",
+      "brand": "Creed"
+    },
+    {
+      "name": "Bitter Peach",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Spicy Calabria",
+      "brand": "Maison Sybarite"
+    },
+    {
+      "name": "Midnight Oud",
+      "brand": "Ard Al Zaafaran"
+    },
+    {
+      "name": "Oud for Happiness",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Sunrise On The Red Sand Dunes",
+      "brand": "Zara"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Carlisle",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Le Gemme Orom",
+      "brand": "Bvlgari"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 3,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 2,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 60.0,
+    "summer": 20.0,
+    "fall": 80.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

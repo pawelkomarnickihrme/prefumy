@@ -1,0 +1,186 @@
+{
+  "perfumeName": "Sabia Junaid Perfumes",
+  "brand": "Junaid Perfumes",
+  "description": "Sabia by Junaid Perfumes is a Floral fragrance for women. Top note is Rose; middle notes are Tuberose and Jasmine; base notes are Vanilla and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22416.jpg",
+  "rating": 3.8,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Rose"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Roja Dove Aoud Extraordinaire"
+    },
+    {
+      "name": "Davidoff Cool Water Intense"
+    },
+    {
+      "name": "Lalique Encre Noire A L'Extreme"
+    },
+    {
+      "name": "Al-Jazeera Perfumes Magic"
+    },
+    {
+      "name": "Guerlain Spiritueuse Double Vanille"
+    },
+    {
+      "name": "Régime des Fleurs Falling Trees"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Vince Camuto Virtu"
+    },
+    {
+      "name": "French Avenue Aether"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Toskovat' Amaretto In The Melting Room"
+    },
+    {
+      "name": "Ibraheem AlQurashi French Tobacco"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Escape",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "212 VIP Club Edition",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Raghba",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Les Exclusifs de Chanel 1932",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Guerlain Shalimar Parfum Initial L'Eau",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Fleur de Bambu",
+      "brand": "Il Profvmo"
+    },
+    {
+      "name": "Dolcelisir",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Quelques Fleurs Royale",
+      "brand": "Houbigant"
+    },
+    {
+      "name": "She Wood",
+      "brand": "DSQUARED²"
+    },
+    {
+      "name": "Amethyst",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Laura",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "D&G Feminine",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Image Woman",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Angel Schlesser Femme",
+      "brand": "Angel Schlesser"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 33.3333,
+    "summer": 100.0,
+    "fall": 66.6667,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

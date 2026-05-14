@@ -1,0 +1,129 @@
+{
+  "perfumeName": "Limone Fougère Il Profumiere",
+  "brand": "Il Profumiere",
+  "description": "Limone Fougère by Il Profumiere is a fragrance for women and men. Limone Fougère was launched in 2023. The nose behind this fragrance is Massimiliano Torti. Top notes are Orange Blossom, Bergamot, Lemon, Mandarin Orange and Lemongrass; middle notes are Lily of the Valley, Iris, Geranium, Jasmine, Rose and Ozonic notes; base notes are Resins, Vetiver, Sandalwood, Tonka Bean, Cedar and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83564.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Bergamot",
+      "Lemon",
+      "Mandarin Orange",
+      "Lemongrass"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Iris",
+      "Geranium",
+      "Jasmine",
+      "Rose",
+      "Ozonic notes"
+    ],
+    "baseNotes": [
+      "Resins",
+      "Vetiver",
+      "Sandalwood",
+      "Tonka Bean",
+      "Cedar",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Juliette Has A Gun Juliette"
+    },
+    {
+      "name": "Zimaya Fatima Pink"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Sospiro Perfumes Vibrato"
+    },
+    {
+      "name": "Rasasi Hawas Elixir"
+    },
+    {
+      "name": "Rabanne Phantom Parfum"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Renaissance"
+    },
+    {
+      "name": "Fragrance World Posh Malt"
+    },
+    {
+      "name": "Parfums de Coeur Skin Musk"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Amethyst"
+    },
+    {
+      "name": "Armaf Odyssey Homme White Edition"
+    },
+    {
+      "name": "Nemat International Vanilla Musk Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Cielo Blu",
+      "brand": "Tiziana Terenzi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

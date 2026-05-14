@@ -1,0 +1,101 @@
+{
+  "perfumeName": "Asala Jacques Battini",
+  "brand": "Jacques Battini",
+  "description": "Asala by Jacques Battini is a fragrance for women. Asala was launched in 2019. Top notes are Bergamot, Lemon and Green Apple; middle notes are Orange Blossom, Cedar and Violet; base notes are Vanilla, Patchouli Leaf and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.59362.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Green Apple"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Cedar",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Patchouli Leaf",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ermenegildo Zegna Sicilian Mandarin"
+    },
+    {
+      "name": "Emanuel Ungaro Diva"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Jacques Fath Fath de Fath (1993)"
+    },
+    {
+      "name": "Le Labo Another 13"
+    },
+    {
+      "name": "Louis Vuitton Symphony"
+    },
+    {
+      "name": "French Avenue Royal Blend Sequoia"
+    },
+    {
+      "name": "Ariana Grande Thank U, Next"
+    },
+    {
+      "name": "L'Entropiste Blanc Sada"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Coffeee Passion"
+    },
+    {
+      "name": "Victoria's Secret Tease Candy Noir"
+    },
+    {
+      "name": "Triquetra Scents Stained Glass"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

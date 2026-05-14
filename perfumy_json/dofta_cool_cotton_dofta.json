@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Cool Cotton Dofta",
+  "brand": "Dofta",
+  "description": "Cool Cotton by Dofta is a Floral Fruity fragrance for women and men. Cool Cotton was launched in 2018. Top notes are Coconut, Plum and Peach; middle notes are Musk and Jasmine; base notes are Sandalwood and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49990.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Coconut",
+      "Plum",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Musk",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "G Parfums Cocporn"
+    },
+    {
+      "name": "Le Labo Poudre D’Orient"
+    },
+    {
+      "name": "The Body Shop White Musk"
+    },
+    {
+      "name": "Chanel Comète"
+    },
+    {
+      "name": "Zara Supreme Vanilla"
+    },
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Chanel Allure Sensuelle Eau de Toilette"
+    },
+    {
+      "name": "Nest Indigo"
+    },
+    {
+      "name": "Mancera Xplicit Vanilla"
+    },
+    {
+      "name": "Giorgio Armani Armani Code Eau de Parfum (2024)"
+    },
+    {
+      "name": "Rania J Musc Moschus"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Dõjima",
+      "brand": "Mona di Orio"
+    },
+    {
+      "name": "Reflet Sur L'Okavango",
+      "brand": "Ella K Parfums"
+    },
+    {
+      "name": "Rolling in Love",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Le Jardin De Mistinguet",
+      "brand": "Olibere Parfums"
+    },
+    {
+      "name": "Atlas Garden",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Nylaia",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Veridia",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Pacific Park",
+      "brand": "Simone Andreoli"
+    },
+    {
+      "name": "Malibu - Party in the Bay",
+      "brand": "Simone Andreoli"
+    },
+    {
+      "name": "Artimitia",
+      "brand": "Onyrico"
+    },
+    {
+      "name": "Luxuria",
+      "brand": "Memoize London"
+    },
+    {
+      "name": "Changing Constance",
+      "brand": "Penhaligon's"
+    },
+    {
+      "name": "Enigma Aoud",
+      "brand": "Roja Dove"
+    },
+    {
+      "name": "Delina Exclusif",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Zeta",
+      "brand": "Morph"
+    },
+    {
+      "name": "Keep Glazed",
+      "brand": "The House of Oud"
+    },
+    {
+      "name": "Clubs Of Iris",
+      "brand": "Regalien"
+    },
+    {
+      "name": "Ithaka",
+      "brand": "Mendittorosa"
+    },
+    {
+      "name": "Talento",
+      "brand": "Mendittorosa"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Lucia",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "J adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Paradiso",
+      "brand": "Roberto Cavalli"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

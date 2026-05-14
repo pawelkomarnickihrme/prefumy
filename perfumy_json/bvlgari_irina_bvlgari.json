@@ -1,0 +1,209 @@
+{
+  "perfumeName": "Irina Bvlgari",
+  "brand": "Bvlgari",
+  "description": "Irina by Bvlgari is a Floral fragrance for women. Irina was launched in 2016.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33621.jpg",
+  "rating": 4.25,
+  "ratingCount": 110,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Byredo Alto Astral"
+    },
+    {
+      "name": "Brioni Brioni Eau de Parfum Intense"
+    },
+    {
+      "name": "Cra-yon The Dusk Daze"
+    },
+    {
+      "name": "Parfums de Marly Galloway"
+    },
+    {
+      "name": "Lush Cardamom Coffee"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Lush Lust"
+    },
+    {
+      "name": "Day Three Midnight Raspberry"
+    },
+    {
+      "name": "JAFRA Meet Me In Dubai"
+    },
+    {
+      "name": "Rayhaan Tiger"
+    },
+    {
+      "name": "Merit Retrospect"
+    },
+    {
+      "name": "Burberry My Burberry Blush"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Carnal Flower",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Lilac Love",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Noir de Noir",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Les Exclusifs de Chanel Coromandel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Acqua di Parma Magnolia Nobile",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Ylang in Gold",
+      "brand": "M. Micallef"
+    },
+    {
+      "name": "Coco Noir",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chance Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Le Jardin de Monsieur Li",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Chanel No 19 Poudre",
+      "brand": "Chanel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Splendida Magnolia Sensuel",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Cheap Chic Light Clouds",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Une Histoire de Femme Sensuelle",
+      "brand": "Mauboussin"
+    },
+    {
+      "name": "Live Jazz",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Apogee",
+      "brand": "Louis Vuitton"
+    },
+    {
+      "name": "Mediterranean Honeysuckle",
+      "brand": "Aerin"
+    },
+    {
+      "name": "Cricket Song",
+      "brand": "Floraiku"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 4,
+    "moderate": 21,
+    "longLasting": 16,
+    "eternal": 7,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 23,
+    "moreFemale": 2,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 17,
+    "overpriced": 8,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 22.8571,
+    "spring": 94.2857,
+    "summer": 71.4286,
+    "fall": 51.4286,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 54.2857,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 12,
+    "moderate": 22,
+    "strong": 24,
+    "enormous": 20,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

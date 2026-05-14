@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Cachotterie Dina Cosmetics",
+  "brand": "Dina Cosmetics",
+  "description": "Cachotterie by Dina Cosmetics is a Floral fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20675.jpg",
+  "rating": 3.67,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tonino Lamborghini Ginevra White Angel"
+    },
+    {
+      "name": "Le Labo Another 13"
+    },
+    {
+      "name": "Adidas Get Comfy"
+    },
+    {
+      "name": "Orientica Premium Amber Rouge"
+    },
+    {
+      "name": "Marissa Zappas Annabel's Birthday Cake"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Camille Leguay L'Arbre du Monde"
+    },
+    {
+      "name": "Giorgio Armani Armani Prive Vert Malachite"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Voyage Royal The Pope's Daughter"
+    },
+    {
+      "name": "Matiere Premiere Falcon Leather"
+    },
+    {
+      "name": "Chapel Factory Baptisma"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Poeme",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

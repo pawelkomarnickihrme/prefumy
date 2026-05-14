@@ -1,0 +1,146 @@
+{
+  "perfumeName": "Glamorous Bloom Sawalef",
+  "brand": "Sawalef",
+  "description": "Glamorous Bloom by Sawalef is a Floral Fruity fragrance for women. Glamorous Bloom was launched in 2023. Top notes are Violet, Raspberry, Orange Blossom and Apple; middle notes are Leather, Iris, Jasmine, Rose and Spices; base notes are Amber, Cypress, Labdanum, Pine Tree and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88981.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Violet",
+      "Raspberry",
+      "Orange Blossom",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Leather",
+      "Iris",
+      "Jasmine",
+      "Rose",
+      "Spices"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Cypress",
+      "Labdanum",
+      "Pine Tree",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "SawalefScent of Seduction"
+    },
+    {
+      "name": "SawalefOud Maktum"
+    },
+    {
+      "name": "SawalefBlack Rose"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Madawi",
+      "brand": "Arabian Oud"
+    },
+    {
+      "name": "The Majestic Amber",
+      "brand": "Alexandre.J"
+    },
+    {
+      "name": "Amber and Apricot",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Shaghaf Oud",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Viva Viola",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Majd Al Sultan",
+      "brand": "Asdaaf"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Stellar Nebula",
+      "brand": "Drazad London"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

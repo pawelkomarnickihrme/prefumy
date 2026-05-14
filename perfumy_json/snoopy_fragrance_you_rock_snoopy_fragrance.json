@@ -1,0 +1,130 @@
+{
+  "perfumeName": "You Rock Snoopy Fragrance",
+  "brand": "Snoopy Fragrance",
+  "description": "You Rock by Snoopy Fragrance is a Floral Fruity fragrance for women. Top notes are Green Apple, Mandarin Orange and Orange; middle notes are Wild Strawberry, Peony and Freesia; base notes are Cedar and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21831.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Green Apple",
+      "Mandarin Orange",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Wild Strawberry",
+      "Peony",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bath House Bergamot and Amber"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Anatoline SUMERIAN"
+    },
+    {
+      "name": "Givenchy Les Parfums Mythiques - Xeryus"
+    },
+    {
+      "name": "Shulton Company Old Spice Original"
+    },
+    {
+      "name": "Chanel Chance Eau Fraiche Eau de Parfum"
+    },
+    {
+      "name": "Zavyla Occhio di Tigre"
+    },
+    {
+      "name": "Jimmy Choo Radiant Tuberose"
+    },
+    {
+      "name": "Miu Miu Miutine"
+    },
+    {
+      "name": "Victoria's Secret Brown Sugar"
+    },
+    {
+      "name": "Nasomatto Black Afgano"
+    },
+    {
+      "name": "Bath & Body Works Cereal Milk Soft Serve"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Love in White",
+      "brand": "Creed"
+    },
+    {
+      "name": "Nina",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Harajuku Lovers Music",
+      "brand": "Harajuku Lovers"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Confetto",
+      "brand": "Profumum Roma"
+    },
+    {
+      "name": "Grey Vetiver Parfum",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

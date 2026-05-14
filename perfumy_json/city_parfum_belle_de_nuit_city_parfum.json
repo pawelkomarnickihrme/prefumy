@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Belle de Nuit City Parfum",
+  "brand": "City Parfum",
+  "description": "Belle de Nuit by City Parfum is a Oriental Floral fragrance for women. Top note is Wild Strawberry; middle notes are Apple and Floral Notes; base note is White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26628.jpg",
+  "rating": 3.53,
+  "ratingCount": 19,
+  "notes": {
+    "topNotes": [
+      "Wild Strawberry"
+    ],
+    "heartNotes": [
+      "Apple",
+      "Floral Notes"
+    ],
+    "baseNotes": [
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Armaf Club de Nuit Precieux I"
+    },
+    {
+      "name": "Dior Sauvage Eau Forte"
+    },
+    {
+      "name": "Orto Parisi Boccanera"
+    },
+    {
+      "name": "Zara Cocoa Bliss"
+    },
+    {
+      "name": "Louis Vuitton Sur la Route"
+    },
+    {
+      "name": "Al-Rehab Spanish Vanilla Concentrated Perfume Oil"
+    },
+    {
+      "name": "SpongeBob Squarepants SpongeBob"
+    },
+    {
+      "name": "Victoria's Secret Glazed Vanilla & Dreamy"
+    },
+    {
+      "name": "Arabiyat Prestige Marwa"
+    },
+    {
+      "name": "Estée Lauder Youth-Dew"
+    },
+    {
+      "name": "Akro Crush"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Weekend for Women",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Cassandra Blanc",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "So Elixir",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Deep Red",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Fraise Mara des Bois",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "1881",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "Narciso Poudree",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Quelques Notes d’Amour",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Love in Paris",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "212 VIP",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Rumeur 2 Rose",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Framboise 2010",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Vanille",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Her Secret Temptation",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Escada Moon Sparkle",
+      "brand": "Escada"
+    },
+    {
+      "name": "Lovely",
+      "brand": "Al Rehab"
+    },
+    {
+      "name": "Sexy Twenty",
+      "brand": "Dilis Parfum"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 23.0769,
+    "spring": 23.0769,
+    "summer": 53.8462,
+    "fall": 46.1538,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 30.7692,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

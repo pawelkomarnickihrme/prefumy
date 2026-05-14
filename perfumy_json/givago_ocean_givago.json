@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Ocean Givago",
+  "brand": "Givago",
+  "description": "Ocean by Givago is a Aromatic Green fragrance for women and men. Ocean was launched in 2022. Top notes are Grapefruit, Green Notes, Spices, Lavender and Petitgrain; middle notes are Violet, Gardenia, Sage and Ginger; base notes are Incense, Vetiver, Musk, Sandalwood and Guaiac Wood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77122.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Green Notes",
+      "Spices",
+      "Lavender",
+      "Petitgrain"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Gardenia",
+      "Sage",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Incense",
+      "Vetiver",
+      "Musk",
+      "Sandalwood",
+      "Guaiac Wood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nuancielo Mead"
+    },
+    {
+      "name": "Hiram Green Philtre"
+    },
+    {
+      "name": "Montale Chocolate Greedy"
+    },
+    {
+      "name": "In The Box Terra"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Filippo Sorcinelli ENEA"
+    },
+    {
+      "name": "FOMOWA Paris Moonwalk SeaCoco"
+    },
+    {
+      "name": "Dark Tales Yaga"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Bath & Body Works Covered In Roses"
+    },
+    {
+      "name": "Amouage Jubilation 40 Man"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

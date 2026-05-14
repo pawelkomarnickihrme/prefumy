@@ -1,0 +1,189 @@
+{
+  "perfumeName": "No. 56 Sélection Excellence",
+  "brand": "Sélection Excellence",
+  "description": "No. 56 by Sélection Excellence is a Aromatic Fruity fragrance for women and men. Top notes are Birch Leaf, Vetiver, Pineapple, Orange, Bergamot and Apple; middle notes are Birch Leaf and Jasmine; base notes are Pine, Oakmoss, Patchouli, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.41518.jpg",
+  "rating": 3.67,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Birch Leaf",
+      "Vetiver",
+      "Pineapple",
+      "Orange",
+      "Bergamot",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Birch Leaf",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Pine",
+      "Oakmoss",
+      "Patchouli",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "FZOTIC Lampblack"
+    },
+    {
+      "name": "Bentley Bentley For Men Absolute"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "FZOTIC Room 237"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Night Vision Eau de Toilette"
+    },
+    {
+      "name": "Tabac Tabac Wild Ride"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Vyrao Witchy Woo"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Bjork and Berries White Forest"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "De Profundis",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Dom Rosa Millésimé",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Adam Levine for Women",
+      "brand": "Adam Levine"
+    },
+    {
+      "name": "Lann-Ael",
+      "brand": "Lostmarch"
+    },
+    {
+      "name": "Bois Farine",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Epic Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Mechant Loup",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Sunshine Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Oud Minérale",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Tumulte",
+      "brand": "Christian Lacroix"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Les Exclusifs de Chanel Coromandel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Bazar",
+      "brand": "Christian Lacroix"
+    },
+    {
+      "name": "A Capella",
+      "brand": "Roos & Roos"
+    },
+    {
+      "name": "Fabulous",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Search",
+      "brand": "Amouage"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Modern Oud Mith",
+  "brand": "Mith",
+  "description": "Modern Oud by Mith is a fragrance for women and men. Top notes are Raspberry and Peach; middle notes are Red Thyme and Olibanum; base notes are Agarwood (Oud), Amber, Patchouli and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.58324.jpg",
+  "rating": 4.33,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Red Thyme",
+      "Olibanum"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Amber",
+      "Patchouli",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Louis Vuitton Les Sables Roses"
+    },
+    {
+      "name": "Hugo Boss Boss in Motion"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez For Her Musc Nude"
+    },
+    {
+      "name": "Narciso Rodriguez All Of Me Intense"
+    },
+    {
+      "name": "Armaf Hunter Intense"
+    },
+    {
+      "name": "Diptyque L'Eau Papier"
+    },
+    {
+      "name": "Narciso Rodriguez All Of Me"
+    },
+    {
+      "name": "Atyab Al Marshoud Khisla Violet Hair Mist"
+    },
+    {
+      "name": "Lattafa Perfumes Ajwad Pink to Pink"
+    },
+    {
+      "name": "Giardini Di Toscana Blu Indaco"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Eau de Parfum Radiante"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Reflection Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Ombré Leather (2018)",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Original Vetiver",
+      "brand": "Creed"
+    },
+    {
+      "name": "Aqva Amara",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Prada L'Homme",
+      "brand": "Prada"
+    },
+    {
+      "name": "Silver Sparkle",
+      "brand": "Mith"
+    },
+    {
+      "name": "Green Irish Tweed",
+      "brand": "Creed"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Grey Vetiver",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "The One for Men Eau de Parfum",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Sakura",
+      "brand": "Dior"
+    },
+    {
+      "name": "Lucky",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Saffron",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Tuscan Leather Intense",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 5,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 80.0,
+    "summer": 0.0,
+    "fall": 80.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 40.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 4,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "Opened with a strong raspberry note, almost boozy. Then developed into a leathery scent. Kinda like Black Saffron to me."
+  ]
+}

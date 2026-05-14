@@ -1,0 +1,232 @@
+{
+  "perfumeName": "Amelia Ted Baker",
+  "brand": "Ted Baker",
+  "description": "Amelia by Ted Baker is a fragrance for women. Amelia was launched in 2020. Top notes are Almond, Rhubarb and Magnolia; middle notes are Heliotrope, Licorice and Jasmine; base notes are Maple, Tonka Bean and Patchouli. \"Lavishly opulent with a contemporary twist, Amelia is perfectly polished. With top notes of rhubarb, almond and magnolia, Amelia’s scent commands every room. Base notes of tonka bean, maple and patchouli are blended with heart notes of jasmine, heliotrope and liquorice for effortless elegance.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65388.jpg",
+  "rating": 3.73,
+  "ratingCount": 45,
+  "notes": {
+    "topNotes": [
+      "Almond",
+      "Rhubarb",
+      "Magnolia"
+    ],
+    "heartNotes": [
+      "Heliotrope",
+      "Licorice",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Maple",
+      "Tonka Bean",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Yves Saint Laurent Mon Paris"
+    },
+    {
+      "name": "Unique'e Luxury Woud And Mood Absolute"
+    },
+    {
+      "name": "Puredistance Puredistance M No. 03"
+    },
+    {
+      "name": "Yves Saint Laurent L'Homme Le Parfum"
+    },
+    {
+      "name": "Victoria's Secret Rocket Pop"
+    },
+    {
+      "name": "Phlur Soft Spot"
+    },
+    {
+      "name": "Victoria's Secret Bare Sueded Vanilla"
+    },
+    {
+      "name": "Victoria's Secret Pure Seduction Untamed"
+    },
+    {
+      "name": "Givenchy Gentleman Society Eau de Parfum Ambrée"
+    },
+    {
+      "name": "Boy Smells Coco Cream"
+    },
+    {
+      "name": "Armaf Yum Yum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "This is Her",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "Loverdose",
+      "brand": "Diesel"
+    },
+    {
+      "name": "Idôle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Bombshell",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Irresistible Givenchy",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Eilish",
+      "brand": "Billie Eilish"
+    },
+    {
+      "name": "Sweetheart",
+      "brand": "Ghost"
+    },
+    {
+      "name": "Miss Dior Cherie",
+      "brand": "Dior"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Zara Femme 2018",
+      "brand": "Zara"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Amber Elixir",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Ylang Ylang Espresso",
+      "brand": "Floral Street"
+    },
+    {
+      "name": "Hypnotic Vanilla",
+      "brand": "Zara"
+    },
+    {
+      "name": "Alaia Eau de Parfum Blanche",
+      "brand": "Alaia Paris"
+    },
+    {
+      "name": "Hypnotic Poison Eau de Parfum",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 11,
+    "moderate": 7,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 8,
+    "moreFemale": 12,
+    "unisex": 5,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 12,
+    "excellentQuality": 8,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 55.0,
+    "spring": 45.0,
+    "summer": 40.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 65.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 13,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "This is the unique and sweet powdery vanilla/heliotrope scent I’ve been looking for since I had Alaia Blanche many years ago. I’ve been looking for something similar ever since, but Amelia is even more interesting with the almond, licorice, and hint of maple. They are very light and in the background. Predominately Tonka and heliotrope so if you love scents heavy in those you’ll enjoy this. It’s complex and beautiful. Lasts a long time on my blankets but not skin but I don’t mind reapplying throughout the day. Sweet looking bottle as well and I’ve stocked up on this limited design while I can since it’s rare to find something I like enough to buy backups. This is not a scent I’ll be able to find a replacement for. A rare, delicious gem to be sure. Light enough to wear for warmer months and cozy for the cold days. Versatile, unique, fantastique!",
+    "So here's something a little bit different from the norm. Well done to Ted Baker. Almond and licorice combo; it's so sweet, warm and comforting. The heliotrope is strong too. Someone below mentioned cola: absolutely. Longevity and projection are outstanding and it's not that expensive. Highly recommended, especially during the cold weather.",
+    "This perfume reminds me of Hypnotic poison by Dior and Amber elixir by Oriflame - sweet, warm, almonds. I love it",
+    "My husband smelt this on me and said it reminded him of a vintage cola. I can defiantly see where he got that. It is sort of cola like in a way, I’m guessing the mix of almond and licorice. It’s unique and I’ve never smelt a fragrance like this. I slightly see the association with this and Lolita, they’re cousins. But this one’s better, younger. Agree with sentiment below, this is for winter/ fall or nighttime.",
+    "This is one of my favorite daytime perfumes for Autumn. The base note resembles maple syrup or maple leaves with sweet tonka bean. The rhubarb makes it lighter and more suitable for daytime I think. There is a tiny spicy note, which is apparently licorice. The longevity is excellent for the price, but the silage is only moderate. I'm so sad that this was a limited edition!",
+    "I have mixed feelings. In phase 1 I smell menthol with patchouli and I'll admit frankly that this turns me off, even though I'm a big fan of patchouli I still think that combining it with menthol is not a good idea. Well, but goodness later I smell maple syrup, and not maple leaf as given here, and I like it a lot, and thanks to that the perfume will stay with me.",
+    "Blindly at random because of the discount price, so I read in advance that Amelia is called peach-colored terry variety of bush rose, but the pyramid that about the rose nigugu, and I still hoped and in vain, of course, in it rose zero point zero tenths, as well as other colors. Rhubarb is not sour as it happens, and calm but specific it . All the time background woodiness that imho makes it easy to use and men. Sweetness is not convex, very muted. Bitterness slightly, but I would not call it almond, leaf bitterness rather. Licorice is weakly on vanilla undertones, and in general did not remind me of the Lolita beautiful fragrance, and who is it that thought to compare them - nothing in common in concept. In general, office boring boring dry quite intelligent nerdish, teachers and doctors ideal that do not stick out, all rank noble, or, I repeat, the man who is not sharp sports fragrance is needed, and that nap in a chair by the fireplace before dinner listening to Vivaldi (well, if not to show off snobbishly on the sofa at the TV under the news). Goes away in English this toiletry in a couple of hours, all honestly no promises or apologies for anything. But a little pity that the bottle now is not so beautiful as it was with ambre coloring and shiny oriental cap, and simple as three kopecks.",
+    "This is one of my favorite daytime perfumes for Autumn. The base note resembles maple syrup or maple leaves with sweet tonka bean. The rhubarb makes it lighter and more suitable for daytime I think. There is a tiny spicy note, which is apparently licorice. The longevity is excellent for the price, but the silage is only moderate. I'm so sad that this was a limited edition!",
+    "This perfume reminds me of Hypnotic poison by Dior and Amber elixir by Oriflame - sweet, warm, almonds. I love it",
+    "This is the unique and sweet powdery vanilla/heliotrope scent I’ve been looking for since I had Alaia Blanche many years ago. I’ve been looking for something similar ever since, but Amelia is even more interesting with the almond, licorice, and hint of maple. They are very light and in the background. Predominately Tonka and heliotrope so if you love scents heavy in those you’ll enjoy this. It’s complex and beautiful. Lasts a long time on my blankets but not skin but I don’t mind reapplying throughout the day. Sweet looking bottle as well and I’ve stocked up on this limited design while I can since it’s rare to find something I like enough to buy backups. This is not a scent I’ll be able to find a replacement for. A rare, delicious gem to be sure. Light enough to wear for warmer months and cozy for the cold days. Versatile, unique, fantastique!"
+  ]
+}

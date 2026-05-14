@@ -1,0 +1,163 @@
+{
+  "perfumeName": "Cleo Maar",
+  "brand": "Maar",
+  "description": "Cleo by Maar is a Floral Fruity fragrance for women. Cleo was launched in 2021. Top notes are Plum, Black Currant and Bergamot; middle notes are Violet, Lily-of-the-Valley, Rose Geranium and Jasmine; base notes are Musk, Vanilla, Sandalwood and White Cedar Extract. Cleo is an exotic fragrance inspired by the rose geranium that grows along the Nile Delta in Egypt. The subtlety of the fruit at the start is mixed with a refined floral bouquet that captivates due to its olfactory inflections between rose and wood. It is a fruity floral perfume and is composed of 6 natural essential oils.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68789.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Plum",
+      "Black Currant",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Lily-of-the-Valley",
+      "Rose Geranium",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Sandalwood",
+      "White Cedar Extract"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Valentino Born in Roma Extradose Uomo"
+    },
+    {
+      "name": "Escentric Molecules Escentric 01"
+    },
+    {
+      "name": "Guerlain Angélique Noire"
+    },
+    {
+      "name": "d'Annam Vietnamese Coffee"
+    },
+    {
+      "name": "Penhaligon's Luna"
+    },
+    {
+      "name": "19-69 Pink Jesus"
+    },
+    {
+      "name": "d'Annam White Rice"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Parfum"
+    },
+    {
+      "name": "Tom Ford Oud Voyager"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Byredo De Los Santos"
+    },
+    {
+      "name": "Burberry Goddess"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Roses Musk",
+      "brand": "Montale"
+    },
+    {
+      "name": "Roses Vanille",
+      "brand": "Mancera"
+    },
+    {
+      "name": "PINK MOLéCULE 090.09",
+      "brand": "ZARKOPERFUME"
+    },
+    {
+      "name": "Mina",
+      "brand": "Maar"
+    },
+    {
+      "name": "Nayla",
+      "brand": "Maar"
+    },
+    {
+      "name": "Libre Intense",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Star",
+      "brand": "Mauboussin"
+    },
+    {
+      "name": "Not A Perfume",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "Rose Prick",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Anais Anais",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "J adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "J adore Parfum d Eau",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 25.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

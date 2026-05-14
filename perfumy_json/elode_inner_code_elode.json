@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Inner Code Elode",
+  "brand": "Elode",
+  "description": "Inner Code by Elode is a Floral Fruity fragrance for women. Top notes are Freesia and Litchi; middle notes are Magnolia and Iris; base notes are Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33034.jpg",
+  "rating": 3.93,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Freesia",
+      "Litchi"
+    ],
+    "heartNotes": [
+      "Magnolia",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rabanne Invictus Victory Elixir"
+    },
+    {
+      "name": "Victoria's Secret Bare Vanilla"
+    },
+    {
+      "name": "Patek Maison Merakái Passion"
+    },
+    {
+      "name": "Phlur Strawberry Letter"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Ellis Brooklyn Guava Granita"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Extreme"
+    },
+    {
+      "name": "Ralph Lauren Polo Blue Parfum"
+    },
+    {
+      "name": "Prin Burmite Honey"
+    },
+    {
+      "name": "Mancera French Riviera"
+    },
+    {
+      "name": "Byredo Alto Astral"
+    },
+    {
+      "name": "Tom Ford Oud Wood"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Rare Pearls",
+      "brand": "Avon"
+    },
+    {
+      "name": "1881",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "Today",
+      "brand": "Avon"
+    },
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Emporio Armani Lei",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Boucheron",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Secret d'Essences Neroli",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Eden",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Deep Red",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Desnuda",
+      "brand": "Emanuel Ungaro"
+    },
+    {
+      "name": "Honour Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Miracle",
+      "brand": "Lancome"
+    },
+    {
+      "name": "My Name",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Rose",
+      "brand": "Miraculum"
+    },
+    {
+      "name": "Pleasures",
+      "brand": "Estee Lauder"
+    },
+    {
+      "name": "Trussardi Donna 2011",
+      "brand": "Trussardi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 4,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 11.1111,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

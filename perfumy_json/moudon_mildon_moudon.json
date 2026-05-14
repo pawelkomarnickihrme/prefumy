@@ -1,0 +1,209 @@
+{
+  "perfumeName": "Mildon Moudon",
+  "brand": "Moudon",
+  "description": "Mildon by Moudon is a fragrance for women and men. This is a new fragrance. Mildon was launched in 2024. Top notes are Olibanum, Cardamom, Orange, Ginger, Thyme and Pink Pepper; middle notes are Clary Sage, Lavender and Geranium; base notes are Copaiba balm, Ambrox Super, Gurjan balsam, Guaiac Wood, Sandalwood, Patchouli, Cedarwood and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94759.jpg",
+  "rating": 4.0,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Olibanum",
+      "Cardamom",
+      "Orange",
+      "Ginger",
+      "Thyme",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Clary Sage",
+      "Lavender",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Copaiba balm",
+      "Ambrox Super",
+      "Gurjan balsam",
+      "Guaiac Wood",
+      "Sandalwood",
+      "Patchouli",
+      "Cedarwood",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "KREPIDA Dacia"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You"
+    },
+    {
+      "name": "Melanie Martinez Cry Baby Perfume Milk"
+    },
+    {
+      "name": "Rayhaan Rayhaan Elixir"
+    },
+    {
+      "name": "Armaf Club De Nuit Lionheart Man"
+    },
+    {
+      "name": "Atralia Tonka Gold"
+    },
+    {
+      "name": "Jo Malone London Silk Blossom Cologne (2019)"
+    },
+    {
+      "name": "L'Artisan Parfumeur Timbuktu"
+    },
+    {
+      "name": "Zoologist Perfumes Seahorse"
+    },
+    {
+      "name": "Zara Absolutely Dark"
+    },
+    {
+      "name": "Penhaligon's The Cut"
+    },
+    {
+      "name": "Versace Baby Rose Jeans"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eclipse",
+      "brand": "Moudon"
+    },
+    {
+      "name": "Wanted by Night",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Radiant",
+      "brand": "Moudon"
+    },
+    {
+      "name": "Wisdom",
+      "brand": "Moudon"
+    },
+    {
+      "name": "Charisma",
+      "brand": "Moudon"
+    },
+    {
+      "name": "L’Homme Idéal Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Moustache Eau de Parfum",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Oud",
+      "brand": "Les Élixirs"
+    },
+    {
+      "name": "Élégant",
+      "brand": "Moudon"
+    },
+    {
+      "name": "Althaïr",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Jean Lowe Immortal",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Midnight Whisper",
+      "brand": "Day Three"
+    },
+    {
+      "name": "Ámbar Dominicano",
+      "brand": "Day Three"
+    },
+    {
+      "name": "Filosofía",
+      "brand": "Day Three"
+    },
+    {
+      "name": "Drunk Lovers",
+      "brand": "BORNTOSTANDOUT®"
+    },
+    {
+      "name": "Royal Bourbon",
+      "brand": "Plume Impression"
+    },
+    {
+      "name": "H24 Eau de Parfum",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Gris Charnel Extrait",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Melody Of The Sun",
+      "brand": "Mancera"
+    },
+    {
+      "name": "God of Fire",
+      "brand": "Stéphane Humbert Lucas 777"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Haltane",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Oud for Greatness",
+      "brand": "Initio Parfums Prives"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 5,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 4,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 25.0,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 25.0,
+    "night": 62.5,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Heaven Is Bath House",
+  "brand": "Bath House",
+  "description": "Heaven Is by Bath House is a Floral fragrance for women and men. Heaven Is was launched in 2021. Top notes are Citruses and Cardamom; middle notes are Tyger Lily and Ginger; base notes are Heliotrope, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78077.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Citruses",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Tyger Lily",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Heliotrope",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Navitus Parfums Ambrosia Imperiale"
+    },
+    {
+      "name": "SpongeBob Squarepants Squidward"
+    },
+    {
+      "name": "Saltair Salt Water Vanilla"
+    },
+    {
+      "name": "Adopt Parfums Cubana"
+    },
+    {
+      "name": "Dior Dioriviera"
+    },
+    {
+      "name": "Kayali Fragrances Musk 12"
+    },
+    {
+      "name": "Chris Collins African Rooibos Intens"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Jean Patou 1000"
+    },
+    {
+      "name": "Maison Alhambra Jean Lowe Vibe"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

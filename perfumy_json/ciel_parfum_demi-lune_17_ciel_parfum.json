@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Demi-Lune № 17 CIEL Parfum",
+  "brand": "CIEL Parfum",
+  "description": "Demi-Lune № 17 by CIEL Parfum is a Aromatic Fougere fragrance for men. Top notes are Lavender, Lemon and Bergamot; middle notes are Sage, Cedar, Geranium and Green Notes; base notes are Oakmoss, Patchouli, Tonka Bean and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34173.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Sage",
+      "Cedar",
+      "Geranium",
+      "Green Notes"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Patchouli",
+      "Tonka Bean",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jorum Studio Gorseland"
+    },
+    {
+      "name": "Jousset Parfums Accident À La Vanille"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '39"
+    },
+    {
+      "name": "Mind Games Opera Mate"
+    },
+    {
+      "name": "MDCI Parfums Cio Cio San"
+    },
+    {
+      "name": "Montblanc Extreme Leather"
+    },
+    {
+      "name": "Solinotes Vanille"
+    },
+    {
+      "name": "French Avenue Atlantis Extrait"
+    },
+    {
+      "name": "Montale Intense Cafe"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Rayhaan Pacific Aura"
+    },
+    {
+      "name": "Zimaya Sharaf The Club"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

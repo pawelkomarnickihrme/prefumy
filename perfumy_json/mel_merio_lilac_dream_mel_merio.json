@@ -1,0 +1,105 @@
+{
+  "perfumeName": "Lilac Dream Mel Merio",
+  "brand": "Mel Merio",
+  "description": "Lilac Dream by Mel Merio is a Floral fragrance for women. Lilac Dream was launched in 2012. Top note is Citruses; middle notes are Lilac and Floral Notes;",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.29821.jpg",
+  "rating": 2.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Lilac",
+      "Floral Notes"
+    ],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Serge Lutens Ambre Sultan"
+    },
+    {
+      "name": "Serge Lutens La Fille de Berlin"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Sora Dora Lü Bu"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Pera Granita"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Carolina Herrera Good Girl Suprême"
+    },
+    {
+      "name": "French Avenue Spectre Ghost"
+    },
+    {
+      "name": "Méjana Fragrances Zaref Atool"
+    },
+    {
+      "name": "Jimmy Choo I Want Choo Le Parfum"
+    },
+    {
+      "name": "Parfums de Marly Valero"
+    },
+    {
+      "name": "Le Monde Gourmand Thé Matcha"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Majskaya Siren",
+      "brand": "Dilis Parfum"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

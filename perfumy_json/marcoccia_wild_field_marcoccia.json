@@ -1,0 +1,223 @@
+{
+  "perfumeName": "Wild Field Marcoccia",
+  "brand": "Marcoccia",
+  "description": "Wild Field by Marcoccia is a Citrus fragrance for women and men. Wild Field was launched in 2023. The nose behind this fragrance is Andrea Marcoccia. Top notes are Orange, Ivy, Jasmine, Bergamot, Lemon and Lily of the Valley; middle notes are Jasmine, Vanilla, Patchouli, Amber and Caramel; base notes are Musk, Sandalwood, Tonka Bean, Cedar, Amber and Woodsy Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80980.jpg",
+  "rating": 4.29,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Ivy",
+      "Jasmine",
+      "Bergamot",
+      "Lemon",
+      "Lily of the Valley"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Vanilla",
+      "Patchouli",
+      "Amber",
+      "Caramel"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Tonka Bean",
+      "Cedar",
+      "Amber",
+      "Woodsy Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "French Avenue Pisces"
+    },
+    {
+      "name": "Jo Malone London Cypress & Grapevine Cologne Intense"
+    },
+    {
+      "name": "PARIS CORNER Ibisco Nirvana"
+    },
+    {
+      "name": "Le Labo Gaiac 10 Tokyo"
+    },
+    {
+      "name": "Lattafa Perfumes Art Of Nature II"
+    },
+    {
+      "name": "Juliette Has A Gun Vanilla Vibes"
+    },
+    {
+      "name": "Swiss Arabian Soul of Bali"
+    },
+    {
+      "name": "Bujairami Mafia Boss"
+    },
+    {
+      "name": "Balenciaga Balenciaga L'Essence"
+    },
+    {
+      "name": "Lattafa Perfumes Emeer"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion Intense"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Guidance",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Tilia",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Blanche Bête",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Lipstick Rose",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Signature Aurum",
+      "brand": "Zaharoff"
+    },
+    {
+      "name": "Visionary Eye",
+      "brand": "Jusbox"
+    },
+    {
+      "name": "Fat Electrician Semi-Modern Vetiver",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Buontalenti",
+      "brand": "Profumo di Firenze"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Malibu - Party in the Bay",
+      "brand": "Simone Andreoli"
+    },
+    {
+      "name": "Hibiscus Mahajád",
+      "brand": "Maison Crivelli"
+    },
+    {
+      "name": "Lilyn",
+      "brand": "Calaj"
+    },
+    {
+      "name": "Sweet Peony",
+      "brand": "Montale"
+    },
+    {
+      "name": "Neroli Nasimba",
+      "brand": "Maison Crivelli"
+    },
+    {
+      "name": "Changing Constance",
+      "brand": "Penhaligon's"
+    },
+    {
+      "name": "Cursed",
+      "brand": "Bruno Perrucci Parfums"
+    },
+    {
+      "name": "Ishq",
+      "brand": "Anfas"
+    },
+    {
+      "name": "Opera",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Vaniglia Eau de Parfum",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Cavort Extrait de Parfum",
+      "brand": "Fragrance Du Bois"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Erba Pura",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Don t Ask Me Permission",
+      "brand": "Simone Andreoli"
+    },
+    {
+      "name": "Viva La Juicy La Fleur",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Fior d ulivo Parfum",
+      "brand": "Ischia Cosmesi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 6,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 3,
+    "unisex": 6,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 62.5,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 6,
+    "mostVoted": "enormous"
+  },
+  "review": [
+    "“You'll remember me when the west wind moves Upon the fields of barley You'll forget the sun in his jealous sky As we walk in fields of gold” Sting - Fields of Gold This is one of those fragrances that for me are very versatile, as they project of those images that comfort and bring well-being at any time. Being in a wonderful field of flowers among citrus trees and caressing the tall grass, enjoying the breath of the wind on your skin: citrusy, flowery and green notes immerse you in nature, in its calm, and stop time. Pleasant, long-lasting, well balanced: it really reflects my kind of fragrance. I really like using it while walking, I find it really meditative and relaxing. “Pasture in Bloom” painted by Van Gogh."
+  ]
+}

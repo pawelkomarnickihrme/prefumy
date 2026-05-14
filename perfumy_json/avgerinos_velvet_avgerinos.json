@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Velvet Avgerinos",
+  "brand": "Avgerinos",
+  "description": "Velvet by Avgerinos is a fragrance for women and men. Top notes are Mandarin Orange, Lemon Zest and Ginger; middle notes are Violet Leaf, Heliotrope and Rose; base notes are Cedar, Sandalwood and Musk. \"A carefree, youthful and sophisticated feeling, it is the fragrance of a romantic soul that has the taste of happiness. Soft as velvet, in its fresh heart it contains violet and rose combined with lemon zest and sandalwood to relax and enchant you.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63386.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Lemon Zest",
+      "Ginger"
+    ],
+    "heartNotes": [
+      "Violet Leaf",
+      "Heliotrope",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Vivamor Parfums Dubai Chocolate Perfume"
+    },
+    {
+      "name": "d'Annam Strawberry Mochi"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Versace Bright Crystal"
+    },
+    {
+      "name": "Al Haramain Perfumes Belle Rouge"
+    },
+    {
+      "name": "Loewe Loewe 7 Cobalt"
+    },
+    {
+      "name": "Al-Rehab French Coffee"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Extreme 2025"
+    },
+    {
+      "name": "Al Haramain Perfumes Belle"
+    },
+    {
+      "name": "Squishmallows Pink Possibilities"
+    },
+    {
+      "name": "By Kilian Apple Brandy on the Rocks"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 50.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Ichnusa I Matti",
+  "brand": "I Matti",
+  "description": "Ichnusa by I Matti is a fragrance for women and men. Top notes are Grapefruit, Artemisia, Caraway, Orange and Lemon; middle notes are Lily of the Valley, Aldehydes and Cassis; base notes are White Musk and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93560.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Artemisia",
+      "Caraway",
+      "Orange",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Aldehydes",
+      "Cassis"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Miguel Matos Electric Dreams"
+    },
+    {
+      "name": "Prada Luna Rossa Black"
+    },
+    {
+      "name": "Initio Parfums Prives Musk Therapy"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Lush Time of the Season"
+    },
+    {
+      "name": "Parfums de Marly Cassili"
+    },
+    {
+      "name": "Theodoros Kalotinis Coffee Addict"
+    },
+    {
+      "name": "Xerjoff P.33"
+    },
+    {
+      "name": "Issey Miyake Le Sel D'Issey Eau de Parfum"
+    },
+    {
+      "name": "Riiffs Perfumes Golden Elixir"
+    },
+    {
+      "name": "Creed Original Vetiver"
+    },
+    {
+      "name": "Demeter Fragrance Chocolate Covered Cherries"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

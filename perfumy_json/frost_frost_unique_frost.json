@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Frost Unique Frost",
+  "brand": "Frost",
+  "description": "Frost Unique by Frost is a Floral Fruity fragrance for women. Frost Unique was launched in 2018. Top notes are Peach and Bergamot; middle notes are Lily-of-the-Valley, Gardenia and Jasmine; base notes are Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64324.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Gardenia",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lancôme La Vie Est Belle Vanille Nude"
+    },
+    {
+      "name": "Guerlain Mon Guerlain Eau de Parfum Intense"
+    },
+    {
+      "name": "Etat Libre d'Orange The Ghost In The Shell"
+    },
+    {
+      "name": "Narciso Rodriguez Pure Musc For Her"
+    },
+    {
+      "name": "Parfums de Marly Delina"
+    },
+    {
+      "name": "Obvious Une Pistache"
+    },
+    {
+      "name": "Maison Crivelli Safran Secret"
+    },
+    {
+      "name": "Maison Martin Margiela When the Rain Stops"
+    },
+    {
+      "name": "Armaf Queen"
+    },
+    {
+      "name": "Louis Vuitton Les Sables Roses"
+    },
+    {
+      "name": "Hugo Boss Boss in Motion"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,152 @@
+{
+  "perfumeName": "Oro Dr. Taffi",
+  "brand": "Dr. Taffi",
+  "description": "Oro by Dr. Taffi is a Floral fragrance for women and men. Top notes are Bergamot and Green Notes; middle notes are Lily-of-the-Valley, Rose, Jasmine and Hyacinth; base notes are Violet and White Musk. \"Flowery and sensual. Bolgheri roses and moss, hyacinth, lily of the valley and violet. It is the sweet and courteous soul of a Tuscan smile.\" -Brand Website.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56541.jpg",
+  "rating": 4.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Rose",
+      "Jasmine",
+      "Hyacinth"
+    ],
+    "baseNotes": [
+      "Violet",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "North Stag Neuf IX77"
+    },
+    {
+      "name": "Jusbox London Hall"
+    },
+    {
+      "name": "Swiss Arabian Rose and Patchouli"
+    },
+    {
+      "name": "Room 1015 Love-O-Matic"
+    },
+    {
+      "name": "Massimo Dutti Black Evening"
+    },
+    {
+      "name": "Lush Salty"
+    },
+    {
+      "name": "Reef Perfumes REEF 36"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Divine Spirituelle"
+    },
+    {
+      "name": "Ariana Grande R.E.M. Cherry Eclipse"
+    },
+    {
+      "name": "Grandeur Iconic Nuit Pour Homme"
+    },
+    {
+      "name": "Goldfield & Banks Australia Mystic Bliss"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eau de Citron Noir",
+      "brand": "Hermès"
+    },
+    {
+      "name": "H24",
+      "brand": "Hermès"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Born in Roma The Gold Uomo",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Chanel N05 Eau Premiere",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chanel No 5 Eau Premiere 2015",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Souvenir Floral Bouquet",
+      "brand": "Afnan"
+    },
+    {
+      "name": "J adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Intrigue",
+      "brand": "Carven"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Dancing Queen",
+      "brand": "Haute Fragrance Company HFC"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 75.0,
+    "summer": 100.0,
+    "fall": 75.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

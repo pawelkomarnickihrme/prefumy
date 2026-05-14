@@ -1,0 +1,278 @@
+{
+  "perfumeName": "Lomani Code Lomani",
+  "brand": "Lomani",
+  "description": "Lomani Code by Lomani is a Aromatic Fougere fragrance for men. Top notes are Orange Blossom, Grapefruit and Bergamot; middle notes are Plum, Lavender, Geranium and Nutmeg; base notes are Tonka Bean, Teak Wood, Amber, Agarwood (Oud) and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20012.jpg",
+  "rating": 3.98,
+  "ratingCount": 48,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Grapefruit",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Plum",
+      "Lavender",
+      "Geranium",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Teak Wood",
+      "Amber",
+      "Agarwood (Oud)",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Risala Elite Haris Al-Bahar"
+    },
+    {
+      "name": "Victoria's Secret Cherry Milkshake"
+    },
+    {
+      "name": "Adidas Born Original for Her"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir Absolu"
+    },
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    },
+    {
+      "name": "Nishane Meant To Be Seen"
+    },
+    {
+      "name": "Lanvin Oxygene"
+    },
+    {
+      "name": "La Fede Celeste Toffee"
+    },
+    {
+      "name": "Bentley Bentley For Men Absolute"
+    },
+    {
+      "name": "Marc Jacobs Decadence"
+    },
+    {
+      "name": "432 Wild Botanic Perfumes Canelo Negro"
+    },
+    {
+      "name": "Claudio Zucca Parfums Cereal Break"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Joop! Homme",
+      "brand": "Joop!"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "1 Million Privé",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Nautica Voyage",
+      "brand": "Nautica"
+    },
+    {
+      "name": "CK One Shock For Him",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Pi",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "The One for Men",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Animale Animale for Men",
+      "brand": "Animale"
+    },
+    {
+      "name": "Rochas Man",
+      "brand": "Rochas"
+    },
+    {
+      "name": "London for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "F by Ferragamo Black",
+      "brand": "Salvatore Ferragamo"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Silver Scent",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Legend",
+      "brand": "Emper"
+    },
+    {
+      "name": "Billion Dollar Collection",
+      "brand": "Paris Elysees"
+    },
+    {
+      "name": "Alcazar",
+      "brand": "Ted Lapidus"
+    },
+    {
+      "name": "Armani Code",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Thallium",
+      "brand": "Yves de Sistelle"
+    },
+    {
+      "name": "Decadence",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Cuba Orange",
+      "brand": "Cuba Paris"
+    },
+    {
+      "name": "XS",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Escada Magnetism for Men",
+      "brand": "Escada"
+    },
+    {
+      "name": "Dark Purple",
+      "brand": "Montale"
+    },
+    {
+      "name": "Violet Blossom",
+      "brand": "Zara"
+    },
+    {
+      "name": "Himalaya",
+      "brand": "Creed"
+    },
+    {
+      "name": "Armani Code Sport",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Silver Scent Intense",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 6,
+    "moderate": 15,
+    "longLasting": 17,
+    "eternal": 8,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 7,
+    "male": 12,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 7,
+    "excellentQuality": 14,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 92.0,
+    "spring": 76.0,
+    "summer": 56.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 88.0,
+    "night": 92.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 22,
+    "strong": 22,
+    "enormous": 9,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "What a delightful smell. I was thinking this does not smell like grapes and 20 min later, there it is. Very refreshing.",
+    "Smells like grape soda with an undertone of green tea . N my particular bottle last til the next day on close and fills up rooms super surprised n impressed. Tjmaxx gahh damn",
+    "Smells like 🍇 juice and great for lasting",
+    "Try it in the winter and you will see how impressive it actually is",
+    "very good perfume I like it",
+    "this to me smells like Jacques bogart silver scent(if you've smelled that before). grape juice/grape drink vibe",
+    "I smell...Welch's grape juice(whaaaaa)? Did I just spray welch's on myself? It's super weak...Whoever said this was beast mode. I need to kick you! It's $12 bucks...Super cheap/You get what you pay for. It smells like I spilled grape juice on myself, and was like...f-it and let it dry. Now I'm being stalked by bees...Not cool man! Got me dodging bees, like NEO from the Matrix. Last, about two hours, sillage is afoot. I'll update this in a week. But I don't like being stalked by bees! Being stung once as a kid was good enough. Will not buy this again for myself or anyone else. I used seven sprays...both wrist, behind my ears, back & front of my neck and chest. I could've gone H.A.M! with this fragrance and still not piss anyone off. I Mixed it with Armaf Aura and....not bad. Smells like Welch's grape juice mix with Invictus Aqua. And I like it, i like it allot. I'm nicknaming this Lomani Code: Kool-Aid(Grape flavor, Sugary scent)JK! SKU Number: 3610400000066 Batch Number: 3224 (Production Date: Unknown) Age: 21+ Scent: 7/10 (Great) Value: 7/10 (Only cost $12.00 for a 100 ML) Sillage: 6/10 (Arm's length) Longevity: 5/10 (About two hours) Creativity: 7/10 (Smells like Welch's grape juice) Projection: 5/10 (30 minutes tops on me) Versatility: 10/10 (Anytime & anywhere) Compliments: 5/10 (It make people turn their heads..)",
+    "My first Lomani Parfum house parfum's;1987's Lomani Pour Homme.Good citrus old school fragrane. Lomani Code, second my Lomani.Box similar Remy Latour Cigar series.Parour Group included all. Firstly,this parfum cheap and performance/price:Very Good. Orange Blossom and Plum combination very good Teak Wood finished fragrance and very softenly. 3 spray needed,for longivety 6 hours ,sillage 2 hours. As a result,absolutely above the price,good performance,15-30 age good choice casual wearLomani Code for Nikos Sculpture similar but this so soften and not intense.Every time every where use so boring.",
+    "It's been compared to Creed Himalaya by Babbs",
+    "If you like grape, get this one. 80% grape and 20% white musk. Very potent and long lasting. Teen to early 20's powerhouse full $20 beast mode activate.",
+    "Grape Drink cologne. Seriously though, if you like Escada Magnetism you should give this a try. They aren't exactly alike but they both have a prominent grape note. Actually, I think the plum and neroli give off a grape vibe. The quality, projection, and longevity are quite good, especially given its drug store pricing. Lomani is the without a doubt the best bargain house in the fragrance community.",
+    "Lomani Code smells quite similar to Silver Scent, if you like grape's smell you will certainly like Lomani Code. It lasts for about 8 hours and have a monster sillage at first 4 hours. 8/10",
+    "Lomani Code smells quite similar to Silver Scent, if you like grape's smell you will certainly like Lomani Code. It lasts for about 8 hours and have a monster sillage at first 4 hours. 8/10",
+    "Grape Drink cologne. Seriously though, if you like Escada Magnetism you should give this a try. They aren't exactly alike but they both have a prominent grape note. Actually, I think the plum and neroli give off a grape vibe. The quality, projection, and longevity are quite good, especially given its drug store pricing. Lomani is the without a doubt the best bargain house in the fragrance community.",
+    "I smell...Welch's grape juice(whaaaaa)? Did I just spray welch's on myself? It's super weak...Whoever said this was beast mode. I need to kick you! It's $12 bucks...Super cheap/You get what you pay for. It smells like I spilled grape juice on myself, and was like...f-it and let it dry. Now I'm being stalked by bees...Not cool man! Got me dodging bees, like NEO from the Matrix. Last, about two hours, sillage is afoot. I'll update this in a week. But I don't like being stalked by bees! Being stung once as a kid was good enough. Will not buy this again for myself or anyone else. I used seven sprays...both wrist, behind my ears, back & front of my neck and chest. I could've gone H.A.M! with this fragrance and still not piss anyone off. I Mixed it with Armaf Aura and....not bad. Smells like Welch's grape juice mix with Invictus Aqua. And I like it, i like it allot. I'm nicknaming this Lomani Code: Kool-Aid(Grape flavor, Sugary scent)JK! SKU Number: 3610400000066 Batch Number: 3224 (Production Date: Unknown) Age: 21+ Scent: 7/10 (Great) Value: 7/10 (Only cost $12.00 for a 100 ML) Sillage: 6/10 (Arm's length) Longevity: 5/10 (About two hours) Creativity: 7/10 (Smells like Welch's grape juice) Projection: 5/10 (30 minutes tops on me) Versatility: 10/10 (Anytime & anywhere) Compliments: 5/10 (It make people turn their heads..)",
+    "this to me smells like Jacques bogart silver scent(if you've smelled that before). grape juice/grape drink vibe",
+    "Try it in the winter and you will see how impressive it actually is"
+  ]
+}

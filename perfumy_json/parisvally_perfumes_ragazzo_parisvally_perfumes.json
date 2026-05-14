@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Ra'Gazzo Parisvally Perfumes",
+  "brand": "Parisvally Perfumes",
+  "description": "Ra'Gazzo by Parisvally Perfumes is a Citrus Aromatic fragrance for men. Top notes are Cypress, Bergamot, Tangerine and Grapefruit; middle notes are Patchouli, Jasmine and Sandalwood; base notes are Oakmoss, Musk, Tonka Bean and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.41770.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Cypress",
+      "Bergamot",
+      "Tangerine",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Jasmine",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Musk",
+      "Tonka Bean",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Memo Paris African Leather"
+    },
+    {
+      "name": "Gisada Ambassador Men"
+    },
+    {
+      "name": "Arquiste Vacation"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Contradictions in ILK Libertine"
+    },
+    {
+      "name": "Etro Palais Jamais"
+    },
+    {
+      "name": "Maison Crivelli Safran Secret"
+    },
+    {
+      "name": "Armaf Club de Nuit Bling"
+    },
+    {
+      "name": "Bentley Bentley For Men Absolute"
+    },
+    {
+      "name": "Kleio Sema"
+    },
+    {
+      "name": "Guerlain Cuir Béluga"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

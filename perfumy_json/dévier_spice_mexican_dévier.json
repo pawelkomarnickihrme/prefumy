@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Spice Mexican Dévier",
+  "brand": "Dévier",
+  "description": "Spice Mexican by Dévier is a Citrus Aromatic fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96407.jpg",
+  "rating": 4.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Vilhelm Parfumerie Mango Skin"
+    },
+    {
+      "name": "Afnan 9 PM Rebel"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Swiss Arabian Bakhoor Al Arais"
+    },
+    {
+      "name": "Elizabeth and James Nirvana Black"
+    },
+    {
+      "name": "Strangers Parfumerie Oliver"
+    },
+    {
+      "name": "Clive Christian Cosmos Flower"
+    },
+    {
+      "name": "Geoffrey Beene Grey Flannel"
+    },
+    {
+      "name": "Prada Luna Rossa Black"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Armaf Blue Sky"
+    },
+    {
+      "name": "Memo Paris Sintra"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Arabians Tonka",
+      "brand": "Montale"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bergamote 22",
+      "brand": "Le Labo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

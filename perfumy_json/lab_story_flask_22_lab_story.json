@@ -1,0 +1,172 @@
+{
+  "perfumeName": "Flask 22 Lab Story",
+  "brand": "Lab Story",
+  "description": "Flask 22 by Lab Story is a fragrance for women and men. Flask 22 was launched in 2023. Top notes are Blood Orange and Ginger; middle notes are Tuberose, Jasmine and Pepper; base notes are Sandalwood, Patchouli and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88912.jpg",
+  "rating": 4.2,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Blood Orange",
+      "Ginger"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Jasmine",
+      "Pepper"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Moth and Rabbit Perfumes Melancholia"
+    },
+    {
+      "name": "Oakcha Night Whispers"
+    },
+    {
+      "name": "Elyon Dubai Aria"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods Elixir"
+    },
+    {
+      "name": "Dior New Look 2024"
+    },
+    {
+      "name": "Nishane Hundred Silent Ways"
+    },
+    {
+      "name": "Essential Parfums The Musc"
+    },
+    {
+      "name": "Goldfield & Banks Australia Tales of Amber"
+    },
+    {
+      "name": "D’ORSAY Tonka Hysteria"
+    },
+    {
+      "name": "Ex Nihilo The Irreverents"
+    },
+    {
+      "name": "Moth and Rabbit Perfumes The Lobster"
+    },
+    {
+      "name": "Molton Brown Wild Mint & Lavandin"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Flask 02",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 06",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 24",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 23",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 03",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 04",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 20",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 25",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 33",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 08",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "L Interdit Eau de Parfum Rouge",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "L Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "So Scandal",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Camelia K",
+      "brand": "Ella K Parfums"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 6,
+    "eternal": 3,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 40.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 40.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 6,
+    "enormous": 3,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

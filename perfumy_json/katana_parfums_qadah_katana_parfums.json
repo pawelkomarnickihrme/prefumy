@@ -1,0 +1,211 @@
+{
+  "perfumeName": "Qadah Katana Parfums",
+  "brand": "Katana Parfums",
+  "description": "Qadah by Katana Parfums is a fragrance for women and men. Qadah was launched in 2023. Top notes are Rose, Mandarin Orange, Bergamot and Powdery Notes; middle notes are Jasmine, Balsamic Notes, Myrrh and Frankincense; base notes are Leather, Oud, Tobacco, Sandalwood and Patchouli. Notes: Mandarin, Bergamot, powdered roses, Balsam, Jasmine, Myrrh, Frankincense, Patchouli, Leather, Sandalwood, tobacco, Oud.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81898.jpg",
+  "rating": 3.5,
+  "ratingCount": 16,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Mandarin Orange",
+      "Bergamot",
+      "Powdery Notes"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Balsamic Notes",
+      "Myrrh",
+      "Frankincense"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Oud",
+      "Tobacco",
+      "Sandalwood",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Versace Baby Rose Jeans"
+    },
+    {
+      "name": "Jessica McClintock Jessica McClintock"
+    },
+    {
+      "name": "Sorce 2 AM in Lafayette"
+    },
+    {
+      "name": "Lattafa Perfumes Liam Blue Shine"
+    },
+    {
+      "name": "Salvatore Ferragamo Incanto Shine"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    },
+    {
+      "name": "FOMO Eclat Noir"
+    },
+    {
+      "name": "Riiffs Perfumes Momento"
+    },
+    {
+      "name": "Heretic Parfum Nosferatu"
+    },
+    {
+      "name": "Le Monde Gourmand Côte des Palmes"
+    },
+    {
+      "name": "Van Cleef & Arpels Musc de Soie"
+    },
+    {
+      "name": "Dior Dior Homme Parfum 2025"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Hayal",
+      "brand": "Katana Parfums"
+    },
+    {
+      "name": "Luna Roja",
+      "brand": "Fueguia 1833"
+    },
+    {
+      "name": "Russian Oud II",
+      "brand": "Areej Le Doré"
+    },
+    {
+      "name": "Ardent",
+      "brand": "Boadicea the Victorious"
+    },
+    {
+      "name": "Loup",
+      "brand": "Prin"
+    },
+    {
+      "name": "Musk Khabib",
+      "brand": "Bortnikoff"
+    },
+    {
+      "name": "Tobacolor",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Xocoatl",
+      "brand": "Fueguia 1833"
+    },
+    {
+      "name": "The Lover's Tale",
+      "brand": "Francesca Bianchi"
+    },
+    {
+      "name": "Torc Oud",
+      "brand": "Boadicea the Victorious"
+    },
+    {
+      "name": "Salome",
+      "brand": "Papillon Artisan Perfumes"
+    },
+    {
+      "name": "Opus XIV – Royal Tobacco",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Tobacco Sapphire",
+      "brand": "Boadicea the Victorious"
+    },
+    {
+      "name": "Opus XII – Rose Incense",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Pearl Moon",
+      "brand": "Boadicea the Victorious"
+    },
+    {
+      "name": "Rosendo Mateu Nº 5 Floral, Amber, Sensual Musk",
+      "brand": "Rosendo Mateu Olfactive Expressions"
+    },
+    {
+      "name": "Richwood",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Tabaco Cubano",
+      "brand": "Oud Factory"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "A Rose by Many Names",
+      "brand": "Aromas de Salazar"
+    },
+    {
+      "name": "Tuscan Leather",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Vici Leather",
+      "brand": "Electimuss"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 6,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 6,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 2,
+    "fair": 4,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 55.5556,
+    "summer": 44.4444,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 55.5556,
+    "night": 77.7778,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 5,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Qadah is a leather forward fragrance so if you don’t like leather this may not be for you. The leather in here is soft and smooth kind, the kind that can easily be worn by a woman. It has certain sourness to it coming from bergamot that stays throughout the entire life of the fragrance. Excellent longevity on clothes, strong sillage for the first few hours. Not a safe blind buy, however a must try for the lovers of leather fragrances."
+  ]
+}

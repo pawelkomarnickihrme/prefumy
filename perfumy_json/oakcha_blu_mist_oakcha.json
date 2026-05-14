@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Blu Mist Oakcha",
+  "brand": "Oakcha",
+  "description": "Blu Mist by Oakcha is a fragrance for women and men. Top notes are Pink Pepper, Bergamot and Davana; middle notes are Amber, Rosemary and Agarwood; base notes are Leather, Vetiver and Musk. Blu Mist by Oakcha is a bold and lasting unisex fragrance. It features top notes of bergamot, davana, and pink pepper, with a heart of agarwood, amber, and rosemary. The base combines leather, musk, and vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92970.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Bergamot",
+      "Davana"
+    ],
+    "heartNotes": [
+      "Amber",
+      "Rosemary",
+      "Agarwood"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Vetiver",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ermenegildo Zegna Florentine Iris"
+    },
+    {
+      "name": "Versace Eros Najim"
+    },
+    {
+      "name": "Montblanc Starwalker Extreme"
+    },
+    {
+      "name": "Escada Escada pour Homme"
+    },
+    {
+      "name": "Maison Alhambra Sugar Me Dulce de Leche"
+    },
+    {
+      "name": "CoSTUME NATIONAL Free d'Homme"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba"
+    },
+    {
+      "name": "Yves Saint Laurent L'Homme"
+    },
+    {
+      "name": "Yves Saint Laurent La Nuit de l'Homme"
+    },
+    {
+      "name": "Vilhelm Parfumerie Dear Polly"
+    },
+    {
+      "name": "Ellis Brooklyn Vanilla Sin"
+    },
+    {
+      "name": "Maison Alhambra Delilah"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Imperial Valley",
+      "brand": "Gissah"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

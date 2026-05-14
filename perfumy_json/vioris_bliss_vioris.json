@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Bliss Vioris",
+  "brand": "Vioris",
+  "description": "Bliss by Vioris is a Floral Fruity fragrance for women. Top notes are Raspberry, Bergamot, Orange, Peach and Apple; middle notes are Lily of the Valley, Geranium, Jasmine, Violet and Iris; base notes are White Musk, Patchouli, Vanilla and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99578.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Bergamot",
+      "Orange",
+      "Peach",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Geranium",
+      "Jasmine",
+      "Violet",
+      "Iris"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Patchouli",
+      "Vanilla",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "Benefit My place or yours Gina"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Montale Infinity"
+    },
+    {
+      "name": "Lush Shade"
+    },
+    {
+      "name": "Barbie Barbie Sirena"
+    },
+    {
+      "name": "ZARKOPERFUME MOLéCULE 234.38"
+    },
+    {
+      "name": "Yves Rocher Pur Desir de Rose"
+    },
+    {
+      "name": "Room 1015 Wavechild"
+    },
+    {
+      "name": "Yves Rocher Pivoine"
+    },
+    {
+      "name": "Patek Maison Luminous Ghost"
+    },
+    {
+      "name": "Essential Parfums The Musc"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Paradise",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Lady Like",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Female",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Celebrate Woman",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Ayurveda",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "White Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Pret a Porter",
+      "brand": "Coty"
+    },
+    {
+      "name": "Floral Mix",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Comme une Evidence",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "My Vioris 13",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Proud",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Remember When",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Shine",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Japanese Rituals",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "The Dreamer",
+      "brand": "Versace"
+    },
+    {
+      "name": "Today Tomorrow Always This Love",
+      "brand": "Avon"
+    },
+    {
+      "name": "Wink",
+      "brand": "Avon"
+    },
+    {
+      "name": "New Wave",
+      "brand": "Vioris"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

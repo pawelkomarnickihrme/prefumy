@@ -1,0 +1,218 @@
+{
+  "perfumeName": "Mega Man Flavia",
+  "brand": "Flavia",
+  "description": "Mega Man by Flavia is a fragrance for men. Top notes are Orange Blossom, Bergamot, Cardamom and Lemon; middle notes are Coriander, Lavender, Geranium, Rosemary and Nutmeg; base notes are Vetiver, Litchi and Tonka.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.85211.jpg",
+  "rating": 4.5,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Bergamot",
+      "Cardamom",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Coriander",
+      "Lavender",
+      "Geranium",
+      "Rosemary",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Litchi",
+      "Tonka"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Mancera Xplicit Vanilla"
+    },
+    {
+      "name": "Jinkoh Store Ambre Noir"
+    },
+    {
+      "name": "Kenzo Cèdre Secret"
+    },
+    {
+      "name": "Xerjoff P.33 Blank Page Edition"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Forte Bosca Vanilla"
+    },
+    {
+      "name": "PARIS CORNER Marshmallow Blush"
+    },
+    {
+      "name": "Memo Paris Flam"
+    },
+    {
+      "name": "Chanel Bleu de Chanel"
+    },
+    {
+      "name": "Armaf Odyssey Revolution"
+    },
+    {
+      "name": "Gissah La Luna"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Shuhrah Pour Homme",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Nuit d’Issey Parfum",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Cool Water Intense",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Raghba",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Silver Shade",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Shaghaf Oud",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Jimmy Choo Man Ice",
+      "brand": "Jimmy Choo"
+    },
+    {
+      "name": "Uomo Salvatore Ferragamo",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "Roberto Cavalli Uomo",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Malik Al Tayoor Concentrated",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Silver Scent",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "White Musk",
+      "brand": "Jovan"
+    },
+    {
+      "name": "Odyssey Mega Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Liam",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "360° Red for Men",
+      "brand": "Perry Ellis"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Jaipur Homme",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Shiyaaka Blue",
+      "brand": "Khadlaj Perfumes"
+    },
+    {
+      "name": "Qaed Al Fursan",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Silver Scent",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "24",
+      "brand": "24"
+    },
+    {
+      "name": "Mystique Homme",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Karagoz",
+      "brand": "Nishane"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 4,
+    "eternal": 3,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 6,
+    "moreMale": 3,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 6,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 42.8571,
+    "spring": 71.4286,
+    "summer": 85.7143,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 71.4286,
+    "night": 28.5714,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 4,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Fresh addictive sweet grape-type scent, masculine leaning, very close to Silver Scent intense."
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Elemì Helan",
+  "brand": "Helan",
+  "description": "Elemì by Helan is a fragrance for men. Top notes are Grapefruit blossom, Grapefruit Leaf and Calabrian bergamot; middle notes are elemi, Mint, Clary Sage, Geranium, Vetiver, Violet Leaves, Cedar and Sandalwood; base notes are Amber, Woody Notes and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71492.jpg",
+  "rating": 4.38,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Grapefruit blossom",
+      "Grapefruit Leaf",
+      "Calabrian bergamot"
+    ],
+    "heartNotes": [
+      "elemi",
+      "Mint",
+      "Clary Sage",
+      "Geranium",
+      "Vetiver",
+      "Violet Leaves",
+      "Cedar",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Woody Notes",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Armaf Club de Nuit Sillage"
+    },
+    {
+      "name": "By Kilian Old Fashioned"
+    },
+    {
+      "name": "Trussardi My Name"
+    },
+    {
+      "name": "Eudora Club 6"
+    },
+    {
+      "name": "Ard Al Zaafaran Liwan"
+    },
+    {
+      "name": "Nishane Suede et Safran"
+    },
+    {
+      "name": "Initio Parfums Prives Narcotic Delight"
+    },
+    {
+      "name": "Nishane EGE / ΑΙΓΑΙΟ"
+    },
+    {
+      "name": "Chanel Comète"
+    },
+    {
+      "name": "Vilhelm Parfumerie Mango Skin"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man Parfum"
+    },
+    {
+      "name": "Rituals L'Eclat"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Pepe Fondente",
+      "brand": "Nature's"
+    },
+    {
+      "name": "Neroli Portofino",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Acqua di Parma Colonia",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Neroli Pesca",
+      "brand": "Nature's"
+    },
+    {
+      "name": "Bianco Latte",
+      "brand": "Giardini Di Toscana"
+    },
+    {
+      "name": "Chanel No 5 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Ristretto Intense Café",
+      "brand": "Montale"
+    },
+    {
+      "name": "Boccioli",
+      "brand": "Nature's"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Girasole",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Notte a Tangeri",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Cedro di Calabria (Calabrian Citron)",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Apple Brandy on the Rocks",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Aqua Allegoria Orange Soleia",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Fior di Salina",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Gucci Bloom",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Emozione Blu",
+      "brand": "Helan"
+    },
+    {
+      "name": "Papavero Soave",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "3 Rosa",
+      "brand": "L'Erbolario"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Torino21",
+      "brand": "Xerjoff"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 5,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 4,
+    "male": 3,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 88.8889,
+    "fall": 11.1111,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 77.7778,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "With a name like Elemi I expected something deeper and warm but all I get is a weak laundry powder. Maybe good for relaxing or bed but I wouldn’t use it outdoors. Like something from the CLEAN range."
+  ]
+}

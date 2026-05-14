@@ -1,0 +1,232 @@
+{
+  "perfumeName": "Black Miraculum",
+  "brand": "Miraculum",
+  "description": "Black by Miraculum is a Aromatic Spicy fragrance for men. Top notes are Lavender, Mint and Bergamot; middle notes are Cinnamon, Orange Blossom and Cumin; base notes are Tonka Bean, Vanilla and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22339.jpg",
+  "rating": 3.93,
+  "ratingCount": 27,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Mint",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Orange Blossom",
+      "Cumin"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vanilla",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ibraheem AlQurashi French Tobacco"
+    },
+    {
+      "name": "Giorgio Beverly Hills Giorgio"
+    },
+    {
+      "name": "Room 1015 Love-O-Matic"
+    },
+    {
+      "name": "Chloé Chloé L'Eau de Parfum Intense (2024)"
+    },
+    {
+      "name": "Portals Parfums Cry Baby"
+    },
+    {
+      "name": "Davidoff Cool Water Intense"
+    },
+    {
+      "name": "Diptyque Philosykos Eau de Toilette"
+    },
+    {
+      "name": "Maison Millais Funny Little Things Whispered at Very Important Dinner Parties"
+    },
+    {
+      "name": "Parfums de Marly Valero"
+    },
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    },
+    {
+      "name": "Malin+Goetz Cannabis Eau de Parfum"
+    },
+    {
+      "name": "Bujairami Mafia Boss"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Chopin",
+      "brand": "Miraculum"
+    },
+    {
+      "name": "Zino Davidoff",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Malizia Uomo Vetyver",
+      "brand": "Malizia"
+    },
+    {
+      "name": "Aspen For Men",
+      "brand": "Coty"
+    },
+    {
+      "name": "Adidas Active Bodies",
+      "brand": "Adidas"
+    },
+    {
+      "name": "Blue Jeans",
+      "brand": "Versace"
+    },
+    {
+      "name": "Gucci Pour Homme II",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Kobako",
+      "brand": "Bourjois"
+    },
+    {
+      "name": "Red",
+      "brand": "Miraculum"
+    },
+    {
+      "name": "1881 Men",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "Pani Walewska",
+      "brand": "Miraculum"
+    },
+    {
+      "name": "Bvlgari Man In Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Egoiste",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Joop! Homme",
+      "brand": "Joop!"
+    },
+    {
+      "name": "Encre Noire A L'Extreme",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Gucci pour Homme (2003)",
+      "brand": "Gucci"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Bogart CityTower",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "3600 Black for Men",
+      "brand": "Perry Ellis"
+    },
+    {
+      "name": "Whisky",
+      "brand": "Evaflor"
+    },
+    {
+      "name": "Fujiyama Gentleman",
+      "brand": "Succes de Paris"
+    },
+    {
+      "name": "Zippo PopZone For Him",
+      "brand": "Zippo Fragrances"
+    },
+    {
+      "name": "Balmain Homme",
+      "brand": "Pierre Balmain"
+    },
+    {
+      "name": "Lavande Vetiver",
+      "brand": "Jeanne en Provence"
+    },
+    {
+      "name": "Joop Homme",
+      "brand": "Joop"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 5,
+    "moderate": 11,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 5,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 31.25,
+    "summer": 18.75,
+    "fall": 81.25,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 62.5,
+    "night": 68.75,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 12,
+    "strong": 7,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Mint! Aromatic. Projects well. Shampoo-sports scent. Too cloying for heat. Teen scent. Nice enough.",
+    "light fresh seductive aroma. especial good for summer time..."
+  ]
+}

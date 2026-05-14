@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Mellow Musk Coty",
+  "brand": "Coty",
+  "description": "Mellow Musk by Coty is a Floral Fruity Gourmand fragrance for women. Mellow Musk was launched in 1993.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67202.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "d'Annam White Rice"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Parfum"
+    },
+    {
+      "name": "Tom Ford Oud Voyager"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Byredo De Los Santos"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Zadig & Voltaire This is Him"
+    },
+    {
+      "name": "Arquiste Nocturnality"
+    },
+    {
+      "name": "Roja Dove Amber Aoud"
+    },
+    {
+      "name": "Aromatix X French Avenue Magnetiq"
+    },
+    {
+      "name": "Givenchy Ysatis"
+    },
+    {
+      "name": "Essential Parfums Velvet Iris"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Lovely",
+      "brand": "Sarah Jessica Parker"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

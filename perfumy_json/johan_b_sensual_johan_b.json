@@ -1,0 +1,251 @@
+{
+  "perfumeName": "Sensual Johan B",
+  "brand": "Johan B",
+  "description": "Sensual by Johan B is a Floral Fruity fragrance for women. Top notes are Bergamot, Tangerine, Black Currant, Nectarine and Apple; middle notes are Gardenia, Magnolia, Jasmine, Freesia and Lily-of-the-Valley; base notes are Patchouli, Musk, Sandalwood, Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22085.jpg",
+  "rating": 4.36,
+  "ratingCount": 64,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Tangerine",
+      "Black Currant",
+      "Nectarine",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Gardenia",
+      "Magnolia",
+      "Jasmine",
+      "Freesia",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Musk",
+      "Sandalwood",
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rasasi La Yuqawam Jasmine Wisp"
+    },
+    {
+      "name": "Régime des Fleurs Rock River Melody"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Xerjoff Richwood"
+    },
+    {
+      "name": "Tom Ford Soleil Blanc"
+    },
+    {
+      "name": "Parfums de Marly Althaïr"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Infinite"
+    },
+    {
+      "name": "VÛRV Royce Black"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Salvador Dali Dali Parfum de Toilette"
+    },
+    {
+      "name": "Fragrance World Barakkat Satin Oud"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Body",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "My Way",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Trésor Midnight Rose",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Roberto Cavalli Eau de Parfum",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Jimmy Choo",
+      "brand": "Jimmy Choo"
+    },
+    {
+      "name": "Kenzo Amour",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Still",
+      "brand": "Jennifer Lopez"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Sabaya",
+      "brand": "Al Rehab"
+    },
+    {
+      "name": "Innocence",
+      "brand": "Johan B"
+    },
+    {
+      "name": "Avon Sensuelle",
+      "brand": "Avon"
+    },
+    {
+      "name": "Sensual Instinct",
+      "brand": "Montale"
+    },
+    {
+      "name": "Elisheva",
+      "brand": "Emozioni Fragrances"
+    },
+    {
+      "name": "Coral Ruby",
+      "brand": "Coral Perfumes"
+    },
+    {
+      "name": "Sense",
+      "brand": "Laverne"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Eau Florale",
+      "brand": "Christian Lacroix"
+    },
+    {
+      "name": "Tres Jour",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Cara Mia Solo Tu",
+      "brand": "Etienne Aigner"
+    },
+    {
+      "name": "Venice",
+      "brand": "Al Jazeera Perfumes"
+    },
+    {
+      "name": "Lovely Sheer",
+      "brand": "Sarah Jessica Parker"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 4,
+    "moderate": 20,
+    "longLasting": 10,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 16,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 6,
+    "excellentQuality": 5,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 29.1667,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 29.1667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 83.3333,
+    "night": 41.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 25,
+    "strong": 10,
+    "enormous": 6,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

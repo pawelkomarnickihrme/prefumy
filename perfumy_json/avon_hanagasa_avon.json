@@ -1,0 +1,215 @@
+{
+  "perfumeName": "Hanagasa Avon",
+  "brand": "Avon",
+  "description": "Hanagasa by Avon is a Floral fragrance for women. Hanagasa was launched in 1970. Top note is Sunflower; middle note is Floral Notes; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56339.jpg",
+  "rating": 4.0,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Sunflower"
+    ],
+    "heartNotes": [
+      "Floral Notes"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Armaf Legesi Homme"
+    },
+    {
+      "name": "Mugler Angel"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Creed Viking"
+    },
+    {
+      "name": "Giorgio Armani Stronger With You Sandalwood"
+    },
+    {
+      "name": "Dark Tales Aurora Borealis"
+    },
+    {
+      "name": "Affinessence Santal Basmati"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Commodity Book +"
+    },
+    {
+      "name": "Khadlaj Perfumes Karus Blu Spice"
+    },
+    {
+      "name": "Astrophil & Stella Paris Chéri"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ysatis",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Chantilly",
+      "brand": "Houbigant"
+    },
+    {
+      "name": "Joy",
+      "brand": "Jean Patou"
+    },
+    {
+      "name": "Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Charisma",
+      "brand": "Avon"
+    },
+    {
+      "name": "Bird of Paradise",
+      "brand": "Avon"
+    },
+    {
+      "name": "Emeraude",
+      "brand": "Coty"
+    },
+    {
+      "name": "Ambush original",
+      "brand": "Dana"
+    },
+    {
+      "name": "Giorgio",
+      "brand": "Giorgio Beverly Hills"
+    },
+    {
+      "name": "Mitsouko Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "L'Air du Temps",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Paloma Picasso",
+      "brand": "Paloma Picasso"
+    },
+    {
+      "name": "Jontue",
+      "brand": "Revlon"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Tabu",
+      "brand": "Dana"
+    },
+    {
+      "name": "Blue Grass",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Faberge Tigress",
+      "brand": "Brut Parfums Prestige"
+    },
+    {
+      "name": "White Musk",
+      "brand": "Jovan"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Golden Autumn",
+      "brand": "Prince Matchabelli"
+    },
+    {
+      "name": "Hello Sunshine",
+      "brand": "Avon"
+    },
+    {
+      "name": "Vivara 1965",
+      "brand": "Emilio Pucci"
+    },
+    {
+      "name": "Giorgio",
+      "brand": "Giorgio Beverly Hills"
+    },
+    {
+      "name": "Jontue",
+      "brand": "Revlon"
+    },
+    {
+      "name": "Eau My Sin",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Un Jardin a Cythere",
+      "brand": "Hermes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 75.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

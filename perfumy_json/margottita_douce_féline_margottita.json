@@ -1,0 +1,197 @@
+{
+  "perfumeName": "Douce Féline Margot&Tita",
+  "brand": "Margot&Tita",
+  "description": "Douce Féline by Margot&Tita is a Oriental fragrance for women. Douce Féline was launched in 2018. Top notes are Bergamot and Ylang-Ylang; middle notes are Lavender, Sandalwood and Jasmine; base notes are Vanilla, Musk, Solar Notes and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77672.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Ylang-Ylang"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Sandalwood",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Solar Notes",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tubbees Cookies & Cream"
+    },
+    {
+      "name": "Tom Ford White Suede"
+    },
+    {
+      "name": "Mango Oud Organza"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    },
+    {
+      "name": "Parfums de Rue Mr Blue"
+    },
+    {
+      "name": "Marc-Antoine Barrois Ganymede"
+    },
+    {
+      "name": "Mango Suede Cream"
+    },
+    {
+      "name": "Tubbees Chocolate Fudge"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "Lattafa Perfumes Tharwah Gold"
+    },
+    {
+      "name": "Le Labo The Matcha 26"
+    },
+    {
+      "name": "Nishane Ani"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Jardins de Misfah",
+      "brand": "Une Nuit Nomade"
+    },
+    {
+      "name": "Avant l’Orage",
+      "brand": "Maison Matine"
+    },
+    {
+      "name": "Prada Paradoxe",
+      "brand": "Prada"
+    },
+    {
+      "name": "Mercedes Benz Club Black Eau de Toilette",
+      "brand": "Mercedes-Benz"
+    },
+    {
+      "name": "My Way Intense",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Mercedes-Benz Sign",
+      "brand": "Mercedes-Benz"
+    },
+    {
+      "name": "Monoï Des Iles",
+      "brand": "Adopt Parfums"
+    },
+    {
+      "name": "Vahiné Des Iles",
+      "brand": "Adopt Parfums"
+    },
+    {
+      "name": "Coco Lada",
+      "brand": "Adopt Parfums"
+    },
+    {
+      "name": "Alien Goddess",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Oriana",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Scandal Pour Homme",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Le Parfum d'Été Poudré",
+      "brand": "Théophile Leclerc"
+    },
+    {
+      "name": "Twilly d'Hermès Eau Ginger",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Cheirosa '40",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Anamcara",
+      "brand": "Parfums Dusita"
+    },
+    {
+      "name": "Creme Imperiale",
+      "brand": "Navitus Parfums"
+    },
+    {
+      "name": "Blanche Bête",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Spicebomb Infrared",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Angel Iced Star",
+      "brand": "Mugler"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Mon Exclusif",
+      "brand": "Guerlain"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

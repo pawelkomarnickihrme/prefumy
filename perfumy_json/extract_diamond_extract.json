@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Diamond Extract",
+  "brand": "Extract",
+  "description": "Diamond by Extract is a fragrance for women. Diamond was launched in 2022. Top notes are Sweet Orange, Bergamot and Red Berries; middle notes are Peony, Tea Tree Oil and Freesia; base notes are Musk, Vanilla and Ambroxan.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83720.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Sweet Orange",
+      "Bergamot",
+      "Red Berries"
+    ],
+    "heartNotes": [
+      "Peony",
+      "Tea Tree Oil",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vanilla",
+      "Ambroxan"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Banana Republic Tobacco & Tonka Bean"
+    },
+    {
+      "name": "Alfred Dunhill Icon"
+    },
+    {
+      "name": "Penhaligon's Eau de Audacity"
+    },
+    {
+      "name": "Fugazzi Orange Crush Extrait de Parfum"
+    },
+    {
+      "name": "Aaron Terence Hughes Hard Candy"
+    },
+    {
+      "name": "Calaj Delizia Oscura Gold"
+    },
+    {
+      "name": "Clue Perfumery Warm Bulb"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent Elixir For Him"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Beyond"
+    },
+    {
+      "name": "Zara (Leather Fever)"
+    },
+    {
+      "name": "Tocca Cleopatra"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

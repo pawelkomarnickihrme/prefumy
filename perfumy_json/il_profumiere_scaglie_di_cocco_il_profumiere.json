@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Scaglie di Cocco Il Profumiere",
+  "brand": "Il Profumiere",
+  "description": "Scaglie di Cocco by Il Profumiere is a fragrance for women and men. Scaglie di Cocco was launched in 2021. The nose behind this fragrance is Massimiliano Torti. Top notes are Coconut Milk and Fig Nectar; middle notes are Almond, Cacao and Vanilla; base notes are White Musk, Moss and Madagascar Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88371.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Coconut Milk",
+      "Fig Nectar"
+    ],
+    "heartNotes": [
+      "Almond",
+      "Cacao",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Moss",
+      "Madagascar Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Rasasi Hawas for Him"
+    },
+    {
+      "name": "BDK Parfums Vanille Leather"
+    },
+    {
+      "name": "Commodity Milk Orchid"
+    },
+    {
+      "name": "Sarah Baker Perfumes Velvet Vendetta"
+    },
+    {
+      "name": "Ulric de Varens Varens Sweet Pomme d'Amour"
+    },
+    {
+      "name": "Granado Tropicália"
+    },
+    {
+      "name": "Philosophy Fresh Cream Warm Cashmere"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    },
+    {
+      "name": "Mind Games J'adoube"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Tiger Lily"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Velvet Coco",
+      "brand": "Private Mood"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

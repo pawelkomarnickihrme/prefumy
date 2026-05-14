@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Urban Dilís Parfum",
+  "brand": "Dilís Parfum",
+  "description": "Urban by Dilís Parfum is a Oriental Woody fragrance for men. Urban was launched in 2021. Top notes are Lemon, Mandarin Orange and Sage; middle notes are Rose, Geranium and Pepper; base notes are Patchouli, Cedar, Oakmoss, Vanilla and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73325.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Mandarin Orange",
+      "Sage"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Geranium",
+      "Pepper"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Cedar",
+      "Oakmoss",
+      "Vanilla",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Spice and Wood"
+    },
+    {
+      "name": "Chanel Allure Homme Sport Superleggera"
+    },
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Lolita Lempicka Lolita Lempicka Mon Premier Parfum"
+    },
+    {
+      "name": "Montale Black Aoud"
+    },
+    {
+      "name": "Phlur Olmsted & Vaux"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Speachless"
+    },
+    {
+      "name": "Dolce&Gabbana K by Dolce & Gabbana Eau de Parfum Intense"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Man Private"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Rasasi Hawas for Him"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Adidas Deep Energy",
+      "brand": "Adidas"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

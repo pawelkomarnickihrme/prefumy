@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Axis Elegant Axis",
+  "brand": "Axis",
+  "description": "Axis Elegant by Axis is a Oriental Floral fragrance for women. Axis Elegant was launched in 2017. Top notes are Pear, Coffee and Bergamot; middle notes are Jasmine, Lily-of-the-Valley and Almond Blossom; base notes are Cedar and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46765.jpg",
+  "rating": 3.38,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Coffee",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Lily-of-the-Valley",
+      "Almond Blossom"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ex Nihilo Blue Talisman"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Arabiyat Prestige Marwa"
+    },
+    {
+      "name": "Akro Ink"
+    },
+    {
+      "name": "Penhaligon's Daphne Bouquet"
+    },
+    {
+      "name": "Ariana Grande Moonlight Body Mist"
+    },
+    {
+      "name": "Demeter Fragrance Sweet Pea"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Voyage"
+    },
+    {
+      "name": "Maison Martin Margiela Lipstick On"
+    },
+    {
+      "name": "Marc-Antoine Barrois Ganymede"
+    },
+    {
+      "name": "Penhaligon's Juniper Sling"
+    },
+    {
+      "name": "Givenchy Gentleman Society Eau de Parfum Ambrée"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 40.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

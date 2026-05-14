@@ -1,0 +1,133 @@
+{
+  "perfumeName": "CK One Collector's Bottle Calvin Klein",
+  "brand": "Calvin Klein",
+  "description": "CK One Collector's Bottle by Calvin Klein is a Citrus Aromatic fragrance for women and men. CK One Collector's Bottle was launched in 2011. CK One Collector's Bottle was created by Alberto Morillas and Harry Fremont. Top notes are Green Notes, Mandarin Orange, Papaya, Bergamot, Lemon, Pineapple and Cardamom; middle notes are Rose, Nutmeg, Jasmine, Lily, Freesia, Violet and Orris Root; base notes are Sandalwood, Amber, Musk, Cedar, Green Accord, Green Tea and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62846.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Green Notes",
+      "Mandarin Orange",
+      "Papaya",
+      "Bergamot",
+      "Lemon",
+      "Pineapple",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Nutmeg",
+      "Jasmine",
+      "Lily",
+      "Freesia",
+      "Violet",
+      "Orris Root"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Amber",
+      "Musk",
+      "Cedar",
+      "Green Accord",
+      "Green Tea",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Me Espresso"
+    },
+    {
+      "name": "Zara Energetically New York"
+    },
+    {
+      "name": "Jo Malone London Peony & Blush Suede"
+    },
+    {
+      "name": "Gucci Intense Oud"
+    },
+    {
+      "name": "Van Cleef & Arpels Bois d'Iris"
+    },
+    {
+      "name": "Jo Malone London Wood Sage & Sea Salt"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Mochiglow Grape Ramune"
+    },
+    {
+      "name": "Jo Malone London Vetiver & Golden Vanilla"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Parfums Berdoues Musc Blanc & Lin"
+    },
+    {
+      "name": "Kylie Cosmetics Sweet Éclair"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eternity Cologne For Men",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "CK One Essence Viva Love",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

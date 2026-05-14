@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Mademoiselle 3 Prudence Paris",
+  "brand": "Prudence Paris",
+  "description": "Mademoiselle 3 by Prudence Paris is a Floral Green fragrance for women. Mademoiselle 3 was launched in 2012. The nose behind this fragrance is Prudence Kilgour. Top notes are Lemon Verbena, Orange Blossom, Lemon and Bergamot; middle notes are Freesia, Lily-of-the-Valley, Rose, Honeysuckle and Apple; base note is Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16921.jpg",
+  "rating": 3.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lemon Verbena",
+      "Orange Blossom",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Freesia",
+      "Lily-of-the-Valley",
+      "Rose",
+      "Honeysuckle",
+      "Apple"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dossier Citrus Tea"
+    },
+    {
+      "name": "Hermès L’Ambre des Merveilles"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Tom Ford Neroli Portofino Parfum"
+    },
+    {
+      "name": "Sorce Sit for a Spell"
+    },
+    {
+      "name": "By Kilian Born to be Unforgettable"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Kayali Fragrances Yum Boujee Marshmallow | 81"
+    },
+    {
+      "name": "Rabanne 1 Million Parfum"
+    },
+    {
+      "name": "Fine'ry. No Prince Required"
+    },
+    {
+      "name": "Clean Skin"
+    },
+    {
+      "name": "French Avenue Spectre Wraith"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

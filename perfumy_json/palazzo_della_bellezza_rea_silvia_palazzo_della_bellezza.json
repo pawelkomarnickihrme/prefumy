@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Rea Silvia Palazzo della Bellezza",
+  "brand": "Palazzo della Bellezza",
+  "description": "Rea Silvia by Palazzo della Bellezza is a Floral Fruity fragrance for women. This is a new fragrance. Rea Silvia was launched in 2024. Top notes are Bergamot, Mandarin Orange and Peruvian Pepper; middle notes are Violet, Rose, Lilac and Geranium; base notes are Iris, Musk, Patchouli, Oakmoss and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90254.jpg",
+  "rating": 3.58,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Mandarin Orange",
+      "Peruvian Pepper"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Rose",
+      "Lilac",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Iris",
+      "Musk",
+      "Patchouli",
+      "Oakmoss",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Antaeus"
+    },
+    {
+      "name": "Une Nuit Nomade Chemin D'Amande"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male"
+    },
+    {
+      "name": "Ex Nihilo Atlas Fever"
+    },
+    {
+      "name": "Lush Sticky Dates"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "Memo Paris Italian Leather"
+    },
+    {
+      "name": "Montblanc Legend Spirit"
+    },
+    {
+      "name": "Régime des Fleurs Willows"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Fragrance Du Bois Sirène"
+    },
+    {
+      "name": "Unique'e Luxury Kutay"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eden",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Olympea Legend",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Eau des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Paradiso",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Angel Muse",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Roma",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "Patchouli d'Or",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Art&Nose Composition #2",
+      "brand": "Art&Nose"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Amethyst",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Rumeur 2 Rose",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Treselle",
+      "brand": "Avon"
+    },
+    {
+      "name": "Angel Eau de Toilette",
+      "brand": "Mugler"
+    },
+    {
+      "name": "La Panthere",
+      "brand": "Cartier"
+    },
+    {
+      "name": "This is Her",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "Myrrh & Tonka",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Painter",
+      "brand": "Genyum"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Meteorites Le Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Afrodite",
+      "brand": "Tiziana Terenzi"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 7,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 62.5,
+    "summer": 25.0,
+    "fall": 37.5,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

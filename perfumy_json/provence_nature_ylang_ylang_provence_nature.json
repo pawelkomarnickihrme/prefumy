@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Ylang Ylang Provence & Nature",
+  "brand": "Provence & Nature",
+  "description": "Ylang Ylang by Provence & Nature is a Floral fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50952.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "BDK Parfums Pas Сe Soir"
+    },
+    {
+      "name": "DedCool Xtra Milk"
+    },
+    {
+      "name": "Burberry London"
+    },
+    {
+      "name": "Brown Girl Jane Casino"
+    },
+    {
+      "name": "Mauboussin Star For Men"
+    },
+    {
+      "name": "Essential Parfums Divine Vanille"
+    },
+    {
+      "name": "Diptyque Oud Palao Eau de Parfum"
+    },
+    {
+      "name": "Dior Eau Noire"
+    },
+    {
+      "name": "Khadlaj Perfumes Cashmere Sunshine Musk"
+    },
+    {
+      "name": "Michael Malul London 173 Candy"
+    },
+    {
+      "name": "Giardini Di Toscana Rosso Rubino"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Ylang Ylang",
+      "brand": "Molton Brown"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

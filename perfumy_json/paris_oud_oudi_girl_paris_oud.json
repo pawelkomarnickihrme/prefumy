@@ -1,0 +1,101 @@
+{
+  "perfumeName": "Oudi Girl Paris Oud",
+  "brand": "Paris Oud",
+  "description": "Oudi Girl by Paris Oud is a Oriental Floral fragrance for women and men. Oudi Girl was launched in 2022. Top notes are Floral Notes and Aldehydes; middle notes are Balsamic Notes, Woody Notes, Fruits and Smoke; base notes are Amber, Agarwood (Oud) and Violet.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83103.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Floral Notes",
+      "Aldehydes"
+    ],
+    "heartNotes": [
+      "Balsamic Notes",
+      "Woody Notes",
+      "Fruits",
+      "Smoke"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Agarwood (Oud)",
+      "Violet"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lacoste Fragrances Lacoste Original Parfum"
+    },
+    {
+      "name": "Hermès Barénia"
+    },
+    {
+      "name": "French Avenue NECTARE Extradose"
+    },
+    {
+      "name": "Commodity Milk +"
+    },
+    {
+      "name": "Khadlaj Perfumes Azure Velvet"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Al Haramain Perfumes Amber Oud Aqua Dubai"
+    },
+    {
+      "name": "Hot Topic The Twilight Saga Edward & Bella"
+    },
+    {
+      "name": "Cartier La Panthere"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Armaf Club de Nuit Bling"
+    },
+    {
+      "name": "Azzaro Chrome Legend"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

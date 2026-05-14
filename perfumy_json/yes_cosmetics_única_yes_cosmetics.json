@@ -1,0 +1,125 @@
+{
+  "perfumeName": "Única Yes! Cosmetics",
+  "brand": "Yes! Cosmetics",
+  "description": "Única by Yes! Cosmetics is a Chypre fragrance for women. Única was launched in 2011. Top notes are Cassis, Pear, Pink Pepper, Red Currant and Bergamot; middle notes are Osmanthus, Iris, Lily-of-the-Valley, Orange Blossom, Rose and Freesia; base notes are Coumarin, Praline, Patchouli, Vanilla, Amber, Cedar and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68814.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Cassis",
+      "Pear",
+      "Pink Pepper",
+      "Red Currant",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Osmanthus",
+      "Iris",
+      "Lily-of-the-Valley",
+      "Orange Blossom",
+      "Rose",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Coumarin",
+      "Praline",
+      "Patchouli",
+      "Vanilla",
+      "Amber",
+      "Cedar",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Mango Jugoso"
+    },
+    {
+      "name": "Twist Red Velvet No.4"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Cobalt Parfum Electrique"
+    },
+    {
+      "name": "Maison Crivelli Oud Cadenza"
+    },
+    {
+      "name": "Maison Francis Kurkdjian L'Homme À la Rose"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent Private Accord"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Tous"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Uomo"
+    },
+    {
+      "name": "Khadlaj Perfumes Lé Prestige Royal"
+    },
+    {
+      "name": "Novellista Spiced Blossom"
+    },
+    {
+      "name": "Creed Virgin Island Water 2007"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 0.0,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

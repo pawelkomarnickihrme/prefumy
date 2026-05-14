@@ -1,0 +1,120 @@
+{
+  "perfumeName": "1974 Legacy",
+  "brand": "Legacy",
+  "description": "1974 by Legacy is a Aromatic Aquatic fragrance for women and men. This is a new fragrance. 1974 was launched in 2024. Top notes are Bergamot, Lavender and Lemon; middle notes are Honey, Cashmeran and Cinnamon; base notes are Tobacco Leaf, Vanilla and Tonka Bean. 1974 Lagacy is a Aromatic Aquatic fragrance for women and men. 1974 was launched in 2024.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91931.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lavender",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Honey",
+      "Cashmeran",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Tobacco Leaf",
+      "Vanilla",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Byredo Blanche Absolu"
+    },
+    {
+      "name": "NEYDO Cloud Essence 28.08"
+    },
+    {
+      "name": "Santa Maria Novella Bizzarria"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Parfums de Marly Oriana"
+    },
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Kayali Fragrances Maldives in a Bottle Ylang Coco | 20 Eau de Parfum"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Victoria's Secret Bare Sueded Vanilla"
+    },
+    {
+      "name": "Les Liquides Imaginaires Blanche Bête"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Ce Lumiere",
+      "brand": "Beyonce"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 25.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

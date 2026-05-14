@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Arabella Red Dumont",
+  "brand": "Dumont",
+  "description": "Arabella Red by Dumont is a fragrance for women and men. Top notes are Orange Blossom, Lemon Zest, Lavender and Lemon; middle notes are Nagarmotha and Caramel; base notes are Sandalwood, Patchouli, Amber and Musk. Arabella Red is a vibrant and invigorating fragrance that features a warm and citrusy blend of lemon, lavender, lemon zest, and orange blossom top notes, a gourmand and caramel heart, and a warm and musky base of amber, patchouli, woody musk, and sandalwood. It's perfect for those looking for a warm and comforting fragrance with a touch of citrusy freshness.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.94202.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Lemon Zest",
+      "Lavender",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Nagarmotha",
+      "Caramel"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Givenchy Pi Neo"
+    },
+    {
+      "name": "Rabanne 1 Million"
+    },
+    {
+      "name": "Omanluxury Royal Incense"
+    },
+    {
+      "name": "Maison Martin Margiela Whispers in the Library"
+    },
+    {
+      "name": "Hamidi Divine Cherry"
+    },
+    {
+      "name": "Valentino Valentino Donna Born in Roma Ivory"
+    },
+    {
+      "name": "Novellista Citrus Affair"
+    },
+    {
+      "name": "Olfattology Pizzuta"
+    },
+    {
+      "name": "Le Labo Iris 39"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Dreams"
+    },
+    {
+      "name": "Tory Burch Tory Burch"
+    },
+    {
+      "name": "Argos Birth of Venus"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

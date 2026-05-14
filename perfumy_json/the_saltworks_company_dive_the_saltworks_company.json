@@ -1,0 +1,176 @@
+{
+  "perfumeName": "Dive The Saltworks Company",
+  "brand": "The Saltworks Company",
+  "description": "Dive by The Saltworks Company is a fragrance for women and men. Top note is Watery Notes; middle notes are Lavender and Basil; base note is Eucalyptus.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.85958.jpg",
+  "rating": 3.83,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Watery Notes"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Basil"
+    ],
+    "baseNotes": [
+      "Eucalyptus"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Orto Parisi Boccanera"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Geoffrey Beene Grey Flannel"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    },
+    {
+      "name": "Montale Oud Sapparot"
+    },
+    {
+      "name": "Penhaligon's The Tragedy of Lord George"
+    },
+    {
+      "name": "Dolce&Gabbana Velvet Zafferano"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Bouquet | 27 Eau de Parfum"
+    },
+    {
+      "name": "Chanel Chanel No 5 Eau de Parfum"
+    },
+    {
+      "name": "Gucci Gucci Guilty Absolute"
+    },
+    {
+      "name": "Giorgio Armani Armani Code Eau de Parfum (2024)"
+    },
+    {
+      "name": "Penhaligon's Halfeti Leather"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Noel au Balcon",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "One Umbrella for Two",
+      "brand": "Floraïku"
+    },
+    {
+      "name": "Nivea Sun",
+      "brand": "Nivea"
+    },
+    {
+      "name": "L'Orangerie",
+      "brand": "The Saltworks Company"
+    },
+    {
+      "name": "Khamrah Qahwa",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Lady Vengeance",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "Black Tulip",
+      "brand": "Shay & Blue London"
+    },
+    {
+      "name": "Dark",
+      "brand": "Akro"
+    },
+    {
+      "name": "Tobacco & Tonka Bean",
+      "brand": "Banana Republic"
+    },
+    {
+      "name": "Witchy Woo",
+      "brand": "Vyrao"
+    },
+    {
+      "name": "Tabac Soleil",
+      "brand": "The Saltworks Company"
+    },
+    {
+      "name": "Nivea Eau de Toilette",
+      "brand": "Nivea"
+    },
+    {
+      "name": "Blackberry Woods",
+      "brand": "Shay & Blue London"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Ocean Noir Dive",
+      "brand": "Michael Malul London"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 3,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

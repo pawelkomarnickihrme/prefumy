@@ -1,0 +1,212 @@
+{
+  "perfumeName": "Moon Light Paris Elysees",
+  "brand": "Paris Elysees",
+  "description": "Moon Light by Paris Elysees is a Aromatic fragrance for men. Top notes are Lavender, Mint, Avocado, Coriander and Bergamot; middle notes are Orange Blossom, Avocado, Geranium, Violet and Jasmine; base notes are Chocolate, Vanilla, Sandalwood, Amber, Vetiver and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36145.jpg",
+  "rating": 3.83,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Mint",
+      "Avocado",
+      "Coriander",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Avocado",
+      "Geranium",
+      "Violet",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Chocolate",
+      "Vanilla",
+      "Sandalwood",
+      "Amber",
+      "Vetiver",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Victoria's Secret Glazed Vanilla & Dreamy"
+    },
+    {
+      "name": "Arabiyat Prestige Marwa"
+    },
+    {
+      "name": "Estée Lauder Youth-Dew"
+    },
+    {
+      "name": "Akro Crush"
+    },
+    {
+      "name": "Vilhelm Parfumerie Poets of Berlin"
+    },
+    {
+      "name": "Kayali Fragrances Oudgasm Chocolate Oud | 11"
+    },
+    {
+      "name": "Boy Smells Woodphoria (2025)"
+    },
+    {
+      "name": "Chloé Jasminum Sambac"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Calvin Klein CK One Shock For Her"
+    },
+    {
+      "name": "Ariana Grande Thank U Next 2.0"
+    },
+    {
+      "name": "Zimaya Zahir Gold"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Animale Animale for Men",
+      "brand": "Animale"
+    },
+    {
+      "name": "Joop! Homme Wild",
+      "brand": "Joop!"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Silver Scent",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Animale for Men",
+      "brand": "Animale"
+    },
+    {
+      "name": "Humor 6 Paz e Humor",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Club 6 Voyage",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Polo Black",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Joop! Homme",
+      "brand": "Joop!"
+    },
+    {
+      "name": "Lapidus Pour Homme",
+      "brand": "Ted Lapidus"
+    },
+    {
+      "name": "Portinari",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "One Man Show",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Club 6",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Zaad Vision",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Impression in Black",
+      "brand": "Eudora"
+    },
+    {
+      "name": "A*Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Arbo",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Individuel",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Joop Homme",
+      "brand": "Joop"
+    },
+    {
+      "name": "Soft Goth",
+      "brand": "Haus of Hecate"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 5,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 3,
+    "male": 2,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 83.3333,
+    "spring": 50.0,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 5,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

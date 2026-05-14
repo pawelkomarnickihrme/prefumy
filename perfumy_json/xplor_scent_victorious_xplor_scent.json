@@ -1,0 +1,131 @@
+{
+  "perfumeName": "Victorious Xplor scent",
+  "brand": "Xplor scent",
+  "description": "Victorious by Xplor scent is a Citrus fragrance for women and men. This is a new fragrance. Victorious was launched in 2024. Top notes are Pineapple, Black Currant, Apple and Bergamot; middle notes are Birch, Moroccan Jasmine, Patchouli and Rose; base notes are oak moss, Ambergris, Vanilla and Musk. Victorious by Xplor Scent is a fragrance that embodies freshness and vibrance. This unisex scent wraps you in a light-hearted yet captivating freshness, carrying an uplifting spark that whispers of adventure. It is designed for those who embrace life with confidence, exuding an effortless charm.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.100617.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Pineapple",
+      "Black Currant",
+      "Apple",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Birch",
+      "Moroccan Jasmine",
+      "Patchouli",
+      "Rose"
+    ],
+    "baseNotes": [
+      "oak moss",
+      "Ambergris",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Al Absar Hiyam"
+    },
+    {
+      "name": "Ghalati Eternal Passion"
+    },
+    {
+      "name": "Guerlain Vétiver Fauve"
+    },
+    {
+      "name": "Nusuk Saher"
+    },
+    {
+      "name": "Testament London Tea On A Cruise"
+    },
+    {
+      "name": "Kayali Fragrances Yum Boujee Marshmallow | 81"
+    },
+    {
+      "name": "AXE Gold (Oud Wood and Dark Vanilla)"
+    },
+    {
+      "name": "L'Occitane en Provence Néroli & Orchidée"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Jinx Smells Rayong Fleur"
+    },
+    {
+      "name": "Zaharoff IBÈRÈ"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Orion",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Victorious",
+      "brand": "L Ateliero"
+    },
+    {
+      "name": "Club de Nuit Intense Man Limited Edition Parfum",
+      "brand": "Armaf"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

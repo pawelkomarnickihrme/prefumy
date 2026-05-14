@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Ducati Ice Ducati",
+  "brand": "Ducati",
+  "description": "Ducati Ice by Ducati is a Woody Aromatic fragrance for men. Ducati Ice was launched in 2019. Top notes are Tangerine, Lemon and Bergamot; middle notes are Lavender, Sage and Geranium; base notes are Cedar, Vetiver and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56995.jpg",
+  "rating": 3.8,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Tangerine",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Sage",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Vetiver",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Scentsation Luscious"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Marc-Antoine Barrois Tilia"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Seduction"
+    },
+    {
+      "name": "Imaginary Authors Untamable"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    },
+    {
+      "name": "Jessica Simpson Fancy Nights"
+    },
+    {
+      "name": "Dame Perfumery Pineapple Musk"
+    },
+    {
+      "name": "Xerjoff Yacht Club de Monaco"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Clive Christian Town & Country"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Missoni Wave",
+      "brand": "Missoni"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Legend Spirit",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Artisan Pure",
+      "brand": "John Varvatos"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Pi",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Armani Code",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Touch for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Polo Blue",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Rochas Man",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "The One for Men",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Fierce",
+      "brand": "Abercrombie & Fitch"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Guess Seductive Homme",
+      "brand": "Guess"
+    },
+    {
+      "name": "Spicebomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Halloween Man",
+      "brand": "Halloween"
+    },
+    {
+      "name": "Guess Seductive Homme Blue",
+      "brand": "Guess"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Le Parfumeur",
+      "brand": "Le Parfumeur"
+    },
+    {
+      "name": "Allure Homme Sport",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 4,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 4,
+    "male": 4,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 87.5,
+    "summer": 87.5,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 12.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 5,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

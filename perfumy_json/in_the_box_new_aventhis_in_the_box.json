@@ -1,0 +1,238 @@
+{
+  "perfumeName": "New Aventhis In The Box",
+  "brand": "In The Box",
+  "description": "New Aventhis by In The Box is a Citrus Aromatic fragrance for men. New Aventhis was launched in 2020. Top notes are Pineapple, Bergamot, Black Currant and Apple; middle notes are Birch, Patchouli, Rose and Moroccan Jasmine; base notes are Oakmoss, Musk, Ambergris and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64332.jpg",
+  "rating": 3.89,
+  "ratingCount": 66,
+  "notes": {
+    "topNotes": [
+      "Pineapple",
+      "Bergamot",
+      "Black Currant",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Birch",
+      "Patchouli",
+      "Rose",
+      "Moroccan Jasmine"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Musk",
+      "Ambergris",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Demeter Fragrance Fuzzy Sweater"
+    },
+    {
+      "name": "PARIS CORNER Emir Frenetic Delicieuse"
+    },
+    {
+      "name": "Dior Hypnotic Poison"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Candy"
+    },
+    {
+      "name": "Patek Maison Prismé Vert"
+    },
+    {
+      "name": "Bill Blass Nude"
+    },
+    {
+      "name": "Dior J'adore"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Eau de Parfum"
+    },
+    {
+      "name": "Gallagher Fragrances Bergamust"
+    },
+    {
+      "name": "Riiffs Perfumes Vendôme"
+    },
+    {
+      "name": "Amouage Lilac Love"
+    },
+    {
+      "name": "Xerjoff Via Cavour I"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Único",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Essence",
+      "brand": "Natura"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Versus Pour Homme",
+      "brand": "In The Box"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "K Max",
+      "brand": "Natura"
+    },
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Lord Town",
+      "brand": "In The Box"
+    },
+    {
+      "name": "Homem Sagaz",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem",
+      "brand": "Natura"
+    },
+    {
+      "name": "Club 6 Voyage",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Kaiak Aero",
+      "brand": "Natura"
+    },
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Especiarias",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Verum",
+      "brand": "Natura"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "L'Aventure",
+      "brand": "Al Haramain Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Aventhis",
+      "brand": "In The Box"
+    },
+    {
+      "name": "Black Creek",
+      "brand": "La Rive"
+    },
+    {
+      "name": "L Aventure",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Hipos",
+      "brand": "Thera Cosmeticos"
+    },
+    {
+      "name": "Galata",
+      "brand": "Nuancielo"
+    },
+    {
+      "name": "Lotus",
+      "brand": "Thera Cosmeticos"
+    },
+    {
+      "name": "Musk Freeze",
+      "brand": "Avon"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Aventus Cologne",
+      "brand": "Creed"
+    },
+    {
+      "name": "Explorer",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Club de Nuit Intense Man Parfum",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Fresh and Senses",
+      "brand": "In The Box"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 4,
+    "moderate": 14,
+    "longLasting": 31,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 10,
+    "male": 40,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 2,
+    "fair": 6,
+    "goodQuality": 31,
+    "excellentQuality": 10,
+    "mostVoted": "goodQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 4,
+    "moderate": 27,
+    "strong": 18,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

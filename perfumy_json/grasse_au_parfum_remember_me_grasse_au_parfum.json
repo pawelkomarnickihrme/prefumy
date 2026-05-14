@@ -1,0 +1,163 @@
+{
+  "perfumeName": "Remember Me Grasse Au Parfum",
+  "brand": "Grasse Au Parfum",
+  "description": "Remember Me by Grasse Au Parfum is a Floral Fruity Gourmand fragrance for women. Top notes are Peach, Raspberry and Neroli; middle notes are Jasmine and Orange Blossom; base notes are Honey and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28533.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Raspberry",
+      "Neroli"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Honey",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Santa Maria Novella Acqua Della Regina"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Roja Dove Qatar"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Oud Candy"
+    },
+    {
+      "name": "Victoria's Secret Pure Seduction"
+    },
+    {
+      "name": "Tom Ford Oud Wood Parfum"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '62"
+    },
+    {
+      "name": "Givenchy Noctambule"
+    },
+    {
+      "name": "Maison Crivelli Oud Cadenza"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Maison Crivelli Patchouli Magnetik"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Allure Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Flora by Gucci Eau de Parfum",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Nomade",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Cheap & Chic I Love Love",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Elixir des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Acqua di Gioia",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Body",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Island Kiss",
+      "brand": "Escada"
+    },
+    {
+      "name": "Escada Island Kiss 2011",
+      "brand": "Escada"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

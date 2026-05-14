@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Navy LELAS",
+  "brand": "LELAS",
+  "description": "Navy by LELAS is a Oriental Floral fragrance for women and men. Navy was launched during the 2020's. Top notes are Spicy Notes, Carnation, Bergamot and Vanilla; middle notes are Lily of the Valley, Jasmine and Freesia; base notes are Cedarwood, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90045.jpg",
+  "rating": 4.44,
+  "ratingCount": 16,
+  "notes": {
+    "topNotes": [
+      "Spicy Notes",
+      "Carnation",
+      "Bergamot",
+      "Vanilla"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Jasmine",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Cedarwood",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Matiere Premiere Crystal Saffron"
+    },
+    {
+      "name": "Victoria's Secret Bare Vanilla"
+    },
+    {
+      "name": "Montblanc Black Meisterstuck"
+    },
+    {
+      "name": "Montblanc Explorer Platinum"
+    },
+    {
+      "name": "Dolce&Gabbana The One Gold"
+    },
+    {
+      "name": "Versace Crystal Noir Eau de Toilette"
+    },
+    {
+      "name": "Rabanne Invictus Legend"
+    },
+    {
+      "name": "Montblanc Vetiver Glacier"
+    },
+    {
+      "name": "Versace Crystal Noir"
+    },
+    {
+      "name": "Jo Malone London Scarlet Poppy Intense"
+    },
+    {
+      "name": "Matiere Premiere Vanilla Powder"
+    },
+    {
+      "name": "Montblanc Extreme Leather"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Valentino Donna Born in Roma Green Stravaganza",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Velvet Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Nomade",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Vanilla Candy Rock Sugar | 42",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Good Girl Blush",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Fame",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Valentino Donna Born In Roma",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Idôle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Black Opium Intense",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Shaghaf Oud",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Delina Exclusif",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Oud Mood",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Erba Pura",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Elysium Noir",
+      "brand": "Roja Dove"
+    },
+    {
+      "name": "Ana Abiyedh",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 6,
+    "longLasting": 4,
+    "eternal": 6,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 4,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 8,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 71.4286,
+    "spring": 71.4286,
+    "summer": 42.8571,
+    "fall": 57.1429,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 3,
+    "strong": 10,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

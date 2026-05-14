@@ -1,0 +1,119 @@
+{
+  "perfumeName": "VIP Carat Blackoud",
+  "brand": "Blackoud",
+  "description": "VIP Carat by Blackoud is a Aromatic Fruity fragrance for women and men. Top notes are Pear, Grass and Mandarin; middle notes are Rose, Black Pepper and Magnolia; base notes are Patchouli and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96403.jpg",
+  "rating": 3.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Grass",
+      "Mandarin"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Black Pepper",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Gissah Imperial Valley"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "French Avenue Vulcan Sable"
+    },
+    {
+      "name": "Moschino Uomo?"
+    },
+    {
+      "name": "Bond No 9 Oud Supreme"
+    },
+    {
+      "name": "NEYDO Wood Haze 01.11"
+    },
+    {
+      "name": "Bond No 9 Good Oud"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Amber"
+    },
+    {
+      "name": "Tom Ford Oud Wood Intense"
+    },
+    {
+      "name": "Bath & Body Works Country Apple"
+    },
+    {
+      "name": "Phlur Vanilla Skin"
+    },
+    {
+      "name": "Bath & Body Works Plumeria"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Aoud",
+      "brand": "Montale"
+    },
+    {
+      "name": "Black Line",
+      "brand": "Mancera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

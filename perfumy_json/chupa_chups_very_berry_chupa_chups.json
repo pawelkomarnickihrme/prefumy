@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Very Berry Chupa Chups",
+  "brand": "Chupa Chups",
+  "description": "Very Berry by Chupa Chups is a Floral Fruity fragrance for women. Very Berry was launched in 2019. Top notes are Passion Flower, Peony and Jasmine; middle notes are Blackberry, Strawberry and Narcissus; base notes are Vanilla, Whipped Cream, Musk, Patchouli and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55537.jpg",
+  "rating": 3.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Passion Flower",
+      "Peony",
+      "Jasmine"
+    ],
+    "heartNotes": [
+      "Blackberry",
+      "Strawberry",
+      "Narcissus"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Whipped Cream",
+      "Musk",
+      "Patchouli",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Etat Libre d'Orange Frustration"
+    },
+    {
+      "name": "Matiere Premiere Neroli Oranger"
+    },
+    {
+      "name": "Jo Levin OdeJo"
+    },
+    {
+      "name": "Badar Oriental Rida"
+    },
+    {
+      "name": "Lattafa Perfumes Al Nashama Caprice"
+    },
+    {
+      "name": "Parfum d'Empire Mal-Aimé"
+    },
+    {
+      "name": "Creed Absolu Aventus 2025"
+    },
+    {
+      "name": "Histoires de Parfums Encens Roi"
+    },
+    {
+      "name": "Nishane Wulong Cha X"
+    },
+    {
+      "name": "Matiere Premiere French Flower"
+    },
+    {
+      "name": "Lattafa Perfumes Habik For Women"
+    },
+    {
+      "name": "Tom Ford Bois Pacifique"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "CK One Shock For Her",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

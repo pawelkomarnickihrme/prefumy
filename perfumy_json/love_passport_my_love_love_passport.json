@@ -1,0 +1,115 @@
+{
+  "perfumeName": "My Love Love Passport",
+  "brand": "Love Passport",
+  "description": "My Love by Love Passport is a Floral Fruity fragrance for women. My Love was launched during the 2000's. Top notes are Pear, Red Apple and Citruses; middle notes are Peach, Apricot, Anemona, Rose and Lily-of-the-Valley; base notes are Vanille and Musk. My Love is a fragrance inspired by an image of a girl and Cupid in a garden of white flowers. Top notes: citrus, apple and pear. Heart: peach, apricot, rose and blue anemones. Base: vanilla and musk. It is available as 30 ml EDP.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.14254.jpg",
+  "rating": 2.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Red Apple",
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Peach",
+      "Apricot",
+      "Anemona",
+      "Rose",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Vanille",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hermès L’Ambre des Merveilles"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Tom Ford Neroli Portofino Parfum"
+    },
+    {
+      "name": "Sorce Sit for a Spell"
+    },
+    {
+      "name": "By Kilian Born to be Unforgettable"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Kayali Fragrances Yum Boujee Marshmallow | 81"
+    },
+    {
+      "name": "Rabanne 1 Million Parfum"
+    },
+    {
+      "name": "Fine'ry. No Prince Required"
+    },
+    {
+      "name": "Clean Skin"
+    },
+    {
+      "name": "French Avenue Spectre Wraith"
+    },
+    {
+      "name": "Chanel Les Exclusifs de Chanel Bel Respiro"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Turquatic",
+      "brand": "MAC"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

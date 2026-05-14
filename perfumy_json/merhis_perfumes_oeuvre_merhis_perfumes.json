@@ -1,0 +1,203 @@
+{
+  "perfumeName": "Oeuvre Merhis Perfumes",
+  "brand": "Merhis Perfumes",
+  "description": "Oeuvre by Merhis Perfumes is a Floral fragrance for women and men. Oeuvre was launched in 2015. Top notes are Orange Blossom and Pink Pepper; middle notes are Coffee and Jasmine; base notes are Vanilla, Cedar and Patchouli. A work of art that would captivate almost anyone. A perfume wherein we celebrate the perfect imperfections people usually hide. A unique blend of notes that challenges your olfactory sense, for us to see not only the beauty of the world but also the beauty that we keep hidden. This non-ephemeral scent will take out those hidden gems of perfection and let it shine bright for the whole world to see. Oeuvre by Merhis Perfumes is a Floral fragrance for women and men. This is a new fragrance. Oeuvre was launched in 2015. Top notes are pink pepper and orange blossom; middle notes are jasmine and coffee; base notes are vanilla, patchouli and cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36490.jpg",
+  "rating": 4.0,
+  "ratingCount": 22,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Coffee",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Cedar",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Black Orchid Reserve"
+    },
+    {
+      "name": "Kerosene Copper Skies"
+    },
+    {
+      "name": "Yves Saint Laurent Kouros"
+    },
+    {
+      "name": "Nasomatto Fantomas"
+    },
+    {
+      "name": "Jean Paul Gaultier Scandal Pour Homme Absolu"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Loewe Agua Drop"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Bourbon"
+    },
+    {
+      "name": "Armaf Odyssey Aqua Edition"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Superz. Flamingo Fizz"
+    },
+    {
+      "name": "Versace Eros Energy"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "La Tulipe",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Back to Black",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Liaisons Dangereuses",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Black Phantom",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Journey Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Les Exclusifs de Chanel Sycomore",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Angélique Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Cuir Béluga",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Tonka Imperiale",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Ubar",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Moonlight in Heaven",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Palo Santo",
+      "brand": "Carner Barcelona"
+    },
+    {
+      "name": "Enchanted Forest",
+      "brand": "The Vagabond Prince"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Elle",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Vanille d'Iris",
+      "brand": "Ormonde Jayne"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Black Opium Floral Shock",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 1,
+    "longLasting": 4,
+    "eternal": 4,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 3,
+    "strong": 3,
+    "enormous": 8,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

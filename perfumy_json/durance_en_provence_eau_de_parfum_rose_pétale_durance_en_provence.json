@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Eau de Parfum Rose Pétale Durance en Provence",
+  "brand": "Durance en Provence",
+  "description": "Eau de Parfum Rose Pétale by Durance en Provence is a fragrance for women and men. Top notes are Bergamot, Apricot and Cassis; middle notes are Peony, Rose and Ambroxan; base notes are Cashmere Wood, Cedar and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81443.jpg",
+  "rating": 4.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Apricot",
+      "Cassis"
+    ],
+    "heartNotes": [
+      "Peony",
+      "Rose",
+      "Ambroxan"
+    ],
+    "baseNotes": [
+      "Cashmere Wood",
+      "Cedar",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rogue Perfumery Chypre-Siam"
+    },
+    {
+      "name": "Jo Malone London Peony & Blush Suede"
+    },
+    {
+      "name": "Mind Games En Prise"
+    },
+    {
+      "name": "Pacifica Island Vanilla"
+    },
+    {
+      "name": "Maison Martin Margiela Sailing Day"
+    },
+    {
+      "name": "Narciso Rodriguez Musc Noir Rose For Her"
+    },
+    {
+      "name": "Hiram Green Hyde"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Capri In Love Eau de Parfum"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Wabi-Sabi"
+    },
+    {
+      "name": "Fenty Vanilla Flowers"
+    },
+    {
+      "name": "Parfums de Coeur Body Fantasies Signature Fresh White Musk"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Eau de Toilette"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eau de Parfum Brin de Lavande",
+      "brand": "Durance en Provence"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Rose Pompon Eau de Toilette 2020",
+      "brand": "Goutal"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "Rose water. Pleasant and natural."
+  ]
+}

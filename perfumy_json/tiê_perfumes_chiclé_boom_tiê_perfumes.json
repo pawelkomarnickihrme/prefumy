@@ -1,0 +1,162 @@
+{
+  "perfumeName": "Chiclé Boom Tiê Perfumes",
+  "brand": "Tiê Perfumes",
+  "description": "Chiclé Boom by Tiê Perfumes is a Oriental Floral fragrance for women. Chiclé Boom was launched in 2022. Top notes are Peach, Sweet Orange, Banana and Grapes; middle notes are Cotton Candy, Bubble Gum and Strawberry; base notes are Vanilla, Tonka Bean and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75996.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Sweet Orange",
+      "Banana",
+      "Grapes"
+    ],
+    "heartNotes": [
+      "Cotton Candy",
+      "Bubble Gum",
+      "Strawberry"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    },
+    {
+      "name": "Goldfield & Banks Australia Tales of Amber"
+    },
+    {
+      "name": "Tom Ford Oud Wood"
+    },
+    {
+      "name": "Decorté Kimono Tsuya"
+    },
+    {
+      "name": "Pineward Perfumes Cotswold"
+    },
+    {
+      "name": "Reyane Tradition R2B2 Crypto"
+    },
+    {
+      "name": "House of BŌ Cosmos"
+    },
+    {
+      "name": "Roja Dove Oceania"
+    },
+    {
+      "name": "Osma Perfumes Paudree' F"
+    },
+    {
+      "name": "Xerjoff Alexandria II"
+    },
+    {
+      "name": "Maison Martin Margiela By the Fireplace"
+    },
+    {
+      "name": "Jack Perfume Jack - Richmond"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Rock'n'Rose Couture",
+      "brand": "Valentino"
+    },
+    {
+      "name": "212 VIP Rosé",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Unicorn Mystic Line Pink",
+      "brand": "Fiorucci"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Chiclete",
+      "brand": "Thipos"
+    },
+    {
+      "name": "Toy 2 Bubble Gum",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Encens et Bubblegum",
+      "brand": "Etat Libre d Orange"
+    },
+    {
+      "name": "Bubblegum Bubble Gum",
+      "brand": "Somethin Special"
+    },
+    {
+      "name": "Bubblegum",
+      "brand": "Colornoise"
+    },
+    {
+      "name": "Bubblegum",
+      "brand": "Messinian SPA"
+    },
+    {
+      "name": "Bubblegum",
+      "brand": "JAFRA"
+    },
+    {
+      "name": "Berry Orange Bubblegum",
+      "brand": "The Dua Brand"
+    },
+    {
+      "name": "Bubblegum Chic",
+      "brand": "James Heeley"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

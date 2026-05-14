@@ -1,0 +1,341 @@
+{
+  "perfumeName": "Rose Oscar de la Renta",
+  "brand": "Oscar de la Renta",
+  "description": "Rose by Oscar de la Renta is a Floral fragrance for women. Rose was launched in 2016. Top notes are Freesia, Pear and Lily-of-the-Valley; middle notes are Damask Rose, Rose and Peony; base notes are Musk, White Woods and White Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.43028.jpg",
+  "rating": 3.94,
+  "ratingCount": 323,
+  "notes": {
+    "topNotes": [
+      "Freesia",
+      "Pear",
+      "Lily-of-the-Valley"
+    ],
+    "heartNotes": [
+      "Damask Rose",
+      "Rose",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Musk",
+      "White Woods",
+      "White Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lush Vanillary"
+    },
+    {
+      "name": "Byredo Alto Astral"
+    },
+    {
+      "name": "Brioni Brioni Eau de Parfum Intense"
+    },
+    {
+      "name": "Cra-yon The Dusk Daze"
+    },
+    {
+      "name": "Parfums de Marly Galloway"
+    },
+    {
+      "name": "Lush Cardamom Coffee"
+    },
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Lush Lust"
+    },
+    {
+      "name": "Day Three Midnight Raspberry"
+    },
+    {
+      "name": "JAFRA Meet Me In Dubai"
+    },
+    {
+      "name": "Rayhaan Tiger"
+    },
+    {
+      "name": "Merit Retrospect"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Esprit d’Oscar",
+      "brand": "Oscar de la Renta"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Lovely",
+      "brand": "Sarah Jessica Parker"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Stella 2014",
+      "brand": "Stella McCartney"
+    },
+    {
+      "name": "Fleur Fatale",
+      "brand": "Kim Kardashian"
+    },
+    {
+      "name": "Stella",
+      "brand": "Stella McCartney"
+    },
+    {
+      "name": "English Pear Freesia",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Rose de Caroline",
+      "brand": "Chopard"
+    },
+    {
+      "name": "British Rose",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "Rose Du Soleil",
+      "brand": "Avon"
+    },
+    {
+      "name": "Pink Roses",
+      "brand": "Mancera"
+    },
+    {
+      "name": "So In Love",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "Nirvana Rose",
+      "brand": "Elizabeth and James"
+    },
+    {
+      "name": "TRULYdaring",
+      "brand": "Kate Spade"
+    },
+    {
+      "name": "Red Roses",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Rose Centifolia Extrait 1",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Elysee",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Rose by Cardin",
+      "brand": "Pierre Cardin"
+    },
+    {
+      "name": "Cabaret",
+      "brand": "Gres"
+    },
+    {
+      "name": "Rose Pompon Eau de Toilette 2020",
+      "brand": "Goutal"
+    },
+    {
+      "name": "Royal Mystery",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Chloe Roses de Chloe",
+      "brand": "Chloe"
+    },
+    {
+      "name": "Desir Pour Femme",
+      "brand": "Rochas"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 19,
+    "weak": 37,
+    "moderate": 83,
+    "longLasting": 18,
+    "eternal": 5,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 101,
+    "moreFemale": 15,
+    "unisex": 6,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 2,
+    "fair": 17,
+    "goodQuality": 42,
+    "excellentQuality": 52,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 44,
+    "moderate": 105,
+    "strong": 30,
+    "enormous": 34,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "This is a scent hack. After three years of maceration this scent has turned into a depth of gorgeousness. It smells 'expensive'. (As it should. It's Oscar De La Renta after all, one our greatest designers.) It's a thick syrupy rose that boarders onto an oud smell. It's gorgeous and it's thick and if you love those exotic rose oud syrupy rose scents (Jo Malone Rose Oud, BR540, Delina, Rose Jam Lush) then this is your JAM. Today I sprayed some vanilla/caramel body spray on and just a touch of this and - and we have magic.",
+    "I’m always a fan of Oscar de La Renta fragrances, and this didn’t disappoint. I actually don’t usually get along with rose scents, but this one is different. She is so soft and feminine and the peony shines through. It’s not a vintage smelling rose, it’s a whisper. It does have a slight soapy smell, but I enjoy that. It’s like you just had a luxurious bubble bath with rose petals floating on top. She smells clean, elegant, and inoffensive, almost like you’re not wearing a perfume, but rather just naturally smell like a feminine goddess! I’m not sure about longevity but for the price, it’s easy enough to reapply before going out in the evening.",
+    "smells like cigarettes",
+    "Got this as deal $21 at Shoppers, yaay! Lovely fresh petal rose, dewy essence of a rose. Freessia and some lily of the valley accent this majestic rose. Scent is straightforward, Rosey all the way. Light and fresh. Only downside maybe 2hrs longevity, apply freqently. Well done for the price and simplicity every day wear. It makes me happy type a scent, puts a smile on my face :) There's never enough Rose scents that I can get. I really like this one for every day mood pick up or when I'm not sure what to wear.",
+    "It's a wonderful, light, fresh and spicey kind of rose scent. I'm in love with the fragrance, it makes me smile every time I wear it, only downside is the poor longevity. With improved longevity it would definitely be one of my favourites. But as it is, it remains an uplifting day scent for at home or casual wear. It's still definitely a good buy due to the affordable price.",
+    "This ain't it. There's no quality. Even for a body spray this is would be weak and underwhelming. Gave mine away. There's just nothing likeable about it and I am not difficult about rose perfumes. It's just weak and it turns a bit in a way on the skin where you're not sure if you smell nice or clean.",
+    "Sarah Michaels rose-scented bath cubes. You'll like that, or you won't.",
+    "I did not care for this one. I paid $20 for a 3.4 oz at Burlington. Luckily I was able to return it. On me this smelled dusty, sour and rancid. Maybe it was a bad bottle, but I was not feeling it. Too bad because I love the bottle even though the cap is wonky and doesn’t stay on. I have never smelled Stella so I can’t comment on the resemblance. I do have JHG Miss Charming which is also supposed to resemble Stella. To my nose, that one is much better. This does remind me of Yardley English Rose, which gave me the same rotten rose vibe. Also, Rose compared to Chloe de Roses, I don’t get the similarities. I actually like that one. Rose perfumes that I like: CH Very Good Girl, Mix Bar Glass Rose, Chopard Happy Felicia, most of the Chloe’s. Rose perfumes that I don’t like: Rose Rush PH, Yardley English Rose, Cabotine Rose, Perfumers Workshop Tea Rose. I will say as it dries down, I can tolerate it, but it isn’t worth keeping . Not the rose for me.",
+    "I love rose, to me it's sweet, comforting, feminine and delicious. I know not everyone will like this perfume, but I adore it. Could it use more layers? A little more depth? Sure, but this rose is jammy, pretty and lasts. This is lovely layered with other rose scents, but pretty on its own.",
+    "I love rose, it's my favorite note in fragrance. But to me this smells awful, very unfortunately. I've never smelled a rose frag like this, one that I actually strongly disliked, so perhaps whichever type of rose they use in this perfume is just not for my nose, as the other notes in this composition seem okay. It's very very antique smelling, not fresh at all. Usually a soapy rose, while not my favorite type, wouldn't be off-putting to me, but this rose brings to my mind images of a nursing home. I don't understand some of the reviews stating this is a light fresh vivid youthful rose scent. There must be two seperate formulations of this perfume. And I clearly have the murkier oriental version. I will never wear this scent but I will keep the bottle for display because it's such a beautiful shape and color. It's prettier in person than in the stock photo.",
+    "I like the fragrance so far, two sprays on the back of my hand and on a piece of paper, but it's the bottle that makes me swoon. Really gorgeous design with that pink glass and elegant stylized cap (plastic but it matches the glass perfectly). The rose isn't hyperrealistic or anything, but it is easily identifiable even amid the higher-pitched white florals. I like the soapiness--it's not as extreme as in True Love by Elizabeth Arden, which this reminded me of at first sniff--but the rose is jammy enough to counteract it. I don't care if this seems \"old lady.\" One of my favorite fragrances is from 1912, so clearly I DGAF about numbers. Update: wearing today; husband thinks it smells \"OK, a little lemony/spiky.\" To me it smells like a fresh rose more than a jammy rose now, but maybe that's because I wore Club de Nuit Imperiale all day yesterday. It's also possible that the notes I perceive as soapy are more citrussy to his nose. Strange, how differently people can perceive the same scent!",
+    "In my mind, I have different kinds of perfume associated with old age, definitely not roses (or lilies-of-the-valley). So I wonder if the kind of rose I find in this fragrance is the kind they disparage as geriatric. There’s the same combination of Damask Rose and Rose in Chopard Felicia, but it’s very fizzy there, uplifted by fresh spiciness, citrus and aromatic notes. In this one, the rose is kind of flat-footed and brooding. Not a great blend in my humble estimation. I can see that other reviews are full of praise for it, and yes, it’s velvety, but for me I think this is the first time a rose is rubbing me the wrong way. I doubt this can become my favourite, but I can probably get used to it. I can see people are comparing this fragrance to Fleur Fatale, but I happened to open the boxes at the same time, and they are very different despite being both rose-forward. PS: I’ve bought some fragrant oil of a ‘black velvet rose’, and that’s the smell. I prefer the fragrance of the lightly coloured ones. PPS (August): I do wear it, and it’s pleasant. Very quiet though, as if hushed. I seem to only smell the Taif rose and not much else. That stops me from liking it fully. I thought maybe the top notes were gone due to age. But no: the bottle turns out to be of very recent production - 2022-08. I’m still to see if it can hold up better in summer heat as rose frags often do.",
+    "FALL IN LOVE. Velvety lush rose scent opening with a burst of rosy pear, freesia and lily of the valley that deepens into a velvety rich rose & peony heart resting on a musky woody base. The rose is slightly MiddleEastern, and this takes a few months to develop the true scent, after which it takes on a whipped fluffy quality. The first few sprays out of the bottle before storing smelt more like a light rose-oud blend, but now overall I get a taif-rose vibe with a velvety whipped quality and some jammy facets. Contrast to Stella Stella McCartney: These are different but I can see why they have been compared. With Stella I get a tea-rose leaning more shampoo-like and with Oscar Rose I get a taif-rose leaning luxury whipped body cream. With Stella, in the drydown I also get soapiness and a faint pencil shaving note on the skin that I don't smell in Oscar Rose. Overall: Absolutely beautiful & versatile scent profile and above average performance, this is the perfect scent to wear for falling in love. It's a love for me. Enjoy!",
+    "I used to not like rose, it reminded me of boring 'oldish' scents from my childhoods, an aunty's soap or something like this. Thank goodness my taste has evolved and I now LOVE rose. And this is gorgeous. If you love rose, truly love and appreciate rose, this is gorgeous. The bottle is also gorgeous. I love having this and it's great to pair with oudh's that I have too - also an evolution of taste. I wish it was stronger and lasted longer, but I will overspray and use the regular tricks to hopefully make this last. I love Rose by Oscar de la Renta!",
+    "Personally this perfume isn't my favorite. It just has that \"old\" scent to it, if that makes sense. I mean, it smells floral, definitely, powdery too, and the bottle is cute and all, but it's not really my favorite to be completely honest. The price overall is pretty good and the lasting power is not too bad either, about 6 hours. It's okay.",
+    "I've seen a split in the reviews here between a darker version, and one that smells light like Rosewater. We'll call this a review for the darker one. Boozy Roses. Dried Rose Petal Tea. Turkish delight for a second. Fresh roses come later. Spicy. Woodsy. Heavier. Darker. Slightly fermented over ripened Pear note that fades fast. The rose stays relatively close to the skin, but the Lily of the Valley note carries 15 feet away. I've had other noses comment on it. It seems to shine more in colder weather under 10°C.",
+    "I am currently using this. Its very light lasts for about an hour. That is I'm coming from high humidity country. It refreshing as I spray it in the day not for evening use. Light Rose smell. Not sure if I would repeat this into my collection.",
+    "I own this and I don't know if there were two formulas made for two different markets (Americas/Europe) but I have to say I'm not getting this pyramid at ALL with this scent. I keep coming back to see if the reviews would change direction, but no. As gardenialover and norgirl mentioned, I also get something way more similar : \"The composition opens with a rose. As it develops, the flowers become more intensive, revealing ylang-ylang, tuberose, rose and heliotrope at the heart. The base is composed of woody notes, Tonka bean, vanilla and musky notes.\" Ylang is one of my favorite smells and it is so present here, I just cannot understand why people are smelling two completely different perfumes. I'm not getting a weak innocent rose water smell, I'm getting a moody rosy oriental with a darker, muskier profile. Wth??",
+    "This is a not very sweet rose turkish delight sort of rose smell and I was thrilled about it! I've been looking for a rose perfume with a Turkish delight vibe, but obviously this doesn't work for my skin chemistry because on the tester card it's lovely. Sniff the bottle and it's lovely. Then it hits my skin and a - sorry about this but it's the only way to describe it - there is an odd sweaty crotch sort of smell! I've never had a perfume do this on my skin so it's odd, but it definitely doesn't like my skin (or my skin doesn't like IT). Really rather gutted! I bet this smells lovely on other people :(",
+    "this starts with rose and a heavy dose of peony. peony is probably my least favorite floral note so i am unsure how this is gonna go. i get a hint of lily of the valley and a clean musk note. it's a soapy peony-rose. i do remember not liking stella and though i tried it long ago, this does seem similar, but much lighter, therefore more tolerable for me.i just do not like peony-it goes quite sour and screechy on me unfortunately, so this is not a win for me. though i am sure it's lovely on the right person.",
+    "Pleasant, true old fashioned rose scent (if you know roses you know the difference between the old type with the thick stems and killer thorns and the more modern that are bred for traits.) Gets soapier as it dries. Not terribly interesting IMO, but rose isn't a note I'd buy as a soliflore so I'm not the target market. Projects to arms length and better at 2 sprays.",
+    "I got it as a gift and pair with either a gourmand body spray or rosewater and ivy when I want a rose vibe. Kind of mysterious for fall or floral for spring. I'm almost out of it but it was lovely!",
+    "This is a strange one for me. Initially it smells like almost nothing. Almost as though I used a rose water spray. As it dries it the flowers smell to bloom, but they aren't quite as \"modern\" as I'd hoped. I'm interested to see if I can layer it with Nest's Turkish Rose Oil to give it a bit of brightness. Though I'm not head of heels for it, there's a simplicity that I appreciate.",
+    "Young and quite juicy, fresh pears and roses.. Very beautiful and easy to wear. Reminds me of some kind of Barbie perfume from my childhood. I love it!",
+    "It is nearly the absolute copy of Stella McCartney's Stella edp. At first sniff - and several other sniffs to follow, yet this one is more rose upfront on my skin and it stays that way, Stella has more masculine notes in the drydown. It came to me by a successful swap, and I got so enthusiastic about it that I bought a huge 200ml bottle of body mist too, which is a lot lighter and not fully identical to the contents of the perfume bottle, still pleasant. This scent is my ideal choice for the 'all-year-round-rose-perfume-that-suits-all-weather-and-occasions'. Roses, jammy but not like your average rose-bush. Realistic but not boring. Feminine and ageless. And I checked the price tag - no too bad either..",
+    "well rounded rose scent, fresh soapy clean, perfect for a hot summer day",
+    "Watery and soapy rose; very fresh, uplifting, and clean, almost spa-like. This is perfect for spring & summer, body heat will contrast wonderfully with the fresh soapiness of this scent. Sillage is close to skin, moderately lasting if heavily sprayed. Definitely worth purchasing",
+    "A beautiful light rose scent. Super pleasing and enjoyable while being light and not dated at all. Almost like rose water. Don't be afraid of this, it's a great beginner rose and for any age",
+    "OMG this is a lovely fresh simple Rose scent-more of Rose water, so if you are not a rose lover, steer away from this one. It has good performance and for the price, I say go for it!",
+    "This fragrance will suit you only...only.. in the case if you like smell of the rose water. Only in this case! I love fragrance of roses and rose oils, but rose water here is practically irritates me..I cant even name this fragrance as a perfumery water.. It is more like a rose soap or cream for body with the rose water. Almost a scrub off for me..",
+    "Yes! Finally a rose scent i can rock and wear 😌 pleasantly pleased. I also got the 3 minis in the pack. This is my favorite. It smell like a wild rose I would find on a walk. Super nice.",
+    "Those that say this gives off a soapy vibe are close, because to me this smells exactly like Thrills gum, but I still love it. Too bad it doesn't last.",
+    "It's fresh throughout and a little soapy on the drydown, not a hint of stuffiness or potpourri. This is the smell when you stick your face in a bouquet of fresh roses at the grocery store & inhale. It has just the right sillage for my humid, tropical climate. It's present but I’ve never been self-conscious or worried that it’s too much for others in the heat. Maybe it will help someone if I compare to other rose scents I’ve had: There's no greeness or bitter stalks like in Perfumer's Workshop Tea Rose. It doesn't have the citrus that is in Chloe Roses de Chloe or Stella EDT (the nude colored bottle with all the little dots). It doesn't have that detergent smell that the drydown of Paul Smith Rose has. It doesn't have the beeswax note that goes rancid on me in Jo Malone Red Roses. It's nowhere near as sweet as Viva La Juicy Rose Juicy Couture. It doesn't have the musk that Philosophy Amazing Grace Nude Rose has.",
+    "I purchased a ODLR box set of three minis and this was one of them. I love it! I will say that fresh scents especially with peony in them are right up there in my top fives so this hits the Mark! Although, I’m not a huge fan of rose fragrances mostly because I find several of them to have that old lady vibe to it. But this isn’t rose overkill, it’s a nice mix of all notes put together into one. Would I spend a fortune on a full size bottle? No. Would I buy it if I got a deal? Definitely. It’s certainly inoffensive and a nice wear on those days you’re not sure what you want to wear for fragrance, lazy days, trailer days, beach days....yeah, it was $19.99 well spent for the trip of minis!!",
+    "For anyone who is thinking of getting this scent, just GO and BUY IT!! It is super delicious, jammy rose scent. Its budget friendly price for 100ml juice was what caught my eyes first. And of course, the beautiful pink bottle and the rose notes... Aah, I am a sucker for rose perfume😉😄😄 And my usual 6 sprays lasted me for a full 6 hours. I don't know how Stella smells, many reviewer have been either bashing Oscar Rose for it's disimilarities or raving on how this reminds them of that. But Rose is just pretty on its own and for that price, there is no need for comparison too. 😁",
+    "Sadly, this fragrance is almost gone before the alcohol evaporates. There is barely any detectable rose note, and only a hint of pear. 20 minutes in, all that remains is a pitiful, dank, old musk note. Overall, a great disappointment after reading so many gushing reviews about this Oscar Rose being a true natural rose scent. Although deeply discounted to $18, it wasn’t worth that small amount, except that the bottle is quite lovely. Overall, a very disappointing blind buy when I had such high hopes. Regrettably, I cannot recommend.",
+    "A nice, fresh rose scent. As the name suggests, the key note in this is rose. The use of damask rose is what gives the freshness, with the peony, freesia and lily-of-the-valley giving it that extra floral \"pow\", while the pear gives it a slight juiciness. I'm a big rose lover who has a history of wearing pretty intense florals, so this one is a win for me. Considering some of the floral notes, I'm surprised this is as well-balanced as it is. Freesia and lily-of-the-valley tend to be overpowering, but it this case they play second fiddle to the rose. As far as longevity and sillage go, this one is about average. It's pretty powerful upon first spray but it calms down with the sillage and gives about 4-5 hours of wear. Overall verdict: It's a pleasant fresh rose scent and I like it. It's not a love, but I will certainly keep wearing and enjoying this one.",
+    "very delicate rose scent very comfort daywear i luv luvvvv",
+    "At first, I wasn't sure that I would like this scent upon first sniff, but I am actually really enjoying it. It smells like a true rose scent, but not too heady. This scent is simple, and fresh. Personally, I think Oscar perfumes are usually nice, and I enjoy their pretty bottles. Most Oscar perfumes are worth trying, even if it is a blind buy because they are so affordable. If you were not to enjoy your bottle, then just pass it on to someone that will, because there will always be someone who loves it. This perfume reminds me of Romance by Ralph Lauren. Not an exact match, but it definitely has certain elements that are the same. I'd wear this mostly in the spring, or in the Winter, when you are craving spring,and need a pick-me-up.",
+    "I like this fragrance and the bottle with the cap, and the packaging. I am surprised that some lovers of \"fancy\" bottles and caps dislike this. I paid $20 before taxes and I am very satisfied! However, I only use it at home, so I do not know how this fragrance smells outside. And I do not use it often, so I did not get tired of it.",
+    "Sugary rose petals with a hint of freshness. This is a true rose soliflore in the opening, but much more pleasant and less artificial than e.g. Perfumer's Workshop - Tea Rose. In later stages I detect a lot of pear and slight soapiness. And also, this is a strong fragrance! Sillage and longevity are surprisingly not bad at all. Considering this is super cheap, Oscar's Rose is a good and very pleasant scent, but... I smelled A TON of rose fragrances in my life and with this one I can sometimes smell it's price tag (meaning occasional whiffs of very synthetic rose scent). I'll wear and enjoy my decant, but it's not full bottle worthy for me.",
+    "This is excellent. A beautiful rose perfume. I was looking for a perfume to give myself (from my husband) for Valentine’s Day. My requirements were: 1) I lovely rose perfume. When you know you want a basic, but lovely, rose dominant perfume, the choices are endless. So I let my next two requirements dictate my decision. 2) a valentine-y pink/red bottle. 3) cheap Oscar de la Renta Rose knocks it out of the park.",
+    "This lush beauty is one of my recent perfume haul. I love potent scents of rose, the kind that beguiles and hypnotizes, the kind that triggers long forgotten euphoric memories of past romances and heartbreaks. So, you are hungered, hungered for more roses at the dry down, which would be at a moderate 4-6 hours.",
+    "Bam! Rose! And not a synthetic kind of rose. It's beautiful and natural smelling. It's the star of the show here by far. Rose lovers will really appreciate it and should definitely buy it no questions asked. Peony, musk and other notes, not so noticeable. I can pick up the lily of the valley though. But the rose!",
+    "It is almost inexplicable why this fragrance is so cheap. Maybe the powers that be at Oscar de la Renta need a bit of re-branding, the goods are very good, maybe the whole package is lacking. Presentation, I know it should be the fragrance first, but I'll start with the packaging. Cheap and nasty looking, done on a budget, you open it up, and have to remove a tacky plastic lid. It doesn't help, now the fragrance, a beautiful, soft rose and peony. Rose lovers should go crazy over this, it's so nice, velvety, and not sickly sweet. Very light, with a nice, soft musk base. Come on people at Oscar, this used to be a luxury brand. It has lost that shine.",
+    "I got this on a whim at Shoppers Drug Mart. Did I need another bottle, especially another rose , when I own XXX roses ? Of course not... but the curiosity of my rose obsession won over reasoning . It’s well worth the money I paid. It’s a straight up jammy rose , sweet, without a single soapy note on my skin. If anything I smell some mixed berries here. I don’t detect vanilla, woods, etc. Very tame and not original at all but lovely . The bottle is the classical shape and lid ,this time in a hot pink fuchsia and dark red flower cap, attractive. I remember having the green one, the Jasmine , that was cute too, but this is better. Also I think that one was made in Italy but this is made in USA? I wonder why ? Silage and lasting power are average, but at this price you can keep spraying. On clothes however it lasts a fairly long time, til next day. The smell reminded me strongly of L’Artisan Rose Privee and the jam in Briar Rose from Ineke. Overall a nice rose for beginners, but even a well seasoned collector can enjoy. Sadly the drydown is musky, and I am not a fan of white musk. And it’s lasts a long time . It isn’t terribly chemical so it’s pleasant . Well done , pretty presentation , non offensive , affordable . Since I don’t like the drydown I’ll swap, 100 ml ,in box, looks full.",
+    "I am a new perfume junkie. I started collecting about a year and a half ago when I quit smoking cigarettes. I can finally wear perfume again. Smoking ruined it for me. What is the point if you're going to smell like smoke anyway... I am learning quickly that expensive doesn't always mean better. I have some perfumes that were 250.00 that are fleeting (especially my Creed selections). I would prefer this scent to many of my expensive rose based perfumes. My all-time favorite is Stella Rose Absolute and this reminds me of that very much. With SRA being so hard to find now, this is a great inexpensive option! This rose is lovely. If you like the original Stella or SRA, you will like this. It is a true rose without any alcohol smell or synthetic at all. The rose is dominant all the way through. It lasts far longer than I anticipated. Price is not an indicator of performance, longevity and sillage. Just figured that out. This also reminds me of another brand De Rosine (I think is the name). One of their selections (I know it starts with an E) smells just like this! Someone stated that it is soapy and I find that to be true. Not an in-your-face soapy, but very subtle clean mid and dry down. This is the best bargain I believe I have ever found so far and seriously underrated. Clean real rose all the way thru. I even layered it with Stella Nude and it perked up Stella Nude in a big way. I love all things Stella and blind bought Nude only to find that it is nothing like the Stella original or rose scent. Now perhaps I will get some use out of Stella Nude. It really does complement this scent. Safe blind buy if you love smell of roses much like Stella and De Rosine.",
+    "I am a sucker for rose perfumes, and I'm lucky enough to own quite a few of them. I must say this gem is absolutely perfect! This just may be my favorite rose perfume. With the first spritz, I'm surrounded by real, fresh cut, roses. Tons of them! Such a beautiful composition! There is none of the \"plasticky\" smell that sometimes clouds other perfumes. My hubby doesn't care for it when I wear certain scents because he is sensitive, and unfortunately for me, this is one of the scents he can't tolerate too well. That's truly the only negative thing I can say about owning and wearing this beauty. When I'm having a bad day I like to put a good amount of this on so that I can be comforted by it and it always improves my mood and my day. I am a big fan of all of Oscar's perfumes, but I would have to crown this one queen of them all! I intend to buy several bottles soon so that should it ever be discontinued I won't ever be without it. I don't think anyone looking for a rose perfume that actually smells like roses, without much in the way of other notes that are able to be picked out, could do any better than this. It is just so gorgeous!",
+    "Oscar de La Renta Rose is a floral fragrance originally launched in 2016, it features a top note of rose with heart notes of heliotrope, rose, tuberose, and ylang-ylang, and base notes of musky accords, vanilla, and tonka bean. Top notes: rose. Heart notes: heliotrope, rose, tuberose, and ylang-ylang. Base notes: musky accords, vanilla, and tonka bean.",
+    "I think the notes in the pyramid are for the Gold version, the freesia, and the pear. The fact is many websites state this to be true, maybe people confuse the peony with the piercing tuberose or vanillic purple heliotrope.",
+    "I really like this rose perfume. I smell rose and more rose, with a hint of freshness that seems a bit citrusy to me but probably is the pear in the notes. I don't really pick up the other notes listed. It reminds me of a perfume I had in the 90s from Jessica McClintock (I think). It lasts fairly long on me which is unusual. It is not overwhelming in any way. Just a lovely, light, classy rose perfume. I am quite happy with it (and purchased it based on reviews here, so thanks!).",
+    "It’s pretty nice fragrance, not very strong but very pleasant to wear.",
+    "I detect fresh rose and peony,which for me is a great combination,the peony providing a wee bit of acidity. Uncomplicated and direct. If you are a fan of nearly soliFlore rose scents, you will like this. Sillage is soft with three sprays and longevity is moderate. A true to nature rose scent,akin to TeaRose by Perfumers Workshop, as noted by others, but much softer. While Luca Turin and Tania Sanchez have said that women have no business smelling like flowers,some times women want to smell the flowers,and this one is perfect for that purpose.",
+    "This is very pretty, like a watered down Perfumer's Workshop Tea Rose. It is a green, crisp, sharp rose with lot of peony and freesia and a hint of musk. It is not jammy at all.",
+    "Oscar Rose smells a lot like Stella on first spray, but to me it's a little fresher with the pear and freesia (almost minty). It's a soapy red rose. I almost didn't purchase this at Ross, but I'm glad I did. I really like rose, and I feel the Oscar Rose an office-friendly addition when you don't want to wear a very strong rose like Chloe or Paul Smith Rose. It still leaves a faint trail seven hours after a heavy spray (it's an EDT, and my skin eats fragrance). If you see it under $20 and like a clean-smelling rose, pick it up.",
+    "I have a difficult time smelling anything other than rose. Strong, plasticky, rose. I love the smell of roses and therefore I like this scent a lot. I wish that plasticky smell wasn't there though. It's a scent that I wear around the house or to bed and I feel like it cheers me up when I'm feeling blue. I like Oscar de la Renta Rose better than Chloe Rose because I can smell ONLY that rose note in Oscar and that's what I want. Roses, nothing but beautiful roses.",
+    "Such a wonderfull Rose scent. I was very hesitent to buy this one blind .Roses can have so many faces in perfumes and i wanted somthing that realy smelled like rose. This one did not leave me brokenhearted . This is a True Pink rose , It isent a deap dark ofr very powdery Rose its rather fresh and slightly soapy . Not to much soap in any way . The balance is very nice . Its more on the cold cooling side of Rose . Not much warmth or darknes here . A very nice scent fro Summer and spring . joyfull, vivid ,playfull and easy to wear . The scent is also quit long lasting .Not a very large sillage medium maybe . Lasts about 6-8 hours . Rose is defenetly the star in this perfume with peony ,musk and a slight juicy fruit makes it feal like a pink rose. Heavenly scent . And a very good perfume for the money",
+    "I was looking for a rose. My favorite roses are Stella and Chloe de roses but my search continued. I found this at Shoppers for 20 which is a good price for a jem like this. When I first sprayed this, it reminded me of Stella. I thought to myself no! not another Stella. The perfume lingered and settled into a nice rose. Initial spay would give you the impression of rose water, but wait it develops into a beautiful rose. Be aware it's only roses I smell. You have to be a huge rose fan to like this. Overall this a beautiful rose.",
+    "Wake up and the smell the roses! This was a hidden gem that i just got today along with the lotion and the shower gel for only 24.99 Can't beat that. It smells to me like fresh cut roses crushed and dusted with some musk and white wood powder, very wearable! It does remind me of Vs so in love, but that one was more woodsy.",
+    "It's a rose bomb!! Absolutely lovely... IF you like a lot of rose. Luckily, I do. It opens up with a touch of green and A LOT of rose. Interestingly enough, the top notes of pear, freesia & lily of the valley are virtually nowhere to be found. It's roses with a bit of peony all the way. Once it dries down, the musk appears. The roses stay, so it becomes a lovely rosy musk - one of my favourite combos, so I'm very pleased. The base notes are \"white\"... so it's missing a bit of the warmth that you'd normally expect from woods and amber. Fortunately, they work well with the rose. Sometimes rose can be a bit musty, but this one stays fresh and bright due to its \"white\" base notes. For $19.99 it's a safe buy for rose lovers.",
+    "Thank you lizzyshreds. I'm convinced to blind buy this beauty after I saw your comment because I love both Roses de Chloe and Lovely by Sarah Jessica Parker. This perfume also reminds me of Jo Malone Red Rose because of it's straight up rose scent. It is light and feminine. It is a little bit soapy at some point if you smell it closely but just very tiny bit. Longevity to me is about 4-5 hours.",
+    "To me this is a mix of Roses de Chloe, and Lovely by Sarah Jessica Parker.",
+    "I think I've come full circle. I used to be very hesitant to buy rosy type fragrances but with the fragrances i have, i have more winter/fall type fragrances so I've been trying to find a fragrance for spring/summer. I blind bought this at Ross the other day for $20 after glancing the reviews here. i sprayed this on my arm once i got into the car and wow! I haven't smelled a really fresh big rose in fragrance in a while. This smells just like the roses my landlady used to grow, it has a certain freshness and depth that smells like raspberries or jam in my mind. It may be unbalanced for some people that want more of a blended/composition type since for much of this fragrance I do get BIG FAT ROSE I still get some musk and woods with this and bits of lily pokes its head through here and there. On me, this blossomed and unlike other scents I didn't have to bury my nose into my wrist to smell it. This just softly wafted about and though I didn't have anyone comment on it, it was still projecting from one spray. I live in a very arid and hot climate, so I'm curious how this is during spring or fall. I really like this at the moment and maybe by the end of the week I'll adore it. Ive been half joking I've been looking for my \"summer goth\" fragrance. Maybe this could be it. (sorry if I'm rambling- again I haven't focused much on rose in fragrances until more recently) tl;dr if you want a juicy fresh rose fragrance for $20, this should do it.",
+    "This fragrance reminds me of Lush Rose Jam. It's a soft dewey yet jammy rose with a hint of berries and a little citrus. I think it's closer to Rose Jam than Rose Flash. Very feminine with moderate sillage and longevity. If you are a true rose lover you will probably love this one. If rose is not your thing stay far far away.",
+    "Just found this lovely fragrance yesterday at (sadly) one of those deep-discount clothing stores (kinda like a T.J. Maxx). Upon first spritz, I thought, \"what does this remind me of?\" And I think, for the moment, it reminds me of Sweet Love by Bodycology, but, obviously, so much better! It's a very soft, ladylike (to address any unisex questions), quite-complex rose. My only other straight-ahead rose is the Persian Rose by Pacifica. I find it pretty, but really alot sharper by comparison. This fragrance is soft, fresh and sunny, but not cloying (at least not to me). The only thing is, once you get into the actual five or six hours-in drydown, there's no rose anymore and it smells like April Fields by Coty, that sorta pungent cucumber, citrus + musk that I really don't like. So, truthfully, the rose doesn't hold well.",
+    "Description i found for this beauty: Oscar Rose is delicate, sensuous and gleeful floral fragrance for women. It features a rich combination of bold scents that combine to create an intoxicating aroma that's sure to make an impression. This is an exciting perfume that any woman can enjoy and is the perfect scent to wear when you want to exude confident for any occasion. The composition opens with a rose. As it develops, the flowers become more intensive, revealing ylang-ylang, tuberose, rose and heliotrope at the heart. The base is composed of woody notes, Tonka bean, vanilla and musky notes",
+    "Am I the first? Identifying notes is not my strong point, but I'll do my best. Oscar Rose opens with a lot of rose and a little bit of berries. As it settles I get a soft spice (maybe the tiniest bit of licorice or anise?) There are some other floral notes, not pronounced enough for me to identify. Soft wood and warm musk underlay the rose but are never prominent. It stays very rosy for the entire duration, but isn't linear because the surrounding notes shift. On me it lasts 4 or 5 hours. The sillage is low but I only do one spray. Sometimes its gotten a bit soapy after the first hour, but a nice soap. Solid 'like' for me.",
+    "Description i found for this beauty: Oscar Rose is delicate, sensuous and gleeful floral fragrance for women. It features a rich combination of bold scents that combine to create an intoxicating aroma that's sure to make an impression. This is an exciting perfume that any woman can enjoy and is the perfect scent to wear when you want to exude confident for any occasion. The composition opens with a rose. As it develops, the flowers become more intensive, revealing ylang-ylang, tuberose, rose and heliotrope at the heart. The base is composed of woody notes, Tonka bean, vanilla and musky notes",
+    "I am a new perfume junkie. I started collecting about a year and a half ago when I quit smoking cigarettes. I can finally wear perfume again. Smoking ruined it for me. What is the point if you're going to smell like smoke anyway... I am learning quickly that expensive doesn't always mean better. I have some perfumes that were 250.00 that are fleeting (especially my Creed selections). I would prefer this scent to many of my expensive rose based perfumes. My all-time favorite is Stella Rose Absolute and this reminds me of that very much. With SRA being so hard to find now, this is a great inexpensive option! This rose is lovely. If you like the original Stella or SRA, you will like this. It is a true rose without any alcohol smell or synthetic at all. The rose is dominant all the way through. It lasts far longer than I anticipated. Price is not an indicator of performance, longevity and sillage. Just figured that out. This also reminds me of another brand De Rosine (I think is the name). One of their selections (I know it starts with an E) smells just like this! Someone stated that it is soapy and I find that to be true. Not an in-your-face soapy, but very subtle clean mid and dry down. This is the best bargain I believe I have ever found so far and seriously underrated. Clean real rose all the way thru. I even layered it with Stella Nude and it perked up Stella Nude in a big way. I love all things Stella and blind bought Nude only to find that it is nothing like the Stella original or rose scent. Now perhaps I will get some use out of Stella Nude. It really does complement this scent. Safe blind buy if you love smell of roses much like Stella and De Rosine.",
+    "Am I the first? Identifying notes is not my strong point, but I'll do my best. Oscar Rose opens with a lot of rose and a little bit of berries. As it settles I get a soft spice (maybe the tiniest bit of licorice or anise?) There are some other floral notes, not pronounced enough for me to identify. Soft wood and warm musk underlay the rose but are never prominent. It stays very rosy for the entire duration, but isn't linear because the surrounding notes shift. On me it lasts 4 or 5 hours. The sillage is low but I only do one spray. Sometimes its gotten a bit soapy after the first hour, but a nice soap. Solid 'like' for me.",
+    "FALL IN LOVE. Velvety lush rose scent opening with a burst of rosy pear, freesia and lily of the valley that deepens into a velvety rich rose & peony heart resting on a musky woody base. The rose is slightly MiddleEastern, and this takes a few months to develop the true scent, after which it takes on a whipped fluffy quality. The first few sprays out of the bottle before storing smelt more like a light rose-oud blend, but now overall I get a taif-rose vibe with a velvety whipped quality and some jammy facets. Contrast to Stella Stella McCartney: These are different but I can see why they have been compared. With Stella I get a tea-rose leaning more shampoo-like and with Oscar Rose I get a taif-rose leaning luxury whipped body cream. With Stella, in the drydown I also get soapiness and a faint pencil shaving note on the skin that I don't smell in Oscar Rose. Overall: Absolutely beautiful & versatile scent profile and above average performance, this is the perfect scent to wear for falling in love. It's a love for me. Enjoy!",
+    "It's fresh throughout and a little soapy on the drydown, not a hint of stuffiness or potpourri. This is the smell when you stick your face in a bouquet of fresh roses at the grocery store & inhale. It has just the right sillage for my humid, tropical climate. It's present but I’ve never been self-conscious or worried that it’s too much for others in the heat. Maybe it will help someone if I compare to other rose scents I’ve had: There's no greeness or bitter stalks like in Perfumer's Workshop Tea Rose. It doesn't have the citrus that is in Chloe Roses de Chloe or Stella EDT (the nude colored bottle with all the little dots). It doesn't have that detergent smell that the drydown of Paul Smith Rose has. It doesn't have the beeswax note that goes rancid on me in Jo Malone Red Roses. It's nowhere near as sweet as Viva La Juicy Rose Juicy Couture. It doesn't have the musk that Philosophy Amazing Grace Nude Rose has.",
+    "this starts with rose and a heavy dose of peony. peony is probably my least favorite floral note so i am unsure how this is gonna go. i get a hint of lily of the valley and a clean musk note. it's a soapy peony-rose. i do remember not liking stella and though i tried it long ago, this does seem similar, but much lighter, therefore more tolerable for me.i just do not like peony-it goes quite sour and screechy on me unfortunately, so this is not a win for me. though i am sure it's lovely on the right person.",
+    "Sadly, this fragrance is almost gone before the alcohol evaporates. There is barely any detectable rose note, and only a hint of pear. 20 minutes in, all that remains is a pitiful, dank, old musk note. Overall, a great disappointment after reading so many gushing reviews about this Oscar Rose being a true natural rose scent. Although deeply discounted to $18, it wasn’t worth that small amount, except that the bottle is quite lovely. Overall, a very disappointing blind buy when I had such high hopes. Regrettably, I cannot recommend.",
+    "This fragrance will suit you only...only.. in the case if you like smell of the rose water. Only in this case! I love fragrance of roses and rose oils, but rose water here is practically irritates me..I cant even name this fragrance as a perfumery water.. It is more like a rose soap or cream for body with the rose water. Almost a scrub off for me..",
+    "This is a not very sweet rose turkish delight sort of rose smell and I was thrilled about it! I've been looking for a rose perfume with a Turkish delight vibe, but obviously this doesn't work for my skin chemistry because on the tester card it's lovely. Sniff the bottle and it's lovely. Then it hits my skin and a - sorry about this but it's the only way to describe it - there is an odd sweaty crotch sort of smell! I've never had a perfume do this on my skin so it's odd, but it definitely doesn't like my skin (or my skin doesn't like IT). Really rather gutted! I bet this smells lovely on other people :(",
+    "I love rose, it's my favorite note in fragrance. But to me this smells awful, very unfortunately. I've never smelled a rose frag like this, one that I actually strongly disliked, so perhaps whichever type of rose they use in this perfume is just not for my nose, as the other notes in this composition seem okay. It's very very antique smelling, not fresh at all. Usually a soapy rose, while not my favorite type, wouldn't be off-putting to me, but this rose brings to my mind images of a nursing home. I don't understand some of the reviews stating this is a light fresh vivid youthful rose scent. There must be two seperate formulations of this perfume. And I clearly have the murkier oriental version. I will never wear this scent but I will keep the bottle for display because it's such a beautiful shape and color. It's prettier in person than in the stock photo."
+  ]
+}

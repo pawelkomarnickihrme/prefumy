@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Strong Feeling Retrouvailles",
+  "brand": "Retrouvailles",
+  "description": "Strong Feeling by Retrouvailles is a fragrance for women and men. Strong Feeling was launched in 2023. Top notes are Lemon, Black Currant, Bergamot and Orange Blossom; middle notes are Violet, Cyclamen and Jasmine; base notes are Vetiver, Musk, Amber and Cedarwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87091.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Black Currant",
+      "Bergamot",
+      "Orange Blossom"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Cyclamen",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Musk",
+      "Amber",
+      "Cedarwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lancôme Idôle Power"
+    },
+    {
+      "name": "Police To Be Rebel"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Police Original"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Ghost Purity"
+    },
+    {
+      "name": "Dior Le Nectar de J'Adore"
+    },
+    {
+      "name": "Burberry Touch for Men"
+    },
+    {
+      "name": "Aaron Terence Hughes Hard Candy Elixir"
+    },
+    {
+      "name": "Hugo Boss Hugo Red"
+    },
+    {
+      "name": "Al-Rehab Tajal Aroosah"
+    },
+    {
+      "name": "Hermès Jour d’Hermes Gardenia"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,219 @@
+{
+  "perfumeName": "Désir Extrême Maïssa Parfums",
+  "brand": "Maïssa Parfums",
+  "description": "Désir Extrême by Maïssa Parfums is a Leather fragrance for women and men. Désir Extrême was launched in 2020. Top notes are Violet, Woodsy Notes and Floral Notes; middle notes are Raspberry, Sweet Notes and Metallic notes; base notes are Leather, Musk, Sandalwood, Amberwood and Olibanum.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68572.jpg",
+  "rating": 4.13,
+  "ratingCount": 31,
+  "notes": {
+    "topNotes": [
+      "Violet",
+      "Woodsy Notes",
+      "Floral Notes"
+    ],
+    "heartNotes": [
+      "Raspberry",
+      "Sweet Notes",
+      "Metallic notes"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Musk",
+      "Sandalwood",
+      "Amberwood",
+      "Olibanum"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Narciso Rodriguez Narciso Poudree"
+    },
+    {
+      "name": "Diptyque L'Eau Papier"
+    },
+    {
+      "name": "O Boticário Floratta Red"
+    },
+    {
+      "name": "Maison Martin Margiela By the Fireplace"
+    },
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "Triquetra Australia Endless Summer"
+    },
+    {
+      "name": "Hermès Eau D'Hermes"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Triquetra Australia Spring Fling"
+    },
+    {
+      "name": "Kylie Cosmetics Cosmic Kylie Jenner"
+    },
+    {
+      "name": "Azzaro Wanted Girl"
+    },
+    {
+      "name": "Marc-Antoine Barrois Aldebaran"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Noir de Noir",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Gentle Fluidity Gold",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Zen",
+      "brand": "Shiseido"
+    },
+    {
+      "name": "Reflection Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Chance Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Intoxicated",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "The Lover's Tale",
+      "brand": "Francesca Bianchi"
+    },
+    {
+      "name": "Arabesque",
+      "brand": "The Merchant of Venice"
+    },
+    {
+      "name": "Chloé (Parfums Chloé)",
+      "brand": "Chloé"
+    },
+    {
+      "name": "La Belle Helene",
+      "brand": "MDCI Parfums"
+    },
+    {
+      "name": "La Tosca",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Vanille Fatale",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Cuir Béluga",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Insolence",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dom Rosa",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Gran Ballo",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Soleil Blanc",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Alexandria II",
+      "brand": "Xerjoff"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Hot Couture",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Hot Couture Eau de Toilette",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Oud Saphir",
+      "brand": "Atelier Cologne"
+    },
+    {
+      "name": "Noir Exquis",
+      "brand": "L Artisan Parfumeur"
+    },
+    {
+      "name": "Velvet Desert Oud",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "L Oblio",
+      "brand": "Meo Fusciuni"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 4,
+    "longLasting": 5,
+    "eternal": 3,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 3,
+    "unisex": 8,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 2,
+    "fair": 5,
+    "goodQuality": 7,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 70.0,
+    "spring": 50.0,
+    "summer": 40.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 90.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 7,
+    "strong": 10,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

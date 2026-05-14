@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Rodeo Aurora Scents",
+  "brand": "Aurora Scents",
+  "description": "Rodeo by Aurora Scents is a Oriental Woody fragrance for women and men. This is a new fragrance. Rodeo was launched in 2024. Top notes are Red Berries, Grapefruit and Bergamot; middle notes are Violet, Ylang-Ylang, Jasmine and Rose; base notes are Sandalwood, Patchouli, Vanilla, Amber, Musk and Moss. Saddle up for an olfactory adventure with Rodeo from the captivating Equestrian Collection. The fragrance opens with the invigorating notes of Grapefruit, Pink Berries, and Bergamot, setting the stage for a spirited ride. In the heart, Ylang-Ylang, Rose, Violet, and Jasmine create a floral symphony, capturing the essence of a wild, blooming meadow. The journey concludes with a warm embrace of Oriental, Vanilla, Musk, Patchouli, Sandalwood, and Moss, leaving a trail as captivating as a sunset on the open range. Let Rodeo transport you to the untamed spirit of the equestrian world.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93168.jpg",
+  "rating": 2.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Red Berries",
+      "Grapefruit",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Ylang-Ylang",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Vanilla",
+      "Amber",
+      "Musk",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfums de Marly Althaïr"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Pound Cake"
+    },
+    {
+      "name": "Glossier You"
+    },
+    {
+      "name": "Maison Martin Margiela Whispers in the Library"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Toilette"
+    },
+    {
+      "name": "Zoologist Perfumes Rabbit"
+    },
+    {
+      "name": "Nest Indigo"
+    },
+    {
+      "name": "By Kilian Born to be Unforgettable"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "d'Annam Mooncake"
+    },
+    {
+      "name": "Initio Parfums Prives Paragon"
+    },
+    {
+      "name": "Diptyque Do Son Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

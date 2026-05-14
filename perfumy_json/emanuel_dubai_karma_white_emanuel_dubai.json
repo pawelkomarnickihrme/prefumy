@@ -1,0 +1,124 @@
+{
+  "perfumeName": "Karma White Emanuel Dubai",
+  "brand": "Emanuel Dubai",
+  "description": "Karma White by Emanuel Dubai is a fragrance for women. Karma White was launched in 2023. Top notes are Bergamot and Lavender; middle notes are Orange Blossom, Lavender, Jasmine and Orchid; base notes are Tonka Bean, Vanilla and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91684.jpg",
+  "rating": 3.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Lavender",
+      "Jasmine",
+      "Orchid"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vanilla",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Fragrance World ALLURE COUTURE"
+    },
+    {
+      "name": "Lush Cardamom Coffee"
+    },
+    {
+      "name": "Roja Dove Parfum De La Nuit"
+    },
+    {
+      "name": "Lattafa Perfumes Shahd"
+    },
+    {
+      "name": "Fragrance Du Bois Rude Oud"
+    },
+    {
+      "name": "Khadlaj Perfumes Lé Prestige Empress"
+    },
+    {
+      "name": "Assaf Miss Arrogate"
+    },
+    {
+      "name": "Floral Street Black Lotus"
+    },
+    {
+      "name": "Teo Cabanel Je Ne Sais Quoi"
+    },
+    {
+      "name": "Dior J'adore L'Or (2023)"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Burberry Brit Rhythm for Women",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Libre Intense",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

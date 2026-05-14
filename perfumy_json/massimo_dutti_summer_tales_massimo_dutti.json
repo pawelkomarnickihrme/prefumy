@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Summer Tales Massimo Dutti",
+  "brand": "Massimo Dutti",
+  "description": "Summer Tales by Massimo Dutti is a fragrance for women and men. Summer Tales was launched in 2021. The nose behind this fragrance is Marie Salamagne. Top notes are Bitter Orange, Petitgrain, Galbanum and Lemon; middle notes are Fig Leaf and Mastic or Lentisque; base notes are White Wood and Ambroxan.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81583.jpg",
+  "rating": 3.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bitter Orange",
+      "Petitgrain",
+      "Galbanum",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Fig Leaf",
+      "Mastic or Lentisque"
+    ],
+    "baseNotes": [
+      "White Wood",
+      "Ambroxan"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ajmal Sacred Love"
+    },
+    {
+      "name": "Comme des Garcons Concrete"
+    },
+    {
+      "name": "Bath & Body Works Fresh Vanilla Blossoms"
+    },
+    {
+      "name": "Afnan Turathi Blue"
+    },
+    {
+      "name": "Billie Eilish Eilish No.3"
+    },
+    {
+      "name": "Jusbox Green Bubble"
+    },
+    {
+      "name": "Parfums de Marly Eragon"
+    },
+    {
+      "name": "Athena Fragrances DE FLORE"
+    },
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "PARIS CORNER Rifaaqat"
+    },
+    {
+      "name": "Chanel Allure Homme Sport Eau Extreme"
+    },
+    {
+      "name": "Jacques Fath Tempête d’Automne"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

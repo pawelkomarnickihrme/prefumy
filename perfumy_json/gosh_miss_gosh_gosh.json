@@ -1,0 +1,125 @@
+{
+  "perfumeName": "Miss Gosh Gosh",
+  "brand": "Gosh",
+  "description": "Miss Gosh by Gosh is a Floral Fruity fragrance for women. Miss Gosh was launched in 2014. Top notes are Rose Petals, Litchi and Bergamot; middle notes are Rose, Lily, Freesia and Cedar; base notes are Peach, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35024.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Rose Petals",
+      "Litchi",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Lily",
+      "Freesia",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Peach",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Pana Dora Orchestra"
+    },
+    {
+      "name": "Bond No 9 Central Park South"
+    },
+    {
+      "name": "Yves Saint Laurent Tuxedo"
+    },
+    {
+      "name": "Guerlain Liu"
+    },
+    {
+      "name": "Penhaligon's The Impudent Cousin Matthew"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club Elixir"
+    },
+    {
+      "name": "Histoires de Parfums 1725"
+    },
+    {
+      "name": "Ex Nihilo Blue Talisman"
+    },
+    {
+      "name": "Valentino Valentino Donna Born In Roma Intense"
+    },
+    {
+      "name": "Maison Alhambra Decadent Wonder"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Le Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Fleur Narcotique",
+      "brand": "Ex Nihilo"
+    },
+    {
+      "name": "Le Male Pride Edition",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Cassandra Rose Intense",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "Nomade Eau de Toilette",
+      "brand": "Chloe"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

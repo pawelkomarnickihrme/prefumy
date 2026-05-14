@@ -1,0 +1,114 @@
+{
+  "perfumeName": "The Spell Sabon",
+  "brand": "Sabon",
+  "description": "The Spell by Sabon is a Woody fragrance for women and men. The Spell was launched in 2016. Top notes are Grapefruit and Orange; middle note is Black Pepper; base notes are Patchouli, Sandalwood, Vetiver and Resins.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42466.jpg",
+  "rating": 3.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Black Pepper"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Sandalwood",
+      "Vetiver",
+      "Resins"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Alhambra Decadent Wonder"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Le Parfum"
+    },
+    {
+      "name": "Burberry Oud Storm"
+    },
+    {
+      "name": "Xerjoff Erba Gold"
+    },
+    {
+      "name": "Memo Paris African Leather"
+    },
+    {
+      "name": "Gisada Ambassador Men"
+    },
+    {
+      "name": "Arquiste Vacation"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Contradictions in ILK Libertine"
+    },
+    {
+      "name": "Etro Palais Jamais"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eau Duelle Eau de Toilette",
+      "brand": "Diptyque"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

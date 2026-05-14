@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Ness pour Femme Evaflor",
+  "brand": "Evaflor",
+  "description": "Ness pour Femme by Evaflor is a Citrus Gourmand fragrance for women. Top notes are Bergamot and Lemon; middle note is Fruity Notes; base note is Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22254.jpg",
+  "rating": 3.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Fruity Notes"
+    ],
+    "baseNotes": [
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sol de Janeiro Rio Radiance"
+    },
+    {
+      "name": "Juliette Has A Gun Miami Shake"
+    },
+    {
+      "name": "Phlur Mood Ring"
+    },
+    {
+      "name": "Armaf Odyssey Mega Man"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '71"
+    },
+    {
+      "name": "Zara Vibrant Leather Eau de Parfum"
+    },
+    {
+      "name": "By Kilian Moonlight in Heaven"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Louis Vuitton L’Immensité"
+    },
+    {
+      "name": "Laboratorio Olfattivo Underground Vibes"
+    },
+    {
+      "name": "Lush Super Milk"
+    },
+    {
+      "name": "Areej Le Doré Agar de Noir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Fleur de Noel 2011",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Pleasures",
+      "brand": "Estee Lauder"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 33.3333,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

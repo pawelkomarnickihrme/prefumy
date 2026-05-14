@@ -1,0 +1,223 @@
+{
+  "perfumeName": "Sun-Kissed Recreation",
+  "brand": "Recreation",
+  "description": "Sun-Kissed by Recreation is a Floral Fruity fragrance for women and men. This is a new fragrance. Sun-Kissed was launched in 2024. Top notes are Fig, Lemon, Pear and Myrtle; middle notes are Petitgrain, Jasmine and Violet; base notes are Coconut, Sandalwood, Cedar and Ambrette.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97044.jpg",
+  "rating": 3.0,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Fig",
+      "Lemon",
+      "Pear",
+      "Myrtle"
+    ],
+    "heartNotes": [
+      "Petitgrain",
+      "Jasmine",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Coconut",
+      "Sandalwood",
+      "Cedar",
+      "Ambrette"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Xerjoff Duran Duran NeoRio"
+    },
+    {
+      "name": "PARIS CORNER Oud Satin"
+    },
+    {
+      "name": "Chloé Cedrus"
+    },
+    {
+      "name": "Yves Saint Laurent L'Homme Le Parfum"
+    },
+    {
+      "name": "Dior Dior Homme Cologne 2022"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Yves Saint Laurent Y Le Parfum 2025"
+    },
+    {
+      "name": "Phlur Cashmere Skin"
+    },
+    {
+      "name": "Sorce Moon Magic"
+    },
+    {
+      "name": "Diptyque Eau Rose"
+    },
+    {
+      "name": "Gucci Gucci Bloom Profumo Di Fiori"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Black Perfecto by La Petite Robe Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Womanity",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Undone",
+      "brand": "Recreation"
+    },
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Herod",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Pas Сe Soir",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Virgin Island Water 2007",
+      "brand": "Creed"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Molecule 02",
+      "brand": "Escentric Molecules"
+    },
+    {
+      "name": "La Fille de Berlin",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Velvet Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Les Absolus d'Orient Santal Royal",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Coeur Noir",
+      "brand": "Heretic Parfum"
+    },
+    {
+      "name": "Velvet Orchid Lumière",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Les Absolus d'Orient Encens Mythique",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dirty Violet",
+      "brand": "Heretic Parfum"
+    },
+    {
+      "name": "Dirty Coconut",
+      "brand": "Heretic Parfum"
+    },
+    {
+      "name": "Oriana",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Tears",
+      "brand": "Régime des Fleurs"
+    },
+    {
+      "name": "Vanilla",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dioriviera",
+      "brand": "Dior"
+    },
+    {
+      "name": "Un Jardin en Mediterranee",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Premier Figuier",
+      "brand": "L Artisan Parfumeur"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Figue Sauvage",
+      "brand": "Laurence Dumont"
+    },
+    {
+      "name": "Eau Gourmande Fresh Fig",
+      "brand": "Laura Mercier"
+    },
+    {
+      "name": "Fig Extasy",
+      "brand": "Mancera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 5,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 75.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

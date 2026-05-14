@@ -1,0 +1,163 @@
+{
+  "perfumeName": "Meya Laboya Paris",
+  "brand": "Laboya Paris",
+  "description": "Meya by Laboya Paris is a Floral Fruity Gourmand fragrance for women and men. Meya was launched in 2024. Top note is Cherry; middle note is Honey; base note is Hibiscus.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.95612.jpg",
+  "rating": 4.0,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Cherry"
+    ],
+    "heartNotes": [
+      "Honey"
+    ],
+    "baseNotes": [
+      "Hibiscus"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "U Beauty PROEM"
+    },
+    {
+      "name": "Fragrance World Fresh As Citrus"
+    },
+    {
+      "name": "Lattafa Perfumes Eternal Oud"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Olympic Orchids Artisan Perfumes DEV #3: The Inevitable"
+    },
+    {
+      "name": "Rasasi Hawas Viper"
+    },
+    {
+      "name": "Navitus Parfums Baklava Royale"
+    },
+    {
+      "name": "Juliette Has A Gun Ode To Dullness"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Ulrich Lang Lethe"
+    },
+    {
+      "name": "Les Indemodables Vanille Havane"
+    },
+    {
+      "name": "Billie Eilish Your Turn II"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Coya",
+      "brand": "Laboya Paris"
+    },
+    {
+      "name": "Poivre Pomelo",
+      "brand": "Atelier Materi"
+    },
+    {
+      "name": "Rebelle",
+      "brand": "Corniche D'Or"
+    },
+    {
+      "name": "Miroir Magique",
+      "brand": "Corniche D'Or"
+    },
+    {
+      "name": "Tranquil Tokyo",
+      "brand": "Viage"
+    },
+    {
+      "name": "Dinajpur",
+      "brand": "Coelia Parfums"
+    },
+    {
+      "name": "La Vie Est Belle Vanille Nude",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Topaz",
+      "brand": "Kajal"
+    },
+    {
+      "name": "Scintilla",
+      "brand": "OZ Extrait"
+    },
+    {
+      "name": "Peya",
+      "brand": "Laboya Paris"
+    },
+    {
+      "name": "Matador",
+      "brand": "Ramon Monegal"
+    },
+    {
+      "name": "Valentino Donna Born in Roma Ivory",
+      "brand": "Valentino"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Hibiscus Mahajad",
+      "brand": "Maison Crivelli"
+    },
+    {
+      "name": "Miel Vanille Honey Vanilla",
+      "brand": "L Occitane en Provence"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 3,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 7,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 33.3333,
+    "summer": 66.6667,
+    "fall": 33.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 3,
+    "enormous": 4,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

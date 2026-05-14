@@ -1,0 +1,137 @@
+{
+  "perfumeName": "Elsa Zara",
+  "brand": "Zara",
+  "description": "Elsa by Zara is a Floral Fruity fragrance for women. Elsa was launched in 2021. Top note is Orange; middle note is Rose; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65883.jpg",
+  "rating": 3.6,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Orange"
+    ],
+    "heartNotes": [
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lush Rose Jam 2012"
+    },
+    {
+      "name": "Cartier L'Heure Vertueuse III"
+    },
+    {
+      "name": "Lancôme Ôver The Top"
+    },
+    {
+      "name": "d'Annam Strawberry Mochi"
+    },
+    {
+      "name": "Zara Zara For Him Red Edition Intense"
+    },
+    {
+      "name": "Hugo Boss Boss Alive Eau de Parfum"
+    },
+    {
+      "name": "Balenciaga Le Dix (2025)"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Jean Paul Gaultier Kokorico"
+    },
+    {
+      "name": "Maison des Animaux Fragrances Bohème"
+    },
+    {
+      "name": "Dior Oud Ispahan"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Wild Bluebell",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Baccarat Rouge 540 Extrait de Parfum",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Anna",
+      "brand": "Zara"
+    },
+    {
+      "name": "Yum Pistachio Gelato | 33",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "My Way",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Nina Fantasy",
+      "brand": "Nina Ricci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 60.0,
+    "summer": 80.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "Met deze parfum voel ik me weer helemaal jong! Ik gebruik hem zelf elke dag. Hij blijft de hele dag zitten en ruikt super fris. Zelfs mijn toekomstige man Abel vind de geur niet te weerstaan."
+  ]
+}

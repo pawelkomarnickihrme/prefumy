@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Majestic Woods Ghalati",
+  "brand": "Ghalati",
+  "description": "Majestic Woods by Ghalati is a Oriental Woody fragrance for women and men. Majestic Woods was launched in 2022. The nose behind this fragrance is Shadi Samra.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79249.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Fabulous"
+    },
+    {
+      "name": "Nusuk Mahab"
+    },
+    {
+      "name": "By / Rosie Jane Remi"
+    },
+    {
+      "name": "Aquolina Pink Sugar"
+    },
+    {
+      "name": "Starbucks România EAU de PSL"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Philosophy Fresh Cream"
+    },
+    {
+      "name": "Valentino Valentino Donna Born in Roma Ivory"
+    },
+    {
+      "name": "Lush Chelsea Morning"
+    },
+    {
+      "name": "Nusuk Ateeq"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "L Incenso",
+      "brand": "Collistar"
+    },
+    {
+      "name": "Dkhoon Amber",
+      "brand": "Dkhoon Emirates"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 50.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

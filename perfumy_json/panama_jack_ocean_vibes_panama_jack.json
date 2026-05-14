@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Ocean Vibes Panama Jack",
+  "brand": "Panama Jack",
+  "description": "Ocean Vibes by Panama Jack is a fragrance for women and men. Top notes are Yuzu, Bergamot and Lemon; middle notes are Water Lily and Seagrass; base notes are Sandalwood, Patchouli, Ambrette and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88868.jpg",
+  "rating": 4.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Yuzu",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Water Lily",
+      "Seagrass"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Ambrette",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Alhambra Tabac"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Snowflakes"
+    },
+    {
+      "name": "Le Labo Bergamote 22"
+    },
+    {
+      "name": "Montale Sweet Vanilla"
+    },
+    {
+      "name": "Narciso Rodriguez Musc Noir Rose For Her"
+    },
+    {
+      "name": "Le Labo Another 13"
+    },
+    {
+      "name": "Roja Dove Fetish Pour Homme"
+    },
+    {
+      "name": "Prisma Parfums Topaz"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Portals Parfums Battle Of The Larynx"
+    },
+    {
+      "name": "Dior I Love Dior"
+    },
+    {
+      "name": "Ariana Grande R.E.M."
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 4,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 100.0,
+    "summer": 80.0,
+    "fall": 60.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

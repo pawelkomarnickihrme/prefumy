@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Sailor Mercury Primaniacs",
+  "brand": "Primaniacs",
+  "description": "Sailor Mercury by Primaniacs is a Floral Woody Musk fragrance for women. Sailor Mercury was launched in 2020. Top notes are Lemon, Cassis and Nutmeg; middle notes are Water Lily, Jasmine and Wisteria; base notes are Cedar, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.60836.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Cassis",
+      "Nutmeg"
+    ],
+    "heartNotes": [
+      "Water Lily",
+      "Jasmine",
+      "Wisteria"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Hypnotic Poison"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Candy"
+    },
+    {
+      "name": "Patek Maison Prismé Vert"
+    },
+    {
+      "name": "Bill Blass Nude"
+    },
+    {
+      "name": "Dior J'adore"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Eau de Parfum"
+    },
+    {
+      "name": "Gallagher Fragrances Bergamust"
+    },
+    {
+      "name": "Riiffs Perfumes Vendôme"
+    },
+    {
+      "name": "Amouage Lilac Love"
+    },
+    {
+      "name": "Xerjoff Via Cavour I"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Victoria Beckham Beauty Portofino'97"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Anna Sui",
+      "brand": "Anna Sui"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dolce Floral Drops",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

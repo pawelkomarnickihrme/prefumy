@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Lucky Star Jeanne Arthes",
+  "brand": "Jeanne Arthes",
+  "description": "Lucky Star by Jeanne Arthes is a Floral Fruity fragrance for women. Lucky Star was launched during the 2000's.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.15615.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bogue MEM"
+    },
+    {
+      "name": "Demeter Fragrance Baihao Yinzhen Tea"
+    },
+    {
+      "name": "Parfums de Marly Oriana"
+    },
+    {
+      "name": "Angelos Créations Olfactives Irida"
+    },
+    {
+      "name": "Bath & Body Works Winter Candy Apple"
+    },
+    {
+      "name": "PARIS CORNER Perseviron Fig Hug"
+    },
+    {
+      "name": "By Kilian Love Don't Be Shy"
+    },
+    {
+      "name": "Angelos Créations Olfactives Irida Extrait"
+    },
+    {
+      "name": "Lattafa Perfumes Ansaam Gold"
+    },
+    {
+      "name": "Givenchy Gentleman Eau de Parfum"
+    },
+    {
+      "name": "Guy Laroche Drakkar Noir"
+    },
+    {
+      "name": "Amouage Meander"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

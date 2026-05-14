@@ -1,0 +1,238 @@
+{
+  "perfumeName": "Poire Yves Rocher",
+  "brand": "Yves Rocher",
+  "description": "Poire by Yves Rocher is a Floral Fruity fragrance for women. Poire was launched in 1999.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.15656.jpg",
+  "rating": 3.92,
+  "ratingCount": 120,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Kenzo Kenzo Jungle le Tigre"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2011"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Vanilla Dunes"
+    },
+    {
+      "name": "Mugler Womanity"
+    },
+    {
+      "name": "Gucci Guilty Pour Homme"
+    },
+    {
+      "name": "Mugler Angel Nova"
+    },
+    {
+      "name": "Lattafa Perfumes Opulent Dubai"
+    },
+    {
+      "name": "Ariana Grande Cloud"
+    },
+    {
+      "name": "El Ganso Bravo Monsieur"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion Intense"
+    },
+    {
+      "name": "Clive Christian Timeless"
+    },
+    {
+      "name": "Overose White Cashew"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Vanille Noire",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Moment de Bonheur",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "DKNY Be Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Voile d'Ambre",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Pur Desir de Lilas",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Naturelle",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "La Petite Robe Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Fraicheur Vegetale Verveine",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Poire Caramel",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "H M Pear Bursting with juice",
+      "brand": "H M"
+    },
+    {
+      "name": "Pear Gelato",
+      "brand": "Theodoros Kalotinis"
+    },
+    {
+      "name": "Yo Punky Pear",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Prickly Pear",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "Petite Cherie",
+      "brand": "Goutal"
+    },
+    {
+      "name": "Isabella",
+      "brand": "Ports 1961"
+    },
+    {
+      "name": "Honorable",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Magnolia",
+      "brand": "Daniel Josier"
+    },
+    {
+      "name": "Antonovka i lugovaa klubnika Antonovka and Wild Strawberry",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Pear Inc",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "Rose Star",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 10,
+    "weak": 17,
+    "moderate": 10,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 10,
+    "moreFemale": 3,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 3,
+    "fair": 2,
+    "goodQuality": 4,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 15.2542,
+    "spring": 62.7119,
+    "summer": 74.5763,
+    "fall": 42.3729,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 1.69492,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 16,
+    "moderate": 17,
+    "strong": 3,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "I remember I was gifted that perfume when I was in college. That was years and years ago...I am now 37. Everytime I put it on me, I got compliments from my friends. Sad they discontinued it.",
+    "Smells just like a yellow pear if that's what you want. This note has to be synthetic, but it's still pleasant. It smells quite like (a gourmand) shampoo, so I use it to scent my hair. The scent is sweet, plain, simple and linear. Definitely not a fruit salad...",
+    "I had this and YR Pomme whan I was a child. This was not as horrible as Pomme, I still hate apple scents but can stand pear scents nowadays. Still not a good scent though, quite synthetic...",
+    "Nice pear scent. Smells like a pear juice or soda! May be even a bit sickening. This is very close to skin and lasts three hours max on me.",
+    "pear by yves rocher is a soft,yellow pear fragrance! I love to use this one alone or on cool water! I do also: pear,amber by mont st-michel,rose by melvita,coconut by yves rocher and vanilla by yves rocher and do an exotic perfume with all that!",
+    "Nice pear scent. Smells like a pear juice or soda! May be even a bit sickening. This is very close to skin and lasts three hours max on me.",
+    "I remember I was gifted that perfume when I was in college. That was years and years ago...I am now 37. Everytime I put it on me, I got compliments from my friends. Sad they discontinued it.",
+    "I had this and YR Pomme whan I was a child. This was not as horrible as Pomme, I still hate apple scents but can stand pear scents nowadays. Still not a good scent though, quite synthetic..."
+  ]
+}

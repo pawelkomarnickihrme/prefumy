@@ -1,0 +1,253 @@
+{
+  "perfumeName": "Styletto Elegance O Boticário",
+  "brand": "O Boticário",
+  "description": "Styletto Elegance by O Boticário is a Aromatic Fruity fragrance for men. Top notes are Apple, Lavender, Bergamot and Mandarin Orange; middle notes are Geranium, Cedar, Oakmoss and Vetiver; base notes are Vanilla, Tonka Bean, Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18989.jpg",
+  "rating": 3.9,
+  "ratingCount": 134,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Lavender",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Cedar",
+      "Oakmoss",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bath & Body Works Mineral Co Aquamarine"
+    },
+    {
+      "name": "Jinx Smells Croatian Iris"
+    },
+    {
+      "name": "Toskovat' Last Birthday Cake"
+    },
+    {
+      "name": "Caron Pour Un Homme de Caron Le Soir"
+    },
+    {
+      "name": "Afnan 9pm"
+    },
+    {
+      "name": "Slumberhouse Sadanne"
+    },
+    {
+      "name": "Ferrari Radiant Bergamot"
+    },
+    {
+      "name": "Hermès Hermessence Poivre Samarcande"
+    },
+    {
+      "name": "Al-Rehab Sultan"
+    },
+    {
+      "name": "Mugler Alien Goddess Intense"
+    },
+    {
+      "name": "Amouage Overture Woman"
+    },
+    {
+      "name": "Rabanne Paco Rabanne Pour Homme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Homem Essence",
+      "brand": "Natura"
+    },
+    {
+      "name": "Portinari",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Malbec",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Malbec Noir",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Arbo",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Zaad",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Humor 6 Paz e Humor",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem",
+      "brand": "Natura"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Styletto",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Allure Homme Sport",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Essencial Exclusivo",
+      "brand": "Natura"
+    },
+    {
+      "name": "Uomini",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Kaiak Aero",
+      "brand": "Natura"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Gucci Guilty Eau Pour Homme",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Mercedes Benz Man",
+      "brand": "Mercedes Benz"
+    },
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "The Golden Secret",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Luan Santana LS You Loud",
+      "brand": "Jequiti"
+    },
+    {
+      "name": "Legend",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Dimitri On the Rocks",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Nautica Voyage",
+      "brand": "Nautica"
+    },
+    {
+      "name": "The One for Men",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Xtreme",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Uomini Moto Soul",
+      "brand": "O Boticario"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 8,
+    "moderate": 53,
+    "longLasting": 17,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 20,
+    "male": 33,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 11,
+    "goodQuality": 25,
+    "excellentQuality": 10,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 78.8732,
+    "spring": 77.4648,
+    "summer": 33.8028,
+    "fall": 92.9577,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 88.7324,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 17,
+    "moderate": 59,
+    "strong": 5,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Another perfume that is part of the history of Brazilian perfumery, Styletto was launched in the 1980s (and if I'm not mistaken, it was my second perfume) and its name survives to this day in the nation's olfactory memory. In 2012, the company launched Styletto Elegance as a Limited Edition flanker and the fragrance quickly became a success and ended up staying in line, undergoing repackaging and, according to gossip, reformulations. In 2020, the perfume returned as part of the BotiCollection, which brings together the classics of Boticário's perfumery under a single brand, such as Anni, Thaty, Portinari, etc. The fragrance of Styletto Elegance is classified as aromatic-fruity and has notes of bergamot, apple, mandarin, and lavender at the top. Then, in the center of the olfactory pyramid, are notes of geranium, cedar, oakmoss, and vetiver. Finally, the base of the composition brings notes of vanilla, musk, sandalwood, and tonka bean. On the skin, the fragrance is pure nostalgia, as it reminds me of what was once a trend in perfumery, such as the use of the apple note in men's fragrances in the late 90s, for example. And this becomes very evident when we spray Styletto Elegance, as it is pure apple juice with a touch of bergamot. In a few minutes, the lavender begins to exude and dominate the evolution of the fragrance, bringing a camphorated effect, which gains even more strength with the icy facets of geranium. The dry down brings a sweet base, with a strong presence of tonka bean and a woodier aspect. It is impossible not to think of older fragrances with the same olfactory path, as in Boss Bottled and, obviously, Ferrari Black. The proposal is the same, but with different execution and results that cross paths at times. Styletto Elegance is not a scent I would buy and perhaps for this reason I don't remember the first version, still with the black bottle. However, it is important to remember that my evaluation is based on the fragrance of this 2020 version, which gave me a median performance and does not match my personality today. However, if it came back, it is because many people asked for it, and as the saying goes: \"the voice of the people... is the voice of God\".",
+    "At the beginning smells like typicall 90's fougere (montblanc legend) but in the drydown the vanilla-tonka gives me a feling of something not enjoyable for me, is good, but a bit old for me. Use: Spring (casual) Age: 30+ Duration: 4hr+ Sillage: 2hr Alternatives: Latin-america - Winner (kalos) sport without vanilla more fresh USA - Azzaro Sport EDT without vanilla and a bit more woody",
+    "I'm a big fan of this one. It's a subtle yet inviting smell that puts me in a similar space to something like Burberry touch or one of the Prada staple men's line. Very office friendly, very versatile and was extremely cheap when bought from O Boticario's Portuguese website (not sure if it has been discontinued as it's not showing on there for sale at the time of writing)",
+    "Metallic geranium and green apple sweetened by vanilla/tonka. I´d say Ferrari Black stile.",
+    "Attempt to copy Chanel Egoiste Platinum, though, is sweeter, more vanilla and tonka. Good fragrance.",
+    "To me, smells like pretty much anything.. :/",
+    "Well-blended gourmand... good balance between sweet musk and woods. Nice longevity and sillage, with even nicer price",
+    "Well-blended gourmand... good balance between sweet musk and woods. Nice longevity and sillage, with even nicer price",
+    "To me, smells like pretty much anything.. :/",
+    "Attempt to copy Chanel Egoiste Platinum, though, is sweeter, more vanilla and tonka. Good fragrance.",
+    "I'm a big fan of this one. It's a subtle yet inviting smell that puts me in a similar space to something like Burberry touch or one of the Prada staple men's line. Very office friendly, very versatile and was extremely cheap when bought from O Boticario's Portuguese website (not sure if it has been discontinued as it's not showing on there for sale at the time of writing)",
+    "Another perfume that is part of the history of Brazilian perfumery, Styletto was launched in the 1980s (and if I'm not mistaken, it was my second perfume) and its name survives to this day in the nation's olfactory memory. In 2012, the company launched Styletto Elegance as a Limited Edition flanker and the fragrance quickly became a success and ended up staying in line, undergoing repackaging and, according to gossip, reformulations. In 2020, the perfume returned as part of the BotiCollection, which brings together the classics of Boticário's perfumery under a single brand, such as Anni, Thaty, Portinari, etc. The fragrance of Styletto Elegance is classified as aromatic-fruity and has notes of bergamot, apple, mandarin, and lavender at the top. Then, in the center of the olfactory pyramid, are notes of geranium, cedar, oakmoss, and vetiver. Finally, the base of the composition brings notes of vanilla, musk, sandalwood, and tonka bean. On the skin, the fragrance is pure nostalgia, as it reminds me of what was once a trend in perfumery, such as the use of the apple note in men's fragrances in the late 90s, for example. And this becomes very evident when we spray Styletto Elegance, as it is pure apple juice with a touch of bergamot. In a few minutes, the lavender begins to exude and dominate the evolution of the fragrance, bringing a camphorated effect, which gains even more strength with the icy facets of geranium. The dry down brings a sweet base, with a strong presence of tonka bean and a woodier aspect. It is impossible not to think of older fragrances with the same olfactory path, as in Boss Bottled and, obviously, Ferrari Black. The proposal is the same, but with different execution and results that cross paths at times. Styletto Elegance is not a scent I would buy and perhaps for this reason I don't remember the first version, still with the black bottle. However, it is important to remember that my evaluation is based on the fragrance of this 2020 version, which gave me a median performance and does not match my personality today. However, if it came back, it is because many people asked for it, and as the saying goes: \"the voice of the people... is the voice of God\"."
+  ]
+}

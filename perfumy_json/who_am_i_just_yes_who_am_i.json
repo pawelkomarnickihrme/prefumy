@@ -1,0 +1,102 @@
+{
+  "perfumeName": "Just Yes Who Am I",
+  "brand": "Who Am I",
+  "description": "Just Yes by Who Am I is a Floral Woody Musk fragrance for women and men. Just Yes was launched in 2020. Top note is Pink Pepper; middle note is Ylang-Ylang; base note is Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79599.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Memo Paris Shams Oud"
+    },
+    {
+      "name": "Fugazzi Fugazzi Parfum 1"
+    },
+    {
+      "name": "Gissah La Luna"
+    },
+    {
+      "name": "Burberry Goddess Intense"
+    },
+    {
+      "name": "For Me by Gold Apple Mesmerize Me"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighra'a"
+    },
+    {
+      "name": "By Kilian Love Don't Be Shy"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighraa"
+    },
+    {
+      "name": "Aurora Scents Atmosphere"
+    },
+    {
+      "name": "Davidoff Cool Water Reborn for Her"
+    },
+    {
+      "name": "Atkinsons Gold Fair In Mayfair"
+    },
+    {
+      "name": "Le Monde Gourmand Chai Épicé"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

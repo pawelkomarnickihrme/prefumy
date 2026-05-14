@@ -1,0 +1,150 @@
+{
+  "perfumeName": "Talisman d'Amour Parfums Louis Armand",
+  "brand": "Parfums Louis Armand",
+  "description": "Talisman d'Amour by Parfums Louis Armand is a Floral Fruity Gourmand fragrance for women. Top notes are Blueberry, Tangerine and Lemon; middle notes are Vanilla Orchid, Pink Rose and Jasmine Sambac; base notes are Vanilla Bean, Patchouli, Ambergris, Spun Sugar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24431.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Blueberry",
+      "Tangerine",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Vanilla Orchid",
+      "Pink Rose",
+      "Jasmine Sambac"
+    ],
+    "baseNotes": [
+      "Vanilla Bean",
+      "Patchouli",
+      "Ambergris",
+      "Spun Sugar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Juicy Couture Couture La La"
+    },
+    {
+      "name": "Fine'ry. Not Another Cherry"
+    },
+    {
+      "name": "Guess Guess Dare"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Givenchy Hot Couture"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Issey Miyake L'eau d'Issey"
+    },
+    {
+      "name": "Henry Rose Boys of Summer"
+    },
+    {
+      "name": "Nemat International Amber Fragrance Oil"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Unlimited"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fleur d'Iris",
+      "brand": "Solinotes"
+    },
+    {
+      "name": "Vanderbilt",
+      "brand": "Gloria Vanderbilt"
+    },
+    {
+      "name": "Forever",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Aqua Bella",
+      "brand": "La Rive"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Arabian Gems",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Dubai Sahara",
+      "brand": "Il Profumiere"
+    },
+    {
+      "name": "Dubai Amethyst",
+      "brand": "Bond No 9"
+    },
+    {
+      "name": "Les Saisons Automne",
+      "brand": "Van Cleef Arpels"
+    },
+    {
+      "name": "Feerie Rubis",
+      "brand": "Van Cleef Arpels"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

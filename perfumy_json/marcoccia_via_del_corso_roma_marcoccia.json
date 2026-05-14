@@ -1,0 +1,106 @@
+{
+  "perfumeName": "Via del Corso Roma Marcoccia",
+  "brand": "Marcoccia",
+  "description": "Via del Corso Roma by Marcoccia is a fragrance for women and men. Top notes are Orange Blossom and Almond; middle notes are Jasmine and Mandarin Orange; base notes are Amber, Musk and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78503.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Almond"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Mandarin Orange"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Fugazzi Goudh"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Banoffi"
+    },
+    {
+      "name": "Imaginary Authors A City On Fire"
+    },
+    {
+      "name": "Giorgio Armani My Way Parfum"
+    },
+    {
+      "name": "Parfums de Marly Castley"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    },
+    {
+      "name": "Vyrao Ludeaux"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    },
+    {
+      "name": "Obvious Himalayan Spell"
+    },
+    {
+      "name": "Salvatore Ferragamo Signorina Misteriosa"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Diptyque Kyoto"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

@@ -1,0 +1,236 @@
+{
+  "perfumeName": "Sol Natura",
+  "brand": "Natura",
+  "description": "Sol by Natura is a Floral Woody Musk fragrance for women. Sol was launched in 2012. Sol was created by Philippe Roques and Isaac Sinclair. Top notes are Mandarin Orange, Raspberry, Pink Pepper, Kiwi and Carambola (Star Fruit); middle notes are Peony, Jasmine, Honeysuckle and Lily-of-the-Valley; base notes are Amber, Praline, Sandalwood, Musk, Tonka Bean and Benzoin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26099.jpg",
+  "rating": 3.85,
+  "ratingCount": 144,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Raspberry",
+      "Pink Pepper",
+      "Kiwi",
+      "Carambola (Star Fruit)"
+    ],
+    "heartNotes": [
+      "Peony",
+      "Jasmine",
+      "Honeysuckle",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Praline",
+      "Sandalwood",
+      "Musk",
+      "Tonka Bean",
+      "Benzoin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "BDK Parfums Tubereuse Imperiale"
+    },
+    {
+      "name": "Philosophy Snow Angel"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    },
+    {
+      "name": "Van Cleef & Arpels Orchidée Vanille"
+    },
+    {
+      "name": "Aquolina Pink Sugar Red Velvet"
+    },
+    {
+      "name": "Ledda 20 Bourbon Brûlée"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Lattafa Perfumes The Kingdom For Women"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lua",
+      "brand": "Natura"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Luna",
+      "brand": "Natura"
+    },
+    {
+      "name": "Egeo Dolce",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Revelar",
+      "brand": "Natura"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Floratta in Blue",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Exclusivo",
+      "brand": "Natura"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Humor 1",
+      "brand": "Natura"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Glamour Secrets Black",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "212 Sexy",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Ilía Secreto",
+      "brand": "Natura"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Ange ou Demon",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Coffee Woman Seduction",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Viva la Juicy",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Ops In Red",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Alegria no Parque",
+      "brand": "Natura"
+    },
+    {
+      "name": "White Musk For Men",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "Ops Fashion",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Bombshell",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "Heat Rush",
+      "brand": "Beyonce"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 17,
+    "moderate": 26,
+    "longLasting": 9,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 19,
+    "moreFemale": 6,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 15,
+    "goodQuality": 9,
+    "excellentQuality": 3,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 16.0714,
+    "spring": 82.1429,
+    "summer": 87.5,
+    "fall": 37.5,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 23.2143,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 10,
+    "moderate": 32,
+    "strong": 12,
+    "enormous": 12,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "The old Sol was delicious, unique, fascinating. It was an abstract floral-fruity perfume, I don't know exactly what the notes were in the old formulation. All I know is that there is no other scent like it in the world of perfumery, both nationally and internationally. It really was the face of spring and summer, but chic, elegant, too unique! This sunshine isn't bad, it just doesn't come close to the fascination that the old one aroused, both in the scent itself and in the bottle and box.",
+    "This perfume gives me a feeling of joy, of a day with blue skies, of lightness... I think the name really fits with what Natura wanted to convey. I didn't get to know the blue version, so my review is of the orange one. It's not a ground-breaking scent, but that doesn't get in the way - after all, it's very pleasant to smell! For those who want to know what this fragrance smells like, it follows the same line as Floratta Cherry Blossom, Nicki Minaj's Pink Friday, all of which are clearly inspired by Viva la Juicy. It has this sweet fruity scent that reminds me of the smell of a new doll. It's like a fruit salad, slightly sour, with a sweet praline background. It's a linear scent, which lasts well on the skin, but it's not the kind that leaves a powerful trail, it's more of a subtle perfume, which tends towards the sweet and delicate side. This perfume is super easy to like, it goes well with all occasions (I just don't recommend it if you want to draw attention to yourself, as it's more intimate), it even goes well with a walk in the park, enjoying a sunny day... seriously, there's something about this perfume that gives off an interesting kind of happiness. Although it's nothing new in perfumery, Sol is a very pleasant perfume (although I prefer Lua). It was worth having in my collection.",
+    "I was around 15 years old when I got this used perfume from a very dear aunt (I don't think she liked it very much). It was the first time I had worn a Natura perfume, and I ended up loving the smell, by the way. My olfactory memories bring it back to being fresh and juicy, and it seemed to be quite striking at the same time. However, the bottle I got was still blue frosted glass, with a design of a small sun and a little pendant hanging from the \"neck\" of the perfume.",
+    "Compared to the old Sol, I felt that this version was more diluted, less sweet and with a bit of a burning touch. It's a good day-to-day perfume, for work or to stay at home smelling good!!! It reminds me a lot of the smell of shampoo, I don't know why. The fragrance comes out a bit citrusy and burning, then it becomes a soft fruity scent, with a sweet background. Low projection and fixation.",
+    "Back there! When I did the review! I was pissed off because natura had reformulated both sun and moon! After a while, I decided to give the now-changed sun another chance and I was pleasantly surprised! It's very different from the old formulas but it's still a good perfume. Right from the start, fruity and sweet notes open up clearly and brightly, like a ray of sunshine! We have sour fruits and of all of them, mandarin is the most prominent, setting the tone for the first few minutes of the fragrance. In the delicate, floral body we have three types of flowers, but the lily of the valley is so quiet that it seems non-existent, here it's the jasmine and the peony that are in charge, flowers that give the frangance a simple delicacy! At the end we really feel sandalwood, praline and amber! In fact, these three notes, especially the praline, are noticeable right from the start. It's a soft, round candy that's slightly creamy and shiny. I love it",
+    "A pathetic attempt to follow the line of today's perfumes has killed off one of the brand's best scents. Until 2008, SOl was a striking, sensual, fresh and seductive perfume. It seemed imported, with absurd projection and fixation. Thank you Natura for following the standard and not caring who buys it.",
+    "Sun and Moon were great before the reformulation. I have a glass of the old Sun here at home, with a drop of perfume to sniff every now and then. Or \"wow, that smells good\". It had blue packaging. This one I tried in a sample, it's not bad, it's nice, but it has NOTHING to do with the old sol, they should have changed the name at once. Sad",
+    "I think natura has reformulated the fragrance... The old one had a very pleasant blend that really reminded me of the sun and summer, but at the time I was a teenager and couldn't afford it. A few days ago, I went to one of those retailers' shops and asked to try it and I was super disappointed, it was like another perfume! It shouldn't even have the same name... And this fragrance isn't from 2012, it's much older than that!"
+  ]
+}

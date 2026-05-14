@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Eleganza Diane Castel",
+  "brand": "Diane Castel",
+  "description": "Eleganza by Diane Castel is a fragrance for women and men. Eleganza was launched in 2020. Top notes are Strawberry and Bergamot; middle notes are Orange Blossom and Jasmine; base notes are White Musk, Patchouli, Vanilla and Oakmoss. Eleganza is a fruity and chypre fragrance designed for women seeking elegance. It features a delicate blend of strawberry enhanced with a touch of jasmine, leaving a musky trail marked by the softness of oakmoss and white musks.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92728.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Strawberry",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Patchouli",
+      "Vanilla",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Naughton & Wilson Old Money"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa 67"
+    },
+    {
+      "name": "Etat Libre d'Orange Frustration"
+    },
+    {
+      "name": "Afnan 9pm"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Parfums de Marly Althaïr"
+    },
+    {
+      "name": "Isabelle Larignon Milky Dragon"
+    },
+    {
+      "name": "Roja Dove Elysium Noir"
+    },
+    {
+      "name": "Versace Versace Pour Femme Dylan Purple"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Forever pour Homme"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    },
+    {
+      "name": "Narciso Rodriguez All Of Me Floral"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Miss Dior Eau de Parfum 2017",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

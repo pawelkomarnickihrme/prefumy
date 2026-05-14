@@ -1,0 +1,205 @@
+{
+  "perfumeName": "25 The Fragrance Kitchen",
+  "brand": "The Fragrance Kitchen",
+  "description": "25 by The Fragrance Kitchen is a Floral Fruity fragrance for women. Top notes are Grapefruit, Orange and Lemon; middle notes are Apple, Violet and Rose; base notes are Musk, Woodsy Notes and Amyl Salicylate.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16810.jpg",
+  "rating": 4.17,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Orange",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Apple",
+      "Violet",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Woodsy Notes",
+      "Amyl Salicylate"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "The Dua Brand Moon of Nordic Nights"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Vanilla Dunes"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Elixir"
+    },
+    {
+      "name": "Etat Libre d'Orange Rien Intense Incense"
+    },
+    {
+      "name": "Jean Paul Gaultier Scandal Pour Homme Absolu"
+    },
+    {
+      "name": "Sora Dora Jany"
+    },
+    {
+      "name": "Atelier des Ors Rose Omeyyade Vintage"
+    },
+    {
+      "name": "Diptyque Lazulio"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Uomo"
+    },
+    {
+      "name": "PARIS CORNER Emir Vanilla and Roses"
+    },
+    {
+      "name": "Mugler Mugler Cologne"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Royal Muska",
+      "brand": "M. Micallef"
+    },
+    {
+      "name": "Eau de Shalimar",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Chanel No 19 Poudre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Bottega Veneta",
+      "brand": "Bottega Veneta"
+    },
+    {
+      "name": "Idylle Eau Sublime",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Belle d'Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Un Air de First",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "L'Instant de Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Valentina",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Black",
+      "brand": "M. Micallef"
+    },
+    {
+      "name": "La Petite Robe Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Amyris Femme",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Ombre Mercure",
+      "brand": "Terry de Gunzburg"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "L’Extase",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Visa 2007",
+      "brand": "Robert Piguet"
+    },
+    {
+      "name": "Venice",
+      "brand": "Yves Rocher"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Live Luxe",
+      "brand": "Jennifer Lopez"
+    },
+    {
+      "name": "Chloe Eau de Parfum",
+      "brand": "Chloe"
+    },
+    {
+      "name": "English Pear Freesia",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Ralph Fresh",
+      "brand": "Ralph Lauren"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

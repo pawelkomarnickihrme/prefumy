@@ -1,0 +1,239 @@
+{
+  "perfumeName": "Blue Kaloo",
+  "brand": "Kaloo",
+  "description": "Blue by Kaloo is a Floral fragrance for women and men. Blue was launched in 2001. Top notes are Mandarin Orange and Bergamot; middle notes are Orange Blossom and Honeysuckle; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.14755.jpg",
+  "rating": 3.97,
+  "ratingCount": 31,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Honeysuckle"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rabanne 1 Million Royal"
+    },
+    {
+      "name": "Borouj Perlador"
+    },
+    {
+      "name": "Jean Paul Gaultier La Belle"
+    },
+    {
+      "name": "Ataraxia Perfumery Spinal Fluid"
+    },
+    {
+      "name": "Etirshah Phirni"
+    },
+    {
+      "name": "Khadlaj Perfumes Cloud Candy"
+    },
+    {
+      "name": "Tommy Hilfiger Loud for Her"
+    },
+    {
+      "name": "Etirshah Azerbaijan Forest"
+    },
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Maison Alhambra Yeah!"
+    },
+    {
+      "name": "Bath & Body Works Snowflakes & Cashmere"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Petits et Mamans",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Dragee",
+      "brand": "Kaloo"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Lalique Le Parfum",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Si Lolita",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Serpentine",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Coco Noir",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Bottega Veneta",
+      "brand": "Bottega Veneta"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chloé Roses de Chloé",
+      "brand": "Chloé"
+    },
+    {
+      "name": "L'Instant de Guerlain",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "H M T Shirt Classic cotton",
+      "brand": "H M"
+    },
+    {
+      "name": "Neroli Portofino",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Musti Eau de Soin",
+      "brand": "Mustela"
+    },
+    {
+      "name": "Chat Perche",
+      "brand": "Goutal"
+    },
+    {
+      "name": "Pure Soap",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "Cotton T Shirt",
+      "brand": "Clean"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Le Male Pride 2024",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "FicoPop",
+      "brand": "Helan"
+    },
+    {
+      "name": "Cool Cotton",
+      "brand": "Clean"
+    },
+    {
+      "name": "Basil Neroli",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Petit Coeur",
+      "brand": "M Micallef"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 4,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 84.6154,
+    "summer": 100.0,
+    "fall": 23.0769,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 15.3846,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 8,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 3,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "So clean smelling! Like fresh laundry! It's very faint which is good for the warmer seasons. Lasting power not so great, it's worse than some drugstore body sprays. Overall great if you want to smell fresh for school or work :)"
+  ]
+}

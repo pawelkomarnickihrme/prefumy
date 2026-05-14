@@ -1,0 +1,392 @@
+{
+  "perfumeName": "Polo Earth Ralph Lauren",
+  "brand": "Ralph Lauren",
+  "description": "Polo Earth by Ralph Lauren is a Aromatic fragrance for women and men. Polo Earth was launched in 2022. Top notes are Neroli, Petitgrain, Citron, Bergamot, Peppermint and Green Mandarin; middle notes are Orange Blossom, Geranium, Ylang-Ylang, Lavender, Sage and Rose; base notes are Haitian Vetiver, Musk and Cedar. Consciously designed for all genders, Polo Earth brings together luxury, nature, and sustainability with this 97% natural-origin fragrance formulated with plant-based alcohol and no animal-derived ingredients, sulfates, phthalates, artificial preservatives, or colorants.Bergamot Heart, Green Mandarin, Neroli Bio Essence, Petitgrain Essence, Mint Piperita Essence, and Citron Essence.Orange Flower Absolute Heart, Diva Lavender Heart, Turkish Rose Absolute Heart, Sage Heart, Ylang Extra Essence, and Geranium Bourbon.Musks, Cedarwood Heart, and Haitian Vetiver Heart.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73298.jpg",
+  "rating": 3.95,
+  "ratingCount": 404,
+  "notes": {
+    "topNotes": [
+      "Neroli",
+      "Petitgrain",
+      "Citron",
+      "Bergamot",
+      "Peppermint",
+      "Green Mandarin"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Geranium",
+      "Ylang-Ylang",
+      "Lavender",
+      "Sage",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Haitian Vetiver",
+      "Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Avon Wild Country For Her"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Elixir"
+    },
+    {
+      "name": "Osmanli Oud Dolma Garden"
+    },
+    {
+      "name": "Paris Hilton Dazzle"
+    },
+    {
+      "name": "Prada Infusion de Vanille"
+    },
+    {
+      "name": "Molinard Habanita Eau de Parfum"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Vyrao Ludatrix"
+    },
+    {
+      "name": "By Kilian Love Eau Fraîche"
+    },
+    {
+      "name": "Zara Batman"
+    },
+    {
+      "name": "Fugazzi Goudh"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Banoffi"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Prada L'Homme",
+      "brand": "Prada"
+    },
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Jazz Club",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Layton",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Ombré Leather (2018)",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Explorer",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Acqua di Giò Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Neroli Portofino",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "4711 Original Eau de Cologne",
+      "brand": "4711"
+    },
+    {
+      "name": "Bvlgari Man Wood Neroli",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Artisan Pure",
+      "brand": "John Varvatos"
+    },
+    {
+      "name": "Neroli Woods",
+      "brand": "Banana Republic"
+    },
+    {
+      "name": "Mugler Cologne",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Essenza di Colonia",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Eau de Givenchy 2018",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Acqua di Parma Colonia",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Neroli Portofino Acqua",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Porto Neroli",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Polo Earth Moroccan Neroli",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Neroli",
+      "brand": "Olibanum"
+    },
+    {
+      "name": "Mediterranean Neroli",
+      "brand": "Ermenegildo Zegna"
+    },
+    {
+      "name": "Wild Neroli",
+      "brand": "Orientica Premium"
+    },
+    {
+      "name": "Neroli Intense",
+      "brand": "Jeanne en Provence"
+    },
+    {
+      "name": "Grand Neroli",
+      "brand": "Atelier Cologne"
+    },
+    {
+      "name": "Aqua Allegoria Forte Nerolia Vetiver",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Century",
+      "brand": "Alfred Dunhill"
+    },
+    {
+      "name": "Basil Neroli",
+      "brand": "Jo Malone London"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 15,
+    "weak": 41,
+    "moderate": 132,
+    "longLasting": 27,
+    "eternal": 5,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 13,
+    "moreFemale": 18,
+    "unisex": 166,
+    "moreMale": 51,
+    "male": 17,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 12,
+    "overpriced": 28,
+    "fair": 102,
+    "goodQuality": 62,
+    "excellentQuality": 14,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 8.96861,
+    "spring": 92.8251,
+    "summer": 100.0,
+    "fall": 28.6996,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 90.583,
+    "night": 18.3857,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 51,
+    "moderate": 139,
+    "strong": 17,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "didn’t like it on skin now use it as a bathroom spray. regret buying, my bathroom smells good though",
+    "All I can smell is neroli. It's a natural, yet very simple scent. The scent also doesn't last long. Buy another product.",
+    "This is so well done. It's juicy, watery, fresh, green, and slightly aromatic. Stays put and is very inoffensive. It's the definition of unisex. My husband has had this fragrance for a couple years now and every time he wears it I think WOW that smells so delightful. I have also spritzed myself a time or two in the summer when I wanted to feel lifted and think of him. My favorite things he's been doing of lately with it, is he does a couple sprays of Another 13, then tops it off with some Polo Earth.. Let. Me. Tell. You. Something. 🤩🤩🤩 It's a dreamy combo.",
+    "the beginning is smooth neroli, orange blossom, lavender ylang ylang and vetiver, you can smell it all at once its amazing how well the blending is, the citrus comes out in the heat, its weak but clean and natural. An amazing budget fragrance. if tom ford released this i wouldnt question it.",
+    "My boyfriend loves this, I end up complimenting him every time he wears it! Perfect summer scent.",
+    "It's one thing to be an enthusiast and connoisseur, but it's an entirely different thing to be condescending to everyone else who enjoys something you don't. There's something spectacularly arrogant about complaining that a department store designer fragrance isn't luxury quality. You're not going to get tremendous depth from something like this, but it's actually quite nice and not totally devoid of complexity and structure. Yes, it's a fairly standard neroli, and yes that is the featured accord, but you can also pick out the aromatic greenery and woods that give it some sillage and tenacity. People don’t want weird and challenging. They want nice and likeable. That’s what this is. This easily wears for 6 hours, and many hours more on clothes. A clean, aromatic, masculine neroli which avoids the screechy woodiness of the Bvlgari competitor, and the effeteness of Tom Ford's neroli.",
+    "Earthy greenness. Love it!",
+    "This fragrance deserves much more love. I smelled this on accident while at a polo outlet store. To my nose this is a natural-smelling green, citrusy kinda smell. It's a super easy reach in the warmer weather making it perfect for spring and summer. Its still unique enough to get attention at a super-friendly price. This will be in my daily rotation.",
+    "I immediately thought of Bvlgari's Man Wood Neroli. It's a fresh, floral orange blossom and neroli thing. Really great I think. What surprised me was the longevity, the projection isn't crazy but I was able to get smells off my clothes for well over 12 hours.",
+    "Neroli Bomb. I get nothing else. Not bad for 15$.",
+    "Love this upper scale Neroli, solid release and just nice. Unisex but leaning man, I am seeing a wearable Dunhill Century type green in this. Thumbs up!",
+    "Love!!! At first sniff it was almost like a tree had been sawed right open. Pure sappy green tree smell, but it quickly evolved to a bright citrus scent, still grounded and earthy but vibrant and lighthearted. I love the neroli in here, very present and realistic, a bit balmy. Gorgeous unisex scent for a day you just want to feel in tune*~*~ I honestly assumed it was a vintage scent brought back upon smelling- slightly reminded of the OG Green Tea by Elizabeth Arden.",
+    "I was excited to try an aromatic/fresh perfume and was highly disappointed. This kinda smells like dirt. While I do love the smell of earth after it rains, this straight up smells like dirt.",
+    "< insert generic neroli department store fragrance here > Are the reviews below paid for? Because what I am smelling is entirely at odds with the overall consensus here to the point where I am convinced the \"earth\" marketing has successfully convinced (tricked) people that this is much more than the reality of the situation: To my nose, this is just another bang average, department store Ralph Lauren fragrance that belongs at discounters. Polo Earth is extremely indicative of 99% of Ralph Lauren fragrances: Abysmal longevity, abysmal sillage, average ingredients, average scent, marketed to appeal to the non-fragrance enthusiast crowd (regular consumers) who will see it in department stores and buy it purely because of prior associations with the RL \"name\". No joke, I sprayed this on my arms at the fragrance section, and it had disappeared before I had even left the mall. In terms of the actual scent it's \"fine\"? Safe, neroli freshie. This exact type of neroli fragrance has been created and sold many times before. I feel that one could get the same result by walking into Banana Republic and picking up Neroli Woods if they wanted the same vibe. 5.5/10",
+    "Love it! Big fan of this scent profile. A higher quality, higher definition version of Banana Republic Neroli Woods to me. Slightly more unisex and more playful than Bvlgari Wood Neroli, but same ballpark.. similar woody base. Polo Earth has that sexy floral element to it that reminds me of Artisan Pure. Next association would be 4711, but 4711 is of course more sharp and focused on orange blossom and citrus rather than woods and florals. Mugler being more green, and Acqua di Parma Colonia and Essenza being more complex and soapy, are not as similar to me, even though they are related, like cousins. Overall a nice pickup on discounters if you're a fan of the fragrances I mentioned above and neroli/cologne style in general. Could be redundant to some, but I can't get enough of this DNA. I got the gift set with the travel atomizer and lotion cause I knew they would get plenty of use during the spring and summer.",
+    "I am reading the reviews trying to figure out what particular note is making me hate this one so much! It's great \"on paper\" but I've tested 3 different times now in great variable weather conditions and nothing can make this scent work on me. I wish I knew what it was so I could avoid in future purchases, though!",
+    "Before even knowing that this was targeted towards men and women, I already thought it smelled unisex. For a woman, this is not a typical scent many would go for, it's definitely \"earthy.\" I might say that it leans masculine. To me, it smells like neroli and patchouli. It's bright, sharp, and has a citrus vibe to it, but it also has something deep, dark, and green in the background.",
+    "It's okay. If you've tried any neroli/citrus perfume then this won't surprise you. Opens sharp with lemon and neroli freshness, green notes soon follow. Theres a subtle warm fuzzy cashmere note in the dry down which is pleasant. Performance is bad, gone after a couple hours and projects for maybe 20 mins",
+    "This is a beautifully balanced and well-crafted fragrance. A fresh burst of citrus that settles down into an earthy, warm, comforting scent. The heart smells exactly like the discontinued unicorn, Byredo Green. Major difference is that this doesn’t have that soapiness that is signature to Byredo. Both fragrances share petitgrain, sage, rose, and musk notes. Green is squarely unisex, maybe leans ever so slightly towards the masculine side, Polo Earth leans towards the feminine. I decluttered Green because of this soapy + masculine aspect, and feel this may be full bottle worthy since this is the feminine, non-soapy answer to Green.",
+    "Firmly unisex, niche leaning, and beautifully fresh. This is possibly the first and only neroli that I can still smell on my clothes the next day. It is very similar to classic cologne fragrances like 4711 and TF Neroli Portofino, but there’s something with a little bit of depth that gives it support and longevity. As others have said the opening is pure citrus and a little lavender, but the drydown is really when this fragrance becomes BEAUTIFUL. Polo Earth rides out on the skin as a neroli and sage scent. The neroli stays very true and strong throughout- those who are familiar with neroli fragrances knows that this is no easy feat. The sage and musk add a fuzzy greenness to the whole thing that takes it in a comforting, almost spa-like direction. This beautiful fragrance almost feels like it has come from the house of Jo Malone- it’s uncomplicated, fresh, and very very versatile. Polo Earth is a graceful EDT cologne. Quite lovely.",
+    "I’ll start by saying I like this fragrance on my boyfriend. I think this is a true unisex scent for those who are open to unisex fragrances. That being said, all I smell is scented sunscreen, but not in a bad way. It’s like you’re heading to the water on a summer day. Clean, fresh, and good silage.",
+    "I'm so close to loving this. It reminds me a lot of an AdP Colonia line. It lasts a long time and smells great. I only wish they'd tone down the mid notes a bit - they are a bit flowery and sweet. It feels like they were added last minute in an attempt to be more 'unisex', but it ends up just smelling masculine at opening, then feminine after the opening wears off. Don't get me wrong, I'll still rock this as it smells great, it's just so close to perfect to me that little thing nags at me.",
+    "A generic neroli fragrance",
+    "I spend a lot of time in Hawaii and I'm always searching for something that captures Hawaii in a bottle and Polo Earth is very close. Hawaiian Leis, refreshing fruits, and lush greenery can all be found in Polo Earth. I can close my eyes and be instantly transported by this fragrance.",
+    "Interesting to see the mixed reviews on this. My impression is positive. The neroli blast settles into a minty mossy rainy day. For me the touch of sweetness coming from the sweet citruses and florals is pretty subtle (not a bad thing), and reminds me of unbaked bread after leavening. The musk of standing in a garden while it rains. Maybe a very herbal cocktail? Fades by the middle of the day but has pretty great projection for an EDP. I am a man who likes feminine frags, so in my mind this is \"neutral to masculine\" but I like that it has the cool tingle of a masculine perfume without overwhelming with musk.",
+    "If you REALLY like Neroli this might be for you. I am okay with Neroli but not as the main character. Not a safe office fragrance. Sample first. 4/10 Overall.",
+    "I like this one. Tried a sample and then bought a bottle. To me it has a spring rain, mossy type smell. Seems to last a long time, and the scent hangs fairly close so you aren't blowing out the room with odor.",
+    "This is not unisex lol. This is fully feminine. 5/10 for men. 7/10 for women.",
+    "Got a 10ml travel size of this on sale at Sephora. This, to me, is a more complex 4711 with better performance and a nice woody dry down and that is a fantastic thing. Very soapy throughout as well. 4711 is one of my favorites but I rarely use it because of how quickly it is gone. Now, I can hit the 4711 out of the shower and then use Polo Earth on my way out the door. Will definitely be getting a FB of this.",
+    "I got this today at. Sephora half-off. I’m a female and find it very unisex. It’s juicy and fresh in a green herbal way and not a fruity or citrus way. It will be a great summer sleeping scent in my opinion. Clean and herbal with vibes similar to (not a dupe of) Gucci Memoire, TF’s NP or Manarin di Amalfi Aqcua.",
+    "Fresh neroli . I like it .😍",
+    "Not much to say. Very pleasant scent which opens with citrus, petitgrain and neroli; then dries down to non distinct wood and neroli. Longevity is the only issue here. I sprayed on my hand *heavily*, and after 3 hours it's almost gone. The new one 'Morrocan Neroli' is just as good in terms of smell(the neroli is more pronounced, and is slightly more powdery), but the performance is even worse!",
+    "Love it! An aromatic neroli that is reassuring on a day off in the spring breeze. Equipped with lotion, candles, flankers, refillable, and heavily discounted at macys I see this as a line that’ll always grace my shelves. Bottle presentation as well is sublime. Nice & clean with a cool wood cap along with a great atomizer. 2 behind each ear, 3 on my unbuttoned chest and I’m set. We’ve had rough times throughout, but overall it’s a good life. It’ll all work out in the end. For right now, just breathe it in. - the vibes of polo earth",
+    "This is good! Green and classy. Btw theres a new one called Moroccan Neroli. Can’t see it on fragrantica yet..",
+    "This is such a fresh, juicy and beautiful perfume. I’ve let it mancerate for a couple of months and man it has aged as fine wine. This is giving Clean-girl vibes. It’ll be well used this summer, that’s for sure! ❤️",
+    "I never thought the words \"I really like this Ralph Lauren\" would escape my lips but hey, here we are. Fresh, bright, earthy dry down (almost dirty but in a great way). I was not expecting quality like this from RL. Bravo, they've managed to capture my interest for the first time, ever. I'll obviously wait for it to hit Discounters but I'll grab it when it does. It didn't floor me but it also didn't have me walking away disappointed either, so from this house, I take that as an impressive feat.",
+    "I do not understand the point of a release like this for Ralph Lauren. This smells like the best insect repellant you could buy, and is interchangeable with about 9 other fragrances. Unisex? Sure, it’s pointless for both sexes. Pity the foo who spends 80 bucks on a bottle of this nonsense, I might even throw out the free samples they gave me",
+    "Sampled this in Myer earlier this morning. Like a cross between Mugler Cologne and TF Neroli Portofino. About 5-6 hours staying power. Moderate projection. This’ll absolutely bang on a warm summer’s day. A really uplifting scent. Owned a couple of Ralphies in the distant past. Not really smelled any to write home about recently. However, this is definitely on the list for next summer.",
+    "Definitely too masculine for my tastes, but the top notes were nice. Dry down honestly reminded me of Froot Loops but that could just be me.",
+    "Very pleasant, citrusy white floral. Smells great on a summer day. Only if the performance was better",
+    "Honestly it's nothing like Neroli Portofino—It's closer to Guerlain Nerolia Vetiver Forte if anything, with the natural zest of John Varvatos Artisan Pure. One of the best commercial offerings in awhile!",
+    "This review is based on a spritz at Sephora today. I like this! To me, it's a pleasant citrus-y, floral, slightly green fragrance that reminds me of something from my teenage days in the disco era. And I'm getting a lot of musk in the base notes - a soft, 'white' musk. I'd say it would be great in warm weather! Of course, if anyone wants to wear it in cold weather, I say go for it! I was surprised to read other reviews criticizing the longevity. One spritz on my forearm lasted for...3, maybe 4 hours before becoming a skin scent. And I have dry, perfume eating skin! To my nose, Polo Earth seems like more of a feminine scent, but if guys want to wear it, enjoy! Quite possibly other notes would come out on other people; I suspect this scent can be very different depending on body chemistry. Will I buy a bottle? Probably not because I have a lot of other fragrances to use up. I'd say it's a pretty safe blind buy if you like this type of scent. And I also think it would be a good office scent, and a good choice for a gift. The only thing I'd criticize with respect to this fragrance is that it's not terribly distinctive. It almost seem like something from Bath and Body Works. On the other hand, it's not super sweet, or aggressively floral, or extremely musky. I think it will appeal to a lot of people. Edit: This reminds me of the Jovan Individuality Earth fragrance that came out in the late 90s or 2000. Although the Jovan Earth was a lot more sweet and floral and definitely aimed at women. Polo Earth is more complicated with herbal and spicy notes.",
+    "What a fantastic gem. Polo Earth is a traditional cologne with long lasting batteries. It starts with neroli and petitgrain, already a refreshing and happy pair. Some very light citrus notes linger around. By the way it develops I can tell that this is not a simple, fleeting cologne. There’s a slight tea/aquatic note that helps with the transition to the herbal notes. It stays very clean, green and somehow it feels very “natural”. Definitely a surprise from RL.",
+    "Neroli portofino + EA green tea + lavender",
+    "I could not tell this from 4711. This is 4711 for hours.",
+    "So, no ‘Earth’ here (and weird all-around name-bottle-marketing-polo branding, etc. Did Ralph Lauren fall off his horse and hit his head)? The frag is clean, sweet, light and eminently appropriate to gift to your teen daughter or her friends (if they are good-girls); your favorite kindergarten teacher; a grad gift for the class president, etc. On me, on the opening, there is a promising slightly herbal citrus, gone too soon. On the dry down, it is cool air and sunshine: easy to wear (almost lactonic) soapy cleanness of neroli + slight roundness of ylang+trace of musk. You can wear it all the time and anywhere. No one will hate it. They will all think your personal hygiene is excellent. Kids will hug you because you will smell soft and comforting. I like it fine. I’m just not that kind of girl (I do like it better than Neroli Portifono as it does not hit any of the sunscreen associations. A better dupe for the $.) a weird surprise from Polo.",
+    "Very pretty and light. Unisex, but I believe it leans slightly feminine. It smells like a soapy spa in the woods. Non-offensive, but not ground breaking either.",
+    "Smells exactly like Nenuco baby cologne. Not bad to wear it for bed. I wouldn’t buy a full bottle of this. I wouldn’t spend over $100 for a fragrance like this, nenuco is 1/8 of the price and BBW released Neroli which also smells the same for a fraction of the price.",
+    "Smells just like jean paul gaultier flue de male white bottle which was discontinued except opens with a strong lemon smell.",
+    "This is a nice neroli centric scent that is certainly pleasant, if not unique. It doesn’t fall too far from the Neroli Portofino and Neroli Woods trees. The ESG focused marketing is tedious non-sense. A better description would be Neroli Polofino. 😉",
+    "Polo Earth is one of those fragrances that I just can’t stop smelling. It’s orange, it’s green, it’s fresh, it’s clean. Comparisons, a better executed Clinique Happy or a greener Tom Ford NP. The quality of the fragrance really seems quite high and I never find it overwhelming. I reach for it even when another fragrance might be more appropriate. Do not expect amazing projection and I think you’ll be satisfied, assuming you like citrusy green fragrances. The orange may be a bit literal for some, but it works for me. Not as literal Atelier orange though. Price is ok. I’ll probably buy the refill.",
+    "Strong top notes, when you get up close. The best way to describe this, to me, is perfumed hand lotion. Neroli and citrus. It’s nice enough for everyday wear, and office. Not really unique, but a scent that does not offend, and not a beast that would irritate others. A nice scent bubble, for the office.",
+    "Takes me right back to the 1990's when every perfume was a rebellion against the 1980's. Nice enough, but in no way revelatory or original.",
+    "A Neroli bomb. A dupe for Neroli Portofino. They can do better...",
+    "This is Neroli Portofino crossed with Dior Eau Sauvage IMO, with comparable performance, so in other words....Bad. It smells nice, but just doesn't last so be prepared to carry a decant. I got this on daily deal at Macy's, so I got a 100ml with a 10ml travel spray and a lotion for $65....and that's the only reason i picked this up. Don't get me wrong, it does smell nice, but that's not enough at the retail price of this. Performance as i've stated is really bad. Zero projection outside the first 15 minutes....and becomes a skin scent after that time. Longevity is maybe about 3-4 hours max on a really good day and sillage is not good either. I guess this is the price of the \"natural ingredients\" initiative of this fragrance? This is a warm weather scent since fall/winter will swallow this up. If you like this fragrance profile and don't mind slightly above 4711 performance and get a really good discounted deal, then this may be worth a pickup, otherwise, shame on you Polo/Ralph Lauren for a cash grab by selling this dismal performing fragrance for over $100......there are so many other amazing fragrances at that price point, i suggest you pick up one of those. JV Artisan Pure outperforms this......that's saying a lot, considering JV fragrances are known for really bad performance.",
+    "So I had no idea that Polo had released this (I've not been keeping up with everything). I saw it at Ulta and figured I'd try it.... a very nice unisex offering! I get the neroli, and woods, along with a slight powdery dry down. I was a little worried about seeing mint in the notes, but I don't pick it up at all. It's aromatic and woodsy to my nose, calming. I think it would a great summer fragrance, but I can see it working in all temps and seasons. I'm really glad I tried this because I've ordered a bottle and can't wait to get it. A must-try if you like the aromatic, woodsy stuff!",
+    "I tested this today at shop. Oh boy, I didn't expect anything like this from Polo. Don't get me wrong, many Polo perfumes are really nice for men, but this polo Earth is interesting, very Italian or Grasse type perfume, how come it's under US brand ? It's more like niece to guerlain aqua allegoria family. Very very happy surprise to find new designer perf like this, after all those overly sweet candy bottles. We have bvlgari wood neroli at home, it's much sharper, herbal scent, this polo earth is rounded with more soapy soft lines; very very clever mix, skin scent, cannot over spray, I think.",
+    "Strong, realistic orange blossom fragrance. Very unisex and natural smelling.",
+    "It’s refreshing Neroli and once it’s completely dried down she’s a beauty. I can see why it’s classified as unisex. I don’t get any “ bug spray / insect repellent” thing in the opening at all.",
+    "The last thing I ever would have expected from Polo. I tried this side by side with Ralph’s Club Parfum and wow, what can I say? Polo Earth makes Ralph’s Club seem like a $5 fragrance. Polo Earth is an incredibly high quality neroli fragrance that actually performs well. It is a niche fragrance at a designer price, and it blows most designer fragrances out of the water. I won’t be purchasing Polo Earth as i already have too many neroli fragrances, but if I was just starting out in this hobby I would be blown away and would immediately purchase a bottle. Ralph’s Club shouldn’t exist in any concentration. It’s an embarrassment",
+    "Not bad, but too much neroli for me. It's quite prominent, like walking past an orange blossom plant in a yard. Citrus lingering behind it.",
+    "This is like a more barbershop-esque version of Tom Ford Neroli Portofino, but turn the green WAY UP. I don't dislike this necessarily...but I don't think it's wowing me. Especially because for the first half hour this is sharp and harsh. I don't dislike it, but I definitely wouldn't buy it. I think it might even be challenging using up my sample. I'll put this with the other men's samples I have. edit 5.5 hours after application: okay so the green notes and the sharpness has mellowed out significantly and all that's left is a sweet, yummy floral (I'm guessing the ylang-ylang), a bit of musk and some woodsy-ness. I like this much better for my personal tastes than the initial few hours of wear where the green notes and herbaceous notes were very prominent.",
+    "I love warm-weather scents that are quite heavy on the petitgrain, and this one delivers on that wonderfully. The opening petitigrain immediately reminded me of Artisan Pure - the differentiator being, as mentioned below, this does have a prominent neroli, whereas AP doesn't have much of a floral accord. Along those lines, this could certainly serve as an affordable stand-in for Neroli Portofino, particularly once the opening wears off.",
+    "This is hands down the closest thing I've smelled to TF Neroli Portofino! Which happens to be one of my mother's favorite fragrances. The opening is not totally the same, but the dry down sure is. I get a lot of the Petitgrain, Sage and Geranium in the opening, and then in the drydown it's mainly the exact same Neroli used in TF Neroli Portofino. I presume this is less expensive than TF (which are generally all overpriced to begin with imo), so consider this a more affordable option. Longevity is not excellent, but it is quite strong considering it is a freshie.",
+    "Appreciate the effort, I like green nerolis but this one kind of have that chemical bugspray vibe.",
+    "When I saw the commercial, before placing the order, I developed the impression that it would be a perfume whose concept matters more than the perfume itself. It is 97% made of natural-origin ingredients, and it's vegan. After receiving it and trying it, I have to say that it's not disappointing, although it's not special with some 'wow' factors. It opens with citrus scents, with some bitterness from neroli. It smells clean, fresh and bit soapy. Then it gives some floral scents, but not very strong. As expected, it doesn't last very long.",
+    "I really enjoy this freshie. Neroli, mandarin, petitgrain, citrus minty on a musky/woody /earthy base. It reminde a bit of Mugler Cologne. Love Love love the fresh and earthy combo on my skin…really intoxicating for me, I cant stop sniffing my wrist. I´m a big neroli fan and if you layer this one with neroli Oil from nuxe - you´re in heaven. Longevity and silage could have been better, but for the price tag its all okay. Respray as much as you like, you wont get ruined.",
+    "I just smelled this in sephora and I got an in your face green gardenia.. came to find there is no gardenia in this at all. I am shocked. I was going to say, if you love gardenia.. this one is for you.",
+    "Very similar to Durance Fresh Mint but not that menthol as Durance. So it's down to preference between those two. I think Durance is more medicinal, more sharp but also more unique. Whereas Polo is more calm and smoother but also more common. Polo could be described as more safe scent. I liked it but not sure it's full bottle worthy as I have Durance.",
+    "Could've been really nice but the neroli punches you in the face. I agree it smells like bug repellent.",
+    "Because there's nothing sexier to a woman than smelling a man that smells \"gender neutral\" 😆",
+    "A casual, sunny day type of scent. Nice and fresh. It reminds me of Lush's Pansy/The Olive Branch (although I haven't directly compared them yet). I think it could be a nice office scent for someone who wants something less \"perfume-y,\" since on me it's a skin scent within 30 minutes. I'm probably biased in favor of Polo Earth just because I've never met a neroli/orange blossom/bergamot scent I haven't liked!",
+    "I tried this at Ulta and it is gorgeous. I echo a lot of the positive comments here. Very fresh, outdoorsy and happy. I will probably have to get the travel size.",
+    "High end spa in the French Riviera. Spray this all over and feel the zen. It’s so fresh and clean but it doesn’t smell like lemon pledge - as so many summery citruses do. Definitely unisex, herbaceous without being masculine and floral without being feminine. I get good performance for an EDT - it lasts 4-5 hours on skin. I got a large bottle and I plan to bathe in it until fall arrives. It was under $100 so I won’t even feel bad about overspraying.",
+    "It is strong in the Neroli. Smells very similar to the original 4711 and Tom Ford NP.",
+    "Polo does Neroli. This is more of 'the poor mans Frederic Malle Cologne Indelebile' than Neroli Portofino though. Its a more tart and sharp neroli fragrance compared to the smoother more rounded Tom Ford's NP. Their marketing is in line with what youd expect from corporations looking to appeal to the woke green crowd. While I like the scent, and bought myself a small bottle - judging by the so-so performance, this is a frag that should and probably will be at discounter stores in the not too distant future and at those lower prices, this would then be a more easy recommendation. Versatile, clean scent perfect for a white tee in hot temps kinda day.",
+    "It's not a groundbreaking, it's been done before many times. Another cash grab for Polo. Does it smell good... yes very mature, 45 and up.... not for your typical mainstream type of guy. How do you dress it, White dress shirt with a sweater wrapped around your neck with a beautiful mature women. ;)",
+    "It's nice, but nothing unique. Well-blended but nothing extraordinary. A big dose of citrus with neroli and mint in opening and a dry down with a floral side and less of that initial dose of citrus together with a woody and aromatic side with a bit of vetiver. You´ll smell fresh, but if you are looking for \"mass appealing fresh\" then this is not it. It's a good release, just not my favorite kind of scent and not something a lot of those I meet when I'm out and about would enjoy in a strong kind of way. EDIT: Forgot to mention the performance.. Which on my skin is VERY low. Does not project in a good way and it goes on quite quickly to become a skin scent. Full review on my YT!",
+    "I like it. Super fresh. Main notes I get are Neroli and Lemon. Super crisp. Great for summer and day wear. Unisex for sure.",
+    "Smells like mosquito repellent. But in a good way!!! My boyfriend and I came to the conclusion, that this smells like taking a hike in a tent, being young and in love, chewing gum, sun, nature, fragrant flowers, summer. And, mosquito repellent. All in one bottle. We both really liked it!",
+    "Another boring Victorian era cologne style fragrance with far too much orange blossom. Acqua di parma does this style much better",
+    "Purchased this last week at 20 percent off and here’s my honest opinion on it. First off once you spray you get a burst of neroli and citrus which is okay but smells quite feminine, if that’s what you’re into. Once you get to the mid it smells like neroli and jasmine (jasmine not listed as an ingredient). Once you get to the fry down it’s quite masculine but I would still consider it unisex. It’s an okay floral and slight citrusy fragrance but I’d recommend smelling it before purchasing, don’t blind buy this one. I purchased the smallest bottle and was lucky enough to return it so that’s what I did after a week of owning it and wearing it a few times. Wasn’t for me but who knows can be for you but just sample it first. Many other options in the market for that price. Overall rating 6/10. Lasts like 3 hours on skin and about 5 hours on clothing. Okay fragrance not the best",
+    "Polo Earth is a walk through a morning wood in late spring. Honeysuckle and magnolia in full bloom as citrus, mint, and fresh green scents waft by on rose and neroli laden breezes. The air is crisp and the sun warm as you stroll past mossy cedars swaying gently; their roots tugging at dew dampened earth. From the strong citrus and mint opening through to the warm vetiver and mild musk dry down, a squeaky clean neroli persists throughout. For me this is a definite winner and one I will reach for often in spring and summer. The scent projects well past the 6 hour mark on my skin and the bright combination of florals and citrus are grounded by musk and vetiver. While I bought this blind because I found a great deal on a 3.4 oz bottle, I would highly recommend trying it out first. I can see how Polo Earth may not be for everyone yet, for those who love neroli, I’d say it’s definitely worth your consideration.",
+    "I am so glad that I only got a sample of this because I would have been seriously mad if I paid over $100 for full bottle. This fragrance has zero longevity and zero projection. Pretty much disappears within one hour. So weak. It's definitely not a unisex fragrance, it's very masculine with sharp screechy citrus notes with the initial spray. It's not worth the price for what it is. Do not recommend.",
+    "I just picked up a little bottle of this today. My husband really enjoyed it and so did I. We plan on sharing the bottle. This is very unisex and has good lasting power. It starts off w/ a big blast of neroli, soapy clean neroli. As the perfume progresses it becomes a slightly minty and herbal citrus floral w/ dominate orange blossom. It becomes muskier in the dry down w/ a nice vetiver. Nothing groundbreaking, we've all smelled it before, but it is a clean classic unisex summer perfume that is nice to have in any collection. I can see my husband reaching for this more than me but it is very nice.",
+    "Big meh - I def agree w/the reviewer below who said this is more like a diluted body mist in terms of performance. For a product that purports to be concerned with sustainability, why are the sample vials plastic when they could have been glass? The marketing reminds me so much of Armani’s My Way (another extreme dud) except Polo is also going for the unisex angle. If you’re looking for “clean”fragrances there are just so many better options out there than this. If you do like this scent though, there’s this body mist from YUNI called My Om World that I use after working out and sometimes as a room spray (think yoga studio vibes). And this smells EXACTLY like that on first blast. Polo Earth has much worse longevity and sillage. The YUNI mist is also better from a sustainability standpoint - made from a higher percentage of naturally derived fragrance, fully vegan/cruelty free, etc.",
+    "This has a strong blast of neroli upfront, then it dries down to a very very subtle floral/spiced-woodiness all within a span of an hour or two. You'll need to bury your nose on your skin to notice it. I'd say it's closer to a diluted body mist in terms of longevity and projection. The vetiver brings it down to earth and balances out the feminine florals. Like a lot of reviews here mention, it does this weird thing of starting feminine and ending with a few masculine notes here and there. Personally, I'd put it straight in the middle of the spectrum and call it unisex, but I wouldn't wear it in occasions where you have to appear extra masculine as a guy (closing a deal, hard labor, etc). It isn't like smelling like a whole field of blooming flowers or anything like that. It's more half and half; imagine earthen dirt/soil intermingling with a confetti of flowers, herbs, and vegetation. It leans more towards a natural garden outdoors. Positively speaking, I do think it smells great and natural. I really really like the drydown in that the woodiness, vetiver, and spice aren't bold, but very mild, well-blended, and pleasing to the nose. It's very complimentary to the neroli. I sometimes wear Jo Malone and the woody notes they use can be too upfront sometimes. I think it's perfect in Polo Earth. It's just a shame about the longevity and projection though. As a side note, I looked into this because someone put AdP Essenza in the \"Reminds me of\" section, and it doesn't smell like it at all. Essenza is more sharp, soapy, and less woods-y, so look elsewhere if you want to find a clone/alternative. Overall, I'd recommend this to someone who's looking for an upgraded \"skin scent\"; someone who prefers not to stand out, but still subtly conscious of what they want to smell like.",
+    "Since this one is Unisex I bought for both me and my husband. On me it’s Neroli from the opening and all the way even through the dry down. On my husband it’s totally different. For some reason I smell grapes on him. Lol. In a good way. It’s very good on him. Fresh, spicy clean and fruity. I guess this is his bottle now. 🤣",
+    "Citrus and neroli reminds me of Neroli Portofino. Can't wait for the scent to develop, but I'm a big fan of both new Polo offerings this year.",
+    "Don't waste your money! My rollerball of Polo Earth arrived today from Sephora and I sprayed it on my wrist. It smelled a bit like lemongrass and herbal plants. Then, within an hour it disappeared! I could only smell very faint whiffs of a very generic men's cologne after several hours. I got my return label from the Sephora website, packaged it back up and returned it to my local Fedex dropoff. When oh when will I learn NOT to believe all the hype and glowing reviews.....SO disappointing. : (",
+    "Definitely reminds of the original JV Artisan as well as Artisan Pure. It’s that orange blossom that really reminds me of Artisan, and the more earthy, grainy/textured elements that remind me of Artisan Pure. They definitely all fall into the same category, and it’s a category I love. This one is quite surprising and unexpected from Ralph Lauren, honestly. It’s amazing. It smells more like a niche unisex fragrance than a designer, hands down. Incredibly natural, uplifting, refreshing, yet soothing. Leans more male IMO, though yes it’s definitely a unisex scent. It’s got a slight touch of rugged earthiness which pushes it more into male territory, but of course the florals smooth it out and keep it wholly unisex. Longevity and projection are surprisingly good. As far as scent profile, this is along the lines of the Tom Ford unisex frags and some of the early JV Artisan line. Easy to wear, light, breezy, soothing, and incredibly natural. Very Italian to my nose… reminds me of a beautiful Italian shore in the spring breeze. Incredible",
+    "Acqua di Parma Essenza inspiration. Great scent, but too similar to others out there.",
+    "This is a very fresh and pleasant unisex scent. From a marketing standpoint, it's what Calvin Klein envisioned 25 years ago with Ck One (while RL was pushing Polo Sport) and although this \"Polo Earth\" smells more niche, expensive, and distinctive than the former, I feel its higher price will prevent it from ever being as mainstream - if it ends up lasting that long on the market. As for the scent, without a doubt, it smells very natural. This is a botanical garden in a bottle and in a very good way. Absolutely nothing about this perfume smells synthetic or as just another generic freshie. I can not speak of its performance because I sprayed it on my hand, one I later washed, but I can assert that it lasted longer than other perfumes I tried. After a while, orange blossom accompanied by citrus is what I noticed lasting the longest.",
+    "Smells fresh and delicious",
+    "I really like this. I'm not the biggest connoisseur of colognes so can't compare, but to me, I can definitely smell citrus, flowery/rose, soap, and wood. Great combo. Definitely unisex - at times I think it's feminine (the flowery) and others think it's masculine (the soapy/woody). Wish they would come out with a deodorant, but know that would totally break the unisex ethos...",
+    "\"All genders\". Lol. You mean the only 2 genders that actually exist Ralph Lauren?",
+    "Someone beat me to the punch on reminding me of Artisan Pure.. it’s weird though, it’s not as similar as I imagined at first, I sprayed my shirt today with my Artisan Pure (one of my all time favs) to refresh my memory, not the same by any means but definitely in the same family. I sprayed the Polo Earth on a scent strip today at Macy’s, didn’t care for it at first, but carried it around the mall. After a short while and a little dry down, I completely changed my mind. It wasn’t until later that it actually reminded me of AP. And it really grew on me. It’s now over 8 hours later and I still smell it on the strip and I love it. Same as my initial experience with AP actually, didn’t like it at first but then loved it later. I can’t say that it beats Artisan, but it’s too new. We’ll see though. Also, I’m a man, I can see how it could be categorized as unisex. I do get a sense of masculinity to it though personally. I’d have to spray it on my skin to really get a feel, which I am looking forward to doing now. Nice job Polo! Totally different for their brand. I love several of theirs, my current favorite being Polo Blue EDP. The Deep Blue is also very nice (same DNA but it’s own thing). They tend to have unique, high quality fragrances, and I think this new Earth is a good addition.",
+    "\"...Consciously designed, Polo Earth brings luxury, nature, and sustainability with this 97% natural-origin fragrance formulated with plant-based alcohol and no animal-derived ingredients, sulfates, phthalates, artificial preservatives, or colorants...\" I'm just waiting for all the \"Synthetic\" comments to drop🤣",
+    "A pleasantly cheerful and soapy neroli. Definitely give Neroli Portofino vibes, though softer and less complex.",
+    "Smells just Neroli Portofino",
+    "Even though it's not a clone by any means, to me this is very reminiscent of John Varvatos Artisan Pure and, to a lesser extent, Prada Amber Pour Homme. It smells like a fancy hotel soap with a citrus twist. I like it a lot, and for a Polo fragrance this actually lasts a long time on my skin, about 5-6 hours, so don't let the \"sustainable ingredients\" marketing put you off on trying it. This is a very nice unisex fragrance and a well-timed release for the Spring, and easily my new favorite Ralph Lauren of the past year. Just a note, for anyone looking to try Polo Earth at Macy's, it was at the women's perfume counter at the store where I got mine.",
+    "Smelled this at Macys today! Very very light citrusy generic fragrance not worth the price tag. Smells like a diluted Cologne from Mugler. Very soapy.",
+    "So I had no idea that Polo had released this (I've not been keeping up with everything). I saw it at Ulta and figured I'd try it.... a very nice unisex offering! I get the neroli, and woods, along with a slight powdery dry down. I was a little worried about seeing mint in the notes, but I don't pick it up at all. It's aromatic and woodsy to my nose, calming. I think it would a great summer fragrance, but I can see it working in all temps and seasons. I'm really glad I tried this because I've ordered a bottle and can't wait to get it. A must-try if you like the aromatic, woodsy stuff!",
+    "It’s refreshing Neroli and once it’s completely dried down she’s a beauty. I can see why it’s classified as unisex. I don’t get any “ bug spray / insect repellent” thing in the opening at all.",
+    "Love it! Big fan of this scent profile. A higher quality, higher definition version of Banana Republic Neroli Woods to me. Slightly more unisex and more playful than Bvlgari Wood Neroli, but same ballpark.. similar woody base. Polo Earth has that sexy floral element to it that reminds me of Artisan Pure. Next association would be 4711, but 4711 is of course more sharp and focused on orange blossom and citrus rather than woods and florals. Mugler being more green, and Acqua di Parma Colonia and Essenza being more complex and soapy, are not as similar to me, even though they are related, like cousins. Overall a nice pickup on discounters if you're a fan of the fragrances I mentioned above and neroli/cologne style in general. Could be redundant to some, but I can't get enough of this DNA. I got the gift set with the travel atomizer and lotion cause I knew they would get plenty of use during the spring and summer.",
+    "High end spa in the French Riviera. Spray this all over and feel the zen. It’s so fresh and clean but it doesn’t smell like lemon pledge - as so many summery citruses do. Definitely unisex, herbaceous without being masculine and floral without being feminine. I get good performance for an EDT - it lasts 4-5 hours on skin. I got a large bottle and I plan to bathe in it until fall arrives. It was under $100 so I won’t even feel bad about overspraying.",
+    "Polo Earth is one of those fragrances that I just can’t stop smelling. It’s orange, it’s green, it’s fresh, it’s clean. Comparisons, a better executed Clinique Happy or a greener Tom Ford NP. The quality of the fragrance really seems quite high and I never find it overwhelming. I reach for it even when another fragrance might be more appropriate. Do not expect amazing projection and I think you’ll be satisfied, assuming you like citrusy green fragrances. The orange may be a bit literal for some, but it works for me. Not as literal Atelier orange though. Price is ok. I’ll probably buy the refill.",
+    "Before even knowing that this was targeted towards men and women, I already thought it smelled unisex. For a woman, this is not a typical scent many would go for, it's definitely \"earthy.\" I might say that it leans masculine. To me, it smells like neroli and patchouli. It's bright, sharp, and has a citrus vibe to it, but it also has something deep, dark, and green in the background.",
+    "I am reading the reviews trying to figure out what particular note is making me hate this one so much! It's great \"on paper\" but I've tested 3 different times now in great variable weather conditions and nothing can make this scent work on me. I wish I knew what it was so I could avoid in future purchases, though!",
+    "Definitely too masculine for my tastes, but the top notes were nice. Dry down honestly reminded me of Froot Loops but that could just be me.",
+    "Big meh - I def agree w/the reviewer below who said this is more like a diluted body mist in terms of performance. For a product that purports to be concerned with sustainability, why are the sample vials plastic when they could have been glass? The marketing reminds me so much of Armani’s My Way (another extreme dud) except Polo is also going for the unisex angle. If you’re looking for “clean”fragrances there are just so many better options out there than this. If you do like this scent though, there’s this body mist from YUNI called My Om World that I use after working out and sometimes as a room spray (think yoga studio vibes). And this smells EXACTLY like that on first blast. Polo Earth has much worse longevity and sillage. The YUNI mist is also better from a sustainability standpoint - made from a higher percentage of naturally derived fragrance, fully vegan/cruelty free, etc.",
+    "I was excited to try an aromatic/fresh perfume and was highly disappointed. This kinda smells like dirt. While I do love the smell of earth after it rains, this straight up smells like dirt."
+  ]
+}

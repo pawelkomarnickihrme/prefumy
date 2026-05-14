@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Olympus Atena Yes! Cosmetics",
+  "brand": "Yes! Cosmetics",
+  "description": "Olympus Atena by Yes! Cosmetics is a Floral Fruity fragrance for women. Olympus Atena was launched in 2018. Top notes are Champagne Rosé, Pink Pepper and Litchi; middle notes are Freesia, Peach Blossom and Rose; base notes are Woodsy Notes, Musk and Raspberry.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68834.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Champagne Rosé",
+      "Pink Pepper",
+      "Litchi"
+    ],
+    "heartNotes": [
+      "Freesia",
+      "Peach Blossom",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Woodsy Notes",
+      "Musk",
+      "Raspberry"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Crivelli Hibiscus Mahajád"
+    },
+    {
+      "name": "Fine'ry. Smoke & Leather"
+    },
+    {
+      "name": "PARIS CORNER Mango Jugoso"
+    },
+    {
+      "name": "Twist Red Velvet No.4"
+    },
+    {
+      "name": "Hugo Boss Bottled Absolu"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Cobalt Parfum Electrique"
+    },
+    {
+      "name": "Maison Crivelli Oud Cadenza"
+    },
+    {
+      "name": "Maison Francis Kurkdjian L'Homme À la Rose"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent Private Accord"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Tous"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Uomo"
+    },
+    {
+      "name": "Khadlaj Perfumes Lé Prestige Royal"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "212 VIP Rose",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Elysee",
+      "brand": "O Boticario"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

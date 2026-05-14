@@ -1,0 +1,227 @@
+{
+  "perfumeName": "Misters Dzintars",
+  "brand": "Dzintars",
+  "description": "Misters by Dzintars is a Aromatic Fougere fragrance for men. Top notes are Orange, Juniper, Bergamot and Lemon; middle notes are Carnation, Patchouli, Leather, Pepper and Fern; base notes are Oakmoss, Musk, Amber and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20472.jpg",
+  "rating": 3.52,
+  "ratingCount": 21,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Juniper",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Carnation",
+      "Patchouli",
+      "Leather",
+      "Pepper",
+      "Fern"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Musk",
+      "Amber",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Atlantis Extrait"
+    },
+    {
+      "name": "Maison Martin Margiela When the Rain Stops"
+    },
+    {
+      "name": "Pierre Guillaume Paris Arabian Horse 3.1"
+    },
+    {
+      "name": "French Avenue Vulcan Baie"
+    },
+    {
+      "name": "Diptyque Philosykos Eau de Parfum"
+    },
+    {
+      "name": "Arquiste The Architects Club"
+    },
+    {
+      "name": "French Avenue Royal Blend Sequoia"
+    },
+    {
+      "name": "Penhaligon's Terrible Teddy"
+    },
+    {
+      "name": "Ariana Grande Sweet Like Candy"
+    },
+    {
+      "name": "Yves Saint Laurent Muse"
+    },
+    {
+      "name": "Theodoros Kalotinis Pear Gelato"
+    },
+    {
+      "name": "Nasomatto Black Afgano"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Līgo (Ligo)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Bogart",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Stylish Man",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "I Love Tango",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Aramis",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Paco Rabanne Pour Homme",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Гвоздика (Carnation)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "One Man Show",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Наташа (Natasha)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Voile Léger Lilas",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Prestizs",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Ekipāža (The Crew)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Komandors (Knight Commander)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Antaeus",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Tete-a-Tete Eau de Cologne",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "О Жен (Eau Jeune)",
+      "brand": "Новая Заря (The New Dawn)"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Iris Suprema",
+      "brand": "Benamor"
+    },
+    {
+      "name": "Ekipaza The Crew",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Titaniks",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Maestro",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Dons Zuans Don Zuan Eau de Cologne",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Vikings Viking",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Jimmy z",
+      "brand": "Parfums Regine"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 9,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 5,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 87.5,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 37.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 8,
+    "strong": 7,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Misters is a quality masculine eau de cologne from Dzintars. Manly, citrusy and dark-green-earthy, perfect for spring and summer, especially for daytime. It opens with a blast of citruses but in a few minutes appears a dark green note with some leathery-earthy note in it. After some time appears carnation with a weak powdery note but not too vivid. The musk and the oakmoss are the platform where all the other ingredients are developing. The longevity is moderate and the projection is also moderate with two sprays. If you do more, with 6 you have a heavy projection. I recomend it for spring and summer but also in fall if it is not too cold. I think that it suits perfect after a summer rain! The most distinguished notes I get are oakmoss, carnation, juniper, pepper, patchouli, leather, fern and citruses. The price-quality rate is out of this world. In Russia costs 500 rubles (about 7.5 US dollars) for 100 ml bottle. Close your eyes and smell it.. so masculine, so classy.. not a cheap smell. Misters is an eau de cologne scent with EDT performance and superb classy smell. It is the best masculine eau de cologne I've ever smelled. Another good surprise from Dzintars!"
+  ]
+}

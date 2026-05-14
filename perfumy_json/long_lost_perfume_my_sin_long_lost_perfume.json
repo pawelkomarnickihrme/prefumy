@@ -1,0 +1,233 @@
+{
+  "perfumeName": "My Sin Long Lost Perfume",
+  "brand": "Long Lost Perfume",
+  "description": "My Sin by Long Lost Perfume is a Floral Woody Musk fragrance for women. My Sin was launched in 1925. Top notes are Aldehydes, Carnation, Neroli, Bergamot, Heliotrope, Clary Sage and Lemon; middle notes are Ylang-Ylang, Cloves, Violet, Iris, Jasmine, Rose and Lily-of-the-Valley; base notes are Sandalwood, Musk, Tolu Balsam, Vanilla, Styrax, Vetiver and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27593.jpg",
+  "rating": 4.12,
+  "ratingCount": 16,
+  "notes": {
+    "topNotes": [
+      "Aldehydes",
+      "Carnation",
+      "Neroli",
+      "Bergamot",
+      "Heliotrope",
+      "Clary Sage",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Cloves",
+      "Violet",
+      "Iris",
+      "Jasmine",
+      "Rose",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Tolu Balsam",
+      "Vanilla",
+      "Styrax",
+      "Vetiver",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Pierre Guillaume Paris L'Eau Guerriere 20"
+    },
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez for Him Bleu Noir"
+    },
+    {
+      "name": "Nest Balinese Coconut Perfume Oil"
+    },
+    {
+      "name": "Rouge Bunny Rouge Embers"
+    },
+    {
+      "name": "Atelier Cologne Cedrat Enivrant"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Aramis Aramis"
+    },
+    {
+      "name": "James Heeley Cardinal"
+    },
+    {
+      "name": "Rabanne 1 Million"
+    },
+    {
+      "name": "Marie Jeanne ローズ シソ (Rose Shiso)"
+    },
+    {
+      "name": "Yves Saint Laurent Kouros"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "L'Heure Bleue Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Chanel N°5 Eau Premiere",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chanel No 5 Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Halston Classic",
+      "brand": "Halston"
+    },
+    {
+      "name": "White Linen",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Fracas",
+      "brand": "Robert Piguet"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Femme Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "White Shoulders",
+      "brand": "Evyan"
+    },
+    {
+      "name": "L'Air du Temps",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Oscar",
+      "brand": "Oscar de la Renta"
+    },
+    {
+      "name": "Chanel N°22",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Les Exclusifs de Chanel No 22",
+      "brand": "Chanel"
+    },
+    {
+      "name": "L'Aimant",
+      "brand": "Coty"
+    },
+    {
+      "name": "Diva",
+      "brand": "Emanuel Ungaro"
+    },
+    {
+      "name": "Madame Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Vol de Nuit",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Jeanne Lanvin My Sin",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Iris Absolute",
+      "brand": "Washington Tremlett"
+    },
+    {
+      "name": "L Aimant",
+      "brand": "Coty"
+    },
+    {
+      "name": "Bvlgari Pour Femme",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "L Air du Temps Eau de Parfum",
+      "brand": "Nina Ricci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 4,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 40.0,
+    "summer": 40.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 80.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 8,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "The first perfume I ever wore. My mother dabbed a small bit on me when I first started the first grade and I wore it until the 7th grade when Oh! de London took its place. My Sin is a most precious floral. The original was not exceptionally sweet, but had a very pleasing softness. Totally feminine with a watery, rain-washed freshness. Very tender florals like you might smell late on a humid summer night in the South. It will always take me to the sweetest places.",
+    "Found a 4-oz. bottle on eBay for next to nothing. I don't know if I just got a bad batch or it was stored improperly, but I find it very underwhelming. You can tell it's supposed to be My Sin, but it's flat and watered down and it rapidly dissipates to a skin scent. Edit: Found another good deal on a bottle on eBay. The juice is darker and has a strong, soapy, aldehydic opening. Sillage is strong at first, but it still fades to a skin scent fairly quickly. Still, this bottle is \"rounder\" and does a better job of capturing the old version.",
+    "WOW. May not be My Sin exactly but The essence is captured enough. And The notes - similar. I have The Extrait by Lanvin and it is slightly more rich & complex. There’s an important note in The original missed by The LLP version perhaps something no longer available. Nonetheless, My Sin by LLP is stunning. It is one of mY most used, and emptied rebuys. One bottle lasted me years bc for years I didn’t wear this due to mY life circumstances, stored it in The fridge and instead of going bad this bad boy like fine wine, got BETTER. Darker, richer, just a Beautiful otherworldly scent. I feel sorry for people who don’t know this, though it is not mY problem and it’s mY Secret 😉",
+    "My Sin by LLP is an outstanding perfume. The quality is superb both in composition and performance. It is probably the best example of the abstract \"fur perfumes\" of the 1920s. Regrettably many of the prominent examples of this type have been reformulated to a point where they are basically modern perfumes now (that is not to say they still are not good). In terms of fragrance, the top notes are aldehydes of the dry soapy variety with a gorgeous floral (jasmine/rose) heart which is absolutely classic. The top notes barely hint at the fruity qualities of rose, but this disappears quickly. The dry down is a lovely musky talc with a prominent woody accent. Longevity is great for an eau de toilette at least 10 hours on my skin. Is it similar to the original? All I can say is that I have a pure perfume from the 1970s, which I bought unopened and it is quite similar in tone. However given the age it is probably mellowed as the aldehydes are barely noticeable so its impossible for me to say. In any case I dont' care, LLP is fabulous!",
+    "I appreciate the effort put into resurrecting this fragrance, but the quality just isn't good enough to function as a replacement.",
+    "WOW. May not be My Sin exactly but The essence is captured enough. And The notes - similar. I have The Extrait by Lanvin and it is slightly more rich & complex. There’s an important note in The original missed by The LLP version perhaps something no longer available. Nonetheless, My Sin by LLP is stunning. It is one of mY most used, and emptied rebuys. One bottle lasted me years bc for years I didn’t wear this due to mY life circumstances, stored it in The fridge and instead of going bad this bad boy like fine wine, got BETTER. Darker, richer, just a Beautiful otherworldly scent. I feel sorry for people who don’t know this, though it is not mY problem and it’s mY Secret 😉",
+    "I appreciate the effort put into resurrecting this fragrance, but the quality just isn't good enough to function as a replacement."
+  ]
+}

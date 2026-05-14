@@ -1,0 +1,106 @@
+{
+  "perfumeName": "Lucha Libre Eau de Reaction Refan",
+  "brand": "Refan",
+  "description": "Lucha Libre Eau de Reaction by Refan is a Woody Spicy fragrance for men. Top notes are Cardamom and Pepper; middle notes are Nutmeg and Guaiac Wood; base notes are Cedar and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21886.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Guaiac Wood"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Akro Smile"
+    },
+    {
+      "name": "Moschino Uomo?"
+    },
+    {
+      "name": "Penhaligon's Luna"
+    },
+    {
+      "name": "The Dua Brand The Gourmand Lounge"
+    },
+    {
+      "name": "Plume Impression Onda d'Oro"
+    },
+    {
+      "name": "Versace Versace Pour Homme"
+    },
+    {
+      "name": "Comme des Garcons Monocle Scent Five: Syros"
+    },
+    {
+      "name": "The Saltworks Company Cherry Oakee"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Khadlaj Perfumes Cream Velvet"
+    },
+    {
+      "name": "Ard Al Zaafaran Al Dirgham Special Edition"
+    },
+    {
+      "name": "Theodoros Kalotinis Coffee Addict"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,133 @@
+{
+  "perfumeName": "Clouds Marcoccia",
+  "brand": "Marcoccia",
+  "description": "Clouds by Marcoccia is a Floral Woody Musk fragrance for women and men. Clouds was launched in 2023. The nose behind this fragrance is Andrea Marcoccia. Top notes are Metallic notes, Lily of the Valley, Camphor and Sea Notes; middle notes are Jasmine and Magnolia; base notes are Vetiver, Orris Root and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80976.jpg",
+  "rating": 4.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Metallic notes",
+      "Lily of the Valley",
+      "Camphor",
+      "Sea Notes"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Orris Root",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Ambre Nuit"
+    },
+    {
+      "name": "Ellis Brooklyn Queens Caramel"
+    },
+    {
+      "name": "Maison Alhambra Luxe Street"
+    },
+    {
+      "name": "Issey Miyake Le Sel D'Issey Eau de Parfum"
+    },
+    {
+      "name": "Bvlgari Omnia"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '76"
+    },
+    {
+      "name": "Rogue Perfumery Jasmin Antique"
+    },
+    {
+      "name": "Chanel Bois des Iles Eau de Parfum"
+    },
+    {
+      "name": "Lalique Ombre Noire"
+    },
+    {
+      "name": "Guerlain L'Homme Idéal L'Intense"
+    },
+    {
+      "name": "Lush Sex Bomb"
+    },
+    {
+      "name": "Issey Miyake Le Sel d’Issey"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Enclave",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Matelda",
+      "brand": "Profumo di Firenze"
+    },
+    {
+      "name": "Defne Extrait de Parfum",
+      "brand": "Maiora Parfum"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Memoire d une Odeur",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Splendor",
+      "brand": "Elizabeth Arden"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

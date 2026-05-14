@@ -1,0 +1,103 @@
+{
+  "perfumeName": "Rich New Brand Parfums",
+  "brand": "New Brand Parfums",
+  "description": "Rich by New Brand Parfums is a Floral fragrance for women. Rich was launched in 2021. Top notes are Flowers and Pepper; middle notes are Iris and Jasmine; base notes are Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84839.jpg",
+  "rating": 3.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Flowers",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rasasi Hawas Verde"
+    },
+    {
+      "name": "Milestone Perfumes All Yours Homme Sport"
+    },
+    {
+      "name": "Immortal Perfumes Pemberley"
+    },
+    {
+      "name": "Oakcha Choco Break"
+    },
+    {
+      "name": "Maison Crivelli Ambre Chromatique"
+    },
+    {
+      "name": "Lattafa Perfumes Queen Of Arabia"
+    },
+    {
+      "name": "Dolce&Gabbana D&G Anthology La Force 11"
+    },
+    {
+      "name": "Caudalie Fleur de Vigne"
+    },
+    {
+      "name": "Kenzo Kenzo Amour Le Parfum"
+    },
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    },
+    {
+      "name": "BellaVita Ocean Man"
+    },
+    {
+      "name": "By Kilian Rolling in Love"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Chance Eau de Parfum",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

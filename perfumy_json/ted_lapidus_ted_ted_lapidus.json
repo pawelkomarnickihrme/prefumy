@@ -1,0 +1,260 @@
+{
+  "perfumeName": "Ted Ted Lapidus",
+  "brand": "Ted Lapidus",
+  "description": "Ted by Ted Lapidus is a Oriental Fougere fragrance for men. Ted was launched in 1999. Top notes are Cedar and Lemon; middle notes are Cinnamon, Lime, Nutmeg, Ginger and Caraway; base notes are Amber, Tonka Bean, Vanilla and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.5942.jpg",
+  "rating": 4.02,
+  "ratingCount": 137,
+  "notes": {
+    "topNotes": [
+      "Cedar",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Lime",
+      "Nutmeg",
+      "Ginger",
+      "Caraway"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Tonka Bean",
+      "Vanilla",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "French Avenue Atlantis Extrait"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Le Parfum"
+    },
+    {
+      "name": "Room 1015 Love-O-Matic"
+    },
+    {
+      "name": "House of BŌ Rosario"
+    },
+    {
+      "name": "Balenciaga Balenciaga Paris"
+    },
+    {
+      "name": "Aaron Terence Hughes Supersonic"
+    },
+    {
+      "name": "Lolita Lempicka Lolita Lempicka"
+    },
+    {
+      "name": "Arabiyat Prestige Aariz Intense"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Amber"
+    },
+    {
+      "name": "Arabian Oud Sultani"
+    },
+    {
+      "name": "Imaginary Authors The Language Of Glaciers"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Lapidus Pour Homme",
+      "brand": "Ted Lapidus"
+    },
+    {
+      "name": "Habit Rouge Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Yatagan",
+      "brand": "Caron"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Grey Flannel",
+      "brand": "Geoffrey Beene"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Opium Pour Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Drakkar Noir",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Zino Davidoff",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Antaeus",
+      "brand": "Chanel"
+    },
+    {
+      "name": "A*Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Egoiste",
+      "brand": "Chanel"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Polo",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Gentleman (1974)",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Presence",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Attimo Pour Homme",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "Sculpture Homme",
+      "brand": "Nikos"
+    },
+    {
+      "name": "Vermeil Pour Homme",
+      "brand": "Jean Louis Vermeil"
+    },
+    {
+      "name": "Art Du Parfum",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Hoggar",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Marbert Man Personality",
+      "brand": "Marbert"
+    },
+    {
+      "name": "Marte Arte",
+      "brand": "Battistoni"
+    },
+    {
+      "name": "Solo Loewe",
+      "brand": "Loewe"
+    },
+    {
+      "name": "Pasha de Cartier Edition Noire",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Rocabar",
+      "brand": "Hermes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 9,
+    "moderate": 23,
+    "longLasting": 29,
+    "eternal": 9,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 8,
+    "male": 20,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 6,
+    "goodQuality": 9,
+    "excellentQuality": 9,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 56.8627,
+    "spring": 78.4314,
+    "summer": 64.7059,
+    "fall": 86.2745,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 72.549,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 10,
+    "moderate": 41,
+    "strong": 24,
+    "enormous": 21,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Jusy Apply Today .... Its Nice Vanilla Amber Citrus Fragrance and i Feel some Mint",
+    "I love old classic style but this one very hard to wear it !.. I don't know i find a deep smell in it similar to an insecticide !.. It made me nauseous.. and now I'm thinking how can I take it back or exchange it for another fragrance ! Really I feel frustrated .. 💔",
+    "A wonderful delight!Another instant classic by Lapidus!Sweet oriental fragrance with cinnamon,cedar,amber and tonka as the main players,attractive and very versatile,i was sure it couldn't let me down this time,bravo Lapidus,hope this formula would still be produced for the future.",
+    "This is the most i like between all fragrance I have",
+    "I had to erase my previous review. I love this very much, all i had to do is To over spray. And ...at the hit it gets a little sour. Other then that after 8 sparys 2 at each side of the neck 2 on each arm. Then i get spicy cinamon with vanilla amber tonca. It is just butifull last 10 hours project 3-4 hours but not agressive the whole scent is calmming. Now after 6 hours i still leave a trail. Butifull scent very recomended",
+    "Lovely spices, warm and also fresh, a bit citrusy and lovely tonka and amber, and superb vanillary ginger. Beautiful! I love it. I'm female, and it's a lovely mix of sweet, sour and gentle smooth creaminess. And it lasts well, and I get many compliments. Actually I love it on my husband, and he loves it on me. Really beautiful Ted!!!!",
+    "I did not like it. It is my second blind buy that I got something that didn't meet my expectations.",
+    "A vanilla-centric cologne in a great cinnamon-orange-nutmeg suit. The initial 10-15 minutes are glorious and energizing, but then it gets a bit sour, tired, and wrinkled. It's gentle and quiet, and really nice overall, but the best part burns too fast, and what remains is mediocre. ***(**)",
+    "Elegant, warm and sweet. Starts fresh with lemon ... ginger and lime ... then transforms to a warm scent with cinnamon, spices and white musk, sweet vanilla, tonka beans and a hint of amber at the end. The cinnamon/musk/vanilla dry down is one of a kind. The overall smell is fantastic and projects great ... an amazing scent!",
+    "I've gotten lucky recently with some \"blind buys,\" and this was one! Judging from the label and what the seller told me, I have a vintage bottle (if there was a reformulation). It is similar to Envy for Men in overall feel, except that it is fruity rather than having the lavender of Envy. The fruit here is not \"teenage,\" but rather a bit dry and crisp (certainly not super-sweet). The wood note plays a great role; otherwise I think this would feel too sweet and unbalanced. Spices are also obvious and lend a \"masculine\" feel to it; the musk is no lightweight either. I get no mint and there is no animalic quality. The ingredient quality feels high as well; if this was \"done on the cheap,\" my guess is that it would come across as a sticky \"chemical mess.\" At first it is very strong so you may not want to go out in public for at least half an hour, especially in hot weather.",
+    "a nice scent to wear!",
+    "I feel this fragrance balances more on the fruity side than on the spicy one. It's a fresh and very comfortable scent. Ideal for any occasion. The scent is clean and sweet and it becomes slightly powdery in the dry down. I like this fragrance because makes me feel clean and ready for all day activities. The first couple of times I wore it I felt I was missing something, I was feeling like if it had not an own well defined personality. I was lacking a disctintive note that should stand out among the others. Each time I wore it I felt comfortable but I believed this couldn't be my signature scent, I believed I needed something with more character. I thought I needed a fragrance that got something from my personality and Ted is a very good fragrance that I didn't feel as \"mine\" at the begining It's like if I was wearing some very beautiful blazer that someone lend me for an unexpected event, I would feel comfortable but not with my own blazer at the begining. It was after I used it several times that I discovered the richness of this perfume. The notes of cinnamon, ginger and nutmeg combine in such a perfect way that none stands out over the other. I use this perfume now and then, and althought it's not my signature fragrance is one of my favorite perfumes for any informal occasion or casual events. Like all Ted Lapidus perfumes, this is a good quality one. A fresh and fruity fragrance suitable for any occasion. With good projection, perfect sillage and very good longevity on my skin.",
+    "Used to be my fave fragrance until Eau Sauvage took that spot. I had a small tester of this about 8 years ago. I wore it one night and my then girlfriend said she loved it so I bought a bottle of it. Since then it's my most used fragrance. A couple of years ago this was all I wore for a whole year. It's described as a \"spicy, woody and warm\" fragrance, but I'd say it smells more on the fruity side than spicy, so I'd call it fruity, woody & warm. It's also very fresh I think, especially the opening, and it's good for summer days as well as other seasons. I got lots of compliments wearing this compared to any other fragrances I used to wear. I can't see many people disliking it. It's great for people who love a fairly subtle fragrance, It got lots of compliments so obviously it had some projection power, but I used to spray so much of it, like 10-15 sprays at least haha. If it was stronger with more powerful silage it may be my #1 fragrance. But now each time I find a fragrance I love, this slips down a little bit further. As a smell/scent it's fantastic, but this lacks the punchy strength I like. For smell alone I'd click the \"love\" button, but as an overall fragrance I'll have to drop down to the \"Like\" button instead",
+    "Used to be my fave fragrance until Eau Sauvage took that spot. I had a small tester of this about 8 years ago. I wore it one night and my then girlfriend said she loved it so I bought a bottle of it. Since then it's my most used fragrance. A couple of years ago this was all I wore for a whole year. It's described as a \"spicy, woody and warm\" fragrance, but I'd say it smells more on the fruity side than spicy, so I'd call it fruity, woody & warm. It's also very fresh I think, especially the opening, and it's good for summer days as well as other seasons. I got lots of compliments wearing this compared to any other fragrances I used to wear. I can't see many people disliking it. It's great for people who love a fairly subtle fragrance, It got lots of compliments so obviously it had some projection power, but I used to spray so much of it, like 10-15 sprays at least haha. If it was stronger with more powerful silage it may be my #1 fragrance. But now each time I find a fragrance I love, this slips down a little bit further. As a smell/scent it's fantastic, but this lacks the punchy strength I like. For smell alone I'd click the \"love\" button, but as an overall fragrance I'll have to drop down to the \"Like\" button instead",
+    "Elegant, warm and sweet. Starts fresh with lemon ... ginger and lime ... then transforms to a warm scent with cinnamon, spices and white musk, sweet vanilla, tonka beans and a hint of amber at the end. The cinnamon/musk/vanilla dry down is one of a kind. The overall smell is fantastic and projects great ... an amazing scent!",
+    "I had to erase my previous review. I love this very much, all i had to do is To over spray. And ...at the hit it gets a little sour. Other then that after 8 sparys 2 at each side of the neck 2 on each arm. Then i get spicy cinamon with vanilla amber tonca. It is just butifull last 10 hours project 3-4 hours but not agressive the whole scent is calmming. Now after 6 hours i still leave a trail. Butifull scent very recomended",
+    "I feel this fragrance balances more on the fruity side than on the spicy one. It's a fresh and very comfortable scent. Ideal for any occasion. The scent is clean and sweet and it becomes slightly powdery in the dry down. I like this fragrance because makes me feel clean and ready for all day activities. The first couple of times I wore it I felt I was missing something, I was feeling like if it had not an own well defined personality. I was lacking a disctintive note that should stand out among the others. Each time I wore it I felt comfortable but I believed this couldn't be my signature scent, I believed I needed something with more character. I thought I needed a fragrance that got something from my personality and Ted is a very good fragrance that I didn't feel as \"mine\" at the begining It's like if I was wearing some very beautiful blazer that someone lend me for an unexpected event, I would feel comfortable but not with my own blazer at the begining. It was after I used it several times that I discovered the richness of this perfume. The notes of cinnamon, ginger and nutmeg combine in such a perfect way that none stands out over the other. I use this perfume now and then, and althought it's not my signature fragrance is one of my favorite perfumes for any informal occasion or casual events. Like all Ted Lapidus perfumes, this is a good quality one. A fresh and fruity fragrance suitable for any occasion. With good projection, perfect sillage and very good longevity on my skin.",
+    "Lovely spices, warm and also fresh, a bit citrusy and lovely tonka and amber, and superb vanillary ginger. Beautiful! I love it. I'm female, and it's a lovely mix of sweet, sour and gentle smooth creaminess. And it lasts well, and I get many compliments. Actually I love it on my husband, and he loves it on me. Really beautiful Ted!!!!",
+    "I love old classic style but this one very hard to wear it !.. I don't know i find a deep smell in it similar to an insecticide !.. It made me nauseous.. and now I'm thinking how can I take it back or exchange it for another fragrance ! Really I feel frustrated .. 💔",
+    "I did not like it. It is my second blind buy that I got something that didn't meet my expectations."
+  ]
+}

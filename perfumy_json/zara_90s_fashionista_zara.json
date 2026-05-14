@@ -1,0 +1,195 @@
+{
+  "perfumeName": "90's Fashionista Zara",
+  "brand": "Zara",
+  "description": "90's Fashionista by Zara is a Aromatic Fruity fragrance for women. 90's Fashionista was launched in 2018. Top note is Pear; middle note is Red Fruits; base note is Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.51739.jpg",
+  "rating": 4.0,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Pear"
+    ],
+    "heartNotes": [
+      "Red Fruits"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Essential Parfums Rose Magnetic"
+    },
+    {
+      "name": "Parfum d'Empire Ambre Russe"
+    },
+    {
+      "name": "Jousset Parfums Café Affogato"
+    },
+    {
+      "name": "Sorce Vampire Wife"
+    },
+    {
+      "name": "Profumo di Firenze Spigo"
+    },
+    {
+      "name": "Ralph Lauren Polo Supreme Oud"
+    },
+    {
+      "name": "The Nue Co. Past Time"
+    },
+    {
+      "name": "Roja Dove Parfum De La Nuit No 2"
+    },
+    {
+      "name": "Bond No 9 Madison Avenue"
+    },
+    {
+      "name": "Tom Ford Beau De Jour Eau de Parfum"
+    },
+    {
+      "name": "Narcotica Happy Dust"
+    },
+    {
+      "name": ".Oddity Resonant"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Black XS for Her",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Sì Passione",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Amo Ferragamo",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Café Tuberosa",
+      "brand": "Atelier Cologne"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Hiris",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Amethyst",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Elle L'aime",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Terracotta Le Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Hidden Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Wonder Rose",
+      "brand": "Zara"
+    },
+    {
+      "name": "Escada Sexy Graffiti 2011",
+      "brand": "Escada"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 60.0,
+    "fall": 20.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 7,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

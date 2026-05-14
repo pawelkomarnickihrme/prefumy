@@ -1,0 +1,128 @@
+{
+  "perfumeName": "Sweet Temptation Perfume and Skin",
+  "brand": "Perfume and Skin",
+  "description": "Sweet Temptation by Perfume and Skin is a Aromatic fragrance for women. Sweet Temptation was launched in 2014. Top notes are Japanese Osmanthus, Apple Leaf and Indian Mandarin; middle notes are Magnolia, Boronia and Yellow Freesia; base notes are Musk and White Iris.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.31143.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Japanese Osmanthus",
+      "Apple Leaf",
+      "Indian Mandarin"
+    ],
+    "heartNotes": [
+      "Magnolia",
+      "Boronia",
+      "Yellow Freesia"
+    ],
+    "baseNotes": [
+      "Musk",
+      "White Iris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sol de Janeiro Cheirosa '39"
+    },
+    {
+      "name": "Mind Games Opera Mate"
+    },
+    {
+      "name": "MDCI Parfums Cio Cio San"
+    },
+    {
+      "name": "Montblanc Extreme Leather"
+    },
+    {
+      "name": "Solinotes Vanille"
+    },
+    {
+      "name": "French Avenue Atlantis Extrait"
+    },
+    {
+      "name": "Montale Intense Cafe"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Rayhaan Pacific Aura"
+    },
+    {
+      "name": "Zimaya Sharaf The Club"
+    },
+    {
+      "name": "Initio Parfums Prives Musk Therapy"
+    },
+    {
+      "name": "Loree Rodkin Gothic II"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Ilía",
+      "brand": "Natura"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Ralph",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Real",
+      "brand": "Alta Moda"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

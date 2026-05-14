@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Davorin Panouge",
+  "brand": "Panouge",
+  "description": "Davorin by Panouge is a Woody Aromatic fragrance for men. Top notes are Pink Pepper, Bergamot and Green Notes; middle notes are Apple, Saffron, Pineapple and Jasmine; base notes are Patchouli, Cedar, Oakmoss and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65047.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Bergamot",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Apple",
+      "Saffron",
+      "Pineapple",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Cedar",
+      "Oakmoss",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "French Avenue Vulcan Feu"
+    },
+    {
+      "name": "Jo Malone London Vetiver & Golden Vanilla"
+    },
+    {
+      "name": "BMW Fragrances Bergamood"
+    },
+    {
+      "name": "Hermès Barénia Intense"
+    },
+    {
+      "name": "Kate Spade Walk On Air"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum Rouge Ultime"
+    },
+    {
+      "name": "Michael Malul London American Novelist"
+    },
+    {
+      "name": "Amouage Myths Woman"
+    },
+    {
+      "name": "Jo Malone London English Pear & Freesia"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Me Espresso"
+    },
+    {
+      "name": "Zara Energetically New York"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

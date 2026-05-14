@@ -1,0 +1,213 @@
+{
+  "perfumeName": "Via dell'Amore Bottega Verde",
+  "brand": "Bottega Verde",
+  "description": "Via dell'Amore by Bottega Verde is a fragrance for women. Via dell'Amore was launched in 2015. Top notes are Raspberry, Green Apple and Grapefruit; middle notes are Peony, Iris and Orange Blossom; base notes are Sugar Cane, Patchouli and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39201.jpg",
+  "rating": 4.0,
+  "ratingCount": 17,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Green Apple",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Peony",
+      "Iris",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Sugar Cane",
+      "Patchouli",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    },
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    },
+    {
+      "name": "Fugazzi Angel Dust"
+    },
+    {
+      "name": "Arabiyat Prestige Ramad Oriental"
+    },
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    },
+    {
+      "name": "President Trump Victory 45-47 for Women"
+    },
+    {
+      "name": "Rayhaan Tiger"
+    },
+    {
+      "name": "Abercrombie & Fitch Authentic Night Homme"
+    },
+    {
+      "name": "Nasomatto Sadonaso"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Mondo Mondo Doll"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Cheap & Chic",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Vaniglia Nera",
+      "brand": "Bottega Verde"
+    },
+    {
+      "name": "London",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Gardenia Reale",
+      "brand": "Bottega Verde"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Byzantium",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Burberry Women",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Enrico Coveri Paillettes Nuit",
+      "brand": "Enrico Coveri"
+    },
+    {
+      "name": "L'Instant de Guerlain Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Roberto Cavalli Eau de Parfum",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Insolence Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Angel Muse",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Incanto",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Libre",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Amber In Bloom",
+      "brand": "Zara"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Sui Love",
+      "brand": "Anna Sui"
+    },
+    {
+      "name": "Miss Dior Cherie",
+      "brand": "Dior"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancome"
+    },
+    {
+      "name": "La Nuit Tresor",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Miss Dior Absolutely Blooming",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 83.3333,
+    "night": 83.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 5,
+    "enormous": 10,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

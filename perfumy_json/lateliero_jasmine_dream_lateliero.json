@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Jasmine Dream L'Ateliero",
+  "brand": "L'Ateliero",
+  "description": "Jasmine Dream by L'Ateliero is a Oriental Floral fragrance for women. Jasmine Dream was launched in 2020. The nose behind this fragrance is Rudi Gabriel Bedy. Top notes are Jasmine, Clove and Lily-of-the-Valley; middle notes are Woody Notes, Pear and Rose; base notes are Amber, White Musk and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65314.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Jasmine",
+      "Clove",
+      "Lily-of-the-Valley"
+    ],
+    "heartNotes": [
+      "Woody Notes",
+      "Pear",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Amber",
+      "White Musk",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nest Madagascar Vanilla"
+    },
+    {
+      "name": "Rania J Musc Moschus"
+    },
+    {
+      "name": "Ralph Lauren Polo"
+    },
+    {
+      "name": "Bvlgari Rose Goldea"
+    },
+    {
+      "name": "Maison Alhambra Jean Lowe Immortal"
+    },
+    {
+      "name": "Lattafa Perfumes Tharwah Gold"
+    },
+    {
+      "name": "Juliette Has A Gun Not A Perfume"
+    },
+    {
+      "name": "Kheir Fragrance House 7 Minutes"
+    },
+    {
+      "name": "Initio Parfums Prives Power Self"
+    },
+    {
+      "name": "Al-Rehab Choco Musk"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Laurent Mazzone Parfums Arsenic Osman"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

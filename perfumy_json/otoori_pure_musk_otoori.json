@@ -1,0 +1,137 @@
+{
+  "perfumeName": "Pure Musk Otoori",
+  "brand": "Otoori",
+  "description": "Pure Musk by Otoori is a Oriental Floral fragrance for women and men. Top notes are Beeswax and Ylang-Ylang; middle notes are Benzoin and Tonka Bean; base notes are Musk and Violet Root.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37074.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Beeswax",
+      "Ylang-Ylang"
+    ],
+    "heartNotes": [
+      "Benzoin",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Violet Root"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Azzaro Azzaro Sport Eau de Toilette"
+    },
+    {
+      "name": "Phlur Golden Rule"
+    },
+    {
+      "name": "Ralph Lauren Polo Red Extreme"
+    },
+    {
+      "name": "Trussardi Light Him"
+    },
+    {
+      "name": "Hugo Boss Boss Number One"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "BDK Parfums Pas Сe Soir"
+    },
+    {
+      "name": "DedCool Xtra Milk"
+    },
+    {
+      "name": "Burberry London"
+    },
+    {
+      "name": "Brown Girl Jane Casino"
+    },
+    {
+      "name": "Mauboussin Star For Men"
+    },
+    {
+      "name": "Essential Parfums Divine Vanille"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Cheap & Chic I Love Love",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Layali CPO",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Tiyoof",
+      "brand": "Junaid Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Musk Al Aroosah",
+      "brand": "Al Rehab"
+    },
+    {
+      "name": "Dior Addict Eau Sensuelle",
+      "brand": "Dior"
+    },
+    {
+      "name": "Musk Kashmir",
+      "brand": "Attar Collection"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

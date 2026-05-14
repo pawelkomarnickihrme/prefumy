@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Aquamarine Byblos",
+  "brand": "Byblos",
+  "description": "Aquamarine by Byblos is a fragrance for women. Top notes are Freesia, Violet and Apple; middle notes are Lily of the Valley, Jasmine and Peony; base notes are Ambergris, Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.86146.jpg",
+  "rating": 4.14,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Freesia",
+      "Violet",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Jasmine",
+      "Peony"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Fragrance World Ameer Al Oud VIP White Oud"
+    },
+    {
+      "name": "Skylar Vanilla Sky"
+    },
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Zoologist Perfumes King Cobra"
+    },
+    {
+      "name": "Jessica Simpson Fancy"
+    },
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Jimmy Choo I Want Choo"
+    },
+    {
+      "name": "Maison Alhambra Monocline 02"
+    },
+    {
+      "name": "Memo Paris Odéon"
+    },
+    {
+      "name": "Regalien Dem"
+    },
+    {
+      "name": "Parfums de Marly Carios"
+    },
+    {
+      "name": "Alfred Dunhill Icon"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Persian Dream",
+      "brand": "Tesori d'Oriente"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Paris Hilton",
+      "brand": "Paris Hilton"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 80.0,
+    "summer": 80.0,
+    "fall": 40.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

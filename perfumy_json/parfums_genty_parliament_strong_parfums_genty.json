@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Parliament Strong Parfums Genty",
+  "brand": "Parfums Genty",
+  "description": "Parliament Strong by Parfums Genty is a Woody Aromatic fragrance for men. Parliament Strong by Parfums Genty is a fragrance that combines the aromatic and spicy notes of cypress, black pepper, and mint with the warmth of amber and vetiver. The scent is further enriched with the herbal nuances of lavandin, wormwood, and the freshness of bergamot.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101816.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Victoria's Secret Midnight Magic"
+    },
+    {
+      "name": "Amouage Memoir Woman"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Maïssa Parfums Tobacco"
+    },
+    {
+      "name": "Lush Super Milk"
+    },
+    {
+      "name": "The Eyes Are Always There Abduction"
+    },
+    {
+      "name": "Maïssa Parfums Oud Sakura"
+    },
+    {
+      "name": "Afnan Highness White"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa 67"
+    },
+    {
+      "name": "Binaurale Supersolid"
+    },
+    {
+      "name": "The Merchant of Venice Queen of The Night"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Emporio Armani Stronger With You",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Volcano",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "CITY 3D Be Top",
+      "brand": "City Parfum"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

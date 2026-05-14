@@ -1,0 +1,143 @@
+{
+  "perfumeName": "Reef 10 Reef Perfumes",
+  "brand": "Reef Perfumes",
+  "description": "Reef 10 by Reef Perfumes is a fragrance for women and men. Top note is Mandarin Orange; middle note is Jasmine; base note is Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89365.jpg",
+  "rating": 5.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tiziana Terenzi Atlantide"
+    },
+    {
+      "name": "Imaginary Authors Fox in the Flowerbed"
+    },
+    {
+      "name": "Zara Cocoa & Latte"
+    },
+    {
+      "name": "Armaf Derby Club House Blanche"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Seduction"
+    },
+    {
+      "name": "Parfums de Marly Althaïr"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Pound Cake"
+    },
+    {
+      "name": "Glossier You"
+    },
+    {
+      "name": "Maison Martin Margiela Whispers in the Library"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Toilette"
+    },
+    {
+      "name": "Zoologist Perfumes Rabbit"
+    },
+    {
+      "name": "Nest Indigo"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Summer Yellow",
+      "brand": "Reef Perfumes"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Bade'e Al Oud Honor & Glory",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Balas Rose",
+      "brand": "Ibraheem AlQurashi"
+    },
+    {
+      "name": "Musk Silk",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Khamrah Qahwa",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Summer Tiffany",
+      "brand": "Reef Perfumes"
+    },
+    {
+      "name": "Brazilian Tobacco",
+      "brand": "Ibraheem AlQurashi"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Imagination",
+      "brand": "Louis Vuitton"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 50.0,
+    "summer": 75.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Code Sybarite Ladenac",
+  "brand": "Ladenac",
+  "description": "Code Sybarite by Ladenac is a fragrance for men. Code Sybarite was launched in 2022. Top notes are Saffron, Cistus Incanus and Ginger; middle notes are Rose, Papyrus and Amyris; base notes are Patchouli, Amber and Agarwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90152.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Cistus Incanus",
+      "Ginger"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Papyrus",
+      "Amyris"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amber",
+      "Agarwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lush Sticky Dates"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "Memo Paris Italian Leather"
+    },
+    {
+      "name": "Montblanc Legend Spirit"
+    },
+    {
+      "name": "Régime des Fleurs Willows"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Fragrance Du Bois Sirène"
+    },
+    {
+      "name": "Unique'e Luxury Kutay"
+    },
+    {
+      "name": "Nishane Mana"
+    },
+    {
+      "name": "Ariana Grande Cloud"
+    },
+    {
+      "name": "Rochas Moustache Eau de Parfum"
+    },
+    {
+      "name": "Malin+Goetz Dark Rum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Armani Code Elixir",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 33.3333,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

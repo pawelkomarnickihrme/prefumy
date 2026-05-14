@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Quattro Ricordi",
+  "brand": "Ricordi",
+  "description": "Quattro by Ricordi is a Floral fragrance for women and men. Quattro was launched in 2022. Top notes are Pink Pepper, Raspberry and Pear; middle notes are Turkish Rose, Gardenia and Cyclamen; base notes are Sandalwood and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80014.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Raspberry",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Turkish Rose",
+      "Gardenia",
+      "Cyclamen"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Kayali Fragrances Maui in a Bottle Sweet Banana | 37 Eau de Parfum"
+    },
+    {
+      "name": "Phlur Vanilla Skin"
+    },
+    {
+      "name": "Halloween Halloween Man X"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "Bath & Body Works Dream Bright"
+    },
+    {
+      "name": "Kyse Perfumes Frangipane al Pistacchio"
+    },
+    {
+      "name": "Molton Brown Coastal Cypress & Sea Fennel Eau de Parfum"
+    },
+    {
+      "name": "Armaf Odyssey Mandarin Sky Elixir"
+    },
+    {
+      "name": "By Kilian Angel's Share On The Rocks"
+    },
+    {
+      "name": "Ramon Monegal Flamenco Extrait de Parfum"
+    },
+    {
+      "name": "Attar Al Has Fleur De Tabac"
+    },
+    {
+      "name": "Chloé Cedrus"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Due",
+      "brand": "Ricordi"
+    },
+    {
+      "name": "Anni di Ricordi",
+      "brand": "Ricordi"
+    },
+    {
+      "name": "Uno",
+      "brand": "Ricordi"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

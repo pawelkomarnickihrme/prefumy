@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Alameda Good Water Perfume",
+  "brand": "Good Water Perfume",
+  "description": "Alameda by Good Water Perfume is a Oriental Fougere fragrance for women and men. Alameda was launched in 2021. Top notes are Bergamot, Lemon and Pink Pepper; middle notes are Lavender, Nutmeg and elemi; base notes are Vetiver, Leather and Musk. The Mediterranean heritage, land of sunny scents.The top notes: Bergamot, lemon, and the majestic rose, will immediately transport you to the heart of the Mediterranean basin, and will reveal their multiple emotional and olfactory facets.An indescribable feeling of freshness.The heart accords: Lavandin, nutmeg and elemi ensure continuity towards the base signature supported by vetiver, leather and musk.This olfactory and timeless stopover will seduce you and captivate all your senses forever.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70498.jpg",
+  "rating": 2.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Nutmeg",
+      "elemi"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Leather",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Coach Coach Gold"
+    },
+    {
+      "name": "Natura Vôvó"
+    },
+    {
+      "name": "Armaf Club De Nuit Urban Elixir"
+    },
+    {
+      "name": "Burberry Hero Eau de Parfum"
+    },
+    {
+      "name": "Narciso Rodriguez Pure Musc For Her"
+    },
+    {
+      "name": "Lost Tribe Pan’s Labyrinth"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "House of Brandt London Fog"
+    },
+    {
+      "name": "Dior Dior Homme 2020"
+    },
+    {
+      "name": "Jimmy Choo Jimmy Choo Man Ice"
+    },
+    {
+      "name": "Maison Martin Margiela Matcha Meditation"
+    },
+    {
+      "name": "Gulf Orchid Cookie Bite"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Sauvage Parfum",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

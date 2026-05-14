@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Classique Parfum Jean Paul Gaultier",
+  "brand": "Jean Paul Gaultier",
+  "description": "Classique Parfum by Jean Paul Gaultier is a Floral fragrance for women. Classique Parfum was launched in 1993. The nose behind this fragrance is Jacques Cavallier Belletrud. Top notes are Pear, Mandarin Orange, Rose, Orange Blossom and Star Anise; middle notes are Plum, Orchid, Ylang-Ylang, Ginger and Iris; base notes are Vanilla, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75563.jpg",
+  "rating": 4.18,
+  "ratingCount": 33,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Mandarin Orange",
+      "Rose",
+      "Orange Blossom",
+      "Star Anise"
+    ],
+    "heartNotes": [
+      "Plum",
+      "Orchid",
+      "Ylang-Ylang",
+      "Ginger",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfums de Marly Delina Exclusif"
+    },
+    {
+      "name": "Tom Ford Costa Azzurra"
+    },
+    {
+      "name": "Montale Roses Musk"
+    },
+    {
+      "name": "Creed Viking Cologne"
+    },
+    {
+      "name": "Lacoste Fragrances Lacoste Original"
+    },
+    {
+      "name": "Gulf Orchid Banana Split"
+    },
+    {
+      "name": "Roja Dove Oceania"
+    },
+    {
+      "name": "Chanel Coromandel Parfum"
+    },
+    {
+      "name": "Xerjoff Comandante"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Ellis Brooklyn Myth"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Opium (1977)",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chanel No 5 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Allure",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Coco Noir",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Classique Eau de Parfum",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 5,
+    "eternal": 5,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 12,
+    "moreFemale": 2,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 5,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 94.1176,
+    "spring": 35.2941,
+    "summer": 29.4118,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 47.0588,
+    "night": 82.3529,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 6,
+    "strong": 5,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

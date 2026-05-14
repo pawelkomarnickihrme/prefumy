@@ -1,0 +1,149 @@
+{
+  "perfumeName": "French Riviera Aqua Blanc Carlo Corinto",
+  "brand": "Carlo Corinto",
+  "description": "French Riviera Aqua Blanc by Carlo Corinto is a Citrus Aromatic fragrance for women and men. Top notes are Bergamot, Amalfi Lemon and Artemisia; middle notes are Mandarin Orange, Virginia Cedar and Amber; base notes are Sandalwood, Musk and Tobacco.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.13326.jpg",
+  "rating": 4.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Amalfi Lemon",
+      "Artemisia"
+    ],
+    "heartNotes": [
+      "Mandarin Orange",
+      "Virginia Cedar",
+      "Amber"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Tobacco"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Clean Skin [Intense]"
+    },
+    {
+      "name": "M. Micallef Hypnotic Musk"
+    },
+    {
+      "name": "Commodity Milk +"
+    },
+    {
+      "name": "Ex Nihilo The Hedonist"
+    },
+    {
+      "name": "d'Annam White Rice"
+    },
+    {
+      "name": "Geparlys Parfums Bois Noir"
+    },
+    {
+      "name": "Merit Retrospect"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Armaf Club de Nuit Blue Iconic"
+    },
+    {
+      "name": "House of BŌ Oro Verde"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Yves Saint Laurent Y Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Herrera For Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Layton",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Hugo Just Different",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "CK One Shock For Him",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Acqua di Giò Absolu",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Eau de Mandarine Ambree",
+      "brand": "Hermes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

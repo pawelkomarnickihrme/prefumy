@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Candie's Luxe Candie's",
+  "brand": "Candie's",
+  "description": "Candie's Luxe by Candie's is a Floral Fruity fragrance for women. Candie's Luxe was launched in 2008. Top notes are Pomegranate, Nectarine, Cranberry and Bergamot; middle notes are Peony, Orange Blossom and Honeysuckle; base notes are Sandalwood, Amber, Musk and Vetiver. Candie`s Luxe is a fragrance for women, presented in 2008. It is sweet and refreshing, with the top notes of cranberry, bergamot, pomegranate and nectarine. The heart incorporates honeysuckle, peony and orange blossom, while the base includes amber, sandalwood, vetiver and musk. The perfume is available as 50 ml edt, as well as a luxurious edition in the same amount.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.4507.jpg",
+  "rating": 3.4,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Pomegranate",
+      "Nectarine",
+      "Cranberry",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Peony",
+      "Orange Blossom",
+      "Honeysuckle"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Amber",
+      "Musk",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Etirshah Phirni"
+    },
+    {
+      "name": "Khadlaj Perfumes Cloud Candy"
+    },
+    {
+      "name": "Tommy Hilfiger Loud for Her"
+    },
+    {
+      "name": "Etirshah Azerbaijan Forest"
+    },
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Maison Alhambra Yeah!"
+    },
+    {
+      "name": "Bath & Body Works Snowflakes & Cashmere"
+    },
+    {
+      "name": "Sol de Janeiro SOL Cheirosa ’62 Eau de Parfum"
+    },
+    {
+      "name": "Lanvin Avant Garde"
+    },
+    {
+      "name": "Bath & Body Works Winter Candy Apple"
+    },
+    {
+      "name": "Bath & Body Works Sea Island Shore"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Very Hollywood",
+      "brand": "Michael Kors"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Juicy Couture",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Fancy",
+      "brand": "Jessica Simpson"
+    },
+    {
+      "name": "Heiress",
+      "brand": "Paris Hilton"
+    },
+    {
+      "name": "Fairy Dust",
+      "brand": "Paris Hilton"
+    },
+    {
+      "name": "Purr",
+      "brand": "Katy Perry"
+    },
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "Pink Friday",
+      "brand": "Nicki Minaj"
+    },
+    {
+      "name": "Giò",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Miami Glow",
+      "brand": "Jennifer Lopez"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Blue Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Lovely",
+      "brand": "Sarah Jessica Parker"
+    },
+    {
+      "name": "Can Can",
+      "brand": "Paris Hilton"
+    },
+    {
+      "name": "Gardenia",
+      "brand": "Elizabeth Taylor"
+    },
+    {
+      "name": "Sparkling White Diamonds",
+      "brand": "Elizabeth Taylor"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Can Can",
+      "brand": "Paris Hilton"
+    },
+    {
+      "name": "Pleasures Exotic 2007",
+      "brand": "Estee Lauder"
+    },
+    {
+      "name": "Dior Star",
+      "brand": "Dior"
+    },
+    {
+      "name": "Pasha de Cartier Noir Absolu",
+      "brand": "Cartier"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 37.5,
+    "summer": 62.5,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 62.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

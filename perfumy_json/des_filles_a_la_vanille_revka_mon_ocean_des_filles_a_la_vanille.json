@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Revka Mon Ocean Des Filles a la Vanille",
+  "brand": "Des Filles a la Vanille",
+  "description": "Revka Mon Ocean by Des Filles a la Vanille is a Aromatic Aquatic fragrance for women and men. Top notes are Sea Notes and Water Lily; middle note is Jasmine; base note is Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37394.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Sea Notes",
+      "Water Lily"
+    ],
+    "heartNotes": [
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Filippo Sorcinelli Notre Dame Notte di Natale"
+    },
+    {
+      "name": "L'Artisan Parfumeur Mure et Musc"
+    },
+    {
+      "name": "Goldfield & Banks Australia Ingenious Ginger"
+    },
+    {
+      "name": "Calvin Klein Eternity For Men"
+    },
+    {
+      "name": "Matiere Premiere Vanilla Powder"
+    },
+    {
+      "name": "L'Artisan Parfumeur Timbuktu"
+    },
+    {
+      "name": "Serge Lutens Santal Majuscule"
+    },
+    {
+      "name": "Tom Ford Neroli Portofino"
+    },
+    {
+      "name": "Hermès Eau d'Orange Verte"
+    },
+    {
+      "name": "Parfum d'Empire Aziyade"
+    },
+    {
+      "name": "Mugler Mugler Cologne"
+    },
+    {
+      "name": "Guerlain L’Homme Idéal"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Turquoise",
+      "brand": "Michael Kors"
+    },
+    {
+      "name": "Rem Eau de Parfum",
+      "brand": "Reminiscence"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

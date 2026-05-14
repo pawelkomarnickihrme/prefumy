@@ -1,0 +1,115 @@
+{
+  "perfumeName": "Intuition Guru Perfumes",
+  "brand": "Guru Perfumes",
+  "description": "Intuition by Guru Perfumes is a Aromatic Spicy fragrance for women and men. Intuition was launched in 2017. Top notes are Bergamot, Mandarin Orange, Violet, Ginger and Basil; middle notes are Grapefruit blossom, Orange Blossom, Tobacco and Black Pepper; base notes are Amber, Cedar, Patchouli, Oakmoss and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.44453.jpg",
+  "rating": 4.2,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Mandarin Orange",
+      "Violet",
+      "Ginger",
+      "Basil"
+    ],
+    "heartNotes": [
+      "Grapefruit blossom",
+      "Orange Blossom",
+      "Tobacco",
+      "Black Pepper"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Cedar",
+      "Patchouli",
+      "Oakmoss",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rasasi La Yuqawam Jasmine Wisp"
+    },
+    {
+      "name": "Régime des Fleurs Rock River Melody"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Xerjoff Richwood"
+    },
+    {
+      "name": "Tom Ford Soleil Blanc"
+    },
+    {
+      "name": "Parfums de Marly Althaïr"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Infinite"
+    },
+    {
+      "name": "VÛRV Royce Black"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Salvador Dali Dali Parfum de Toilette"
+    },
+    {
+      "name": "Fragrance World Barakkat Satin Oud"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Laudano Nero",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Tom Ford for Men",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

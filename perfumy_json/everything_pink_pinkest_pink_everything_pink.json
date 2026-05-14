@@ -1,0 +1,143 @@
+{
+  "perfumeName": "Pinkest Pink Everything Pink!",
+  "brand": "Everything Pink!",
+  "description": "Pinkest Pink by Everything Pink! is a Floral Fruity fragrance for women. Pinkest Pink was launched in 2020. Top note is Blueberry; middle note is Rose; base note is Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62902.jpg",
+  "rating": 4.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Blueberry"
+    ],
+    "heartNotes": [
+      "Rose"
+    ],
+    "baseNotes": [
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfums de Marly Haltane"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "MOR Lychee Flower"
+    },
+    {
+      "name": "Ariana Grande Sweet Like Candy Body Mist"
+    },
+    {
+      "name": "Diptyque Lilyphéa"
+    },
+    {
+      "name": "Versace Crystal Emerald"
+    },
+    {
+      "name": "Alkemia Perfumes As Dark Things Are Meant To Be Loved"
+    },
+    {
+      "name": "Ariana Grande Cloud"
+    },
+    {
+      "name": "D:SOL MMXVI Sombra"
+    },
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "BDK Parfums Pas Сe Soir"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Kenzo Amour",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Alien Eau de Toilette",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Nomade",
+      "brand": "Chloé"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Aqua Allegoria Rosa Pop",
+      "brand": "Guerlain"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

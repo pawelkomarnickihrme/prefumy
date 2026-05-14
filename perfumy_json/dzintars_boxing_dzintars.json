@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Boxing Dzintars",
+  "brand": "Dzintars",
+  "description": "Boxing by Dzintars is a Woody Spicy fragrance for men. Boxing was launched in 2010. Top notes are Cardamom, Bergamot and Lime; middle notes are Patchouli, Sandalwood and Tobacco Leaf; base notes are Saffron, Musk and Ginger.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83694.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Bergamot",
+      "Lime"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Sandalwood",
+      "Tobacco Leaf"
+    ],
+    "baseNotes": [
+      "Saffron",
+      "Musk",
+      "Ginger"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Banana Republic Tobacco & Tonka Bean"
+    },
+    {
+      "name": "Alfred Dunhill Icon"
+    },
+    {
+      "name": "Penhaligon's Eau de Audacity"
+    },
+    {
+      "name": "Fugazzi Orange Crush Extrait de Parfum"
+    },
+    {
+      "name": "Aaron Terence Hughes Hard Candy"
+    },
+    {
+      "name": "Calaj Delizia Oscura Gold"
+    },
+    {
+      "name": "Clue Perfumery Warm Bulb"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent Elixir For Him"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Beyond"
+    },
+    {
+      "name": "Zara (Leather Fever)"
+    },
+    {
+      "name": "Tocca Cleopatra"
+    },
+    {
+      "name": "Montblanc Explorer"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "006 Boxer",
+      "brand": "HUNQ"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,209 @@
+{
+  "perfumeName": "Valencia Orchid Parli Parfum",
+  "brand": "Parli Parfum",
+  "description": "Valencia Orchid by Parli Parfum is a fragrance for women. Valencia Orchid was launched in 2015. Top notes are Kiwi, Red Litchi and Quince; middle notes are Orchid, White Chocolate, Jasmine and French pastries; base notes are Woody Notes, Orris Root and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50519.jpg",
+  "rating": 3.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Kiwi",
+      "Red Litchi",
+      "Quince"
+    ],
+    "heartNotes": [
+      "Orchid",
+      "White Chocolate",
+      "Jasmine",
+      "French pastries"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Orris Root",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Vyrao Witchy Woo"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Bjork and Berries White Forest"
+    },
+    {
+      "name": "Etat Libre d'Orange Frustration"
+    },
+    {
+      "name": "Matiere Premiere Neroli Oranger"
+    },
+    {
+      "name": "Jo Levin OdeJo"
+    },
+    {
+      "name": "Badar Oriental Rida"
+    },
+    {
+      "name": "Lattafa Perfumes Al Nashama Caprice"
+    },
+    {
+      "name": "Parfum d'Empire Mal-Aimé"
+    },
+    {
+      "name": "Creed Absolu Aventus 2025"
+    },
+    {
+      "name": "Histoires de Parfums Encens Roi"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Tooty Musk",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Wish",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Zahrat Hawai",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Arome Absolu",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "Soft",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Serene",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "La Belle de Russie",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Millionairess",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Dangerous Woman",
+      "brand": "Bruno Banani"
+    },
+    {
+      "name": "Cassandra Blanc",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "Blue Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "J'ai Osé",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Little Black Dress",
+      "brand": "Avon"
+    },
+    {
+      "name": "Lalique Le Parfum",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Weekend for Women",
+      "brand": "Burberry"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Urban Lovers for Her",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Go Go Glint",
+      "brand": "Parli Parfum"
+    },
+    {
+      "name": "Avon Luck for Her",
+      "brand": "Avon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

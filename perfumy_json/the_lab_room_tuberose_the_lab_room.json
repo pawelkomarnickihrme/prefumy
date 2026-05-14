@@ -1,0 +1,133 @@
+{
+  "perfumeName": "Tuberose The Lab Room",
+  "brand": "The Lab Room",
+  "description": "Tuberose by The Lab Room is a Floral fragrance for women and men. Top notes are Ylang-Ylang and Tunisian Neroli; middle notes are Orange Blossom, Tuberose and Lily-of-the-Valley; base notes are Siam Benzoin, White Musk and Egyptian Jasmine.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20911.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Ylang-Ylang",
+      "Tunisian Neroli"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Tuberose",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Siam Benzoin",
+      "White Musk",
+      "Egyptian Jasmine"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jacomo Jacomo de Jacomo"
+    },
+    {
+      "name": "Adam Levine Adam Levine for Women"
+    },
+    {
+      "name": "Oud Factory Katana"
+    },
+    {
+      "name": "Initio Parfums Prives Musk Therapy"
+    },
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    },
+    {
+      "name": "Maison Crivelli Patchouli Magnetik"
+    },
+    {
+      "name": "Xerjoff Tony Iommi Monkey Special"
+    },
+    {
+      "name": "Luciano Pavarotti Luciano"
+    },
+    {
+      "name": "Bvlgari Bvlgari Man In Black"
+    },
+    {
+      "name": "Voskanian Parfums Patchouli et Memories"
+    },
+    {
+      "name": "Carolina Herrera 212 VIP Black"
+    },
+    {
+      "name": "Diptyque Eau de Minthé"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Sicily",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Gris Clair",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Paloma Picasso",
+      "brand": "Paloma Picasso"
+    },
+    {
+      "name": "24 Faubourg",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Jardins de Bagatelle",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

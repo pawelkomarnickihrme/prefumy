@@ -1,0 +1,203 @@
+{
+  "perfumeName": "Free (Light Blue) RisingWave",
+  "brand": "RisingWave",
+  "description": "Free (Light Blue) by RisingWave is a Floral fragrance for men. Top notes are Peach, Lemon, Grapefruit, Orange Oil, Rose and Pineapple; middle notes are French Rose, Raspberry, Lily-of-the-Valley and Jasmine; base notes are Musk, Cedar, Sandalwood, Amber and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35734.jpg",
+  "rating": 4.09,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Lemon",
+      "Grapefruit",
+      "Orange Oil",
+      "Rose",
+      "Pineapple"
+    ],
+    "heartNotes": [
+      "French Rose",
+      "Raspberry",
+      "Lily-of-the-Valley",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedar",
+      "Sandalwood",
+      "Amber",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Goutal Ambre Fétiche"
+    },
+    {
+      "name": "Armaf Odyssey Go Mango"
+    },
+    {
+      "name": "Nobile 1942 Café Chantant"
+    },
+    {
+      "name": "Goutal Encens Flamboyant"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Eau de Toilette"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Renaissance"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "BDK Parfums Vanille Caviar"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Dirty Rice"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Tam Dao Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Prada L'Homme",
+      "brand": "Prada"
+    },
+    {
+      "name": "Bois D'Argent",
+      "brand": "Dior"
+    },
+    {
+      "name": "24 Old Bond Street",
+      "brand": "Atkinsons"
+    },
+    {
+      "name": "Hermessence Cuir d'Ange",
+      "brand": "Hermès"
+    },
+    {
+      "name": "White Suede",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Tygar",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "1957 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Yasep",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Bvlgari Extreme",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Reptile",
+      "brand": "Celine"
+    },
+    {
+      "name": "Imagination",
+      "brand": "Louis Vuitton"
+    },
+    {
+      "name": "Un Jardin Sur La Lagune",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Falkar",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Tam Dao Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Blackberry & Bay",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Gris Dior",
+      "brand": "Dior"
+    },
+    {
+      "name": "Amber Heath",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Dior Homme Sport 2017",
+      "brand": "Dior"
+    },
+    {
+      "name": "Petit Matin",
+      "brand": "Maison Francis Kurkdjian"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Light Blue",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 4,
+    "moderate": 5,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 7,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 90.0,
+    "summer": 100.0,
+    "fall": 10.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 10.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

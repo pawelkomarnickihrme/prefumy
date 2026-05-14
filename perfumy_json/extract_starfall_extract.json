@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Starfall Extract",
+  "brand": "Extract",
+  "description": "Starfall by Extract is a fragrance for women. Starfall was launched in 2022. Top notes are Green Tea, Tangerine and Violet; middle notes are Black Currant, Peony and Pink Pepper; base notes are Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87895.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Green Tea",
+      "Tangerine",
+      "Violet"
+    ],
+    "heartNotes": [
+      "Black Currant",
+      "Peony",
+      "Pink Pepper"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Glasshouse Midnight in Milan"
+    },
+    {
+      "name": "Yves Saint Laurent Babycat Raw Bourbon"
+    },
+    {
+      "name": "Juicy Couture Oui Splash"
+    },
+    {
+      "name": "Zara A Sweet Pastry In Paris"
+    },
+    {
+      "name": "Initio Parfums Prives Can't Get Enough"
+    },
+    {
+      "name": "Prada Prada L'Homme L'Eau"
+    },
+    {
+      "name": "Versace Blue Jeans"
+    },
+    {
+      "name": "Zara Unique Leather"
+    },
+    {
+      "name": "Riiffs Perfumes Freeze"
+    },
+    {
+      "name": "Kenzo Kenzo Jungle L'Elephant"
+    },
+    {
+      "name": "Diptyque 34 Boulevard Saint Germain"
+    },
+    {
+      "name": "Maison Alhambra Monocline 02"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

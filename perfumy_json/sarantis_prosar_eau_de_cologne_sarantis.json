@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Prosar Eau de Cologne Sarantis",
+  "brand": "Sarantis",
+  "description": "Prosar Eau de Cologne by Sarantis is a Aromatic Fougere fragrance for men. Prosar Eau de Cologne was launched during the 1980's.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82011.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff Alexandria II"
+    },
+    {
+      "name": "Al Haramain Perfumes L'Aventure"
+    },
+    {
+      "name": "Diptyque Kyoto"
+    },
+    {
+      "name": "Bibbi Paris X Vanilla"
+    },
+    {
+      "name": "Oriza L. Legrand Jardins d'Armide"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent Le Parfum for Him Le Parfum"
+    },
+    {
+      "name": "Rayhaan Tropical Vibe"
+    },
+    {
+      "name": "Maison Mataha Pêche Velours"
+    },
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    },
+    {
+      "name": "Brown Girl Jane Carousel"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Mind Games Kingside"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Equipage",
+      "brand": "Hermes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

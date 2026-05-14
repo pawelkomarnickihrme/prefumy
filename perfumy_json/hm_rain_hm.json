@@ -1,0 +1,254 @@
+{
+  "perfumeName": "Rain H&M",
+  "brand": "H&M",
+  "description": "Rain by H&M is a Aromatic fragrance for women and men. Rain was launched in 2019.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65953.jpg",
+  "rating": 3.77,
+  "ratingCount": 113,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sorce Vampire Wife"
+    },
+    {
+      "name": "Givenchy Irresistible Nude Velvet"
+    },
+    {
+      "name": "Clean Sparkling Sugar"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male On Board"
+    },
+    {
+      "name": "Serge Lutens Nuit de Cellophane"
+    },
+    {
+      "name": "PARIS CORNER Taskeen"
+    },
+    {
+      "name": "DS&Durga I Don’t Know What"
+    },
+    {
+      "name": "Xerjoff Alexandria II"
+    },
+    {
+      "name": "Sorce Stuck on You"
+    },
+    {
+      "name": "Argos Sacred Flame"
+    },
+    {
+      "name": "By Kilian Apple Brandy on the Rocks"
+    },
+    {
+      "name": "Imaginary Authors The Language Of Glaciers"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "H&M T-Shirt - Classic cotton",
+      "brand": "H&M"
+    },
+    {
+      "name": "H&M Sunray - Golden warmth",
+      "brand": "H&M"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Devotion",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "H&M Pear - Bursting with juice",
+      "brand": "H&M"
+    },
+    {
+      "name": "Sailing Day",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "L'eau d'Issey",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Jazz Club",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Cheirosa '62",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Bubble Bath",
+      "brand": "Maison Martin Margiela"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Clean Rain",
+      "brand": "Clean"
+    },
+    {
+      "name": "Chloe Eau de Parfum",
+      "brand": "Chloe"
+    },
+    {
+      "name": "Marc Jacobs Rain Splash 2016",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Mexx Ice Touch Woman 2014",
+      "brand": "Mexx"
+    },
+    {
+      "name": "Green Tea Cucumber",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "CK2",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Bois de Sauge",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "When the Rain Stops",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "L eau d Issey",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Escape",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Un Jardin Apres la Mousson",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Classica Women",
+      "brand": "Acqua dell Elba"
+    },
+    {
+      "name": "Jungle Fantasy",
+      "brand": "Britney Spears"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 15,
+    "weak": 25,
+    "moderate": 18,
+    "longLasting": 3,
+    "eternal": 2,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 19,
+    "unisex": 36,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 7,
+    "goodQuality": 16,
+    "excellentQuality": 36,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 15.6863,
+    "spring": 100.0,
+    "summer": 90.1961,
+    "fall": 27.451,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 98.0392,
+    "night": 17.6471,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 25,
+    "moderate": 28,
+    "strong": 6,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "H&M Rain literally smelled like walking in the park after a spring or summer rain, fresh, airy, and slightly earthy, with that crisp, dewy quality that made everything feel calm and clean. It had this soft, aquatic greenness that felt so natural, never too sharp or synthetic. I miss it so much and really hope H&M brings it back. I used to spray it on my bedding before going to bed, and it made everything feel so relaxing, like drifting off in a peaceful, rain-kissed garden. A true gem that deserves a comeback!",
+    "I am not gonna lie, it smelled really fresh and amazing in the store, but when i bought it and sprayed it on at home, it smelled really cheap and it has a really nauseating effect, and it became really overwhelming. I've tried really hard to like it, but i just cant. T_T",
+    "im desperate to find something to replace my ck2. in my search i stumbled upon this! 20 ml for ~5 eur so i thought why not. well while it's definitely much better than i expected it to be it's also not enough of a dupe to ck2. you know the juicy thing about ck2? the depth of the wet pebbles? this one has the pebbles but they are clinically clean pebbles. carefully selected and washed rain scent. the drydown is much softer and the floral aspect is easier to notice. but also when it gets to that point its barely barely holding on. its perfect for when my ck2 cravings arise: i used half a bottle in a week 🤞",
+    "I can definitely smell the herbal note here its amazingly balanced with the aquatic note I love this just my skin drinks this so fast i cant smell after 15 minutes hope it lasts longer i love this on my man",
+    "This is so good. Fresh, aquatic, slightly masculine. Definitely perfect for a rainy day. Sad this is discountinued.",
+    "Actually beautiful considering the price! Silleage is intimate but it lasts longer than I thought it would. I definitely get the rainy vibes. I enjoy it all lot!",
+    "I bought this online for 7.99 and I thought it said 50ml so I was stoked about that but it’s a 20ml teeny tiny little bottle which is okay but I paid 7.99 for shipping so I’m kinda bummed about that. Either way I love this! It smelled almost identical to Clean Rain, MJ Rain, Swiss army mountain water I think it’s called….all those yummy aquatics I love so much!!! I’ll be stocking up on this for sure!",
+    "Very fresh. I like the scent but it’s nothing very unique.",
+    "Rain is an interesting fragrance. Like all HM fragrances I consider it to either be a light office scent or something that I add on top of another perfume to make another event more unique. HM do a few scents that are one note so it makes it easier to do this. Rain to me does actually smell like petrichor to a great extent. It probably depends where in the world you live as to if you agree with this. But it has a herbal note and a grass note that reminds me of the smell of rain. It's unisex for sure but it can be feminine. I wouldn't say it's a sexy smell it's a very clean fresh smell that is a little bit different. It could be added to aquatic perfume. May be there's a hint of seaweed smell too. I would say it's very synthetic so it starts off a bit sharp but mellows. It's so cheap that it's worth a try at about £4 but its not for everyone.",
+    "I get serious Chloe EDP vibes. It’s not a dupe, but that soapy rosy quality is very present. Rain has the citrus at first spritz, but the drydown is VERY Chloe like.",
+    "Fresh, very fresh but synthetic, and absolutey NO real fragrance of the rain. Right for my sport bag. 2/5",
+    "Its fresh, aquatic, slightly lemony. Uplifting. Good option for warm days, morning use. Lasts 3 hours max and the sillage is moderate the first hour and very weak, almost unnoticeable, afterwards. Cute bottle and good price. I wouldn't repurchase it though, due to the poor sillage.",
+    "Man, I do love these little 'shot' bottles...an excellent combination of value and performance. Like the other scents in this series, Rain is slightly synthetic, but really great. It's very aquatic, but also has a touch of minerality, giving this scent more depth than you would initially believe. It's a wonderful, light but surprisingly long lasting scent that works perfectly in the spring/summer. As you would expect, it's a casual scent, but I've worn it to the office several times and it didn't feel out of place. Finally, they added this to the database...no hurry tho...it only came out like 2 years ago. :-/",
+    "Man, I do love these little 'shot' bottles...an excellent combination of value and performance. Like the other scents in this series, Rain is slightly synthetic, but really great. It's very aquatic, but also has a touch of minerality, giving this scent more depth than you would initially believe. It's a wonderful, light but surprisingly long lasting scent that works perfectly in the spring/summer. As you would expect, it's a casual scent, but I've worn it to the office several times and it didn't feel out of place. Finally, they added this to the database...no hurry tho...it only came out like 2 years ago. :-/",
+    "H&M Rain literally smelled like walking in the park after a spring or summer rain, fresh, airy, and slightly earthy, with that crisp, dewy quality that made everything feel calm and clean. It had this soft, aquatic greenness that felt so natural, never too sharp or synthetic. I miss it so much and really hope H&M brings it back. I used to spray it on my bedding before going to bed, and it made everything feel so relaxing, like drifting off in a peaceful, rain-kissed garden. A true gem that deserves a comeback!",
+    "Its fresh, aquatic, slightly lemony. Uplifting. Good option for warm days, morning use. Lasts 3 hours max and the sillage is moderate the first hour and very weak, almost unnoticeable, afterwards. Cute bottle and good price. I wouldn't repurchase it though, due to the poor sillage.",
+    "I can definitely smell the herbal note here its amazingly balanced with the aquatic note I love this just my skin drinks this so fast i cant smell after 15 minutes hope it lasts longer i love this on my man",
+    "Actually beautiful considering the price! Silleage is intimate but it lasts longer than I thought it would. I definitely get the rainy vibes. I enjoy it all lot!",
+    "Fresh, very fresh but synthetic, and absolutey NO real fragrance of the rain. Right for my sport bag. 2/5",
+    "I am not gonna lie, it smelled really fresh and amazing in the store, but when i bought it and sprayed it on at home, it smelled really cheap and it has a really nauseating effect, and it became really overwhelming. I've tried really hard to like it, but i just cant. T_T"
+  ]
+}

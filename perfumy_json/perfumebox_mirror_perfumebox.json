@@ -1,0 +1,198 @@
+{
+  "perfumeName": "Mirror PerfumeBox",
+  "brand": "PerfumeBox",
+  "description": "Mirror by PerfumeBox is a Oriental Vanilla fragrance for women and men. Mirror was launched in 2021. The nose behind this fragrance is Julia Kupriyanova. Top notes are Bitter Orange, Palisander Rosewood and Cherry; middle notes are Tobacco, Bitter Almond, Walnut and Apricot; base notes are Vanila, Coffee and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65126.jpg",
+  "rating": 4.12,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Bitter Orange",
+      "Palisander Rosewood",
+      "Cherry"
+    ],
+    "heartNotes": [
+      "Tobacco",
+      "Bitter Almond",
+      "Walnut",
+      "Apricot"
+    ],
+    "baseNotes": [
+      "Vanila",
+      "Coffee",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bois 1920 Classic Paradise"
+    },
+    {
+      "name": "Marc-Antoine Barrois Tilia"
+    },
+    {
+      "name": "Jean Paul Gaultier La Belle"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Jessica Simpson Fancy"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Chupa Chups Coconut Crush Body Mist"
+    },
+    {
+      "name": "Chanel Chanel No 19 Eau de Parfum"
+    },
+    {
+      "name": "Khadlaj Perfumes La Fede Brown Choco"
+    },
+    {
+      "name": "Lattafa Perfumes Pure Crystal"
+    },
+    {
+      "name": "MOR Marshmallow"
+    },
+    {
+      "name": "Parfums de Marly Haltane"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Khaltat Night",
+      "brand": "Attar Collection"
+    },
+    {
+      "name": "PINK MOLéCULE 090.09",
+      "brand": "ZARKOPERFUME"
+    },
+    {
+      "name": "Interlude Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Journey Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Marfa",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Dalissime",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Imitation Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Bitter Peach",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Daim Blond",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Dia Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Olene Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Shalimar Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Sunshine Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Iris Nazarena",
+      "brand": "Aedes de Venustas"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mexican Vanilla",
+      "brand": "Edgardio Chilini"
+    },
+    {
+      "name": "Satine",
+      "brand": "Lalique"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Precious Moment",
+      "brand": "The Gate Fragrances Paris"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

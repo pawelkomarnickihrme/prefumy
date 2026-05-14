@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Spot Pocket Parfum",
+  "brand": "Pocket Parfum",
+  "description": "Spot by Pocket Parfum is a Aromatic fragrance for men. Spot was launched in 2022. Top note is Sage; middle notes are Brazilian Rosewood and Narcissus; base note is Clary Sage.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76196.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Sage"
+    ],
+    "heartNotes": [
+      "Brazilian Rosewood",
+      "Narcissus"
+    ],
+    "baseNotes": [
+      "Clary Sage"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ellis Brooklyn Guava Granita"
+    },
+    {
+      "name": "Jovoy Paris Gardez Moi"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Strangers Parfumerie SM Café"
+    },
+    {
+      "name": "Fragrance World Le Fleur Narcotique"
+    },
+    {
+      "name": "Lattafa Perfumes Ra'ed Oud"
+    },
+    {
+      "name": "CZAR Trend"
+    },
+    {
+      "name": "Hermès Un Jardin Sur La Lagune"
+    },
+    {
+      "name": "Bath & Body Works Denim Daises"
+    },
+    {
+      "name": "Louis Vuitton Afternoon Swim"
+    },
+    {
+      "name": "Starbucks România EAU de PSL"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2025"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "H24",
+      "brand": "Hermes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

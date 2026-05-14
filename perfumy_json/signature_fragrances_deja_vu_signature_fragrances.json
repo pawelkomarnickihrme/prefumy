@@ -1,0 +1,129 @@
+{
+  "perfumeName": "Deja Vu Signature Fragrances",
+  "brand": "Signature Fragrances",
+  "description": "Deja Vu by Signature Fragrances is a Oriental Vanilla fragrance for women. Deja Vu was launched in 2014. Top note is Caramel; middle notes are Coconut and Amber; base notes are Vanilla and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.29057.jpg",
+  "rating": 3.33,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Caramel"
+    ],
+    "heartNotes": [
+      "Coconut",
+      "Amber"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jorum Studio Gorseland"
+    },
+    {
+      "name": "Jousset Parfums Accident À La Vanille"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '39"
+    },
+    {
+      "name": "Mind Games Opera Mate"
+    },
+    {
+      "name": "MDCI Parfums Cio Cio San"
+    },
+    {
+      "name": "Montblanc Extreme Leather"
+    },
+    {
+      "name": "Solinotes Vanille"
+    },
+    {
+      "name": "French Avenue Atlantis Extrait"
+    },
+    {
+      "name": "Montale Intense Cafe"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Rayhaan Pacific Aura"
+    },
+    {
+      "name": "Zimaya Sharaf The Club"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fiorilu",
+      "brand": "Pupa"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dolce Acqua",
+      "brand": "Profumum Roma"
+    },
+    {
+      "name": "Acqua e Zucchero",
+      "brand": "Profumum Roma"
+    },
+    {
+      "name": "The Exact Friction of Stars",
+      "brand": "Pilar Lucy"
+    },
+    {
+      "name": "Jolie",
+      "brand": "Cerchi Nell Acqua"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 4,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 33.3333,
+    "summer": 66.6667,
+    "fall": 33.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 3,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

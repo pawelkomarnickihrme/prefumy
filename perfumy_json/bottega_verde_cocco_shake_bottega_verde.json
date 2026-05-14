@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Cocco Shake Bottega Verde",
+  "brand": "Bottega Verde",
+  "description": "Cocco Shake by Bottega Verde is a fragrance for women. Cocco Shake was launched in 2023. Top notes are Coconut, Pineapple and Orange; middle notes are Solar Notes and Orange Blossom; base notes are Vanilla and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82460.jpg",
+  "rating": 3.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Coconut",
+      "Pineapple",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Solar Notes",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Toskovat' Génération Godard"
+    },
+    {
+      "name": "Salvatore Ferragamo Signorina Unica"
+    },
+    {
+      "name": "Riiffs Perfumes Freeze"
+    },
+    {
+      "name": "Commodity Milk Orchid"
+    },
+    {
+      "name": "Roja Dove Oceania Parfum"
+    },
+    {
+      "name": "Dior Dior Homme 2020"
+    },
+    {
+      "name": "Bvlgari Tygar x Refik Anadol"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Fischersund Útilykt Spray - 66°Norður x"
+    },
+    {
+      "name": "City Rhythm Austin"
+    },
+    {
+      "name": "Dumont Nitro White"
+    },
+    {
+      "name": "Toskovat' Ichigo Ichie"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

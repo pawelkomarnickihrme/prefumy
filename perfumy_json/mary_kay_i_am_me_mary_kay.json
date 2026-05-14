@@ -1,0 +1,127 @@
+{
+  "perfumeName": "I Am Me Mary Kay",
+  "brand": "Mary Kay",
+  "description": "I Am Me by Mary Kay is a Oriental Floral fragrance for women and men. I Am Me was launched in 2021. Top notes are Grapefruit and Orange; middle notes are Licorice, Jasmine and Osmanthus; base notes are Amber, Sandalwood, Vanilla and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.68507.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Licorice",
+      "Jasmine",
+      "Osmanthus"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Sandalwood",
+      "Vanilla",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Mancera Xplicit Vanilla"
+    },
+    {
+      "name": "Sospiro Perfumes Vibrato"
+    },
+    {
+      "name": "Serge Lutens La Religieuse"
+    },
+    {
+      "name": "Ajmal L'eau Blu"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Pistache"
+    },
+    {
+      "name": "Room 1015 Wavechild"
+    },
+    {
+      "name": "Serge Lutens Feminité du Bois"
+    },
+    {
+      "name": "PARIS CORNER Dulzura"
+    },
+    {
+      "name": "Anfar London Chef d’Oeuvre"
+    },
+    {
+      "name": "Serge Lutens L'orpheline"
+    },
+    {
+      "name": "4160 Tuesdays Complicated Shadows"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Pepe Jeans for Her",
+      "brand": "Pepe Jeans London"
+    },
+    {
+      "name": "Ari",
+      "brand": "Ariana Grande"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Jeux de Peau",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Not Mary Kay, Miss Kay!"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "perfumeName": "Tauleto Wine Fragrance Tauleto",
+  "brand": "Tauleto",
+  "description": "Tauleto Wine Fragrance by Tauleto is a Floral Fruity Gourmand fragrance for women and men. Top notes are Grapes, Orange and Mandarin Orange; middle notes are Bulgarian Rose, Violet and Magnolia; base notes are Cedar, Soil Tincture, Moss and Licorice.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24891.jpg",
+  "rating": 4.05,
+  "ratingCount": 21,
+  "notes": {
+    "topNotes": [
+      "Grapes",
+      "Orange",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Bulgarian Rose",
+      "Violet",
+      "Magnolia"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Soil Tincture",
+      "Moss",
+      "Licorice"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Sisley Eau du Soir"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "PARIS CORNER North Stag Expressions IV QUATRE"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Phlur Beach Skin"
+    },
+    {
+      "name": "Poesie Amaterasu"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Zoologist Perfumes Bat Edition 2020"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Voile d'Ambre",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Private Collection",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Aimez - Moi",
+      "brand": "Caron"
+    },
+    {
+      "name": "Dark Delight",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Sweet Home",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Un Bois Vanille",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Vraie Blonde",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Messe de Minuit",
+      "brand": "Etro"
+    },
+    {
+      "name": "Vent Vert",
+      "brand": "Pierre Balmain"
+    },
+    {
+      "name": "L'Instant de Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "In Love Again",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "La Petite Robe Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "(untitled)",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Dali Parfum de Toilette",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Alaïa",
+      "brand": "Alaia Paris"
+    },
+    {
+      "name": "Eau de RubyLips",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Soleil de Capri",
+      "brand": "Montale"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Sacred Scarab Attar",
+      "brand": "Zoologist Perfumes"
+    },
+    {
+      "name": "Nica",
+      "brand": "Profumi di Pantelleria"
+    },
+    {
+      "name": "Romeo Gigli For Man",
+      "brand": "Romeo Gigli"
+    },
+    {
+      "name": "Sharing Concept",
+      "brand": "By Corel Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 3,
+    "longLasting": 4,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 5,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 50.0,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

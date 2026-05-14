@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Amber Tobacco Luxury Scent",
+  "brand": "Luxury Scent",
+  "description": "Amber Tobacco by Luxury Scent is a fragrance for women and men. Top notes are Incense and Amber; middle notes are Vanilla, Saffron and Labdanum; base notes are Sandalwood and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96420.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Incense",
+      "Amber"
+    ],
+    "heartNotes": [
+      "Vanilla",
+      "Saffron",
+      "Labdanum"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Frederic Malle Vetiver Extraordinaire"
+    },
+    {
+      "name": "Samouraï Samouraï Woman Dolce Vanilla"
+    },
+    {
+      "name": "Victoria's Secret Midnight Magic"
+    },
+    {
+      "name": "Amouage Memoir Woman"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Maïssa Parfums Tobacco"
+    },
+    {
+      "name": "Lush Super Milk"
+    },
+    {
+      "name": "The Eyes Are Always There Abduction"
+    },
+    {
+      "name": "Maïssa Parfums Oud Sakura"
+    },
+    {
+      "name": "Afnan Highness White"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa 67"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

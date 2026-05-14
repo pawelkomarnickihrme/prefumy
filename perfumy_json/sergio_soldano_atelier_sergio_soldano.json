@@ -1,0 +1,253 @@
+{
+  "perfumeName": "Atelier Sergio Soldano",
+  "brand": "Sergio Soldano",
+  "description": "Atelier by Sergio Soldano is a Floral fragrance for women. Atelier was launched in 1988. Top notes are Orange, Petitgrain and Bergamot; middle notes are Ylang-Ylang, Raspberry, Geranium and Rose; base notes are Copaiba balm, Vanilla and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42471.jpg",
+  "rating": 4.16,
+  "ratingCount": 80,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Petitgrain",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Raspberry",
+      "Geranium",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Copaiba balm",
+      "Vanilla",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Sisley Eau du Soir"
+    },
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "PARIS CORNER North Stag Expressions IV QUATRE"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Phlur Beach Skin"
+    },
+    {
+      "name": "Poesie Amaterasu"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Zoologist Perfumes Bat Edition 2020"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Cabotine",
+      "brand": "Grès"
+    },
+    {
+      "name": "Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Youth-Dew",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "First",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Eden",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Casmir",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Passion",
+      "brand": "Elizabeth Taylor"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Ysatis",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Femme Rochas",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Boucheron",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Regine s",
+      "brand": "Parfums Regine"
+    },
+    {
+      "name": "Venezia",
+      "brand": "Laura Biagiotti"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Joop Femme",
+      "brand": "Joop"
+    },
+    {
+      "name": "Caesars Woman",
+      "brand": "Caesars World"
+    },
+    {
+      "name": "Peau Intense",
+      "brand": "Montana"
+    },
+    {
+      "name": "Sirene",
+      "brand": "Vicky Tiel"
+    },
+    {
+      "name": "Creation",
+      "brand": "Ted Lapidus"
+    },
+    {
+      "name": "Bibi",
+      "brand": "Jean Barthet"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 1,
+    "moderate": 16,
+    "longLasting": 14,
+    "eternal": 20,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 29,
+    "moreFemale": 6,
+    "unisex": 12,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 4,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 12,
+    "excellentQuality": 29,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 30.0,
+    "summer": 12.0,
+    "fall": 98.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 56.0,
+    "night": 94.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 19,
+    "strong": 13,
+    "enormous": 21,
+    "mostVoted": "enormous"
+  },
+  "review": [
+    "The unlikely discovery of a copaiba balsam forward floral amber in Atelier makes it stand out amongst the multitude of scents to flood the market in the late 80s. Copaiba, technically a natural oleoresin than that of balsam, isn't really profound in its own scent profile, it's softly woody, vaguely cinnamic, and decidedly anodyne. However, its fixative value for florals and spices is extraordinary, and having experimented it in blends some time ago, I can vouch for that. The fact that it is voted very high by reviewers on Fragrantica is a source of amusement, as I wonder just how many have smelled or could even discern the smell of copaiba among all other components within a perfume. What I do think is that these reviewers pick up on a balsamic feel overall, which motivates them to \"vote up\" this note. Even The Handbook of Great Italian Perfumery mentions it: \"...with sandalwood smoothly complementing a precious thick, sticky balm (Copaiba). I have no reason to doubt that Copaiba is used here, as it's not quite as \"precious\" as the quote above asserts—its quite affordable for fragrance use. I'd like to think that its use encases the opulent elements of Atelier into an amber: the petitgrain-citrus, creamy custard ylang ylang, bramble berry tartness, and a heliotrope-scented incense not too dissimilar to that of Cacharel Lou Lou or Joop! Femme. It's woody, vanillic dry down feels velvety and cozy, making Atelier a lovely winter warmer. Lastly, I must mention that I find the catafalque-esque bottle to be so charming.",
+    "Why such high level of agression? In my opinion I don't disregard this fragrance by comparing how it smells. Don't forget that this is page for perfume lovers who often read reviews before blind buy. This is not mainstream perfume which could be tested in any small perfume shop in every small town. I was happy to read some comparisons. I love Lou Lou, play-dough smell and I love this. But none of them is easy perfume, they are really specific and it is definitely not crowd pleaser. Nowadays, mainstream is light, quite shallow floral fruit candish smell. Or smell of washing powder. Some people prefer just this and when they buy Atelier, they give it to somebody who they don't like or directly throw into bin. No perfume doesn't deserve to be on somebody's toilet or be directly in bin.",
+    "Please do this fragrance a favor and disregard comparisons like \"Play Doh\" and LouLou. There is nothing plasticky about it and there is NO comparison whatsoever to LouLou except the strength and vintage-y vibe. IMHO, not a safe blind buy unless you are into European vintages.",
+    "I'd like to share my first impression from wearing this perfume for several evenings. It really reminds me Lou Lou by Cacharel somehow. Also that spicyness and playdough smell develops into stuning fruit vanila with hint of plastice or chemicals. I prefere Lou Lou, but this also isn't bad :) Actually, it reminds little bit also Salvatore Dalí Parfum d'Toilette.... that's why it isn't so strong love as for Lou Lou. Longevity is over night. I apply at evening and still can smell it in morning. I recomend this like a blind buy to everybody who likes Lou Lou or Dalí scents. Btw, box is great and bottle unique. Bottle has brown plastic cover, unique, but reminds me coffin:(.",
+    "To those interested in Sergio Soldano's Atelier, I'd say that it is a real bargain that deserves trying, if you like vintage, heavy scents like Magie Noir, Adam Levine's Femme or Rumba. It is not a dupe of any of the scents mentioned above, but it is a bold fragrance. On my skin, I get less fruit and more rose and vanilla. Longevity and projection above average. P. S. @HoneySmoke889 Commenting from 3 different accounts won't make you win this argument. Describing creepy babbling as \"creative writing\", and annoying people on multiple frag pages is hardly \"spreading positivity\", as you probably think you are doing. I am scrolling down and browsing through various reviews of different perfumes but the same creepy character keeps popping up, spreading morbid thoughts and imagery. And that does not bring joy and happiness to anyone except yourself. If you find pleasure in the morbid, creepy and downright weird, por favor don't impose it on others and pretend that you are doing them a favor by your so-called \"creative writing-spreading positivity\". Smh...",
+    "@Chrisandra a big part of this forum is the writing and some people are creative writers. I see you make a habit of calling people out and spreading negativity. That seems very unnecessary on a public forum where there is no consequence to scrolling by. This fragrance has a particular witchy style...I'm not sure what type of crowd you were expecting? Maybe you should find another hobby that will bring you happiness because this one seems to make you naggy.",
+    "Beautiful witchy scent.",
+    "@Chrisandra if you can't handle the goth get out of the coven...",
+    "For God's sake, I'm beginning to get tired of @n0b0dyn0se REALLY strange and downright creepy description of perfumes. I keep bumping on these while searching for reviews of perfumes I want or like. Sheesh... As for Sergio Soldano's perfume, it really is a strong classic Italian fragrance, not for everyone. When I was a teenager, I had a mini-bottle of Sergio Soldano's Black, and although I am a woman, I really liked it a lot.",
+    "A vampire emerges from her lair to bathe in moonlight before her nightly hunt. On this February evening, and together with her coterie, she skirts the crowds in her fine fabrics and engages with the human masquerade. Her waxy skin absorbs the warm light of lanterns as she stalks the narrow cobblestone streets of Venice, to feast on the unlucky souls she lures with her hypnotic gaze and strange, inebriating scent. Both enticing and repulsive, this perfume requires the warmth of human skin and the cold petrichor of darkened skies and windy days (or dank stone structures from times long gone) to show its true beauty.",
+    "I so wanted to like this frag. It's cheap, long lasting and stylish on the first spray. Unfortunately, it turned to Rumba on my skin after an hour, I had to scrub it off and it still clung to my clothes for almost half a day after washing it.",
+    "They dont make perfumes like this anymore, but if they did it would be named intense. The top notes are citric then on the dry down a juicy tart raspberry and the lovely rose shines through... Then a nice sandalwood amber basenotes sings. Theres a cedar presence. Longlasting 80s classic Italian.",
+    "They dont make perfumes like this anymore, but if they did it would be named intense. The top notes are citric then on the dry down a juicy tart raspberry and the lovely rose shines through... Then a nice sandalwood amber basenotes sings. Theres a cedar presence. Longlasting 80s classic Italian.",
+    "A vampire emerges from her lair to bathe in moonlight before her nightly hunt. On this February evening, and together with her coterie, she skirts the crowds in her fine fabrics and engages with the human masquerade. Her waxy skin absorbs the warm light of lanterns as she stalks the narrow cobblestone streets of Venice, to feast on the unlucky souls she lures with her hypnotic gaze and strange, inebriating scent. Both enticing and repulsive, this perfume requires the warmth of human skin and the cold petrichor of darkened skies and windy days (or dank stone structures from times long gone) to show its true beauty.",
+    "To those interested in Sergio Soldano's Atelier, I'd say that it is a real bargain that deserves trying, if you like vintage, heavy scents like Magie Noir, Adam Levine's Femme or Rumba. It is not a dupe of any of the scents mentioned above, but it is a bold fragrance. On my skin, I get less fruit and more rose and vanilla. Longevity and projection above average. P. S. @HoneySmoke889 Commenting from 3 different accounts won't make you win this argument. Describing creepy babbling as \"creative writing\", and annoying people on multiple frag pages is hardly \"spreading positivity\", as you probably think you are doing. I am scrolling down and browsing through various reviews of different perfumes but the same creepy character keeps popping up, spreading morbid thoughts and imagery. And that does not bring joy and happiness to anyone except yourself. If you find pleasure in the morbid, creepy and downright weird, por favor don't impose it on others and pretend that you are doing them a favor by your so-called \"creative writing-spreading positivity\". Smh...",
+    "Why such high level of agression? In my opinion I don't disregard this fragrance by comparing how it smells. Don't forget that this is page for perfume lovers who often read reviews before blind buy. This is not mainstream perfume which could be tested in any small perfume shop in every small town. I was happy to read some comparisons. I love Lou Lou, play-dough smell and I love this. But none of them is easy perfume, they are really specific and it is definitely not crowd pleaser. Nowadays, mainstream is light, quite shallow floral fruit candish smell. Or smell of washing powder. Some people prefer just this and when they buy Atelier, they give it to somebody who they don't like or directly throw into bin. No perfume doesn't deserve to be on somebody's toilet or be directly in bin.",
+    "The unlikely discovery of a copaiba balsam forward floral amber in Atelier makes it stand out amongst the multitude of scents to flood the market in the late 80s. Copaiba, technically a natural oleoresin than that of balsam, isn't really profound in its own scent profile, it's softly woody, vaguely cinnamic, and decidedly anodyne. However, its fixative value for florals and spices is extraordinary, and having experimented it in blends some time ago, I can vouch for that. The fact that it is voted very high by reviewers on Fragrantica is a source of amusement, as I wonder just how many have smelled or could even discern the smell of copaiba among all other components within a perfume. What I do think is that these reviewers pick up on a balsamic feel overall, which motivates them to \"vote up\" this note. Even The Handbook of Great Italian Perfumery mentions it: \"...with sandalwood smoothly complementing a precious thick, sticky balm (Copaiba). I have no reason to doubt that Copaiba is used here, as it's not quite as \"precious\" as the quote above asserts—its quite affordable for fragrance use. I'd like to think that its use encases the opulent elements of Atelier into an amber: the petitgrain-citrus, creamy custard ylang ylang, bramble berry tartness, and a heliotrope-scented incense not too dissimilar to that of Cacharel Lou Lou or Joop! Femme. It's woody, vanillic dry down feels velvety and cozy, making Atelier a lovely winter warmer. Lastly, I must mention that I find the catafalque-esque bottle to be so charming.",
+    "I so wanted to like this frag. It's cheap, long lasting and stylish on the first spray. Unfortunately, it turned to Rumba on my skin after an hour, I had to scrub it off and it still clung to my clothes for almost half a day after washing it."
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Bergamotto Mediterraneo Mazzolari",
+  "brand": "Mazzolari",
+  "description": "Bergamotto Mediterraneo by Mazzolari is a Citrus Aromatic fragrance for women and men. Top notes are Calabrian bergamot, Lemon and Mandarin Orange; middle notes are Orange Blossom, Jasmine, Violet and Petitgrain; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24797.jpg",
+  "rating": 4.12,
+  "ratingCount": 17,
+  "notes": {
+    "topNotes": [
+      "Calabrian bergamot",
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Jasmine",
+      "Violet",
+      "Petitgrain"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lalique Encre Noire Sport"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "PARIS CORNER North Stag Expressions IV QUATRE"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Phlur Beach Skin"
+    },
+    {
+      "name": "Poesie Amaterasu"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Zoologist Perfumes Bat Edition 2020"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Mugler A*Men Pure Tonka"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eau Duelle Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Lavande 44",
+      "brand": "Rania J"
+    },
+    {
+      "name": "L’Homme Idéal Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Aqva Amara",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Iris Torréfié",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Le Frenchy",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Metallique",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Herod",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Mugler Cologne",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Néroli Outrenoir",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Rosabotanica",
+      "brand": "Balenciaga"
+    },
+    {
+      "name": "Virgin Island Water 2007",
+      "brand": "Creed"
+    },
+    {
+      "name": "Patchouli Intense",
+      "brand": "Nicolai Parfumeur Createur"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Noir de Noir",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Tuscan Leather",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Neroli Portofino",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Mandarino di Amalfi",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 12.5,
+    "spring": 87.5,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 37.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

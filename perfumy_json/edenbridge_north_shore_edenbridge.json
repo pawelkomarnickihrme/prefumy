@@ -1,0 +1,171 @@
+{
+  "perfumeName": "North Shore Edenbridge",
+  "brand": "Edenbridge",
+  "description": "North Shore by Edenbridge is a Aromatic fragrance for women and men. North Shore was launched in 2020. North Shore was created by Chris Rowe and Alanna Naps. Top note is Lavender; middle notes are Rosemary, Geranium and Basil; base notes are Mint, Amber and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69107.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Rosemary",
+      "Geranium",
+      "Basil"
+    ],
+    "baseNotes": [
+      "Mint",
+      "Amber",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "L'Atelier Parfum Dose of Rose"
+    },
+    {
+      "name": "d'Annam Pho Breakfast"
+    },
+    {
+      "name": "Byredo Animalique"
+    },
+    {
+      "name": "Stora Skuggan Monkeyflower"
+    },
+    {
+      "name": "Etat Libre d'Orange Exit The King"
+    },
+    {
+      "name": "Marc Jacobs Perfect"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion Intense"
+    },
+    {
+      "name": "Maison Crivelli Oud Stallion"
+    },
+    {
+      "name": "Nusuk Ana Al Awwal Golden"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Maison Crivelli Safran Secret"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Spicebomb Infrared",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Erebus",
+      "brand": "Edenbridge"
+    },
+    {
+      "name": "Détour Noir",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Azzaro Pour Homme Night Time",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "No. 9 Victor",
+      "brand": "Milton Lloyd"
+    },
+    {
+      "name": "Bade'e Al Oud Oud for Glory",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Midnight Oud",
+      "brand": "Ard Al Zaafaran"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Aramis",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Eau des Baux",
+      "brand": "L'Occitane en Provence"
+    },
+    {
+      "name": "Quorum",
+      "brand": "Antonio Puig"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Joop Homme",
+      "brand": "Joop"
+    },
+    {
+      "name": "Layton",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

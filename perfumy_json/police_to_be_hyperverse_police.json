@@ -1,0 +1,115 @@
+{
+  "perfumeName": "To Be Hyperverse Police",
+  "brand": "Police",
+  "description": "To Be Hyperverse by Police is a fragrance for women. Top notes are Cherry, Helvetolide and Tonka; middle notes are Hivernal®, Cedarwood and Jasmine; base notes are Ambrettolide, Bergamot and Tuberose.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99085.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Cherry",
+      "Helvetolide",
+      "Tonka"
+    ],
+    "heartNotes": [
+      "Hivernal®",
+      "Cedarwood",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Ambrettolide",
+      "Bergamot",
+      "Tuberose"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lancôme La Vie Est Belle Vanille Nude"
+    },
+    {
+      "name": "Hermès Un Jardin Sur Le Nil"
+    },
+    {
+      "name": "Fragrance World Ebony Fume"
+    },
+    {
+      "name": "Lacoste Fragrances Match Point Eau De Parfum"
+    },
+    {
+      "name": "Bois 1920 Art1920"
+    },
+    {
+      "name": "Lancôme Trésor"
+    },
+    {
+      "name": "Misc. Goods Co. Greyhaven"
+    },
+    {
+      "name": "Dapper Daddy Saffron Oud"
+    },
+    {
+      "name": "Rue Broca Théorème Matrix"
+    },
+    {
+      "name": "Burberry Burberry Women"
+    },
+    {
+      "name": "Misc. Goods Co. Underhill"
+    },
+    {
+      "name": "Bvlgari Baciami"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Electric Cherry",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,127 @@
+{
+  "perfumeName": "Only Desire La Rive",
+  "brand": "La Rive",
+  "description": "Only Desire by La Rive is a Floral fragrance for women. Only Desire was launched in 2022. Top note is Lily of the Valley; middle note is Vanilla; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88857.jpg",
+  "rating": 4.07,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Lily of the Valley"
+    ],
+    "heartNotes": [
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Valentino Valentino Uomo Born In Roma Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Francesca Bianchi Angel's Dust"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "I Profumi di Firenze Vaniglia del Madagascar"
+    },
+    {
+      "name": "Tom Ford Tubéreuse Nue"
+    },
+    {
+      "name": "Tom Ford Soleil Brûlant"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium Over Red"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Maksim Perfume Cologne d'Agar"
+    },
+    {
+      "name": "Sora Dora Brocéliande"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Vanilla Touch",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Bare Vanilla",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Her Choice",
+      "brand": "La Rive"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Cheirosa 62",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 3,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 25.0,
+    "summer": 50.0,
+    "fall": 25.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 5,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

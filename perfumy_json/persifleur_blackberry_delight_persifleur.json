@@ -1,0 +1,128 @@
+{
+  "perfumeName": "Blackberry Delight Persifleur",
+  "brand": "Persifleur",
+  "description": "Blackberry Delight by Persifleur is a fragrance for women. Blackberry Delight was launched in 2017. Top note is Black Currant; middle note is Rose; base notes are Musk and Vetiver. \"This new fragrance celebrates sensuality and youth blended with the surprising blackcurrant and sensual rose awakening the seductress that lies in you.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48481.jpg",
+  "rating": 3.0,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "PersifleurReves De Papillons"
+    },
+    {
+      "name": "PersifleurBlack Taboo"
+    },
+    {
+      "name": "PersifleurVents Du Desert"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Escada Magnetism",
+      "brand": "Escada"
+    },
+    {
+      "name": "Black Taboo",
+      "brand": "Persifleur"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fruit d Amour Pink Blackberry",
+      "brand": "Emanuel Ungaro"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

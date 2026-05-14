@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Pure Scent Flavia",
+  "brand": "Flavia",
+  "description": "Pure Scent by Flavia is a fragrance for women and men. Top notes are Bulgarian Rose and Vanilla; middle notes are Spicy Notes, Violet and Floral Notes; base notes are Balsamic Notes, Amber and Agarwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.85218.jpg",
+  "rating": 2.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bulgarian Rose",
+      "Vanilla"
+    ],
+    "heartNotes": [
+      "Spicy Notes",
+      "Violet",
+      "Floral Notes"
+    ],
+    "baseNotes": [
+      "Balsamic Notes",
+      "Amber",
+      "Agarwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "The Dua Brand Almond Milk"
+    },
+    {
+      "name": "Mancera Choco Violette"
+    },
+    {
+      "name": "Le Jardin Retrouve Violette Kew"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Voyage"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Lush Super Fairy"
+    },
+    {
+      "name": "Arabiyat Prestige Uhud"
+    },
+    {
+      "name": "Alfred Sung Hei"
+    },
+    {
+      "name": "Atelier des Ors Lune Feline"
+    },
+    {
+      "name": "Cave Sunset Caramel"
+    },
+    {
+      "name": "Mes Bisous Crumble Me Softly"
+    },
+    {
+      "name": "Byredo Reine de Nuit 2019"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Oud Satin Mood",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

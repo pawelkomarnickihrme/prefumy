@@ -1,0 +1,150 @@
+{
+  "perfumeName": "Kardigan Tweed L'Orientale Fragrances",
+  "brand": "L'Orientale Fragrances",
+  "description": "Kardigan Tweed by L'Orientale Fragrances is a Aromatic fragrance for men. Kardigan Tweed was launched in 2020. Top notes are Violet Leaf, Pink Pepper, Cardamom and Mint; middle notes are Pineapple, Lavender, Cinnamon, Melon and Sage; base notes are Guaiac Wood, Chestnut, Vanilla, Cedar and Amberwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82565.jpg",
+  "rating": 4.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Violet Leaf",
+      "Pink Pepper",
+      "Cardamom",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Pineapple",
+      "Lavender",
+      "Cinnamon",
+      "Melon",
+      "Sage"
+    ],
+    "baseNotes": [
+      "Guaiac Wood",
+      "Chestnut",
+      "Vanilla",
+      "Cedar",
+      "Amberwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Aquolina Pink Sugar Body Mist"
+    },
+    {
+      "name": "Mugler Angel"
+    },
+    {
+      "name": "Zara Caviar Bergamot"
+    },
+    {
+      "name": "L'Atelier Francais Des Matieres Vetiver de Pierre"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "PARIS CORNER Tiramisu Speculoos"
+    },
+    {
+      "name": "Bath & Body Works Vanilla Bean Noel"
+    },
+    {
+      "name": "Starbucks România EAU de PSL"
+    },
+    {
+      "name": "Playboy VIP (2023)"
+    },
+    {
+      "name": "Diptyque Eau Capitale Eau de Parfum"
+    },
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Sarah Baker Perfumes Pastel Rumours"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Le Male Elixir",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Hawas for Him",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Emporio Armani Stronger With You Intensely",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Le Beau Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Emporio Armani Stronger With You",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Heroic Man",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Stronger With Dua Oud",
+      "brand": "The Dua Brand"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 75.0,
+    "summer": 25.0,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 75.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

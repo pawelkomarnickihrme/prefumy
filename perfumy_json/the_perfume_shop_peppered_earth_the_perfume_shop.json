@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Peppered Earth The Perfume Shop",
+  "brand": "The Perfume Shop",
+  "description": "Peppered Earth by The Perfume Shop is a Floral Fruity fragrance for women and men. Peppered Earth was launched in 2019. Top notes are Pink Pepper and Black Currant; middle notes are Rose and Jasmine; base notes are Patchouli, Cedar, Musk and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66978.jpg",
+  "rating": 3.83,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Cedar",
+      "Musk",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Ameer Al Oudh Intense Oud"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme"
+    },
+    {
+      "name": "Issey Miyake Le Sel d’Issey"
+    },
+    {
+      "name": "Estée Lauder Amber Ylang Ylang Parfum"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "d'Annam The Silk Road"
+    },
+    {
+      "name": "Amouage Love Tuberose"
+    },
+    {
+      "name": "Mugler Alien Goddess"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium"
+    },
+    {
+      "name": "Lalique Lalique White in Black"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    },
+    {
+      "name": "Holy Oud Holy Oud Expression"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Moustache Eau de Parfum",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Soma",
+      "brand": "Noème"
+    },
+    {
+      "name": "C4SHMER4N",
+      "brand": "Zara"
+    },
+    {
+      "name": "Musc Panache",
+      "brand": "Maison Rebatchi"
+    },
+    {
+      "name": "Coffee Break",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Myrrh & Tonka",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Habit Rouge Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Gris Charnel",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Tuxedo",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Gourmand",
+      "brand": "Olfactive O"
+    },
+    {
+      "name": "Salty Amber Cologne",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Salt Caramel",
+      "brand": "Shay & Blue London"
+    },
+    {
+      "name": "Hydra Figue",
+      "brand": "Miller Harris"
+    },
+    {
+      "name": "Julius Caesar",
+      "brand": "Victoria Perfumes"
+    },
+    {
+      "name": "Dior Homme",
+      "brand": "Dior"
+    },
+    {
+      "name": "Liam",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "4711 Acqua Colonia Blood Orange & Basil",
+      "brand": "4711"
+    },
+    {
+      "name": "Jubilation XXV Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Chocolate Greedy",
+      "brand": "Montale"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fame Parfum",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Bond Girl 007 Forever",
+      "brand": "Avon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 6,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

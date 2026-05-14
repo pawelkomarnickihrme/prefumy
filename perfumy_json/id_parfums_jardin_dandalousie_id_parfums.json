@@ -1,0 +1,239 @@
+{
+  "perfumeName": "Jardin d'Andalousie ID Parfums",
+  "brand": "ID Parfums",
+  "description": "Jardin d'Andalousie by ID Parfums is a Citrus fragrance for women. Top notes are Mandarin Orange and Citruses; middle notes are Orange Blossom and Jasmine; base notes are White Musk and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37547.jpg",
+  "rating": 3.48,
+  "ratingCount": 46,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Penhaligon's Luna"
+    },
+    {
+      "name": "Yves Saint Laurent Y Eau de Parfum"
+    },
+    {
+      "name": "Penhaligon's Empressa"
+    },
+    {
+      "name": "Dior Sauvage Eau Forte"
+    },
+    {
+      "name": "Clive Christian Amberwood"
+    },
+    {
+      "name": "Dior Hypnotic Poison"
+    },
+    {
+      "name": "Lush Lord of Misrule"
+    },
+    {
+      "name": "Coach Open Road"
+    },
+    {
+      "name": "Filippo Sorcinelli Reliqvia"
+    },
+    {
+      "name": "Kenneth Cole Kenneth Cole Vintage Black"
+    },
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Xerjoff Torino21"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "So Elixir",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Siam Flamboyant",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Secret d'Essences Neroli",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Sorrentina",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Vanille Noire",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Tendre Jasmin",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Voile d'Ambre",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Ode а l'Amour",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Autour de Minuit",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Tentation de Violettes",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Naturelle",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Gandali",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Secrets de Volupte",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Eclat Eternel",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Ame Toscane Renaissance",
+      "brand": "ID Parfums"
+    },
+    {
+      "name": "Accord Chic",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Muguet En Fleurs",
+      "brand": "Yves Rocher"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Neroli Jasmin",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "Attraction",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Secret d Essences Neroli",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Agrumes en Fleurs",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Pur Desir de Fleur d Oranger",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Sunflowers",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Radiant Lights",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "California Reverie",
+      "brand": "Van Cleef Arpels"
+    },
+    {
+      "name": "Happy Chopard Bigaradia",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Liberte",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Missoni Eau de Toilette",
+      "brand": "Missoni"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 5,
+    "moderate": 4,
+    "longLasting": 3,
+    "eternal": 2,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 30.0,
+    "spring": 65.0,
+    "summer": 90.0,
+    "fall": 25.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 5.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 7,
+    "moderate": 8,
+    "strong": 4,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "This is the perfume I use to go to bed and it's so soft and comforting! Very pretty! I love it!",
+    "Wow, what an honour to be the first to describe this bright delightful fragrance. Allthough I do love the smell of orange, I never owned an orange perfume. 20 years ago I really loved the scent Murano, but that went of the market before I could afford it. I wasn't really looking for an orange scent, or for any scent actually, since I already owned 29 fragrances before today, this makes number 30. But I got an offer I couldn't refuse from Pierre Ricaud, I could get this fragrance, on top of my other free gift, if I placed an order. This scent isn't even in the Dutch assortment of Pierre Ricaud, so I looked it up on the French site, and I immediately understood, this is a unique opportunity for me, to get my hands on this scent, not only for free, but period. Since it isn't mentioned here, the nose that created this scent is Vincent Ricord. I was really excited to open the package and smell this perfume. I fell in love with Siam Flamboyant and Sorrentina by ID Parfums immediately, so that only made me more curious about the orange scent in the same line, it comes in an exactly the same shaped bottle as those eau de toillettes and a few others from ID Parfums. It was no dissapointment at all:-D! Jardin d'Andalousie is a really yummy bright orange jasmin orange blossom fragrance. The moment I smelled it, it lightened up my mood. It opened with fresh, fruity but also sweet light orange and then the delicious jasmin and orange blossom revealed themselves, I also pick up on the subtle white musk in the base, which gives this perfume it's depth and separates it from a very nice scented candle or airfreshener. The notes are all so delicious! I can't stop sniffing my wrists! Years ago I owned the Neroli Jasmin eau de toilette from The Body Shop. That scent also really lightened my mood when I smelled it, but unfortunately, it didn't have enough longevity to please me. I really liked the scent from The Body Shop, but this one I love. I also owned Secret d'Essences Neroli from Yves Rocher. When I got that scent, I was expecting a good replacement for my Neroli Jasmin eau de toilette from the Body Shop, but with better longevity. That scent turned out to be totally different, bitter sweet, it is nice, but it doesn't has the lightnening instant happiness effect on my mood that the edt from The Body Shop had or that this scent most definitely possesses. Just for reference, it reminds me a little bit of Sunflowers by Elisabeth Arden, this would be a light orange version from that scent. I looked it up, and all the ingredients of Jardin d'Andalousie are present in Sunflowers, so my description is accurate. EDIT: it has been a few hours and I can now also pick up on the woody notes, which makes this scent remind me even a little bit more of Sunflowers, but still a very light orange version. Sunflowers is a very blended smell, I don't pick up on the exact notes that I smell when I wear Sunflowers, while I do so with Jardin d'Andalousie. Perfect for the summer! Another gem from ID Parfums. I am really happy with this free gift. Recently I discovered that Isabel Derroisné is a daughter company from Yves Rocher. That surprised me, because I actually got bored with most perfumes of Yves Rocher, they are almost all nice, but very middle of the road and not very outspoken. I gifted my So Elixir Purple to my cousin on her birthday (I fortunately hadn't opened the bottle yet, because I already had a 5 ml bottle) and I sold my open bottle of Quelque Notes D'Amour online. My Moment de Bonheur and the 4 ml of the 5 ml Secret d'Essences de Neroli I gifted to a friend of mine. Moment de Bonheur used to be my favourite YR scent, but suddenly I find it too sharp and too cold. My friend was really happy with it. I let her smell my Comme une Evidence and my Comme une Evidence Intense, to demonstrate to her how middle of the road YR scents are. And of all the four YR scents that I introduced her to, she really liked Moment de Bonheur the best, so at least I made a friend really happy with it:-D! I totally fell in love with ID Parfums, by accident<3! I ordered three bottles of 7,5 ml in order to get a beautiful free red Daniel Hechter handbag, and I am really surprised to find out, that the brand that really made me get enough of the scents of Yves Rocher, is owned by Yves Rocher!",
+    "Wow, what an honour to be the first to describe this bright delightful fragrance. Allthough I do love the smell of orange, I never owned an orange perfume. 20 years ago I really loved the scent Murano, but that went of the market before I could afford it. I wasn't really looking for an orange scent, or for any scent actually, since I already owned 29 fragrances before today, this makes number 30. But I got an offer I couldn't refuse from Pierre Ricaud, I could get this fragrance, on top of my other free gift, if I placed an order. This scent isn't even in the Dutch assortment of Pierre Ricaud, so I looked it up on the French site, and I immediately understood, this is a unique opportunity for me, to get my hands on this scent, not only for free, but period. Since it isn't mentioned here, the nose that created this scent is Vincent Ricord. I was really excited to open the package and smell this perfume. I fell in love with Siam Flamboyant and Sorrentina by ID Parfums immediately, so that only made me more curious about the orange scent in the same line, it comes in an exactly the same shaped bottle as those eau de toillettes and a few others from ID Parfums. It was no dissapointment at all:-D! Jardin d'Andalousie is a really yummy bright orange jasmin orange blossom fragrance. The moment I smelled it, it lightened up my mood. It opened with fresh, fruity but also sweet light orange and then the delicious jasmin and orange blossom revealed themselves, I also pick up on the subtle white musk in the base, which gives this perfume it's depth and separates it from a very nice scented candle or airfreshener. The notes are all so delicious! I can't stop sniffing my wrists! Years ago I owned the Neroli Jasmin eau de toilette from The Body Shop. That scent also really lightened my mood when I smelled it, but unfortunately, it didn't have enough longevity to please me. I really liked the scent from The Body Shop, but this one I love. I also owned Secret d'Essences Neroli from Yves Rocher. When I got that scent, I was expecting a good replacement for my Neroli Jasmin eau de toilette from the Body Shop, but with better longevity. That scent turned out to be totally different, bitter sweet, it is nice, but it doesn't has the lightnening instant happiness effect on my mood that the edt from The Body Shop had or that this scent most definitely possesses. Just for reference, it reminds me a little bit of Sunflowers by Elisabeth Arden, this would be a light orange version from that scent. I looked it up, and all the ingredients of Jardin d'Andalousie are present in Sunflowers, so my description is accurate. EDIT: it has been a few hours and I can now also pick up on the woody notes, which makes this scent remind me even a little bit more of Sunflowers, but still a very light orange version. Sunflowers is a very blended smell, I don't pick up on the exact notes that I smell when I wear Sunflowers, while I do so with Jardin d'Andalousie. Perfect for the summer! Another gem from ID Parfums. I am really happy with this free gift. Recently I discovered that Isabel Derroisné is a daughter company from Yves Rocher. That surprised me, because I actually got bored with most perfumes of Yves Rocher, they are almost all nice, but very middle of the road and not very outspoken. I gifted my So Elixir Purple to my cousin on her birthday (I fortunately hadn't opened the bottle yet, because I already had a 5 ml bottle) and I sold my open bottle of Quelque Notes D'Amour online. My Moment de Bonheur and the 4 ml of the 5 ml Secret d'Essences de Neroli I gifted to a friend of mine. Moment de Bonheur used to be my favourite YR scent, but suddenly I find it too sharp and too cold. My friend was really happy with it. I let her smell my Comme une Evidence and my Comme une Evidence Intense, to demonstrate to her how middle of the road YR scents are. And of all the four YR scents that I introduced her to, she really liked Moment de Bonheur the best, so at least I made a friend really happy with it:-D! I totally fell in love with ID Parfums, by accident<3! I ordered three bottles of 7,5 ml in order to get a beautiful free red Daniel Hechter handbag, and I am really surprised to find out, that the brand that really made me get enough of the scents of Yves Rocher, is owned by Yves Rocher!",
+    "This is the perfume I use to go to bed and it's so soft and comforting! Very pretty! I love it!"
+  ]
+}

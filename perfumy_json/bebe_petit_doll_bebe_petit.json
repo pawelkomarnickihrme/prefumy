@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Doll Bebe Petit",
+  "brand": "Bebe Petit",
+  "description": "Doll by Bebe Petit is a Floral Fruity fragrance for women. This is a new fragrance. Doll was launched in 2024. Top notes are Bergamot, Peach and Pear; middle notes are Lavender and Red Fruits; base notes are Amber, Vinyl, Powdery Notes and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97084.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Peach",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Red Fruits"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vinyl",
+      "Powdery Notes",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Gucci Vanilla Firenze"
+    },
+    {
+      "name": "Bath & Body Works Autumn Drive"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "Frederic Malle French Lover"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Cobalt Elixir"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Banoffi"
+    },
+    {
+      "name": "Escentric Molecules Escentric 05"
+    },
+    {
+      "name": "Xerjoff Torino25"
+    },
+    {
+      "name": "Areej Le Doré War and Peace III"
+    },
+    {
+      "name": "Amouage Interlude Man"
+    },
+    {
+      "name": "Maison Crivelli Oud Maracujá"
+    },
+    {
+      "name": "Lush Cherryish"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Lacquer",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Bergamoud",
+      "brand": "Narici Milano"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

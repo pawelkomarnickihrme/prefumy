@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Undine Florena",
+  "brand": "Florena",
+  "description": "Undine by Florena is a Aromatic Green fragrance for women and men. Undine was launched in 1980.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82430.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Essential Parfums Divine Vanille"
+    },
+    {
+      "name": "Bvlgari Sahare"
+    },
+    {
+      "name": "Versace Baby Rose Jeans"
+    },
+    {
+      "name": "Jessica McClintock Jessica McClintock"
+    },
+    {
+      "name": "Sorce 2 AM in Lafayette"
+    },
+    {
+      "name": "Lattafa Perfumes Liam Blue Shine"
+    },
+    {
+      "name": "Salvatore Ferragamo Incanto Shine"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    },
+    {
+      "name": "FOMO Eclat Noir"
+    },
+    {
+      "name": "Riiffs Perfumes Momento"
+    },
+    {
+      "name": "Heretic Parfum Nosferatu"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

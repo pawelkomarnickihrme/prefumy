@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Noir Cuir Flavia",
+  "brand": "Flavia",
+  "description": "Noir Cuir by Flavia is a fragrance for women and men. This is a new fragrance. Noir Cuir was launched in 2024. Top notes are Cardamom and Leather; middle note is Jasmine; base notes are Oakmoss, Amber, Patchouli and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91018.jpg",
+  "rating": 4.0,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Leather"
+    ],
+    "heartNotes": [
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Oakmoss",
+      "Amber",
+      "Patchouli",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "L'Occitane en Provence Néroli & Orchidée"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Jinx Smells Rayong Fleur"
+    },
+    {
+      "name": "Zaharoff IBÈRÈ"
+    },
+    {
+      "name": "Maison Alhambra Megara"
+    },
+    {
+      "name": "AXE Dark Temptation"
+    },
+    {
+      "name": "Zaharoff Seamless Soul"
+    },
+    {
+      "name": "Ellis Brooklyn Bee"
+    },
+    {
+      "name": "Guerlain Mon Guerlain Eau de Parfum Intense"
+    },
+    {
+      "name": "Banana Republic Dark Cherry & Amber"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Ombre Leather 2018",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Amber Leather",
+      "brand": "Maison Alhambra"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 3,
+    "male": 2,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 20.0,
+    "summer": 0.0,
+    "fall": 60.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 80.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

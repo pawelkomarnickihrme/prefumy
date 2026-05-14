@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Royal Blue Paxfun",
+  "brand": "Paxfun",
+  "description": "Royal Blue by Paxfun is a Aromatic Aquatic fragrance for men. Royal Blue was launched in 2023. Top note is Grapefruit; middle note is Sea Notes; base note is Patchouli. Royal Blue is a sporty, masculine perfume with a fresh, vibrant scent. It is ideal for men who want to convey an image of confidence and power. It is an aquatic, woody fragrance with top notes of grapefruit, mandarin orange and marine accord; heart notes of jasmine, patchouli and guaiac wood; and base notes of amber, oakmoss and leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96495.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Sea Notes"
+    ],
+    "baseNotes": [
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Leonard Léonard de Léonard"
+    },
+    {
+      "name": "Nishane Kredo"
+    },
+    {
+      "name": "Zara 002: ASTRAL VEIL"
+    },
+    {
+      "name": "Ulyka Parfums Nota Vanilla"
+    },
+    {
+      "name": "Armaf Private Key To My Success"
+    },
+    {
+      "name": "Issey Miyake A Drop d'Issey Essentielle"
+    },
+    {
+      "name": "Atelier Rebul Parfum Artisanal Elixir 4"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Serge Lutens Écrin de Fumée"
+    },
+    {
+      "name": "Trudon 45°"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

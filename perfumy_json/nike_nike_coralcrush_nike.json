@@ -1,0 +1,227 @@
+{
+  "perfumeName": "Nike #CoralCrush Nike",
+  "brand": "Nike",
+  "description": "Nike #CoralCrush by Nike is a Floral Fruity fragrance for women. Nike #CoralCrush was launched in 2023. Top notes are Strawberry, Tangerine, Raspberry, Lemon and Black Currant; middle notes are Violet, Jasmine, Cashmere Wood, Vanilla and Precious Woods; base notes are Sugar, Amber, Musk, Patchouli and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83517.jpg",
+  "rating": 4.08,
+  "ratingCount": 39,
+  "notes": {
+    "topNotes": [
+      "Strawberry",
+      "Tangerine",
+      "Raspberry",
+      "Lemon",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Jasmine",
+      "Cashmere Wood",
+      "Vanilla",
+      "Precious Woods"
+    ],
+    "baseNotes": [
+      "Sugar",
+      "Amber",
+      "Musk",
+      "Patchouli",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Penhaligon's Eau de Audacity"
+    },
+    {
+      "name": "Fugazzi Orange Crush Extrait de Parfum"
+    },
+    {
+      "name": "Aaron Terence Hughes Hard Candy"
+    },
+    {
+      "name": "Calaj Delizia Oscura Gold"
+    },
+    {
+      "name": "Clue Perfumery Warm Bulb"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent Elixir For Him"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Beyond"
+    },
+    {
+      "name": "Zara (Leather Fever)"
+    },
+    {
+      "name": "Tocca Cleopatra"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud"
+    },
+    {
+      "name": "PARIS CORNER Khair Peach Delulu"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Pure XS For Her",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Nike Ultra Pink Woman",
+      "brand": "Nike"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Thank U, Next",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Irresistible Givenchy",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "I Want Choo Forever",
+      "brand": "Jimmy Choo"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Burberry Her",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Fraise Mara des Bois",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Go Fruity",
+      "brand": "Zara"
+    },
+    {
+      "name": "Go Fruity Glitter",
+      "brand": "Zara"
+    },
+    {
+      "name": "Eros Pour Femme Eau de Toilette",
+      "brand": "Versace"
+    },
+    {
+      "name": "Cloud Intense",
+      "brand": "Ariana Grande"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 13,
+    "moderate": 11,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 14,
+    "moreFemale": 7,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 8,
+    "excellentQuality": 12,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 31.5789,
+    "spring": 78.9474,
+    "summer": 100.0,
+    "fall": 26.3158,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 89.4737,
+    "night": 10.5263,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 9,
+    "moderate": 17,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

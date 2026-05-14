@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Sublime Incense Hamidi",
+  "brand": "Hamidi",
+  "description": "Sublime Incense by Hamidi is a fragrance for women and men. Sublime Incense was launched in 2023. Top notes are Saffron and Spices; middle notes are Rose and Guaiac Wood; base notes are Incense, Patchouli, Oud and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88246.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Spices"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Guaiac Wood"
+    ],
+    "baseNotes": [
+      "Incense",
+      "Patchouli",
+      "Oud",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Aromatix X French Avenue Magnetiq"
+    },
+    {
+      "name": "Givenchy Ysatis"
+    },
+    {
+      "name": "Essential Parfums Velvet Iris"
+    },
+    {
+      "name": "Tubbees Cookies & Cream"
+    },
+    {
+      "name": "Tom Ford White Suede"
+    },
+    {
+      "name": "Mango Oud Organza"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    },
+    {
+      "name": "Parfums de Rue Mr Blue"
+    },
+    {
+      "name": "Marc-Antoine Barrois Ganymede"
+    },
+    {
+      "name": "Mango Suede Cream"
+    },
+    {
+      "name": "Tubbees Chocolate Fudge"
+    },
+    {
+      "name": "Creed Aventus"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Incense Oud",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "The Voice Of The Snake Eau de Parfum",
+      "brand": "Gucci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

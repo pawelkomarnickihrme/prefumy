@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Ciclo Mini Rino Ciclo Cosméticos",
+  "brand": "Ciclo Cosméticos",
+  "description": "Ciclo Mini Rino by Ciclo Cosméticos is a Citrus fragrance for men. Ciclo Mini Rino was launched in 2018. Top notes are Lime, Lavender and Lemon; middle notes are Jasmine, Cedar and Sandalwood; base notes are Musk and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66673.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Lavender",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Cedar",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zirh Ikon"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Eau Intense Pour Homme"
+    },
+    {
+      "name": "Carolina Herrera Cedar Chic"
+    },
+    {
+      "name": "Clive Christian Jump Up And Kiss Me Hedonistic (2021)"
+    },
+    {
+      "name": "Issey Miyake Nuit d'Issey Polaris"
+    },
+    {
+      "name": "Xerjoff More Than Words"
+    },
+    {
+      "name": "Montale Honey Aoud"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Sonia Sieff Rendez-Vous!"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Donna"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Thaty",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Blue",
+      "brand": "Giovanna Baby"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

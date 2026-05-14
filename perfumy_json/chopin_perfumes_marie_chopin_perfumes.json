@@ -1,0 +1,193 @@
+{
+  "perfumeName": "Marie Chopin Perfumes",
+  "brand": "Chopin Perfumes",
+  "description": "Marie by Chopin Perfumes is a Floral Fruity fragrance for women. Top notes are Apricot Blossom, Mandarin and Pear; middle notes are Gardenia, Jasmine and Freesia; base notes are Sandalwood, Amber, Musk and Cedar. Marie by Chopin Perfumes is a floral-powdery fragrance designed for women. It features a delicate blend of fruity and floral notes, creating a soft and elegant scent.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101045.jpg",
+  "rating": 3.3,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Apricot Blossom",
+      "Mandarin",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Gardenia",
+      "Jasmine",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Amber",
+      "Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Honor & Glory"
+    },
+    {
+      "name": "Dior Ambre Nuit"
+    },
+    {
+      "name": "Omanluxury Nasaj"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Van Sea"
+    },
+    {
+      "name": "Enrico Coveri Enrico Coveri Pour Homme"
+    },
+    {
+      "name": "PARIS CORNER Factory Edition: Camp Fire"
+    },
+    {
+      "name": "Rare Beauty Rare"
+    },
+    {
+      "name": "Chanel Paris – Venise"
+    },
+    {
+      "name": "Régime des Fleurs Cacti"
+    },
+    {
+      "name": "Lattafa Perfumes Eternal Oud"
+    },
+    {
+      "name": "Milano Fragranze Brera"
+    },
+    {
+      "name": "Lattafa Perfumes Liam"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Escada Collection",
+      "brand": "Escada"
+    },
+    {
+      "name": "1270",
+      "brand": "Frapin"
+    },
+    {
+      "name": "Organza Indécence",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "In Love With Everything",
+      "brand": "Imaginary Authors"
+    },
+    {
+      "name": "Feminité du Bois",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Constance",
+      "brand": "Chopin Perfumes"
+    },
+    {
+      "name": "Boudoir",
+      "brand": "Vivienne Westwood"
+    },
+    {
+      "name": "Deci Dela",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Mauboussin",
+      "brand": "Mauboussin"
+    },
+    {
+      "name": "Ume",
+      "brand": "Keiko Mecheri"
+    },
+    {
+      "name": "Tentations",
+      "brand": "Paloma Picasso"
+    },
+    {
+      "name": "Ode à l'amour",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Corrida",
+      "brand": "Satellite"
+    },
+    {
+      "name": "Nature Millenaire",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Bull's Blood",
+      "brand": "Imaginary Authors"
+    },
+    {
+      "name": "Ylang Ylang Nosy Be",
+      "brand": "Perris Monte Carlo"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 3,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 5,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 6,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

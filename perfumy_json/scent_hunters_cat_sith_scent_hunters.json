@@ -1,0 +1,221 @@
+{
+  "perfumeName": "Cat Sith Scent Hunters",
+  "brand": "Scent Hunters",
+  "description": "Cat Sith by Scent Hunters is a Floral Fruity fragrance for women and men. This is a new fragrance. Cat Sith was launched in 2024. The nose behind this fragrance is Gustavo Durán. Top notes are Japanese Loquat, Blood Orange and Ground Cherry; middle notes are Rose, Nutmeg and Violet; base notes are Suede, Osmanthus and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97017.jpg",
+  "rating": 3.25,
+  "ratingCount": 61,
+  "notes": {
+    "topNotes": [
+      "Japanese Loquat",
+      "Blood Orange",
+      "Ground Cherry"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Nutmeg",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Suede",
+      "Osmanthus",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Frederic Malle French Lover"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Cobalt Elixir"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Banoffi"
+    },
+    {
+      "name": "Escentric Molecules Escentric 05"
+    },
+    {
+      "name": "Xerjoff Torino25"
+    },
+    {
+      "name": "Areej Le Doré War and Peace III"
+    },
+    {
+      "name": "Amouage Interlude Man"
+    },
+    {
+      "name": "Maison Crivelli Oud Maracujá"
+    },
+    {
+      "name": "Lush Cherryish"
+    },
+    {
+      "name": "Dior Gris Dior"
+    },
+    {
+      "name": "Maison Matine Nature Insolente"
+    },
+    {
+      "name": "John Varvatos John Varvatos"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Proserphina",
+      "brand": "Cosmogony"
+    },
+    {
+      "name": "Beaver Moon",
+      "brand": "Scent Hunters"
+    },
+    {
+      "name": "Dom Rosa",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Pervertea",
+      "brand": "Scent Hunters"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Hello Darkness",
+      "brand": "Scent Hunters"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Mémoire d’une Odeur",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Rose & Cuir",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "La Douceur de Siam",
+      "brand": "Parfums Dusita"
+    },
+    {
+      "name": "Angéliques Sous La Pluie",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Fire Horse",
+      "brand": "Scent Hunters"
+    },
+    {
+      "name": "Iris Poudre",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Violet Shot",
+      "brand": "Olfactive Studio"
+    },
+    {
+      "name": "Feminité du Bois",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Promise",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Aromatics Elixir",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Black Swan (Черный лебедь)",
+      "brand": "Brocard"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Kittenesque",
+      "brand": "Flirt"
+    },
+    {
+      "name": "Aperitivo Milanese Porta Nuova",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Very Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Golden Leaf",
+      "brand": "Tree Of Life"
+    },
+    {
+      "name": "Nettuno",
+      "brand": "Mendittorosa"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Bois Nomades",
+      "brand": "Chopard"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 1,
+    "moderate": 7,
+    "longLasting": 6,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 9,
+    "moreFemale": 8,
+    "unisex": 7,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 7,
+    "overpriced": 2,
+    "fair": 9,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 93.3333,
+    "summer": 46.6667,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 10,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

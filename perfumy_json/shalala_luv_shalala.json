@@ -1,0 +1,140 @@
+{
+  "perfumeName": "LUV Shalala",
+  "brand": "Shalala",
+  "description": "LUV by Shalala is a Woody Floral Musk fragrance for women and men. LUV was launched in 2020. Top notes are Grapefruit and Bergamot; middle notes are Sea Salt, Ylang Ylang and Damask Rose; base notes are Virginia Cedar, Vetiver, Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87944.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Sea Salt",
+      "Ylang Ylang",
+      "Damask Rose"
+    ],
+    "baseNotes": [
+      "Virginia Cedar",
+      "Vetiver",
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Statik Olfactive Home for the Holidays"
+    },
+    {
+      "name": "Boadicea the Victorious Blue Sapphire Supercharged"
+    },
+    {
+      "name": "Bvlgari Omnia Amethyste"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Van Py Rhum"
+    },
+    {
+      "name": "Narciso Rodriguez Musc Noir Rose For Her"
+    },
+    {
+      "name": "Régime des Fleurs Crushed Fruits"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Prada Luna Rossa Ocean"
+    },
+    {
+      "name": "Penhaligon's The Cut"
+    },
+    {
+      "name": "Risala Pista Kunafa"
+    },
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Rose",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Delicate Petals",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "Chloe Roses de Chloe",
+      "brand": "Chloe"
+    },
+    {
+      "name": "Stella Eau de Toilette",
+      "brand": "Stella McCartney"
+    },
+    {
+      "name": "Rose Violet",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "Amazing Grace Ballet Rose",
+      "brand": "Philosophy"
+    },
+    {
+      "name": "Rose Water Ivy",
+      "brand": "Bath Body Works"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 100.0,
+    "summer": 33.3333,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

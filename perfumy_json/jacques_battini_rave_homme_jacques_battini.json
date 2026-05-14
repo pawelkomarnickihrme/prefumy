@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Rave Homme Jacques Battini",
+  "brand": "Jacques Battini",
+  "description": "Rave Homme by Jacques Battini is a fragrance for men. Rave Homme was launched in 2019. Top note is Grapefruit; middle notes are Sea Notes, Patchouli Leaf, Rose and Violet; base notes are Cedar, Sandalwood, Oakmoss, Amber, Leather, Musk and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.54733.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Sea Notes",
+      "Patchouli Leaf",
+      "Rose",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Sandalwood",
+      "Oakmoss",
+      "Amber",
+      "Leather",
+      "Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Amouage Overture Man"
+    },
+    {
+      "name": "d'Annam Chinese Calligraphy"
+    },
+    {
+      "name": "Aaron Terence Hughes Requiem"
+    },
+    {
+      "name": "Al-Jazeera Perfumes 777"
+    },
+    {
+      "name": "Khadlaj Perfumes Azure Velvet"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Kerosene Winter of '99"
+    },
+    {
+      "name": "Tiziana Terenzi Delox"
+    },
+    {
+      "name": "Grande Lounge Leather"
+    },
+    {
+      "name": "d'Annam Spring Festival"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Beyond"
+    },
+    {
+      "name": "So...? Sweet Pea"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Grey Vetiver",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

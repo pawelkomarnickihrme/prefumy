@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Imperio Officine del Profumo",
+  "brand": "Officine del Profumo",
+  "description": "Imperio by Officine del Profumo is a Woody Spicy fragrance for women and men. Imperio was launched in 2017. Top notes are Lemon, Rosemary and Bergamot; middle notes are Lavender, Geranium, Ambroxan and Black Pepper; base notes are Patchouli, Cedar and Sichuan Pepper.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46231.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Rosemary",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Geranium",
+      "Ambroxan",
+      "Black Pepper"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Cedar",
+      "Sichuan Pepper"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "Officine del ProfumoMojito"
+    },
+    {
+      "name": "Officine del ProfumoTuberosa Imperiale"
+    },
+    {
+      "name": "Officine del ProfumoMandorla di Sicilia"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

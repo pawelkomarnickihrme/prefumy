@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Teppr Oscar London",
+  "brand": "Oscar London",
+  "description": "Teppr by Oscar London is a Oriental fragrance for women and men. Teppr was launched in 2017. Top notes are Cardamom, Cinnamon and Saffron; middle notes are Rose, Vanilla, Caramel and Caraway; base notes are Agarwood (Oud), Cedar, Papyrus, Sandalwood and Guaiac Wood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75249.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Cinnamon",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Vanilla",
+      "Caramel",
+      "Caraway"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Cedar",
+      "Papyrus",
+      "Sandalwood",
+      "Guaiac Wood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Essential Parfums Nice Bergamote Extrait"
+    },
+    {
+      "name": "Calvin Klein Obsession"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "d'Annam Mooncake"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Amethyst"
+    },
+    {
+      "name": "Navitus Parfums Mahni Cassonade"
+    },
+    {
+      "name": "Zoologist Perfumes Cow"
+    },
+    {
+      "name": "PARIS CORNER Molten Caramel"
+    },
+    {
+      "name": "Profumum Roma Tuberosa"
+    },
+    {
+      "name": "Byredo Blanche"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Montblanc Explorer Platinum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

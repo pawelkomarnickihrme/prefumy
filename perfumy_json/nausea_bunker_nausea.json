@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Bunker Nausea",
+  "brand": "Nausea",
+  "description": "Bunker by Nausea is a Woody fragrance for women and men. Bunker was launched in 2022. Top notes are Mineral notes, Anise, Earthy Notes and Juniper; middle notes are Incense, Metallic notes and Beeswax; base notes are Honey, Ash, Tobacco and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97906.jpg",
+  "rating": 3.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Mineral notes",
+      "Anise",
+      "Earthy Notes",
+      "Juniper"
+    ],
+    "heartNotes": [
+      "Incense",
+      "Metallic notes",
+      "Beeswax"
+    ],
+    "baseNotes": [
+      "Honey",
+      "Ash",
+      "Tobacco",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    },
+    {
+      "name": "Elie Saab Girl of Now Forever"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Imaginary Authors A City On Fire"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Parfum d'Empire Cuir Ottoman"
+    },
+    {
+      "name": "By Kilian Love Don't Be Shy"
+    },
+    {
+      "name": "Comme des Garcons Comme des Garcons 2 Man"
+    },
+    {
+      "name": "The 7 Virtues Santal Vanille"
+    },
+    {
+      "name": "Melanie Martinez Cry Baby Perfume Milk"
+    },
+    {
+      "name": "Calaj Delizia Oscura Gold"
+    },
+    {
+      "name": "Bath & Body Works Milk Bar Birthday Cake"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 25.0,
+    "summer": 25.0,
+    "fall": 25.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 25.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

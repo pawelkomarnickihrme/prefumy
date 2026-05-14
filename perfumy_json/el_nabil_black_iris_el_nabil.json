@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Black Iris El Nabil",
+  "brand": "El Nabil",
+  "description": "Black Iris by El Nabil is a Floral Woody Musk fragrance for women and men. Top notes are Orange Blossom, Galbanum, Mastic or Lentisque and Mandarin Orange; middle notes are Iris, Vetiver and Cedar; base notes are Benzoin and Incense.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64883.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Galbanum",
+      "Mastic or Lentisque",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Vetiver",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Benzoin",
+      "Incense"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Martin Margiela By the Fireplace"
+    },
+    {
+      "name": "Kayali Fragrances Eden Sparkling Lychee | 39 Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Dukhan"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Paradise Garden"
+    },
+    {
+      "name": "Azzaro Azzaro pour Homme"
+    },
+    {
+      "name": "Maison Martin Margiela Sailing Day"
+    },
+    {
+      "name": "Maison Martin Margiela Never-ending Summer"
+    },
+    {
+      "name": "Dr. Squatch Fireside Bourbon Cologne"
+    },
+    {
+      "name": "Azzaro Azzaro Sport Eau de Toilette"
+    },
+    {
+      "name": "Phlur Golden Rule"
+    },
+    {
+      "name": "Ralph Lauren Polo Red Extreme"
+    },
+    {
+      "name": "Trussardi Light Him"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Belle De Paris",
+      "brand": "Fragonard"
+    },
+    {
+      "name": "Infusion d Iris",
+      "brand": "Prada"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

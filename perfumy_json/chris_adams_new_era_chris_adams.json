@@ -1,0 +1,159 @@
+{
+  "perfumeName": "New Era Chris Adams",
+  "brand": "Chris Adams",
+  "description": "New Era by Chris Adams is a Oriental fragrance for women. Top notes are Rose and Raspberry; middle notes are Jasmine, Peony and Black Currant; base notes are Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33087.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Raspberry"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Peony",
+      "Black Currant"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mugler Alien Man Fusion"
+    },
+    {
+      "name": "Oakcha Love in Rome"
+    },
+    {
+      "name": "Sofia Vergara Sofia"
+    },
+    {
+      "name": "Guerlain Patchouli Paris"
+    },
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Lorenzo Villoresi Uomo"
+    },
+    {
+      "name": "Lattafa Perfumes Najdia"
+    },
+    {
+      "name": "Xerjoff Torino22"
+    },
+    {
+      "name": "Celine La Peau Nue"
+    },
+    {
+      "name": "Fragrance World Mocha Wood"
+    },
+    {
+      "name": "Navitus Parfums Bake Me Happy"
+    },
+    {
+      "name": "French Avenue Atlantis Extrait"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ace",
+      "brand": "Chris Adams"
+    },
+    {
+      "name": "Active Man",
+      "brand": "Chris Adams"
+    },
+    {
+      "name": "Active Woman",
+      "brand": "Chris Adams"
+    },
+    {
+      "name": "Belle Noir",
+      "brand": "Chris Adams"
+    },
+    {
+      "name": "Belle Violette",
+      "brand": "Chris Adams"
+    },
+    {
+      "name": "Black Label",
+      "brand": "Chris Adams"
+    },
+    {
+      "name": "Black Shadow",
+      "brand": "Chris Adams"
+    },
+    {
+      "name": "CA Accord",
+      "brand": "Chris Adams"
+    },
+    {
+      "name": "Dreamz Man",
+      "brand": "Chris Adams"
+    },
+    {
+      "name": "Dolby Man",
+      "brand": "Chris Adams"
+    },
+    {
+      "name": "Dolby Woman",
+      "brand": "Chris Adams"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Tresor Midnight Rose",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 3,
+    "enormous": 3,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

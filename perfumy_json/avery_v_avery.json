@@ -1,0 +1,165 @@
+{
+  "perfumeName": "V Avery",
+  "brand": "Avery",
+  "description": "V by Avery is a Oriental Floral fragrance for women and men. V was launched in 2017. The nose behind this fragrance is Celso Fadelli. Top notes are Black Currant, Peach and Grapefruit; middle notes are Coriander, Heliotrope and Jasmine; base notes are Cedar, Patchouli and Siam Benzoin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48875.jpg",
+  "rating": 3.36,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [
+      "Black Currant",
+      "Peach",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Coriander",
+      "Heliotrope",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli",
+      "Siam Benzoin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hugo Boss Boss The Scent"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Risala Elite Aroosat Al Arab"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "BDK Parfums Tubereuse Imperiale"
+    },
+    {
+      "name": "Philosophy Snow Angel"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    },
+    {
+      "name": "Van Cleef & Arpels Orchidée Vanille"
+    },
+    {
+      "name": "Aquolina Pink Sugar Red Velvet"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Acqua di Parma Blu Mediterraneo - Mandorlo di Sicilia",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Rima XI",
+      "brand": "Carner Barcelona"
+    },
+    {
+      "name": "Bouquet Ideale",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Palo Santo",
+      "brand": "Carner Barcelona"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "J'ai Osé",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Dama Bianca",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Mon Nom est Rouge",
+      "brand": "Majda Bekkali"
+    },
+    {
+      "name": "Isabey La Route d'Emeraude",
+      "brand": "Isabey"
+    },
+    {
+      "name": "Sunset Hour",
+      "brand": "Goldfield & Banks Australia"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Glitter",
+      "brand": "Comme des Garcons"
+    },
+    {
+      "name": "Allure Sensuelle",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 25.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

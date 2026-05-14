@@ -1,0 +1,289 @@
+{
+  "perfumeName": "Legend Emper",
+  "brand": "Emper",
+  "description": "Legend by Emper is a Woody Spicy fragrance for men. Top notes are Orange Blossom, Lemon, Grapefruit and Rosemary; middle notes are Lavender, Guaiac Wood, Nutmeg, Coriander and Teak Wood; base notes are Tonka Bean, Musk and Oakmoss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22159.jpg",
+  "rating": 3.8,
+  "ratingCount": 135,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Lemon",
+      "Grapefruit",
+      "Rosemary"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Guaiac Wood",
+      "Nutmeg",
+      "Coriander",
+      "Teak Wood"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Musk",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfums de Marly Habdan"
+    },
+    {
+      "name": "Prada Prada Candy Kiss"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Donna"
+    },
+    {
+      "name": "Max Volmer Jezebel"
+    },
+    {
+      "name": "Jo Malone London Pomegranate Noir"
+    },
+    {
+      "name": "Rabanne Invictus Victory Elixir"
+    },
+    {
+      "name": "Parfums de Marly Nisean"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Profumum Roma Acqua e Zucchero"
+    },
+    {
+      "name": "Louis Vuitton Fantasmagory"
+    },
+    {
+      "name": "Versace The Dreamer"
+    },
+    {
+      "name": "Zara (Leather Fever)"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "A*Men",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Joop! Homme",
+      "brand": "Joop!"
+    },
+    {
+      "name": "La Nuit de l'Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Allure Homme Sport",
+      "brand": "Chanel"
+    },
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Asad",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Nautica Voyage",
+      "brand": "Nautica"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Gentleman Eau de Parfum Reserve Privée",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Cedrat Boise",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Silver Scent Intense",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Silver Scent",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Lomani Code",
+      "brand": "Lomani"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Sculpture Homme",
+      "brand": "Nikos"
+    },
+    {
+      "name": "Reflection Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Leader",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Metropolis",
+      "brand": "Parfums Genty"
+    },
+    {
+      "name": "Eternity For Men",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Sniper",
+      "brand": "Parfums Genty"
+    },
+    {
+      "name": "Ambassador",
+      "brand": "Parfums Genty"
+    },
+    {
+      "name": "Relation Pour Homme",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Polo Red Intense",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Tres Nuit",
+      "brand": "Armaf"
+    },
+    {
+      "name": "In The Mood For Love Man",
+      "brand": "Gianfranco Ferre"
+    },
+    {
+      "name": "King",
+      "brand": "Paris Line Parfums"
+    },
+    {
+      "name": "Acqua di Gio Absolu",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Ambassador in Aqua Blue",
+      "brand": "Parfums Genty"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 7,
+    "weak": 9,
+    "moderate": 26,
+    "longLasting": 33,
+    "eternal": 38,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 7,
+    "moreFemale": 0,
+    "unisex": 6,
+    "moreMale": 18,
+    "male": 47,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 3,
+    "fair": 9,
+    "goodQuality": 22,
+    "excellentQuality": 32,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 75.9259,
+    "summer": 38.8889,
+    "fall": 92.5926,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 81.4815,
+    "night": 77.7778,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 7,
+    "moderate": 22,
+    "strong": 51,
+    "enormous": 31,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "Mid.",
+    "Nose Note #430 Great old school aromatic type of scent, but made more modern. Sweet lavender like Le Male, but otherwise it's much more floral and to my nose it has something feminine about it. I haven't tried Bogart Silver Scent, but this is absolutely great. It gives a fresh feeling, but ultimately it's not a fresh scent. It's a beast for all weather except critical heat. 8/10, or maybe even higher. Really good and strong",
+    "This is a version of Jacques Bogart Silver Scent that's longer lasting and better projecting, but I did notice a moderate anise/herbal note. It overall smells more natural to my nose compared to jb, especially comparing side by side, but people won't pick that up in the air. I definitely prefer this more to the jb original",
+    "My advice is, pay attention to the reviews and not the \"ratings\" which as of this writing is only 3.61, Legend, is a great perfume, fresh citrus, lasts long, I love the orange blossom, in dry down some of the woodier notes come out. nice one to have in collection, I got mine for 19 bucks, and have it as part of my go to work rotation.",
+    "You can't hate this fragrance, and believe me when I say that. It's light and sweet, last long, but it's projection is somehow a bit weak, meaning people can't smell it unless they are really close to you. In addition, you can wear it comfortably at any time without an issue.",
+    "روایح رزماری و جوزهندی تو این ادکلن مشخص هستن و حسی نزدیک به سیلور سنت ژاک بوگارت رو میخواد بده....البته آنچنان موفق نبوده ولی کار بدی هم نشده در نهایت...برای هدیه ای ارزون قیمت میتونه گزینه مناسبی باشه ، چون عام پسنده، همینطور برای استفاده روزمره و در محل کار انتخاب بدی نیست، چرا که حجم رایحه و پخش بوی خیلی بالایی نداره و امکان این که افراد دور و اطراف رو اذیت کنه کمه",
+    "Blind buy, but I got the Intense version which I believe similar to this one. I’m surprised because I have Tres Nuit, and they’re pretty similar on the mid note and base note. Projection and sillage are just crazy. It stays on my skin in hot weather of tropical country for more than 8hrs. Great purchase for under $30 fragrance",
+    "Good one but not very special,,,i use it rarely",
+    "This fragance is identical to Tres Nuit, which is a much sweeter clone of Creed's Green Irish Tweed. On it's own, it is a beautiful smell. Lavender, Violet, Almond, etc. But compared to Tres Nuit, longevity is an issue. For the price, I would still say it's worth the buy. Blind buy friendly.",
+    "Blind buy and i wanna say this just wow... Amazing perfume with low price . . The longevity is Great for cheap perfumes.. And i can smell grapes notes in this perfumes . .",
+    "My husband bought legend's deodorant roll on and I loved how it smelled on him so I insisted on buying the perfume There is a lot of similarities between legend and silver scent intense but I prefer legend Legend opens clean and fresh with citrus notes and lavender,but soon citrus notes fade and tonka bean and woodsy notes become more dominant with a touch of fresh spices,I love tonka in dry down,it's dark,warm,sweet and sexy Tonka bean,lavender,orange blossom and woody notes combo with a hint of spices and citruses is amazingly gorgeous...not something special but it is easy to like and versatile,you can wear it all around the year but it is more lovely in cold days,great longevity and sillage,Legend is much more than what I expect from a cheapy like this",
+    "Legend has a beautiful opening of lavender and citrus. Dries down to a creamy citrus, pepper and wood. Then tonka bean with Lavender. Very, very strong at first (3 sprays should be enough). It has great longevity, it lasts up to 8-10 hours on me. I wish some of my more expensive fragrances had the longevity Legend has.",
+    "Worth it to buy.",
+    "یه کپی ضعیف از سیلور سنت از جفت شون خوشم نمیاد بدبختانه",
+    "Legend has a beautiful opening of lavender and citrus. Dries down to a creamy citrus, pepper and wood. Then tonka bean with Lavender. Very, very strong at first (3 sprays should be enough). It has great longevity, it lasts up to 8-10 hours on me. I wish some of my more expensive fragrances had the longevity Legend has.",
+    "Worth it to buy.",
+    "My husband bought legend's deodorant roll on and I loved how it smelled on him so I insisted on buying the perfume There is a lot of similarities between legend and silver scent intense but I prefer legend Legend opens clean and fresh with citrus notes and lavender,but soon citrus notes fade and tonka bean and woodsy notes become more dominant with a touch of fresh spices,I love tonka in dry down,it's dark,warm,sweet and sexy Tonka bean,lavender,orange blossom and woody notes combo with a hint of spices and citruses is amazingly gorgeous...not something special but it is easy to like and versatile,you can wear it all around the year but it is more lovely in cold days,great longevity and sillage,Legend is much more than what I expect from a cheapy like this",
+    "My advice is, pay attention to the reviews and not the \"ratings\" which as of this writing is only 3.61, Legend, is a great perfume, fresh citrus, lasts long, I love the orange blossom, in dry down some of the woodier notes come out. nice one to have in collection, I got mine for 19 bucks, and have it as part of my go to work rotation.",
+    "This is a version of Jacques Bogart Silver Scent that's longer lasting and better projecting, but I did notice a moderate anise/herbal note. It overall smells more natural to my nose compared to jb, especially comparing side by side, but people won't pick that up in the air. I definitely prefer this more to the jb original",
+    "Mid."
+  ]
+}

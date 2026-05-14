@@ -1,0 +1,126 @@
+{
+  "perfumeName": "Amber Sultan Manali Perfumes",
+  "brand": "Manali Perfumes",
+  "description": "Amber Sultan by Manali Perfumes is a Oriental Vanilla fragrance for women and men. Amber Sultan was launched in 2023. Top notes are Bergamot and Green Notes; middle notes are Rose, Patchouli, Sandalwood and Lily of the Valley; base notes are Powdery Notes, Amber, Vanilla Absolute and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87387.jpg",
+  "rating": 3.2,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Patchouli",
+      "Sandalwood",
+      "Lily of the Valley"
+    ],
+    "baseNotes": [
+      "Powdery Notes",
+      "Amber",
+      "Vanilla Absolute",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Vulcan Feu"
+    },
+    {
+      "name": "Afnan Mystique Bouquet"
+    },
+    {
+      "name": "Le Labo Tonka 25"
+    },
+    {
+      "name": "Prada Infusion de Santal Chai"
+    },
+    {
+      "name": "Issey Miyake Le Sel d’Issey"
+    },
+    {
+      "name": "Khadlaj Perfumes Nafais Sharq"
+    },
+    {
+      "name": "Afnan Rare Carbon"
+    },
+    {
+      "name": "Marc Jacobs Daisy"
+    },
+    {
+      "name": "Armaf Club de Nuit White Imperiale"
+    },
+    {
+      "name": "Versace Rêve De Myrrhe"
+    },
+    {
+      "name": "Penhaligon's The Cut"
+    },
+    {
+      "name": "Matiere Premiere Crystal Saffron"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "L'Eau par Kenzo",
+      "brand": "Kenzo"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Ambre Musc Santal",
+      "brand": "La Sultane de Saba"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 25.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 25.0,
+    "night": 50.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

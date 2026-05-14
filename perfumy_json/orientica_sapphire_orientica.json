@@ -1,0 +1,221 @@
+{
+  "perfumeName": "Sapphire Orientica",
+  "brand": "Orientica",
+  "description": "Sapphire by Orientica is a Oriental Floral fragrance for women and men. Sapphire was launched in 2018. Top notes are Heliotrope, Cumin and Bergamot; middle notes are Bitter Almond, Lavender and Jasmine; base notes are Vanilla, Sandalwood and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55921.jpg",
+  "rating": 3.68,
+  "ratingCount": 22,
+  "notes": {
+    "topNotes": [
+      "Heliotrope",
+      "Cumin",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Bitter Almond",
+      "Lavender",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Louis Vuitton Matière Noire"
+    },
+    {
+      "name": "Zara Ancestral Papyrus"
+    },
+    {
+      "name": "Etat Libre d'Orange Tilda Swinton Like This"
+    },
+    {
+      "name": "Arabiyat Prestige Mahd Al Dhahab"
+    },
+    {
+      "name": "Kenzo Flower by Kenzo"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Initio Parfums Prives Blessed Baraka"
+    },
+    {
+      "name": "Juliette Has A Gun Musc Invisible"
+    },
+    {
+      "name": "Mancera Cedrat Boise"
+    },
+    {
+      "name": "Ralph Lauren Polo Blue"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Blue Jeans",
+      "brand": "Versace"
+    },
+    {
+      "name": "Sculpture Homme",
+      "brand": "Nikos"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "9pm",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Leaher Oudh",
+      "brand": "Orientica"
+    },
+    {
+      "name": "Najdia",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Black Oudh",
+      "brand": "Orientica"
+    },
+    {
+      "name": "Sheikh Al Shuyukh Luxe Edition",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Stash SJP",
+      "brand": "Sarah Jessica Parker"
+    },
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Her Confession",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Premiere Luxe",
+      "brand": "Avon"
+    },
+    {
+      "name": "Adam Levine for Women",
+      "brand": "Adam Levine"
+    },
+    {
+      "name": "London for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Joop! Le Bain",
+      "brand": "Joop!"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Pegasus",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Jasmin Noir",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Portfolio Royale Stallion",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Craze",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Evoke Silver Edition",
+      "brand": "Ajmal"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 8,
+    "longLasting": 10,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 8,
+    "moreMale": 1,
+    "male": 5,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 2,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 10,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 68.75,
+    "spring": 87.5,
+    "summer": 31.25,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 93.75,
+    "night": 68.75,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 9,
+    "strong": 8,
+    "enormous": 5,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

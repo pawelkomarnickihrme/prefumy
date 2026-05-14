@@ -1,0 +1,116 @@
+{
+  "perfumeName": "18 The Fragrance Kitchen",
+  "brand": "The Fragrance Kitchen",
+  "description": "18 by The Fragrance Kitchen is a Aromatic fragrance for women and men. Top notes are Bergamot, Lemon and Wormwood; middle notes are Basil, Pineapple and Rose; base notes are Amber, Leather and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16778.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Wormwood"
+    ],
+    "heartNotes": [
+      "Basil",
+      "Pineapple",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Leather",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": ".Oddity Resonant"
+    },
+    {
+      "name": "Overose Angel Baby"
+    },
+    {
+      "name": "Lattafa Perfumes Ramz Lattafa (Gold)"
+    },
+    {
+      "name": "Ormonde Jayne Bukhara"
+    },
+    {
+      "name": "Bortnikoff Moss Cologne"
+    },
+    {
+      "name": "Nishane Mana"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Bourbon"
+    },
+    {
+      "name": "Loewe A Mi Aire"
+    },
+    {
+      "name": "Akro Ink"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Bond No 9 Greenwich Village"
+    },
+    {
+      "name": "Jo Malone London Ginger Biscuit Cologne (2023)"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Layton",
+      "brand": "Parfums de Marly"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

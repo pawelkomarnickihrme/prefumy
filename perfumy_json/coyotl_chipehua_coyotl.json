@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Chipehua Coyotl",
+  "brand": "Coyotl",
+  "description": "Chipehua by Coyotl is a Citrus Aromatic fragrance for women and men. This is a new fragrance. Chipehua was launched in 2024. The nose behind this fragrance is Aneberg Prz Lui. Top notes are Orange, Mandarin Orange, Lemongrass and Tuberose; middle notes are Lemon Blossom, Yuzu, Orange Blossom, Orange Soda and Marine notes; base notes are Tonka Bean and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92286.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Mandarin Orange",
+      "Lemongrass",
+      "Tuberose"
+    ],
+    "heartNotes": [
+      "Lemon Blossom",
+      "Yuzu",
+      "Orange Blossom",
+      "Orange Soda",
+      "Marine notes"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chambre52 Contre Ta Peau"
+    },
+    {
+      "name": "Le Monde Gourmand Fraise Fouettée"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "Baruti Chai"
+    },
+    {
+      "name": "Byredo Tobacco Mandarin"
+    },
+    {
+      "name": "Nasomatto Sadonaso"
+    },
+    {
+      "name": "Lattafa Perfumes Tharwah Silver"
+    },
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Comme des Garcons Comme des Garcons Series 3 Incense: Zagorsk"
+    },
+    {
+      "name": "BDK Parfums Impadia"
+    },
+    {
+      "name": "Reminiscence Le Patchouli"
+    },
+    {
+      "name": "Layer+ Musky"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 75.0,
+    "fall": 75.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

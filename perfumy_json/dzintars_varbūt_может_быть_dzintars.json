@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Varbūt (Может быть) Dzintars",
+  "brand": "Dzintars",
+  "description": "Varbūt (Может быть) by Dzintars is a Floral fragrance for women. Varbūt (Может быть) was launched in 1964. Top notes are Lily of the Valley, Bergamot and Jasmine; middle notes are Floral Notes, Orris Root, Tobacco and Lilac; base notes are Powdery Notes, Labdanum and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90163.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Lily of the Valley",
+      "Bergamot",
+      "Jasmine"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Orris Root",
+      "Tobacco",
+      "Lilac"
+    ],
+    "baseNotes": [
+      "Powdery Notes",
+      "Labdanum",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Memo Paris Italian Leather"
+    },
+    {
+      "name": "Montblanc Legend Spirit"
+    },
+    {
+      "name": "Régime des Fleurs Willows"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Fragrance Du Bois Sirène"
+    },
+    {
+      "name": "Unique'e Luxury Kutay"
+    },
+    {
+      "name": "Nishane Mana"
+    },
+    {
+      "name": "Ariana Grande Cloud"
+    },
+    {
+      "name": "Rochas Moustache Eau de Parfum"
+    },
+    {
+      "name": "Malin+Goetz Dark Rum"
+    },
+    {
+      "name": "Maksim Perfume Bestia Sacra"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Honor & Glory"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

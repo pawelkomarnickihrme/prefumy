@@ -1,0 +1,215 @@
+{
+  "perfumeName": "Shaghuf Hamidi",
+  "brand": "Hamidi",
+  "description": "Shaghuf by Hamidi is a fragrance for women and men. Shaghuf was launched in 2023. Top notes are Marine notes and Salt; middle notes are Turkish Rose and Praline; base notes are Amber Xtreme, Vanilla and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88229.jpg",
+  "rating": 4.29,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Marine notes",
+      "Salt"
+    ],
+    "heartNotes": [
+      "Turkish Rose",
+      "Praline"
+    ],
+    "baseNotes": [
+      "Amber Xtreme",
+      "Vanilla",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Golden Decade"
+    },
+    {
+      "name": "Rihanna Rebelle"
+    },
+    {
+      "name": "Victoria's Secret Bare Sueded Vanilla"
+    },
+    {
+      "name": "Narcotica Maniac"
+    },
+    {
+      "name": "Fugazzi Vanilla Haze"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Maison Crivelli Patchouli Magnetik"
+    },
+    {
+      "name": "Henry Jacques Roi Sans Equipage"
+    },
+    {
+      "name": "BDK Parfums 312 Saint-Honoré"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Gisada Titanium"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Coach the Fragrance",
+      "brand": "Coach"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Lalique",
+      "brand": "Lalique"
+    },
+    {
+      "name": "212 VIP Rosé",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Innocent",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Red Door Aura",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Nina Rouge",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "L'Amour",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Body Tender",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Miss Dior Le Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Satine",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Roses Greedy",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Tentation",
+      "brand": "Eisenberg"
+    },
+    {
+      "name": "Un Jardin en Méditerranée",
+      "brand": "Hermès"
+    },
+    {
+      "name": "212 VIP",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "African Leather",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Poison Girl",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "An Island",
+      "brand": "Risala"
+    },
+    {
+      "name": "Intense Cafe",
+      "brand": "Montale"
+    },
+    {
+      "name": "Magic",
+      "brand": "Al Jazeera Perfumes"
+    },
+    {
+      "name": "Goodness Oud Blanc",
+      "brand": "Riiffs Perfumes"
+    },
+    {
+      "name": "Ajwad",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Sakeena",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

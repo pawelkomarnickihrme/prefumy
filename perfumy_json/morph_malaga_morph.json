@@ -1,0 +1,228 @@
+{
+  "perfumeName": "Malaga Morph",
+  "brand": "Morph",
+  "description": "Malaga by Morph is a Floral fragrance for women. Top notes are Freesia, Violet Leaf, Cyclamen, Lemon and Sweet Orange; middle notes are White Lily, Heliotrope, Musk and Jasmine; base notes are Vanilla, White Musk, Sandalwood and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28143.jpg",
+  "rating": 3.84,
+  "ratingCount": 45,
+  "notes": {
+    "topNotes": [
+      "Freesia",
+      "Violet Leaf",
+      "Cyclamen",
+      "Lemon",
+      "Sweet Orange"
+    ],
+    "heartNotes": [
+      "White Lily",
+      "Heliotrope",
+      "Musk",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "White Musk",
+      "Sandalwood",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Bath & Body Works Midnight Addiction"
+    },
+    {
+      "name": "Matiere Premiere Santal Austral"
+    },
+    {
+      "name": "Ajmal Jewel Of Kimberly"
+    },
+    {
+      "name": "BDK Parfums 312 Saint-Honoré"
+    },
+    {
+      "name": "Grimoire Parfums Nephilim"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Qaed Al Fursan"
+    },
+    {
+      "name": "Thomas Kosmala Nº4 Neon"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '87"
+    },
+    {
+      "name": "Une Nuit Nomade Fleur des Fleurs"
+    },
+    {
+      "name": "Initio Parfums Prives Can't Get Enough"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Teint de Neige",
+      "brand": "Lorenzo Villoresi"
+    },
+    {
+      "name": "Bottega Veneta",
+      "brand": "Bottega Veneta"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Back to Black",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Dom Rosa",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Honour Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "1889 Moulin Rouge",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "APOM Pour Femme",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Dia Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "24 Faubourg",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Lalibela",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dries Van Noten par Frederic Malle",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Dama",
+      "brand": "Tonatto Profumi"
+    },
+    {
+      "name": "Habanita L Esprit",
+      "brand": "Molinard"
+    },
+    {
+      "name": "Lalibela",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Nea",
+      "brand": "Jul et Mad Paris"
+    },
+    {
+      "name": "In Black",
+      "brand": "Jesus Del Pozo"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 6,
+    "longLasting": 7,
+    "eternal": 7,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 5,
+    "unisex": 4,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 2,
+    "fair": 5,
+    "goodQuality": 5,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 38.8889,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 88.8889,
+    "night": 44.4444,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 11,
+    "strong": 9,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "What a charm. A powerful floral from which emerges an orange, however a citrus, not candied from afar. I feel elegant flowers, deep but open, I don't know how to say. The violet mixes nicely with the white flowers (I'm sorry but I can't tell the difference between freesia and lily or heliotrope); I smell jasmine in the opening and the flowers intensify, open up, after just 20 minutes. Very long drying that projects exaggeratedly for eight hours softening with vanilla and musk. The latter does not soil but gives depth to the scent. Feminine good, I wore it myself and, I'll tell you, it doesn't look bad on me at all. Charming,deep,elegant.",
+    "very violet fragrance, I am not a fan of violets (powdery-pomade, but here it is just such), therefore, I hear everywhere where there is even a little bit of them, mostly only them. I expected freshness and lightness from the fragrance, but I got a powdery violet fragrance reminiscent of Violet Molinar. There is a bitterness of violet leaf, sweetness of vanilla. It is an interesting fragrance, there is something vintage even in it, a hint of non-modernity, decadence. Fans of violets advise to look closely. ap The fragrance is thick, dense, multi-floral, the more you try and wear, the more you open, very not simple floral fragrance, in the spirit of classics, the brand is definitely worthwhile, it's a pity that so few reviews on it.",
+    "Thank you for the testing opportunity, dear aquaria ;-) This engaging fragrance suggests Andalusia and the folklore typical of it's places. Unisex scent, made with natural elements in a citrus and floral mix. Top notes: sweet orange, lemon, freesia, violet leaves, cyclamen. Heart notes: jasmine, lily of the valley, white lily Base notes: vanilla, white musk, sandalwood, patchouli I hardly recognize any of the above notes. For me, Malaga starts exactly like First Love by Van Cleef &Arpels. It is mainly a very creamy, soft, warm, powdery, slightly sweet fragrance with hints of citrus. As with First Love, it reminds me of cake batter with quark. My boyfriend thinks it smells like buttermilk with lemon. Of the notes, the ones I recognize the most are citrus, not fresh or tangy, vanilla, musk and sandalwood. The creaminess in the fragrance could come from the freesia. I could not recognize a great transformation. Overall, Malaga smells: very creamy, soft, warm, powdery, slightly sweet, slightly lemony. 100 ml Eau de Parfum is available from approx. 96.00 € On my skin, the fragrance is rather fleeting. I find Malaga to be a pleasant everyday fragrance. Again, I can't fully appreciate the price. I don't find the fragrance that special, there's nothing that keeps me smelling my arm and nothing that captivates me. It's just a pleasant cream fragrance, of which I already know some that are cheaper. If you love very creamy and soft fragrances, you should try Malaga. My personal notes: Fragrance:3 Durability/strength:3- Price:6 Flacon:3",
+    "The full notes are: C: sweet orange, lemon, freesia, violet leaf and cyclamen H: jasmine, lily of the valley, white lily B: Vanilla, white musk, sandalwood and patchouli My absolute powder dream fragrance! Starts on me with a stunningly successful balance of creamy freesia, round, soft, bright orange and a few citrusy sprinkles. And right from the start, I notice the very powdery, sweet vanilla, which is held in check by clean, fresh, white musk and slightly tart violet leaf and, together with very velvety, powdery sandalwood, forms the creamy, soft, sweet but not overly sweet background against which the floral notes shine. The entire fragrance is a balancing act between cool notes, such as lily of the valley, luminous white lily and dewy cyclamen, and cuddly sweet notes, such as vanilla, jasmine and the sandalwood-patchouli base. For me, \"Malaga\" is the successful synthesis of contradictions, cool-fresh and warm-sweet, richly creamy and powdery at the same time. This beautifully balanced fragrance impression stays with me from start to finish. The very first spray was pure happiness; a bittersweet symphony of bright, friendly cuddly flowers greeted me, and the longer the fragrance warms on the skin, the denser, lovelier and more embracing it becomes. I smell thick, rich, creamy powder scented with beautifully soft florals. If \"Teint de Neige\" makes me think of winter, then \"Malaga\" stands for summer. Warmer, lovelier, friendlier, softer and a touch fresher. High-quality ingredients masterfully put together with a light hand, long-lasting and a sillage that is easily perceptible all day long for me and people I let get close to me, but doesn't impose itself and doesn't bother anyone. The fragrance reminds me of a perfect world that I never had and it touches me deeply. Close your eyes, forget everyday life and indulge in a fluffy, powdery, fresh creamy floral dream. That's \"Malaga\" for me.",
+    "The fragrance starts very spicy. I smell orange and violet and a few more spices. After a while, the fragrance becomes pleasantly warm, sweet and somewhat powdery. The vanilla is clearly perceptible. I had also suspected patchouli and sandalwood in the fragrance. Either it's not specified here or I must be madly mistaken. The finish is vanilla and musk, just as Phoenix already wrote. The scent trail is moderate and so is the longevity (4 - 6 hours) A really nice fragrance.",
+    "Without knowing the fragrance notes (I don't think the fragrance was in the database here yet), I had written the following review a few weeks ago: ~*~ First impression: cinnamon and something alcoholic (which fades after a few seconds). Rum or cognac? Or is that perhaps deceptive? In any case, the strong, catchy breeze seems familiar to me - from WienerBlut Indisch Leder, which clearly begins alcoholically with cognac. Then an earthy-sweet patchouli vanilla base pushes past, along with floral notes. Jasmine rose is present, the well-known - but successful (otherwise it would probably not appear so often) - accord. Then there is powdery lily. And violet! Cool and somewhat creamy. Definitely pleasant, harmonious. And then something yellow-flowered. That may sound strange, but that's my association with this particular scent. But my memory has not yet memorized exactly what kind of flower it is... Hmm... And then I think I can also detect some musk as soon as the floral notes become a little weaker. Long lasting; medium sillage. Overall impression: initially spicy-cinnamon-alcoholic for a few moments. Then classically floral with sweet vanilla and some patchouli. Increasing powderiness over time, decreasing florality. Finally, only musky vanilla. A pleasant fragrance, but not completely to my taste, so not a candidate for me to buy. ~*~ The spicy/cinnamony alcoholic note that faded at the beginning was perhaps not part of the fragrance at all? Some perfumes, but usually rather cheap ones, start with such an alcoholic smell... Hm... The lack of patchouli really baffles me. Or are there perhaps a few more base notes that are not listed here as fragrance notes? I find the ominous \"yellow-flowering\" funny, which I recognized :D That was probably the freesia. But at least I'm glad that I recognized at least the notes that were really there (and a few more that were either missing from the list or were actually imaginary). :)"
+  ]
+}

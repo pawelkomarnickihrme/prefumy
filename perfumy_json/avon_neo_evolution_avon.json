@@ -1,0 +1,225 @@
+{
+  "perfumeName": "Neo Evolution Avon",
+  "brand": "Avon",
+  "description": "Neo Evolution by Avon is a Aromatic fragrance for men. Neo Evolution was launched in 2013. The nose behind this fragrance is Richard Herpin. Top notes are Tamarind, Black Pepper and Rosemary; middle notes are Violet Leaf, Lotus and Jasmine; base notes are Ambroxan, Milk Mousse and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34824.jpg",
+  "rating": 3.81,
+  "ratingCount": 31,
+  "notes": {
+    "topNotes": [
+      "Tamarind",
+      "Black Pepper",
+      "Rosemary"
+    ],
+    "heartNotes": [
+      "Violet Leaf",
+      "Lotus",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Milk Mousse",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Avatim Açucena"
+    },
+    {
+      "name": "Afnan Supremacy In Heaven"
+    },
+    {
+      "name": "Armaf Club de Nuit Bling"
+    },
+    {
+      "name": "Parfums de Marly Delina Exclusif"
+    },
+    {
+      "name": "Natura Ilía Completa"
+    },
+    {
+      "name": "Avatim Sublime Lume"
+    },
+    {
+      "name": "VÛRV Royce Black"
+    },
+    {
+      "name": "Lattafa Perfumes Art Of Nature II"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Infinite Beauty Little Black Dress"
+    },
+    {
+      "name": "Lattafa Perfumes Artisan Ethnique"
+    },
+    {
+      "name": "Bath & Body Works Strawberry Flirt"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Kaiak",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem",
+      "brand": "Natura"
+    },
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Exclusivo",
+      "brand": "Natura"
+    },
+    {
+      "name": "Lapidus Pour Homme",
+      "brand": "Ted Lapidus"
+    },
+    {
+      "name": "Kaiak Urbe",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Intenso",
+      "brand": "Natura"
+    },
+    {
+      "name": "Musk + > Storm",
+      "brand": "Avon"
+    },
+    {
+      "name": "Homem Essence",
+      "brand": "Natura"
+    },
+    {
+      "name": "Animale Animale for Men",
+      "brand": "Animale"
+    },
+    {
+      "name": "Malbec Noir",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Kaiak Aero",
+      "brand": "Natura"
+    },
+    {
+      "name": "015",
+      "brand": "Avon"
+    },
+    {
+      "name": "Humor 2",
+      "brand": "Natura"
+    },
+    {
+      "name": "Class Act",
+      "brand": "Avon"
+    },
+    {
+      "name": "Blue Seduction",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Malbec",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Kaiak Extremo",
+      "brand": "Natura"
+    },
+    {
+      "name": "Neo Eden",
+      "brand": "Thomas de Monaco"
+    },
+    {
+      "name": "Chrome",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Acqua Essenziale",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "King of Seduction Absolute",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Le Beau",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Individuel",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Kaiak",
+      "brand": "Natura"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 6,
+    "moderate": 8,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 5,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 21.0526,
+    "spring": 89.4737,
+    "summer": 100.0,
+    "fall": 31.5789,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 89.4737,
+    "night": 42.1053,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 11,
+    "moderate": 6,
+    "strong": 3,
+    "enormous": 3,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

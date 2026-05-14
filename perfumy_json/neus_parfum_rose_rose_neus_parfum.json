@@ -1,0 +1,100 @@
+{
+  "perfumeName": "Rose Rose Neus Parfum",
+  "brand": "Neus Parfum",
+  "description": "Rose Rose by Neus Parfum is a fragrance for women and men. Rose Rose was launched in 2023. Top notes are Cloves and Black Currant; middle notes are Bulgarian Rose, Patchouli and Sandalwood; base notes are Turkish Rose, Amber and Benzoin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84989.jpg",
+  "rating": 3.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Cloves",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Bulgarian Rose",
+      "Patchouli",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Turkish Rose",
+      "Amber",
+      "Benzoin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "City Rhythm Red Line 2654"
+    },
+    {
+      "name": "Guerlain L'Instant de Guerlain pour Homme EDT"
+    },
+    {
+      "name": "Guerlain L'Homme Idéal Parfum"
+    },
+    {
+      "name": "Jo Malone London Pomegranate Noir"
+    },
+    {
+      "name": "Gritti Vanilla Tanà"
+    },
+    {
+      "name": "PARIS CORNER Mawj Appletini"
+    },
+    {
+      "name": "Fragrance World Immortal London"
+    },
+    {
+      "name": "Lalique Ombre Noire"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Gucci Gucci Guilty Absolute"
+    },
+    {
+      "name": "Valentino Valentino Uomo Born In Roma Coral Fantasy"
+    },
+    {
+      "name": "J-Scent Yawahada (Soft Skin)"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

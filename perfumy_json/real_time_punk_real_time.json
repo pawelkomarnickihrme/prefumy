@@ -1,0 +1,106 @@
+{
+  "perfumeName": "Punk Real Time",
+  "brand": "Real Time",
+  "description": "Punk by Real Time is a fragrance for women. Top notes are Blueberry, Pink Pepper and Tamarind; middle notes are Black Violet, Rose and Cacao Blossom; base notes are Massoia Wood, Patchouli and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79936.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Blueberry",
+      "Pink Pepper",
+      "Tamarind"
+    ],
+    "heartNotes": [
+      "Black Violet",
+      "Rose",
+      "Cacao Blossom"
+    ],
+    "baseNotes": [
+      "Massoia Wood",
+      "Patchouli",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "The Spirit of Dubai Shumukh"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male"
+    },
+    {
+      "name": "Filippo Sorcinelli Reliqvia"
+    },
+    {
+      "name": "Strangers Parfumerie Sweet Farewell"
+    },
+    {
+      "name": "Valentino Valentino Uomo Born in Roma"
+    },
+    {
+      "name": "Lush We Believe in Glinda"
+    },
+    {
+      "name": "French Avenue Essence de Blanc"
+    },
+    {
+      "name": "Miller Harris La Feuille"
+    },
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Soivohle Green Oakmoss"
+    },
+    {
+      "name": "Jacques Bogart Witness"
+    },
+    {
+      "name": "Jil CROQUET Parfum Dreamcatcher"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Lady Rebel Rock Deluxe",
+      "brand": "Mango"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

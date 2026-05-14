@@ -1,0 +1,223 @@
+{
+  "perfumeName": "D'Noire Louis Cardin",
+  "brand": "Louis Cardin",
+  "description": "D'Noire by Louis Cardin is a Oriental fragrance for men. D'Noire was launched in 2020. Top notes are Plum, Pineapple, Bergamot, Mandarin Orange, Pink Pepper, Apple, Grapefruit, Lime, Mint, Black Pepper, Cardamom and Green Notes; middle notes are Ginger, Cumin, Orchid, Jasmine, Freesia and Lily-of-the-Valley; base notes are Cedar, White Musk, Tonka Bean, Vanilla and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64407.jpg",
+  "rating": 4.31,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Plum",
+      "Pineapple",
+      "Bergamot",
+      "Mandarin Orange",
+      "Pink Pepper",
+      "Apple",
+      "Grapefruit",
+      "Lime",
+      "Mint",
+      "Black Pepper",
+      "Cardamom",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Ginger",
+      "Cumin",
+      "Orchid",
+      "Jasmine",
+      "Freesia",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "White Musk",
+      "Tonka Bean",
+      "Vanilla",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giorgio Armani Acqua di Giò Parfum"
+    },
+    {
+      "name": "Carolina Herrera Burning Rose"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Ella K Parfums Reflet Sur L'Okavango"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "Bortnikoff Vesna Cologne"
+    },
+    {
+      "name": "Abercrombie & Fitch Away Weekend Woman"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 Pink Boa"
+    },
+    {
+      "name": "DedCool Fragrance 01 Taunt"
+    },
+    {
+      "name": "Chloé Chloé Le Parfum"
+    },
+    {
+      "name": "Initio Parfums Prives Oud for Greatness"
+    },
+    {
+      "name": "Miller et Bertaux Menta y Menta"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Eros Flame",
+      "brand": "Versace"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Acqua di Giò Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Insurrection II Wild",
+      "brand": "Reyane Tradition"
+    },
+    {
+      "name": "Aoud Lemon Mint",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Hawas for Him",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Percival",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Halloween Man X",
+      "brand": "Halloween"
+    },
+    {
+      "name": "Azzaro Chrome Extreme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Y Le Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "Asad",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Ambassador Intense",
+      "brand": "Gisada"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "La Nuit de l Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "212 VIP Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Eros Eau de Parfum",
+      "brand": "Versace"
+    },
+    {
+      "name": "Ambassador Men",
+      "brand": "Gisada"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 6,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 4,
+    "moreMale": 3,
+    "male": 3,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 4,
+    "excellentQuality": 6,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 45.4545,
+    "spring": 90.9091,
+    "summer": 100.0,
+    "fall": 81.8182,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 90.9091,
+    "night": 45.4545,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 7,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

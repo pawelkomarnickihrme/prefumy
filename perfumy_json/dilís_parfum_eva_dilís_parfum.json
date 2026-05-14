@@ -1,0 +1,211 @@
+{
+  "perfumeName": "Eva Dilís Parfum",
+  "brand": "Dilís Parfum",
+  "description": "Eva by Dilís Parfum is a Chypre Floral fragrance for women. Eva was launched in 2020. Top notes are Pear, Green Notes, Grapefruit and Pink Pepper; middle notes are Jasmine, Lily-of-the-Valley, Black Currant and Rose; base notes are Vanilla, Tonka Bean, Patchouli, Oakmoss, Vetiver, Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67155.jpg",
+  "rating": 3.33,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Green Notes",
+      "Grapefruit",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Lily-of-the-Valley",
+      "Black Currant",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Patchouli",
+      "Oakmoss",
+      "Vetiver",
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Byredo De Los Santos"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Zadig & Voltaire This is Him"
+    },
+    {
+      "name": "Arquiste Nocturnality"
+    },
+    {
+      "name": "Roja Dove Amber Aoud"
+    },
+    {
+      "name": "Aromatix X French Avenue Magnetiq"
+    },
+    {
+      "name": "Givenchy Ysatis"
+    },
+    {
+      "name": "Essential Parfums Velvet Iris"
+    },
+    {
+      "name": "Tubbees Cookies & Cream"
+    },
+    {
+      "name": "Tom Ford White Suede"
+    },
+    {
+      "name": "Mango Oud Organza"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Angel Schlesser Femme",
+      "brand": "Angel Schlesser"
+    },
+    {
+      "name": "Ange Ou Demon Le Secret",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Cheap & Chic",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Tuberose Angelica",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Fleur Narcotique",
+      "brand": "Ex Nihilo"
+    },
+    {
+      "name": "Gucci Guilty Absolute Pour Femme",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Covet",
+      "brand": "Sarah Jessica Parker"
+    },
+    {
+      "name": "Caleche Soie de Parfum",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Chanel No 19 Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Elvie",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "BLV Pour Homme",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Miss Dior Absolutely Blooming",
+      "brand": "Dior"
+    },
+    {
+      "name": "Jubilation 25 Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Libre Intense",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Amber Elixir",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Voile Léger Lilas",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Hypnotic Poison Eau Sensuelle",
+      "brand": "Dior"
+    },
+    {
+      "name": "Memoir Woman",
+      "brand": "Amouage"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Crystal Aura",
+      "brand": "Avon"
+    },
+    {
+      "name": "Chloe Eau de Parfum Naturelle",
+      "brand": "Chloe"
+    },
+    {
+      "name": "Idole",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Absoluta Pierre Alexander",
+  "brand": "Pierre Alexander",
+  "description": "Absoluta by Pierre Alexander is a Floral fragrance for women. Absoluta was launched in 2014. Top note is Bergamot; middle notes are Rose, Jasmine, Lily-of-the-Valley and Iris; base notes are Sandalowood, Musk, Vanilla and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.63034.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Lily-of-the-Valley",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Sandalowood",
+      "Musk",
+      "Vanilla",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Chupa Chups Coconut Crush Body Mist"
+    },
+    {
+      "name": "Chanel Chanel No 19 Eau de Parfum"
+    },
+    {
+      "name": "Khadlaj Perfumes La Fede Brown Choco"
+    },
+    {
+      "name": "Lattafa Perfumes Pure Crystal"
+    },
+    {
+      "name": "MOR Marshmallow"
+    },
+    {
+      "name": "Parfums de Marly Haltane"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "MOR Lychee Flower"
+    },
+    {
+      "name": "Ariana Grande Sweet Like Candy Body Mist"
+    },
+    {
+      "name": "Diptyque Lilyphéa"
+    },
+    {
+      "name": "Versace Crystal Emerald"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

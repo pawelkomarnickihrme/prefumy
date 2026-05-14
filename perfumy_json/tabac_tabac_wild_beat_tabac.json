@@ -1,0 +1,124 @@
+{
+  "perfumeName": "Tabac Wild Beat Tabac",
+  "brand": "Tabac",
+  "description": "Tabac Wild Beat by Tabac is a fragrance for men. Tabac Wild Beat was launched in 2023. Top notes are Cardamom, Pink Pepper and Pineapple; middle notes are Lavender, Orange Blossom and Clove; base notes are Tonka, Guaiac Wood and Cedarwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83990.jpg",
+  "rating": 3.29,
+  "ratingCount": 17,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Pink Pepper",
+      "Pineapple"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Orange Blossom",
+      "Clove"
+    ],
+    "baseNotes": [
+      "Tonka",
+      "Guaiac Wood",
+      "Cedarwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier La Belle"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Jessica Simpson Fancy"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Chupa Chups Coconut Crush Body Mist"
+    },
+    {
+      "name": "Chanel Chanel No 19 Eau de Parfum"
+    },
+    {
+      "name": "Khadlaj Perfumes La Fede Brown Choco"
+    },
+    {
+      "name": "Lattafa Perfumes Pure Crystal"
+    },
+    {
+      "name": "MOR Marshmallow"
+    },
+    {
+      "name": "Parfums de Marly Haltane"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "MOR Lychee Flower"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Phantom",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Scandal Pour Homme Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 9,
+    "longLasting": 6,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 5,
+    "male": 10,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 4,
+    "goodQuality": 8,
+    "excellentQuality": 3,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 30.7692,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 61.5385,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 76.9231,
+    "night": 76.9231,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 10,
+    "strong": 4,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

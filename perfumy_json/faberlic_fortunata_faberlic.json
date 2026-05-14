@@ -1,0 +1,235 @@
+{
+  "perfumeName": "Fortunata Faberlic",
+  "brand": "Faberlic",
+  "description": "Fortunata by Faberlic is a Floral Fruity Gourmand fragrance for women. Fortunata was launched in 2013. The nose behind this fragrance is Alain Allione. Top notes are Red Apple and Calabrian Mandarin; middle notes are Cherry, Orris Root, Orchid, Gardenia and Rose; base notes are Almond, Vanilla, Tonka Bean, Patchouli and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22931.jpg",
+  "rating": 3.3,
+  "ratingCount": 335,
+  "notes": {
+    "topNotes": [
+      "Red Apple",
+      "Calabrian Mandarin"
+    ],
+    "heartNotes": [
+      "Cherry",
+      "Orris Root",
+      "Orchid",
+      "Gardenia",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Almond",
+      "Vanilla",
+      "Tonka Bean",
+      "Patchouli",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Xerjoff Richwood"
+    },
+    {
+      "name": "Tom Ford Soleil Blanc"
+    },
+    {
+      "name": "Parfums de Marly Althaïr"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Infinite"
+    },
+    {
+      "name": "VÛRV Royce Black"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Salvador Dali Dali Parfum de Toilette"
+    },
+    {
+      "name": "Fragrance World Barakkat Satin Oud"
+    },
+    {
+      "name": "Afnan Supremacy Not Only Intense"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Toilette"
+    },
+    {
+      "name": "French Avenue Spectre Wraith"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "O Feerique Sensuelle",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Pont d'Or",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Today",
+      "brand": "Avon"
+    },
+    {
+      "name": "Chateaux de la Loire",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Renata",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Beauty Cafe",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Tomorrow",
+      "brand": "Avon"
+    },
+    {
+      "name": "Faberlic by Valentin Yudashkin Gold",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Treselle",
+      "brand": "Avon"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Incandessence",
+      "brand": "Avon"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Little Black Dress",
+      "brand": "Avon"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Donna Felice",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Love",
+      "brand": "Chloe"
+    },
+    {
+      "name": "Vivienne",
+      "brand": "Vivienne Sabo"
+    },
+    {
+      "name": "Beauty Cafe Cherry",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Love Potion Cherry on Top",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Love Me",
+      "brand": "Divage"
+    },
+    {
+      "name": "Iris Crush",
+      "brand": "Jimmy Choo"
+    },
+    {
+      "name": "Insolence",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Gucci Guilty Elixir de Parfum pour Femme",
+      "brand": "Gucci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 11,
+    "moderate": 49,
+    "longLasting": 44,
+    "eternal": 21,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 52,
+    "moreFemale": 9,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 4,
+    "overpriced": 4,
+    "fair": 17,
+    "goodQuality": 23,
+    "excellentQuality": 12,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 90.7563,
+    "spring": 37.8151,
+    "summer": 17.6471,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 89.0756,
+    "night": 63.8655,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 12,
+    "moderate": 69,
+    "strong": 43,
+    "enormous": 15,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "it's not a gourmand, it's a shampooey, fresh and beautiful scent. Perfect for everyday, safe blind buy I'd say. It smells like a shampooey, clean, bubbly version of Lost cherry, even though it's older than lost cherry. 10/10 for the price, would totally recommend!",
+    "If you are looking for gourmand cherry almond this is not it; actually the cherry isn't dominant. This fragrance is very very powdery and orris forward without the typical candied violet. There is citrus in the top with some musk, a little tonka, some rose and orchid. A very pretty powdery floral. I thought it was a skin scent then went outside in the cold with the wind blowing. It threw. I kept getting whiffs of myself. Lovely. A great blind buy.",
+    "This is not a gourmand... at all. This is an old style perfume, if I didn't know we're in 2020 I'd swear this is from the 80s... very powdery, very soapy, there's a note that gives me headache. Call it 'Old fashioned soap'... better.",
+    "If you are looking for gourmand cherry almond this is not it; actually the cherry isn't dominant. This fragrance is very very powdery and orris forward without the typical candied violet. There is citrus in the top with some musk, a little tonka, some rose and orchid. A very pretty powdery floral. I thought it was a skin scent then went outside in the cold with the wind blowing. It threw. I kept getting whiffs of myself. Lovely. A great blind buy.",
+    "it's not a gourmand, it's a shampooey, fresh and beautiful scent. Perfect for everyday, safe blind buy I'd say. It smells like a shampooey, clean, bubbly version of Lost cherry, even though it's older than lost cherry. 10/10 for the price, would totally recommend!",
+    "This is not a gourmand... at all. This is an old style perfume, if I didn't know we're in 2020 I'd swear this is from the 80s... very powdery, very soapy, there's a note that gives me headache. Call it 'Old fashioned soap'... better."
+  ]
+}

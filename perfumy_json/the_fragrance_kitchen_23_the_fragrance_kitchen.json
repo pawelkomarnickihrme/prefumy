@@ -1,0 +1,111 @@
+{
+  "perfumeName": "23 The Fragrance Kitchen",
+  "brand": "The Fragrance Kitchen",
+  "description": "23 by The Fragrance Kitchen is a Oriental Floral fragrance for women. Top notes are Bergamot, Lemon and Mandarin Orange; middle notes are Powdery Notes, Ylang-Ylang and Jasmine; base notes are Sandalwood, Amyl Salicylate and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.16808.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Powdery Notes",
+      "Ylang-Ylang",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Amyl Salicylate",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Versace Eros Najim"
+    },
+    {
+      "name": "Louis Vuitton Fleur du Désert"
+    },
+    {
+      "name": "Valentino Valentino Uomo Edition Noire"
+    },
+    {
+      "name": "Khadlaj Perfumes Titan"
+    },
+    {
+      "name": "Valentino Voce Viva Intensa"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Fornasetti Giardino Segreto"
+    },
+    {
+      "name": "Versace Yellow Diamond"
+    },
+    {
+      "name": "Hiram Green Ultra"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Parfums de Marly Perseus"
+    },
+    {
+      "name": "PARIS CORNER Farah"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

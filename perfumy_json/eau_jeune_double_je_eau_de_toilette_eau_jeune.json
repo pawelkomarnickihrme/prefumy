@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Double Je Eau de Toilette Eau Jeune",
+  "brand": "Eau Jeune",
+  "description": "Double Je Eau de Toilette by Eau Jeune is a Floral Fruity fragrance for women. Top notes are Pineapple, Apple and Mandarin Orange; middle notes are Freesia, Mimosa and Rose; base notes are Cedar, Patchouli and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70832.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Pineapple",
+      "Apple",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Freesia",
+      "Mimosa",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Patchouli",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Viktor&Rolf Flowerbomb Ruby Orchid"
+    },
+    {
+      "name": "Diptyque Oyedo Eau de Toilette"
+    },
+    {
+      "name": "Snif Tart Deco"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel"
+    },
+    {
+      "name": "DedCool Sunlit Blooms"
+    },
+    {
+      "name": "Matteo Parfums Lovers' Dew"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Intense"
+    },
+    {
+      "name": "Montale Soleil de Capri"
+    },
+    {
+      "name": "Comptoir Sud Pacifique Vanille Abricot"
+    },
+    {
+      "name": "Sorce Vampire Wife"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

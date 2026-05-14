@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Aspasia VeraLab",
+  "brand": "VeraLab",
+  "description": "Aspasia by VeraLab is a fragrance for women. Aspasia was launched in 2023. Top notes are Vanilla, Sugar, Orange, Mandarin Orange and Cherry; middle notes are Vanilla, Caramel, Milk, Lime, Sichuan Pepper and Iris; base notes are Vanilla, Tonka Bean and Orris.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88782.jpg",
+  "rating": 3.53,
+  "ratingCount": 32,
+  "notes": {
+    "topNotes": [
+      "Vanilla",
+      "Sugar",
+      "Orange",
+      "Mandarin Orange",
+      "Cherry"
+    ],
+    "heartNotes": [
+      "Vanilla",
+      "Caramel",
+      "Milk",
+      "Lime",
+      "Sichuan Pepper",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Orris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nishane Hundred Silent Ways"
+    },
+    {
+      "name": "Essential Parfums The Musc"
+    },
+    {
+      "name": "Goldfield & Banks Australia Tales of Amber"
+    },
+    {
+      "name": "D’ORSAY Tonka Hysteria"
+    },
+    {
+      "name": "Ex Nihilo The Irreverents"
+    },
+    {
+      "name": "Moth and Rabbit Perfumes The Lobster"
+    },
+    {
+      "name": "Molton Brown Wild Mint & Lavandin"
+    },
+    {
+      "name": "Givenchy Gentleman (2017)"
+    },
+    {
+      "name": "BDK Parfums Rouge Smoking"
+    },
+    {
+      "name": "Byredo Gypsy Water"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Le Monarque Le Monarque I"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Devotion",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Circe",
+      "brand": "VeraLab"
+    },
+    {
+      "name": "Joséphine",
+      "brand": "VeraLab"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "This is Her",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "Guidance",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Orlando",
+      "brand": "VeraLab"
+    },
+    {
+      "name": "Aqua Allegoria Flora Salvaggia",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Pistacchio",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "Mémoire d’une Odeur",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Matin Calin",
+      "brand": "Comptoir Sud Pacifique"
+    },
+    {
+      "name": "Bianco Latte",
+      "brand": "Giardini Di Toscana"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Mystic Sugar",
+      "brand": "Coreterno"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Divine Vanille",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "All'Olio di Argan",
+      "brand": "L'Erbolario"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Garbo",
+      "brand": "VeraLab"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Circe",
+      "brand": "VeraLab"
+    },
+    {
+      "name": "Orchidee Vanille",
+      "brand": "Van Cleef Arpels"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 6,
+    "moderate": 8,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 10,
+    "moreFemale": 9,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 6,
+    "goodQuality": 6,
+    "excellentQuality": 3,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 75.0,
+    "summer": 25.0,
+    "fall": 87.5,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 93.75,
+    "night": 62.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 8,
+    "moderate": 10,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

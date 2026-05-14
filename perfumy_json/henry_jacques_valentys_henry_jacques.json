@@ -1,0 +1,197 @@
+{
+  "perfumeName": "Valentys Henry Jacques",
+  "brand": "Henry Jacques",
+  "description": "Valentys by Henry Jacques is a Floral fragrance for women. Valentys was launched in 2014. Top notes are Honeysuckle, White Flowers and Ylang-Ylang; middle notes are Lily-of-the-Valley, Indian Jasmine and White Rose; base notes are Iris Flower, Sandalwood and Peach.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69563.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Honeysuckle",
+      "White Flowers",
+      "Ylang-Ylang"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Indian Jasmine",
+      "White Rose"
+    ],
+    "baseNotes": [
+      "Iris Flower",
+      "Sandalwood",
+      "Peach"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Oriflame Giordani Gold White Original"
+    },
+    {
+      "name": "Bohoboco Wet Cherry Liquor"
+    },
+    {
+      "name": "Les Liquides Imaginaires Fortis"
+    },
+    {
+      "name": "Jovoy Paris Fire At Will"
+    },
+    {
+      "name": "Maison Martin Margiela Lazy Sunday Morning"
+    },
+    {
+      "name": "Zimaya Ramsh Diva"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Comme des Garcons Black Eau de Toilette"
+    },
+    {
+      "name": "Ibraheem AlQurashi Blue Oud"
+    },
+    {
+      "name": "Creed Centaurus"
+    },
+    {
+      "name": "Christian Louboutin Fétiche La Rose"
+    },
+    {
+      "name": "Caeleste Parfums Guardian Angel"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Aude",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Lorenzo",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Bonjour",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Roi Sans Equipage",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Gris Charnel",
+      "brand": "BDK Parfums"
+    },
+    {
+      "name": "Moon Glory",
+      "brand": "The Harmonist"
+    },
+    {
+      "name": "Gentle Fluidity Gold",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Akkad",
+      "brand": "Lubin"
+    },
+    {
+      "name": "Mojave Ghost",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Daymon",
+      "brand": "Mendittorosa"
+    },
+    {
+      "name": "Whidia",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "L'Heure Bleue Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Osara",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Musk Oil White",
+      "brand": "Henry Jacques"
+    },
+    {
+      "name": "Gucci Eau de Parfum",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Ferouzia",
+      "brand": "Henry Jacques"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Amira",
+      "brand": "Henry Jacques"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

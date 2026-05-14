@@ -1,0 +1,231 @@
+{
+  "perfumeName": "Space Sacratu",
+  "brand": "Sacratu",
+  "description": "Space by Sacratu is a Citrus fragrance for men. Space was launched in 2023. Space was created by Monisa Reis and Sandro Reis. Top notes are Sicilian Lemon and Mandarin Orange; middle notes are Sandalwood, Clove and Nutmeg; base notes are Vetiver and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80671.jpg",
+  "rating": 3.22,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Sicilian Lemon",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Sandalwood",
+      "Clove",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jo Malone London Mimosa & Cardamom"
+    },
+    {
+      "name": "Giorgio Beverly Hills Giorgio Blue"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Cherry Baby"
+    },
+    {
+      "name": "Carolina Herrera Good Girl"
+    },
+    {
+      "name": "Fabbrica Della Musa Île Bourbon"
+    },
+    {
+      "name": "Billie Eilish Eilish"
+    },
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Phlur Missing Person"
+    },
+    {
+      "name": "Britney Spears Private Show"
+    },
+    {
+      "name": "Swiss Arabian Vanilla 01"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "Bogue Lita"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Kyphi Ele",
+      "brand": "Sacratu"
+    },
+    {
+      "name": "The Blend Cardamom",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Malbec X",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Homem Especiarias",
+      "brand": "Natura"
+    },
+    {
+      "name": "Malbec Icon",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Strong",
+      "brand": "Sacratu"
+    },
+    {
+      "name": "Azzaro pour Homme",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "212 VIP Rosé",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Homem Verse",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Mirra",
+      "brand": "Natura"
+    },
+    {
+      "name": "Boemia",
+      "brand": "Granado"
+    },
+    {
+      "name": "Vetiver de Noir",
+      "brand": "Sapientiae Niche"
+    },
+    {
+      "name": "Black Heroin",
+      "brand": "Sapientiae Niche"
+    },
+    {
+      "name": "Heroin",
+      "brand": "Sapientiae Niche"
+    },
+    {
+      "name": "Essencial Único",
+      "brand": "Natura"
+    },
+    {
+      "name": "Lussac",
+      "brand": "Thera Cosméticos"
+    },
+    {
+      "name": "Kouros",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Holy Shit",
+      "brand": "Pekji"
+    },
+    {
+      "name": "I am Trash Les Fleurs du Dechet",
+      "brand": "Etat Libre d Orange"
+    },
+    {
+      "name": "Kiss My Ass AngelOrazioPregoni",
+      "brand": "O Driu"
+    },
+    {
+      "name": "Grey Vetiver",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Drugs",
+      "brand": "Victorine"
+    },
+    {
+      "name": "Pride Edition Man",
+      "brand": "Bruno Banani"
+    },
+    {
+      "name": "Chivalrous Bastard",
+      "brand": "Eauk"
+    },
+    {
+      "name": "Pussy",
+      "brand": "Rammstein"
+    },
+    {
+      "name": "Fiorucci Monsieur",
+      "brand": "Fiorucci"
+    },
+    {
+      "name": "Thumbsucker",
+      "brand": "Stora Skuggan"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 5,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 2,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 40.0,
+    "spring": 100.0,
+    "summer": 80.0,
+    "fall": 20.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 1,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Colorful Scent Dreaming Etude House",
+  "brand": "Etude House",
+  "description": "Colorful Scent Dreaming by Etude House is a Floral Fruity fragrance for women. Colorful Scent Dreaming was launched in 2016. Top notes are Raspberry, Pear and Grapes; middle notes are Rose, Lily-of-the-Valley and Freesia; base notes are Vanilla, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.72032.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Pear",
+      "Grapes"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Lily-of-the-Valley",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tiziana Terenzi Delox"
+    },
+    {
+      "name": "Grande Lounge Leather"
+    },
+    {
+      "name": "d'Annam Spring Festival"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Beyond"
+    },
+    {
+      "name": "So...? Sweet Pea"
+    },
+    {
+      "name": "The Maker Lover"
+    },
+    {
+      "name": "Naomi Goodsir Corpus Equus"
+    },
+    {
+      "name": "Dumont Nitro Red Intensely"
+    },
+    {
+      "name": "Atelier Cologne Clémentine California"
+    },
+    {
+      "name": "The 7 Virtues Vanilla Woods"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Me Espresso"
+    },
+    {
+      "name": "Cartier Declaration Essence"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

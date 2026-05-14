@@ -1,0 +1,291 @@
+{
+  "perfumeName": "Zara White Zara",
+  "brand": "Zara",
+  "description": "Zara White by Zara is a fragrance for women. Zara White was launched in 2017. Top notes are Litchi, Pepper and Ginger; middle notes are Freesia, Magnolia and Jasmine; base notes are Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.43682.jpg",
+  "rating": 4.03,
+  "ratingCount": 347,
+  "notes": {
+    "topNotes": [
+      "Litchi",
+      "Pepper",
+      "Ginger"
+    ],
+    "heartNotes": [
+      "Freesia",
+      "Magnolia",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Calvin Klein CK One Shock For Her"
+    },
+    {
+      "name": "Ariana Grande Thank U Next 2.0"
+    },
+    {
+      "name": "Zimaya Zahir Gold"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Afnan 9am pour Femme"
+    },
+    {
+      "name": "Lush Lord of Misrule Body Spray"
+    },
+    {
+      "name": "Clive Christian Matsukita"
+    },
+    {
+      "name": "Victoria's Secret Body by Victoria 2002"
+    },
+    {
+      "name": "Omnia Profumi Platino"
+    },
+    {
+      "name": "Penhaligon's Fortuitous Finley"
+    },
+    {
+      "name": "Chloé Rosa Damascena"
+    },
+    {
+      "name": "Hermès 24 Faubourg Extrait de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Zara Rose",
+      "brand": "Zara"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Cheap & Chic I Love Love",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Miracle",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Zara White Eau de Toilette",
+      "brand": "Zara"
+    },
+    {
+      "name": "Noa Perle",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Apoena",
+      "brand": "Avatim"
+    },
+    {
+      "name": "Just Me",
+      "brand": "Paris Hilton"
+    },
+    {
+      "name": "Immense Peony",
+      "brand": "Angel Schlesser"
+    },
+    {
+      "name": "Pleasures",
+      "brand": "Estee Lauder"
+    },
+    {
+      "name": "White Tea Ginger Lily",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Miracle Blossom",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Paradise",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Noa Dream",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Incidence",
+      "brand": "Yves de Sistelle"
+    },
+    {
+      "name": "Dilis Classic Collection No 16",
+      "brand": "Dilis Parfum"
+    },
+    {
+      "name": "Sunshine",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "H M Flowerscape",
+      "brand": "H M"
+    },
+    {
+      "name": "Calvin Klein Women Eau de Toilette",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Joyce Turquoise",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 30,
+    "weak": 73,
+    "moderate": 61,
+    "longLasting": 14,
+    "eternal": 7,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 83,
+    "moreFemale": 20,
+    "unisex": 8,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 22,
+    "goodQuality": 33,
+    "excellentQuality": 49,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 21.9178,
+    "spring": 92.4658,
+    "summer": 89.0411,
+    "fall": 44.5205,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 19.863,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 88,
+    "moderate": 82,
+    "strong": 28,
+    "enormous": 36,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "This is a nice light, slighty spicy, slightly creamy/buttery/oily white floral. I like that it is not sweet but very floral and perfumy if I can say so. Projection is great with 5-6 sprays. I would count it in the clean linen group as it does remind me of freshly washed clothes but in a good way as it has this musky clean, powdery feel to it but I'd say it is not soapy instead it reminds me of how old-school laundy powders smelled like before they were toned down. Nostalgic",
+    "This is a special memorial to the best scent Zara ever put out, one of the only truly good ones they ever had. R.I.P. ⚰️🪦🕊️ Unfortunately she has been discontinued, but if you want anything like her don't go for Miracle Lancôme, that one is too sweet. Elizabeth Arden White Tea Ginger & Lily flanker and Calvin Klein Women are very similar, but the closest one I've found was Liu Jo Glam.",
+    "I bought it today the 90 ml for around $8 it’s Fresh, Clean & Feminine. The bottle not same as the picture here, it’s a transparent glass. Just i wish it last longer, but for this price i don’t mind keep spraying :)",
+    "I wish it didn't fade so quickly - 5 minutes and it's gone. I really enjoy it but I'm saying goodbye to it. I wonder if Miracle by Lancome has the same bad longevity...",
+    "Pear-like top notes in a blend I really like. Fresh flowers without indole or sweetness, just fresh, white and green. It’s a great tea party type fragrance. I like this one a lot, and I'm not a floral perfume fan.",
+    "Fresh, clean, floral, feminine. This is basically Miracle by Lancome with the ginger and pepper toned way down. The florals and exotic fruit really comes through in this one. It's pleasant, feminine and clean but not a starchy linen sheets type of clean. It's a daytime, perfect for the office, effortlessly put together kind of vibe. A great buy if you can't afford Miracle, but don't expect longevity or sillage like the original.",
+    "smells so good ..for 5 minutes! i've never been more disappointed by the longevity of a perfume",
+    "I have just bought the 2022 edition of Zara white and you can find it in the stores again. It's clean and fresh. I like it.",
+    "Definitely one of my favorite Zara perfume, delicate, clean, perfect for the office! Sadly it’s no longer available where I live :( Does anyone know any replacement?",
+    "I loved layering this with Euphoria. Too bad I not raised my bottle of Zara White is empty. I lived with the impression that I still had enough. Opaque bottles are misleading.",
+    "You can't go wrong with this one. In fact White is probably my favorite Zara fragrance so far - it's delicate, feminine and smells clean. The longevity is so good (at least on me), I can smell it on my skin even after 9-10 hours. Unfortunately it's no longer available in my country, such a shame, but I remember it was ridiculously low-priced.",
+    "Used this one until the very last drop. I am in love! When I first spray it on, I can really feel the litchi note and a hint of ginger. After some time, you start to smell the white florals and that's when magic happens. It smells so clean. When I wear the turtle neck and hoop earrings kind of outfit, this is the fragrance I go to. Makes me feel fashionable. Definetely will buy it again.",
+    "Watery white floral with just a very discreet hint of ginger. The musk is barely there and close to skin. The litchi, while not very realistic, is a tastefully fresh fruity note, juicy but not sweet. The main players are the flowers, especially the freesia and magnolia. These notes project to arm's length in an airy, almost misty way. Globally a very tasteful white floral, bright and watery like an early spring morning. Unfortunately, not too long lasting (3 hours maybe), but it's cheap! --- Edited in late April 2020 to add: The watery aspect, mixed with the impression of green stalks being crushed and of bouquets of simple white flowers, is very airy and transparent, like gauze or a mist. It works even better in Spring, in my opinion, and it's been a good surprise even with its limitations in terms of lasting power. I am thoroughly enjoying it and may think of buying a full bottle later.",
+    "A great super cheap fragrance. It bares a resemblance to Lancome Miracle however Miracle had something to it that just did not sit well with me. Zara white is fresher and cleaner then Miracle. It has great lasting power as well.",
+    "Fresh sweetness...not cloying but really clean and fresh. Soft white flowers. I cant really pick out the flowers but i do detect a soft gingery lily of the valley/jasmine/lilac combination with a hint of lemon/litchi for added freshness There is also a lovely soft amber/musk base. This is a very feminine fragrance...so very pretty. I have just applied this fresh beauty about 10 minutes ago. I used 4 sprays to the wrists. The fragrance of white flowers keeps wafting up to my nose while I type this...very lovely. It is not long lasting and has to be refreshed every couple of hours. This may be my summer go to! I am so surprised to find a beauty like this from Zara at such a reasonable price!",
+    "Zara White is a fresh and clean freesia and magnolia floral. Spicy and a little lemony with a hint of amber in the dry down. I think I'll save this for the spring and summer months. It should be perfect for that time of year. Nice!",
+    "This is a fresh cut sweet white flower bouquet that has been soaked in the morning dew. Very beautiful and so cheap.",
+    "Note: This fragrance does not come with a cap.",
+    "It is a copy of Miracle Lancôme, and it does smell alike but obviously the overall feel is not the same of the original Miracle. It does smell cheap, and I do not know about the reformulation, but if I want to wear Miracle, I will not go for this. I think these dupes work for someone who is not looking for the original fragrance, because in this case, you will feel very disappointed. It does smell nice though. I personally love Miracle. As for Zara white, longevity is not that bad but sillage is none. Well, you cannot demand more for the price. Miracle, at least the original formula, has excellent longevity and sillage. And smells divine.",
+    "So if white had a scent it would be Zara White; this is your first thought when you spray it, when it smells like lily of the valley, not freesia. Then it starts turning into Miracle Lancome. Well, it settles exactly like Miracle Lancome. So if you like Miracle Lancome and the price is high go for Zara White. It is a win win because even the original Miracle Lancome is reformulated and not worth it; and being an ozonic-aquatic already before reformulation, imagine how watered down Miracle's juice is now...Doesn't really last long. Don't expect any serious projection, it stays close to the skin",
+    "Zara White is a fresh and clean freesia and magnolia floral. Spicy and a little lemony with a hint of amber in the dry down. I think I'll save this for the spring and summer months. It should be perfect for that time of year. Nice!",
+    "This is a fresh cut sweet white flower bouquet that has been soaked in the morning dew. Very beautiful and so cheap.",
+    "Used this one until the very last drop. I am in love! When I first spray it on, I can really feel the litchi note and a hint of ginger. After some time, you start to smell the white florals and that's when magic happens. It smells so clean. When I wear the turtle neck and hoop earrings kind of outfit, this is the fragrance I go to. Makes me feel fashionable. Definetely will buy it again.",
+    "I have just bought the 2022 edition of Zara white and you can find it in the stores again. It's clean and fresh. I like it.",
+    "Note: This fragrance does not come with a cap.",
+    "So if white had a scent it would be Zara White; this is your first thought when you spray it, when it smells like lily of the valley, not freesia. Then it starts turning into Miracle Lancome. Well, it settles exactly like Miracle Lancome. So if you like Miracle Lancome and the price is high go for Zara White. It is a win win because even the original Miracle Lancome is reformulated and not worth it; and being an ozonic-aquatic already before reformulation, imagine how watered down Miracle's juice is now...Doesn't really last long. Don't expect any serious projection, it stays close to the skin"
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "perfumeName": "Lírio Granado",
+  "brand": "Granado",
+  "description": "Lírio by Granado is a Oriental Floral fragrance for women and men. Lírio was launched in 2021. The nose behind this fragrance is Leandro Petit. Top notes are Peach, Lemon and Black Pepper; middle notes are Lily, Peony and Acácia; base notes are Musk, Sandalwood and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.66243.jpg",
+  "rating": 4.0,
+  "ratingCount": 113,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Lemon",
+      "Black Pepper"
+    ],
+    "heartNotes": [
+      "Lily",
+      "Peony",
+      "Acácia"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Sol de Janeiro Summer é Amor"
+    },
+    {
+      "name": "Nest Wild Poppy"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "DS&Durga I Don’t Know What"
+    },
+    {
+      "name": "Rasasi Hawas for Him"
+    },
+    {
+      "name": "Panier des Sens Precious Jasmine"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Jean Paul Gaultier Scandal Le Parfum"
+    },
+    {
+      "name": "Etat Libre d'Orange Rien Intense Incense"
+    },
+    {
+      "name": "Thin Wild Mercury Zuma, 1975"
+    },
+    {
+      "name": "French Avenue Sweet Paradise"
+    },
+    {
+      "name": "Lattafa Perfumes Petra"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Gardênia",
+      "brand": "Granado"
+    },
+    {
+      "name": "Rosa Damascena",
+      "brand": "Granado"
+    },
+    {
+      "name": "Magnólia",
+      "brand": "Granado"
+    },
+    {
+      "name": "Bossa",
+      "brand": "Granado"
+    },
+    {
+      "name": "Violeta",
+      "brand": "Granado"
+    },
+    {
+      "name": "Imperial",
+      "brand": "Granado"
+    },
+    {
+      "name": "Limão Siciliano",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Époque Tropical",
+      "brand": "Granado"
+    },
+    {
+      "name": "Nostalgia",
+      "brand": "Granado"
+    },
+    {
+      "name": "Aurora",
+      "brand": "Granado"
+    },
+    {
+      "name": "Carioca",
+      "brand": "Granado"
+    },
+    {
+      "name": "Esplendor",
+      "brand": "Granado"
+    },
+    {
+      "name": "Limão Taiti & Neroli",
+      "brand": "Granado"
+    },
+    {
+      "name": "Gerânio Bourbon",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Flora Magnífica",
+      "brand": "Granado"
+    },
+    {
+      "name": "Chá Preto & Bergamota",
+      "brand": "Granado"
+    },
+    {
+      "name": "Fervo Intenso",
+      "brand": "Granado"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Floratta in Blue",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Jardim Real",
+      "brand": "Granado"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "The Vert",
+      "brand": "Roger Gallet"
+    },
+    {
+      "name": "Eau de The Vert",
+      "brand": "Roger Gallet"
+    },
+    {
+      "name": "O d Azur",
+      "brand": "Lancome"
+    },
+    {
+      "name": "CK One Gold",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Eternal Lily Amber",
+      "brand": "Bohoboco"
+    },
+    {
+      "name": "Baiser Vole",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Imperial",
+      "brand": "Granado"
+    },
+    {
+      "name": "Le Feu d Issey",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Lily of the Valley",
+      "brand": "Penhaligon s"
+    },
+    {
+      "name": "White Tea",
+      "brand": "Elizabeth Arden"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 17,
+    "weak": 14,
+    "moderate": 30,
+    "longLasting": 4,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 21,
+    "moreFemale": 17,
+    "unisex": 32,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 4,
+    "overpriced": 5,
+    "fair": 16,
+    "goodQuality": 31,
+    "excellentQuality": 9,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 31.4815,
+    "spring": 96.2963,
+    "summer": 90.7407,
+    "fall": 48.1481,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 27.7778,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 36,
+    "moderate": 24,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "To me it is a cologne version of Baiser Volé. A close relative, indeed. The lily is green and milky, and its musky character makes you feel relaxed and at home. It's a clean smell, easy to wear, elegant and comfortable. Try it.",
+    "Mix of soft citruses, tender white floral notes and some fruit tea (or something green, fruity and tart notes). It’s smells a bit like champagne or a bubble tea or something in between. Because it’s too fizzy and fruity for a tea scent and too green and floral to be champagne.",
+    "it's a clean cologne, with green and fruity nuances. it's like a shampoo. the peach stands out with the pepper and something floral, but I can't feel the lily. of the floral colognes, it was the only one I didn't like. the main reasons: no lily and too much peach. it smells like garnier fructis shampoo, only less synthetic. I don't like it.",
+    "I went to Granado today to try this marvel and the gardenia. And I don't know if it's because of the new formula, but I don't understand so many negative comments about this exquisite cologne. I recently got a bouquet of lilies and I can say that it's the complete bouquet. I can smell the leaves, the stem and the lily flower. It starts off very green, fresh, and then becomes floral, light and pleasant. I'm fascinated! It's a delight to wear at any time of day.",
+    "I don't like writing reviews, but in this case I had to make an exception. This perfume, in my perception and that of my husband, is very similar to Le Feu D'Issey. Lily of the Grenade opens with a very lactonic peach, along with plenty of sandalwood, musk and a touch of pepper. The florals are very subtle, I hardly felt them. Lily, then, I didn't feel a thing. I was expecting a green floral perfume, but I found myself with a lactonic woody fruity perfume. I think that's why it was discontinued so quickly. There's a big difference between how the perfume is presented and how it smells. If it had been called peach and sandalwood, I think it would have been more coherent.",
+    "This fragrance was a disappointment for me, not because it was bad, but because I got the concept wrong. White lily smells sweet, resinous, oily, green and slightly bitter, it's a flower as intense or more so than carnation flower. It features prominently in Calvin Klein's women's Eternity, an explosion of white flowers that not everyone likes. In Hermès' Un Jardin Sur Lagune, it appears realistic and solitary next to a lake. It sounds bitter and green, like matcha tea and sweet at the same time. Here at Granado it simply doesn't appear, it's light, because the lily they used was Lily of the Valley or Mugget... That's not the lily that's graphically printed on the packaging, it was disappointing.",
+    "It's a soft, slightly amber white floral, unique! It has a certain depth and sensuality too. Very pleasant and enveloping! A great gift to use and abuse post-bath. It reminds me of the base of Penhaligon's \"Lily of The Valley\", but it's more tart than that, a little younger too.",
+    "I was looking for a cologne with a fresh scent of white flowers. I found this one in my search and bought it without thinking twice. And it was exactly what I was looking for: a clean, open, light scent. Wonderful. So much so that I even sprayed it on my sheets and pillow to prolong the feeling I get from it in my dreams: deep peace.",
+    "A very comfortable and delicate cologne. Versatile and light, it becomes a \"second skin\" (very close). Projection and hold in line with the other colognes in the range. Edit: This fragrance has a good hold, it seems to \"reignite\" and when you think it's gone you can see new waves of it. I recommend layering it with Vanilla and/or Tonka cologne.",
+    "Mix of soft citruses, tender white floral notes and some fruit tea (or something green, fruity and tart notes). It’s smells a bit like champagne or a bubble tea or something in between. Because it’s too fizzy and fruity for a tea scent and too green and floral to be champagne."
+  ]
+}

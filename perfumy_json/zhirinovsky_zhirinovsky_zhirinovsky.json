@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Zhirinovsky Zhirinovsky",
+  "brand": "Zhirinovsky",
+  "description": "Zhirinovsky by Zhirinovsky is a Aromatic Fougere fragrance for men. Zhirinovsky was launched in 2007. Top notes are Bergamot, Grapefruit and Mandarin Orange; middle notes are Cedar, White Pepper and Cardamom; base notes are Vetiver, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34562.jpg",
+  "rating": 2.89,
+  "ratingCount": 28,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Grapefruit",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "White Pepper",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Vetiver",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes His Confession"
+    },
+    {
+      "name": "Les Liquides Imaginaires Fortis"
+    },
+    {
+      "name": "Atralia Absolute Chill"
+    },
+    {
+      "name": "Hugo Boss Boss The Scent"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Mercedes-Benz Mercedes Benz Club Black Eau de Toilette"
+    },
+    {
+      "name": "Risala Elite Aroosat Al Arab"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "BeauFort London Coeur De Noir"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "BDK Parfums Tubereuse Imperiale"
+    },
+    {
+      "name": "Philosophy Snow Angel"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Ange ou Demon Le Secret Elixir",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Mystere",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Black Perfecto by La Petite Robe Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Light Blue pour Homme",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Patchouli Magique",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Knowing",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Paloma Picasso",
+      "brand": "Paloma Picasso"
+    },
+    {
+      "name": "Shalimar Souffle de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Ange Ou Demon Le Secret",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Marina De Bourbon",
+      "brand": "Princesse Marina De Bourbon"
+    },
+    {
+      "name": "Aura Mugler",
+      "brand": "Mugler"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Givenchy pour Homme Blue Label",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Giordani Man",
+      "brand": "Oriflame"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 5,
+    "longLasting": 4,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 100.0,
+    "summer": 40.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 7,
+    "strong": 5,
+    "enormous": 10,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

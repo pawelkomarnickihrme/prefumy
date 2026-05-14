@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Green Orange Next Memory",
+  "brand": "Next Memory",
+  "description": "Green Orange by Next Memory is a Citrus fragrance for women and men. Green Orange was launched in 2020. The nose behind this fragrance is Daniel Josier. Top notes are Orange and Italian Lemon; middle notes are Spices, Woody Notes and Freesia; base notes are Orange Blossom, Neroli and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65488.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Italian Lemon"
+    ],
+    "heartNotes": [
+      "Spices",
+      "Woody Notes",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Orange Blossom",
+      "Neroli",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Hugo Boss Alive Absolu"
+    },
+    {
+      "name": "Bvlgari Aqva Divina"
+    },
+    {
+      "name": "PARIS CORNER Khair Peach Delulu"
+    },
+    {
+      "name": "Alkemia Perfumes Lilacs Along the Winding Drive"
+    },
+    {
+      "name": "Zara 800 Black"
+    },
+    {
+      "name": "Billie Eilish Your Turn"
+    },
+    {
+      "name": "Soko Parfums Plum on Fire"
+    },
+    {
+      "name": "Rayhaan Pacific Aura"
+    },
+    {
+      "name": "Juliette Has A Gun Sunny Side Up"
+    },
+    {
+      "name": "Ormaie Le Passant"
+    },
+    {
+      "name": "Fragrance Du Bois Sahraa"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Intense Cedrat Boise",
+      "brand": "Mancera"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Acqua di Parma Blu Mediterraneo Arancia di Capri",
+      "brand": "Acqua di Parma"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

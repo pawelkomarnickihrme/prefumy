@@ -1,0 +1,115 @@
+{
+  "perfumeName": "F-Vibes For Woman Fila",
+  "brand": "Fila",
+  "description": "F-Vibes For Woman by Fila is a fragrance for women. F-Vibes For Woman was launched in 2022. Top notes are Pear and Bergamot; middle notes are Rose de Mai and Jasmine; base notes are Vanilla, Sandalwood, Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76346.jpg",
+  "rating": 3.0,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Rose de Mai",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood",
+      "Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nuancielo Mead"
+    },
+    {
+      "name": "Hiram Green Philtre"
+    },
+    {
+      "name": "Montale Chocolate Greedy"
+    },
+    {
+      "name": "In The Box Terra"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Filippo Sorcinelli ENEA"
+    },
+    {
+      "name": "FOMOWA Paris Moonwalk SeaCoco"
+    },
+    {
+      "name": "Dark Tales Yaga"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540"
+    },
+    {
+      "name": "Bath & Body Works Covered In Roses"
+    },
+    {
+      "name": "Amouage Jubilation 40 Man"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Rose Water Vanilla Cologne 2023",
+      "brand": "Jo Malone London"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,215 @@
+{
+  "perfumeName": "Flask 04 Lab Story",
+  "brand": "Lab Story",
+  "description": "Flask 04 by Lab Story is a fragrance for men. Flask 04 was launched in 2023. Top notes are Juniper, Pink Pepper and Iris; middle notes are Cinnamon, Lavender, Caramel and Sage; base notes are Amber, Suede, Vanilla and Tonka.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88908.jpg",
+  "rating": 4.32,
+  "ratingCount": 22,
+  "notes": {
+    "topNotes": [
+      "Juniper",
+      "Pink Pepper",
+      "Iris"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Lavender",
+      "Caramel",
+      "Sage"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Suede",
+      "Vanilla",
+      "Tonka"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Moth and Rabbit Perfumes Melancholia"
+    },
+    {
+      "name": "Oakcha Night Whispers"
+    },
+    {
+      "name": "Elyon Dubai Aria"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods Elixir"
+    },
+    {
+      "name": "Dior New Look 2024"
+    },
+    {
+      "name": "Nishane Hundred Silent Ways"
+    },
+    {
+      "name": "Essential Parfums The Musc"
+    },
+    {
+      "name": "Goldfield & Banks Australia Tales of Amber"
+    },
+    {
+      "name": "D’ORSAY Tonka Hysteria"
+    },
+    {
+      "name": "Ex Nihilo The Irreverents"
+    },
+    {
+      "name": "Moth and Rabbit Perfumes The Lobster"
+    },
+    {
+      "name": "Molton Brown Wild Mint & Lavandin"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Flask 24",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 02",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 03",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 33",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 06",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 25",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 20",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 23",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 22",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Flask 08",
+      "brand": "Lab Story"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "M V2Q",
+      "brand": "Puredistance"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Emporio Armani Stronger With You Intensely",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "L’Homme Idéal Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Nefs",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Alhambra Oud",
+      "brand": "Ramon Monegal"
+    },
+    {
+      "name": "Faïsa",
+      "brand": "Ramon Monegal"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Emporio Armani Stronger With You Intensely",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Emporio Armani Stronger With You Leather",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Emporio Armani Stronger With You Absolutely",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Emporio Armani Stronger With You Oud",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Emporio Armani Stronger With You Amber",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 8,
+    "eternal": 9,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 8,
+    "male": 8,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 4,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 5,
+    "excellentQuality": 12,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 41.6667,
+    "summer": 8.33333,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 25.0,
+    "night": 91.6667,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 0,
+    "strong": 11,
+    "enormous": 8,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

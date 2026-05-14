@@ -1,0 +1,240 @@
+{
+  "perfumeName": "Sweet Botswana Mystery, Modern Mark",
+  "brand": "Mystery, Modern Mark",
+  "description": "Sweet Botswana by Mystery, Modern Mark is a Oriental Floral fragrance for women and men. Top notes are Bergamot, Orange and Raspberry; middle notes are White Flowers and Jasmine; base notes are Vanilla, Praline and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91279.jpg",
+  "rating": 4.5,
+  "ratingCount": 20,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Orange",
+      "Raspberry"
+    ],
+    "heartNotes": [
+      "White Flowers",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Praline",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Francis Kurkdjian Reflets d'Ambre"
+    },
+    {
+      "name": "Czech & Speake Perfecto Fino Eau de Parfum"
+    },
+    {
+      "name": "Carthusia Carthusia Lady"
+    },
+    {
+      "name": "Pana Dora Aqua de Dora"
+    },
+    {
+      "name": "La Rive Saffira"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Donna"
+    },
+    {
+      "name": "Jovoy Paris Remember Me"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Michael Malul London Ocean Noir"
+    },
+    {
+      "name": "Arabiyat Prestige Marwa"
+    },
+    {
+      "name": "Kayali Fragrances Musk 12"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Yum Pistachio Gelato | 33",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Gioiosa",
+      "brand": "Profumum Roma"
+    },
+    {
+      "name": "Hercules",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Bianco Latte",
+      "brand": "Giardini Di Toscana"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Amber Oud Aqua Dubai",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "The Wedding Silk Santal | 36",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Imagination",
+      "brand": "Louis Vuitton"
+    },
+    {
+      "name": "Vanille Planifolia Extrait 21",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Turathi Blue",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Babycat",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Unknown Pleasures",
+      "brand": "Kerosene"
+    },
+    {
+      "name": "La Capitale",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Hundred Silent Ways",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Printemps Blanc",
+      "brand": "Maison Mataha"
+    },
+    {
+      "name": "Psychedelic Love",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Pink Sugar",
+      "brand": "Aquolina"
+    },
+    {
+      "name": "Acqua e Zucchero",
+      "brand": "Profumum Roma"
+    },
+    {
+      "name": "Love Don t Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Bianco Latte",
+      "brand": "Giardini Di Toscana"
+    },
+    {
+      "name": "Dulcis in Fundo",
+      "brand": "Profumum Roma"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "Soft",
+      "brand": "Al Rehab"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 8,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 2,
+    "unisex": 6,
+    "moreMale": 0,
+    "male": 3,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 2,
+    "fair": 8,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 80.0,
+    "summer": 50.0,
+    "fall": 80.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 90.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 7,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "I felt like I had to come on here and defend this fragrance because I have both, Pink Sugar and Sweet Botswana. I am currently smelling them side by side. Does the opening of Pink Sugar smell like SB? Yes, but It's a whisper. As for the dry down, Pink Sugar is much, much lighter, weaker, and goes in a different direction. Sweet Botswana is warm, sweet, and incredibly sexy for it's entire run time. Again, I understand why some might find the opening very similar to each other, but other than that, Sweet Botswana is in a different league. I will say that if you like the DNA and specifically the opening of Pink Sugar, you will absolutely love Sweet Botswana. SB is just a mouth watering, gorgeous fragrance. She might give you a hint of nostalgia but she's still modern. 10/10",
+    "Really stunning fragrance! Beautifully blended and unique too ! The scent profile is pretty unique to my nose",
+    "Someone feels very strongly about a perfume, even to the point of telling others how to smell it. ;) I'm loving fluffy, feminine perfumes. Sweet Botswana has a bright opening from the citrus but quickly goes creamy from the praline and fluffy from the vanilla musk. It's fun, light and enjoyable in a different way than Pink Sugar. Pink Sugar definitely isn't fluffy, it's very heavy, dense with that black licorice note. In fact, writing this review out really brought home how different PS and SB smell; PS reminds me of a sweet perfume from the grunge era, kind of edgy. Very likable in its own way. To me. But I can like two different perfumes at one time. :p",
+    "Elle’s Bells review of this fragrance is DISGUSTING. Hard stop. Some of you need to get a life. How narcissistic are you when you conclude that someone is lying when they like something you don’t. My god. I throw up in my mouth every time I read a review that ridiculous. Get over yourself.",
+    "Honestly not everyone is aware what Pink Sugar is. Most fragrances are always similar to others. Also, perfume is subjective right? You don’t like it, don’t buy it. I live this fragrance. This sits is up there in my collection with my sweet beauties LDBS and Oriana.",
+    "I mostly get lemon cookies, probably from the Praline & lemon. It's sweet in the gourmand direction. I don't get much flower, and I would say it's a unisex scent, as it's more gourmand. what comes to my mind, is lemon cookies with sweetness, musk and vanilla",
+    "Beautiful fragrance- but yes … it does have similarities to pink sugar , maybe a little stronger .. BUT…. the longevity … HORRIBLE !! Pink sugar lasts longer than this.",
+    "ETA: This is America and freedom of speech reigns supreme. So if my personal review triggered you that much, that's not my problem, you'll get over it and please move along. At least I gave a review 🙄 This is just Pink Sugar fragrance oil added to perfumer's alcohol and Abracadabra---You call it Sweet Botswana and charge $185 for a bottle--Outrageous!!! And shame on the more mature influencers hyping this dupe up. You all know good and damn well this is Aqualina's Pink Sugar, because you probably wore it too back in the day! Pink Sugar was my signature scent throughout my twenties, so I think I would know. SMH.....",
+    "Delicious!!! Reminded me of other fragrances but not one in particular. Haven’t tested longevity on my skin but at first sniff, this is perfect for any gourmand lover!! Actually, now that I’m sniffing it again, I get it: it reminds me Sorriso, Destin des Anges and Chocolate Citronique… even though those three are a blend of orange and chocolate and Sweet Botswana is not, they all share a sweet, juicy citrus on top and delicious sweet notes at the base with some florals adding a hint of creaminess in the mid (to MY NOSE, others might get something else but this is what MY nose smells!) Though they are in the same realm, I wouldn’t say they smell the same. I’d say they are cousins who have similar mannerisms but behave completely from one another!! Sweet Botswana is a gem and I’m glad a dear friend gifted me a huge sample… I’ll be buying a full bottle as soon as my sample runs out!",
+    "It’s nice but I was hoping for more complexity. Sweet Botswana is pink sugar meets love don’t be shy but stronger. A safe blind buy if you’re into that type of fragrance but personally if I’m going that route I would choose Acqua e Zucchero Profumum Roma instead as it’s the smoothest blend, lasts longer and wears more airy which I prefer for this scent profile.",
+    "Stronger, fruitier take of killian's, love dont be shy.",
+    "Black owned and the fragrance notes are right up my alley 😍 I need to order a bottle ASAP!!!!",
+    "Someone feels very strongly about a perfume, even to the point of telling others how to smell it. ;) I'm loving fluffy, feminine perfumes. Sweet Botswana has a bright opening from the citrus but quickly goes creamy from the praline and fluffy from the vanilla musk. It's fun, light and enjoyable in a different way than Pink Sugar. Pink Sugar definitely isn't fluffy, it's very heavy, dense with that black licorice note. In fact, writing this review out really brought home how different PS and SB smell; PS reminds me of a sweet perfume from the grunge era, kind of edgy. Very likable in its own way. To me. But I can like two different perfumes at one time. :p",
+    "Really stunning fragrance! Beautifully blended and unique too ! The scent profile is pretty unique to my nose",
+    "I felt like I had to come on here and defend this fragrance because I have both, Pink Sugar and Sweet Botswana. I am currently smelling them side by side. Does the opening of Pink Sugar smell like SB? Yes, but It's a whisper. As for the dry down, Pink Sugar is much, much lighter, weaker, and goes in a different direction. Sweet Botswana is warm, sweet, and incredibly sexy for it's entire run time. Again, I understand why some might find the opening very similar to each other, but other than that, Sweet Botswana is in a different league. I will say that if you like the DNA and specifically the opening of Pink Sugar, you will absolutely love Sweet Botswana. SB is just a mouth watering, gorgeous fragrance. She might give you a hint of nostalgia but she's still modern. 10/10"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Touch Elode",
+  "brand": "Elode",
+  "description": "Touch by Elode is a Floral Fruity fragrance for women. Top notes are Plum, Peach and Red Currant; middle notes are Coconut, Tuberose, Hibiscus and Violet; base notes are Vanilla, Amber and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33032.jpg",
+  "rating": 3.71,
+  "ratingCount": 17,
+  "notes": {
+    "topNotes": [
+      "Plum",
+      "Peach",
+      "Red Currant"
+    ],
+    "heartNotes": [
+      "Coconut",
+      "Tuberose",
+      "Hibiscus",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Lorenzo Villoresi Uomo"
+    },
+    {
+      "name": "Lattafa Perfumes Najdia"
+    },
+    {
+      "name": "Xerjoff Torino22"
+    },
+    {
+      "name": "Celine La Peau Nue"
+    },
+    {
+      "name": "Fragrance World Mocha Wood"
+    },
+    {
+      "name": "Navitus Parfums Bake Me Happy"
+    },
+    {
+      "name": "French Avenue Atlantis Extrait"
+    },
+    {
+      "name": "Matiere Premiere Bois d'Ebene"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Elixir"
+    },
+    {
+      "name": "Versace The Dreamer"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Champs Elysees Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Woman",
+      "brand": "GianMarco Venturi"
+    },
+    {
+      "name": "Cristalle Eau Verte",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Versense",
+      "brand": "Versace"
+    },
+    {
+      "name": "Body",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Fille en Aiguilles",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Florabotanica",
+      "brand": "Balenciaga"
+    },
+    {
+      "name": "Coco Noir",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Poison Girl",
+      "brand": "Dior"
+    },
+    {
+      "name": "Velvet Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Violet Blonde",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Forbidden Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Ange Ou Demon Le Secret",
+      "brand": "Givenchy"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Reb l Fleur",
+      "brand": "Rihanna"
+    },
+    {
+      "name": "Rebelle",
+      "brand": "Rihanna"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 4,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 83.3333,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 9,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

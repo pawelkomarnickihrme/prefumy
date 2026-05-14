@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Amber Elixir El Nabil",
+  "brand": "El Nabil",
+  "description": "Amber Elixir by El Nabil is a Oriental Floral fragrance for women and men. Top notes are Grapefruit, Pink Pepper and Bergamot; middle notes are Turkish Rose and Spicy Notes; base notes are Ambergris, Cedar, Guaiac Wood and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64882.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Pink Pepper",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Turkish Rose",
+      "Spicy Notes"
+    ],
+    "baseNotes": [
+      "Ambergris",
+      "Cedar",
+      "Guaiac Wood",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Comptoir Sud Pacifique Vanille Abricot"
+    },
+    {
+      "name": "PARIS CORNER Taskeen"
+    },
+    {
+      "name": "DS&Durga I Don’t Know What"
+    },
+    {
+      "name": "Xerjoff Alexandria II"
+    },
+    {
+      "name": "Sorce Stuck on You"
+    },
+    {
+      "name": "Argos Sacred Flame"
+    },
+    {
+      "name": "By Kilian Apple Brandy on the Rocks"
+    },
+    {
+      "name": "Imaginary Authors The Language Of Glaciers"
+    },
+    {
+      "name": "Louis Vuitton Heures d'Absence"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Salvatore Ferragamo F by Ferragamo Black"
+    },
+    {
+      "name": "Zara Sugar Foam"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Ambre Nuit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Lalique Le Parfum",
+      "brand": "Lalique"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

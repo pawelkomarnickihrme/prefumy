@@ -1,0 +1,199 @@
+{
+  "perfumeName": "Sport Everlast",
+  "brand": "Everlast",
+  "description": "Sport by Everlast is a Aromatic Fougere fragrance for men. Top notes are Lavender, Citruses and Bergamot; middle notes are Geranium, Rose and Jasmine; base notes are Sandalwood, Musk and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33467.jpg",
+  "rating": 3.71,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Citruses",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Allure Sensuelle Eau de Toilette"
+    },
+    {
+      "name": "Nest Indigo"
+    },
+    {
+      "name": "Mancera Xplicit Vanilla"
+    },
+    {
+      "name": "Giorgio Armani Armani Code Eau de Parfum (2024)"
+    },
+    {
+      "name": "Rania J Musc Moschus"
+    },
+    {
+      "name": "4711 4711 Lilac Eau de Cologne"
+    },
+    {
+      "name": "Versace Versace Man Eau Fraiche"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Giovanna Baby Lavanda Rosa Classic"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Pistache"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Guerlain Oud Nude"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    },
+    {
+      "name": "212 Men",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Animale for Men",
+      "brand": "Animale"
+    },
+    {
+      "name": "Quasar Quest",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Arbo Ocean",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "XS",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "L'Eau Bleue d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Nautica Voyage",
+      "brand": "Nautica"
+    },
+    {
+      "name": "Dior Homme",
+      "brand": "Dior"
+    },
+    {
+      "name": "Homem Essence",
+      "brand": "Natura"
+    },
+    {
+      "name": "Eternity For Men",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Clinique Happy",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Polo Blue",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Swiss Army",
+      "brand": "Victorinox Swiss Army"
+    },
+    {
+      "name": "Insensatez",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Styletto",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Capim-Limão",
+      "brand": "L’Occitane Au Brésil"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Nightflight",
+      "brand": "Joop"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

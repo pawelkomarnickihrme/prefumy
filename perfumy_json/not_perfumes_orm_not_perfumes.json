@@ -1,0 +1,206 @@
+{
+  "perfumeName": "Orm NOT perfumes",
+  "brand": "NOT perfumes",
+  "description": "Orm by NOT perfumes is a Woody Spicy fragrance for women and men. Orm was launched in 2018. The nose behind this fragrance is Johanna Venables. Top notes are Pine needles, Mint, Birch and Seaweed; middle notes are Balsam Fir, Pepper, Honey, Cedar and Yarrow; base notes are Hay, Ambergris, Musk, Leather and Driftwood. \"Inspired by the eastward journeys of our viking ancestors. From the defrosting forests of the Svear a longship cuts the waves of the Baltic, heading south east to trade honey and furs for gold, silver, silk and spices.\"",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.53079.jpg",
+  "rating": 4.03,
+  "ratingCount": 31,
+  "notes": {
+    "topNotes": [
+      "Pine needles",
+      "Mint",
+      "Birch",
+      "Seaweed"
+    ],
+    "heartNotes": [
+      "Balsam Fir",
+      "Pepper",
+      "Honey",
+      "Cedar",
+      "Yarrow"
+    ],
+    "baseNotes": [
+      "Hay",
+      "Ambergris",
+      "Musk",
+      "Leather",
+      "Driftwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Čeština"
+    },
+    {
+      "name": "Italiano"
+    },
+    {
+      "name": "Русский"
+    },
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Ελληνικά"
+    },
+    {
+      "name": "العربية"
+    },
+    {
+      "name": "Українська"
+    },
+    {
+      "name": "Монгол"
+    },
+    {
+      "name": "עברית"
+    },
+    {
+      "name": "NOT perfumesAshka"
+    },
+    {
+      "name": "NOT perfumesSvaha"
+    },
+    {
+      "name": "NOT perfumesNadir"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Nadir",
+      "brand": "NOT perfumes"
+    },
+    {
+      "name": "Ashka",
+      "brand": "NOT perfumes"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Vaan",
+      "brand": "NOT perfumes"
+    },
+    {
+      "name": "Svaha",
+      "brand": "NOT perfumes"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Norne",
+      "brand": "Slumberhouse"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Amber Teutonic",
+      "brand": "DS&Durga"
+    },
+    {
+      "name": "Sova",
+      "brand": "Slumberhouse"
+    },
+    {
+      "name": "Baque",
+      "brand": "Slumberhouse"
+    },
+    {
+      "name": "Russian Tea",
+      "brand": "Masque Milano"
+    },
+    {
+      "name": "Terror & Magnificence",
+      "brand": "BeauFort London"
+    },
+    {
+      "name": "Under My Skin",
+      "brand": "Francesca Bianchi"
+    },
+    {
+      "name": "Bengale Rouge",
+      "brand": "Papillon Artisan Perfumes"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "The Lover's Tale",
+      "brand": "Francesca Bianchi"
+    },
+    {
+      "name": "New Sibet",
+      "brand": "Slumberhouse"
+    },
+    {
+      "name": "Au Coeur du Désert",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Jeke",
+      "brand": "Slumberhouse"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Fanghorn",
+      "brand": "Pineward Perfumes"
+    },
+    {
+      "name": "The Smell of Weather Turning",
+      "brand": "Lush"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 6,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 44.4444,
+    "summer": 44.4444,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 77.7778,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 10,
+    "strong": 3,
+    "enormous": 6,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

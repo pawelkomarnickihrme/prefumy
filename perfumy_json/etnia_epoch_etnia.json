@@ -1,0 +1,107 @@
+{
+  "perfumeName": "Epoch Etnia",
+  "brand": "Etnia",
+  "description": "Epoch by Etnia is a Floral fragrance for women and men. Epoch was launched during the 2020's. Top notes are Orange Blossom and Bergamot; middle notes are Lily of the Valley and Tuberose; base note is White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91608.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Tuberose"
+    ],
+    "baseNotes": [
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Being Frenshe Cashmere Vanilla Oil"
+    },
+    {
+      "name": "Armaf Club de Nuit Bling"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Le Monde Gourmand Chai Épicé"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa 67"
+    },
+    {
+      "name": "Henry Rose Windows Down"
+    },
+    {
+      "name": "Dolce&Gabbana My Devotion Eau de Parfum Intense"
+    },
+    {
+      "name": "Henry Rose Flora Carnivora"
+    },
+    {
+      "name": "Dolce&Gabbana Dolce Rose"
+    },
+    {
+      "name": "Sol de Janeiro SOL Cheirosa ’62 Eau de Parfum"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

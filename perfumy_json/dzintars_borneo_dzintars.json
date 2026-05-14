@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Borneo Dzintars",
+  "brand": "Dzintars",
+  "description": "Borneo by Dzintars is a Oriental Floral fragrance for women. Borneo was launched in 1994. Top notes are Ylang Ylang, Tuberose, Neroli and Bergamot; middle notes are Rose, Jasmine, Lily of the Valley and Tonka Bean; base notes are Leather, Vanilla, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83089.jpg",
+  "rating": 4.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Ylang Ylang",
+      "Tuberose",
+      "Neroli",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Lily of the Valley",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Vanilla",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Cacharel LouLou"
+    },
+    {
+      "name": "Jean Marc Paris Paris Bleu"
+    },
+    {
+      "name": "Animale Animale"
+    },
+    {
+      "name": "Tom Ford Neroli Portofino"
+    },
+    {
+      "name": "Bvlgari Amunae"
+    },
+    {
+      "name": "d'Annam Tokyo Nights"
+    },
+    {
+      "name": "Al Haramain Perfumes Zahara Ajwa Dubai"
+    },
+    {
+      "name": "Rabanne Phantom"
+    },
+    {
+      "name": "Dior La Collection Couturier Parfumeur Mitzah"
+    },
+    {
+      "name": "4711 4711 Jasmine Eau de Cologne"
+    },
+    {
+      "name": "Les EAUX Primordiales Couleur Primaire"
+    },
+    {
+      "name": "By Kilian Straight to Heaven"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Mystere",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Белеет парус - The White Sail",
+      "brand": "Алые Паруса (Alye Parusa)"
+    },
+    {
+      "name": "Веснянка Vesnyanka",
+      "brand": "Алые Паруса (Alye Parusa)"
+    },
+    {
+      "name": "Idôle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Prestizs",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Akcents (Акцент)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Signature",
+      "brand": "Alen Mak"
+    },
+    {
+      "name": "Alianse",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Aero",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Kredo (Кредо)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Opera",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Rīdzinieces noslēpums (Тайна Рижанки)",
+      "brand": "Dzintars"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Boucheron",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Reveranss Reverans",
+      "brand": "Dzintars"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

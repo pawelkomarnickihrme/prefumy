@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Luscious Babe Estiara",
+  "brand": "Estiara",
+  "description": "Luscious Babe by Estiara is a Floral Fruity fragrance for women. Top notes are Red Berries and Mandarin Orange; middle notes are Gardenia, Honeysuckle and Jasmine; base notes are Vanilla, Amber and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27749.jpg",
+  "rating": 5.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Red Berries",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Gardenia",
+      "Honeysuckle",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Al Wataniah Kayaan Classic"
+    },
+    {
+      "name": "Roja Dove Pierre de Velay No. 1"
+    },
+    {
+      "name": "Atkinsons Shine Despite Everything"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Pistache"
+    },
+    {
+      "name": "Sospiro Perfumes Basso"
+    },
+    {
+      "name": "Ahmed Al Maghribi Ighra'a"
+    },
+    {
+      "name": "Imaginary Authors Fox in the Flowerbed"
+    },
+    {
+      "name": "The Motley Palo Santo"
+    },
+    {
+      "name": "Haute Fragrance Company HFC Lucky One"
+    },
+    {
+      "name": "Contes de Parfums Salalah (Julien Rasquinet)"
+    },
+    {
+      "name": "Xerjoff Deified Tony Iommi Parfum"
+    },
+    {
+      "name": "Zara Nude Bouquet 2023"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Angel Muse",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Oud Al Mubakhar",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Agent Provocateur",
+      "brand": "Agent Provocateur"
+    },
+    {
+      "name": "Golden Sand",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "The One Essence",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Alien Eau Extraordinaire",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Viva la Juicy Gold Couture",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Noir de Noir",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Club de Nuit Woman",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Midnight Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "L'Aimant",
+      "brand": "Coty"
+    },
+    {
+      "name": "Viva la Juicy",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Coco Noir",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Viva la Juicy",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Sexy Little Things Noir Tease",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "Couture Couture",
+      "brand": "Juicy Couture"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 3,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

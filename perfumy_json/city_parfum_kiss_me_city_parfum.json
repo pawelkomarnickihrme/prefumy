@@ -1,0 +1,247 @@
+{
+  "perfumeName": "Kiss Me! City Parfum",
+  "brand": "City Parfum",
+  "description": "Kiss Me! by City Parfum is a fragrance for women. Top notes are Sorbet and Strawberry; middle note is Forest Fruits; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36873.jpg",
+  "rating": 3.65,
+  "ratingCount": 136,
+  "notes": {
+    "topNotes": [
+      "Sorbet",
+      "Strawberry"
+    ],
+    "heartNotes": [
+      "Forest Fruits"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Snif Hot Cakes"
+    },
+    {
+      "name": "Initio Parfums Prives Paragon"
+    },
+    {
+      "name": "Initio Parfums Prives Side Effect"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Foresta Magica"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Lalique Amethyst"
+    },
+    {
+      "name": "Omanluxury Mariya"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Dark Leather"
+    },
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Ange ou Demon",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Nina",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chocolate Greedy",
+      "brand": "Montale"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "This is Her",
+      "brand": "Zadig & Voltaire"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Pink Boa",
+      "brand": "Stephane Humbert Lucas 777"
+    },
+    {
+      "name": "Kitty",
+      "brand": "City Parfum"
+    },
+    {
+      "name": "Fraise",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "City Sexy Glamour",
+      "brand": "City Parfum"
+    },
+    {
+      "name": "Burberry Her",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Strawberry",
+      "brand": "Christine Lavoisier Parfums"
+    },
+    {
+      "name": "Sultane Fairy Rose",
+      "brand": "Jeanne Arthes"
+    },
+    {
+      "name": "Charlotte Aux Fraises",
+      "brand": "Adopt Parfums"
+    },
+    {
+      "name": "Strawberry Dip",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "Sweet Candy Strawberry Kiss",
+      "brand": "Christine Lavoisier Parfums"
+    },
+    {
+      "name": "Lesnaa zemlanika i polevye travy Wild Strawberry and Herbs",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Fraise Mara des Bois",
+      "brand": "Yves Rocher"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 7,
+    "weak": 10,
+    "moderate": 34,
+    "longLasting": 15,
+    "eternal": 10,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 58,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 6,
+    "goodQuality": 21,
+    "excellentQuality": 28,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 64.0,
+    "spring": 76.0,
+    "summer": 98.0,
+    "fall": 46.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 46.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 8,
+    "moderate": 35,
+    "strong": 24,
+    "enormous": 14,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "The smell of flavored condoms, berry gum, cheap nightclub and booze. The scent of a slutty nymphet from 2007. The bottle is so awful it's even beautiful. Another guilty pleasure, which is ashamed to talk about and show. 450 rubles in MK. The smell and plume are killer. Everyone can say that it is ELDO.",
+    "What does self-isolation do to people? I started buying budget toilet water for fun, just to cheer myself up, and it really works. For 300 rubles, it's a lot of fun. As for the fragrance itself: it's not so strawberry and chemony, dear ladies, the same Rouge Royal Princesse Marina De Bourbon, which is now inadequately expensive, is much more like a strawberry herringbone in the car. In Sexy Kiss strawberries are really a bit rubbery, but it's not a nasty rubber, it's quite nice, more like a lip gloss from the 2000s, which gurgles funny in the bottle when you take out the brush. Or those same caramel striped, pink and white ones. I used to shy away from these bottles, but before and luxury was not like now, then it made sense to hunt for something more expensive. And you have to give the manufacturer credit: for such a small amount of money, the buyer gets not another replica of famous perfume, but an independent flavor. It's a rarity nowadays, I even have respect for this brand. UPD after 3 years: this bottle I had lying sideways and spilled in the box, I had to wash everything that was in the radius of the defeat, rewash, the smell is insistent as hell :) now I do not like it.",
+    "I'm having a day of cognitive dissonance. Why do I buy 10-20k worth of perfume? Womans City Beauty of the Night and Kiss Mee blew me away today. Berries. Persistence plume. I agree with all the previous speakers. Men look like fools. That's exactly what this perfume is about. They greedily pull their noses and turn their heads. It lasts for 8 hours on the skin. The staying power is unreal. Definitely not for the heat. I loved it. And about the plastic bottle - so me and montali with Fragonard in air fresheners are not particularly aesthetically pleasing. And, by the way, such masterpiece flavors for 300 p. suggest that all have the same ingredients, one chemosis barrels and theoretically the result of all the components comes out 300 p. But no. You need to spend 300 bucks each. Dosya in a word",
+    "I bought it according to reviews, I was interested, the price is 217r., will not fit, no pity. At first did not like it, there are strawberries tastier:). After a couple of hours renewed, oh, even nothing, tasty. Total of 3 pish. Exactly 24 hours already smells, light strawberry flavor. I can hear it. I read reviews, about persistence in 4 hours, I do not agree, but maybe on my skin so. I bought concentrated strawberry syrup, this tv exactly the same smell, natural, musk, other berry notes, except for strawberry sorbet I do not hear. Nice purchase.",
+    "Strawberry tarragon! Who wants strawberry tarragon?! Come on! Give me two! I applied this Orbit gum, raspberry-candy strawberry, on myself \"fool-girl\" - and all the men around turned into \"fools\" - smiles, compliments, confused looks. Kindergarten! At first yes, something plastic, but the aftertaste is fluffy and strawberry. My daughter adores him, the nursery smells that scent, the bed pads, the toys, the briefcase books, everything. It's beautiful. It is the aftertaste that is very natural!",
+    "Rubber-rubber, and a colleague of the opposite sex, when I came to work in this fragrance quite stretched his nose, saying that it smells so good? Duchesse, huh? It smells good! And a female colleague began to open the window defiantly, said childish smell is quite something, luscious))))))) so we have to judge differently)) so that we have to judge differently) I do not really like it myself only if a little bit, and not for long, and since this fragrance has just a beastly persistence and loudness, I put it on once every 2 years or so )in general, children would be the most suitable, only vulgar packaging to change, and all) long observed a trend: the simpler the fragrance, primitive, the more men like it.And then why pay more?)))))))ahahahahah.",
+    "Strawberries of the future in a latex case) This richly sweet, creamy-glycerin, chewy-rubbery strawberry was the smell of some lipsticks and lip glosses from my childhood. At the moment, Kiss Me! is the brightest of the line's fragrances known to me - it lingers for an hour, and quite persistently (first strawberry with fragrant sourness, obviously, sherbet, and, a little later, more luscious-latex). After settles closer to the skin in a gathering way of berry notes and gradually fades away. A fragrance that turns anyone into a smiling Barbie;) P.S Indeed, somewhat reminiscent of Christine Lavoisier's Strawberry Kiss.",
+    "It seemed candy-like to me from the outside. I smelled strawberry on myself - first sour, then musk comes out, followed by chewing gum, and by the base everything gets sugary. It reminded me of Lol Lulu Castagnet. It's worth it. For its money, it's a great thing, it lifts your mood and doesn't hit your pocket. I recommend it)))And fuck it, with age) It's delicious))",
+    "I bought it in a fit of shopaholism)))))) I feel a nasty note, some heated plastic, even as a freshener do not like, intrusive, strawberry such as sorry, used rubber product number 2 with strawberry flavor)). I smelled from the side, and this girl met 2 days in a row, on the second day because of this nasty smell and recognized. On the first day we traveled with her in the same bus, she was sprayed from the heart, I really wanted to open all the windows, to rubber strawberries mixed with the smell of some unwashed, something or other, although the girl is neat, not like a slob. In the heat (now we have +27) he !PROPOSED! because the rubber heats up even more, and the strawberries, apparently, begin to ferment).",
+    "\"The fragrance is filled with playful notes of juicy sugar strawberries - a powerful aphrodisiac that can awaken true natural sensuality and give unforgettable moments of joy, delight and delight! Contains nano-sized silver particles (average size 10 nm).\" * * Information from the box of the fragrance. From myself I can say, the fragrance is juicy bright, in a bottle of wild))) pink color. Cool strawberry syrup, or essence, but not berries..... In the style of summer limited edition Escada . Only more budget )). Persistence would be the envy of many luxuries. Sometimes, under the mood - you can. And for aromatization of the room, so and so perfect)."
+  ]
+}

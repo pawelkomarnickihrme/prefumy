@@ -1,0 +1,195 @@
+{
+  "perfumeName": "Excellent I Matti",
+  "brand": "I Matti",
+  "description": "Excellent by I Matti is a fragrance for women and men. Top note is Chocolate; middle note is Ambergris; base note is Almond.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89583.jpg",
+  "rating": 4.4,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Chocolate"
+    ],
+    "heartNotes": [
+      "Ambergris"
+    ],
+    "baseNotes": [
+      "Almond"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lou De Pre Amber Flame"
+    },
+    {
+      "name": "Perris Monte Carlo Santal du Pacifique"
+    },
+    {
+      "name": "Borouj Modernity"
+    },
+    {
+      "name": "Snif Heal the Way by Alex Elle"
+    },
+    {
+      "name": "Serge Lutens Dans Le Bleu Qui Pétille"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum"
+    },
+    {
+      "name": "Armaf Club De Nuit Maleka"
+    },
+    {
+      "name": "The Unleashed Apothecary Musk Vernaculaire"
+    },
+    {
+      "name": "MAISON ASRAR Majesty"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Bruno Banani Loyal Man"
+    },
+    {
+      "name": "Parfums de Marly Althaïr"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Oriana",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Gossip Night",
+      "brand": "Gritti"
+    },
+    {
+      "name": "Blue Talisman",
+      "brand": "Ex Nihilo"
+    },
+    {
+      "name": "Signorina Misteriosa",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "Buontalenti",
+      "brand": "Profumo di Firenze"
+    },
+    {
+      "name": "Shalimar Millésime Iris",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Rose Arabia Almond",
+      "brand": "WIDIAN"
+    },
+    {
+      "name": "Gentle Fluidity Gold",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Black Tie",
+      "brand": "Celine"
+    },
+    {
+      "name": "Lemon Tart",
+      "brand": "Theodoros Kalotinis"
+    },
+    {
+      "name": "Amo Ferragamo Per Lei",
+      "brand": "Salvatore Ferragamo"
+    },
+    {
+      "name": "Nuit et Confidences",
+      "brand": "Goutal"
+    },
+    {
+      "name": "Duchessa",
+      "brand": "Gritti"
+    },
+    {
+      "name": "Jany",
+      "brand": "Sora Dora"
+    },
+    {
+      "name": "Accident À La Vanille",
+      "brand": "Jousset Parfums"
+    },
+    {
+      "name": "Baklava Royale",
+      "brand": "Navitus Parfums"
+    },
+    {
+      "name": "Magic Moment",
+      "brand": "Maïssa Parfums"
+    },
+    {
+      "name": "Safanad",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Place Vendôme",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Fève Tonka de Canaima",
+      "brand": "Boucheron"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Baccarat Rouge 540 Extrait de Parfum",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Zeta",
+      "brand": "Morph"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 4,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 75.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 4,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

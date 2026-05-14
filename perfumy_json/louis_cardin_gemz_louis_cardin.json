@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Gemz Louis Cardin",
+  "brand": "Louis Cardin",
+  "description": "Gemz by Louis Cardin is a Woody Floral Musk fragrance for women and men. Gemz was launched in 2016.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42968.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Laverne La'dor Bakhur Classic"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "5 Sens In Too Deep"
+    },
+    {
+      "name": "Zimaya Impulse Oud"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Ibraheem AlQurashi Cullinan Diamond Iris"
+    },
+    {
+      "name": "Orebella Blooming Fire"
+    },
+    {
+      "name": "Bastille Parfums Rayon Vert"
+    },
+    {
+      "name": "Laverne Champion"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Beyond"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Toilette"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

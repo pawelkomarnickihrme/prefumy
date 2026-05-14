@@ -1,0 +1,222 @@
+{
+  "perfumeName": "Charlie Breeze Revlon",
+  "brand": "Revlon",
+  "description": "Charlie Breeze by Revlon is a Floral Aquatic fragrance for women. Charlie Breeze was launched in 2006. Top notes are Lime, Amalfi Lemon, Melon, Bergamot and Black Currant; middle notes are Jasmine, Rose, Lily-of-the-Valley, Geranium and Red Berries; base notes are Musk and Patchouli. Charlie Breeze was launched in 2006. It contains notes of red fruit, rose, geranium, jasmine, lily of the valley, aquatic accords, musk and patchouli. The fragrance is light and fresh, and comes in bottles of 40 and 115 ml.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.14498.jpg",
+  "rating": 3.86,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Amalfi Lemon",
+      "Melon",
+      "Bergamot",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Rose",
+      "Lily-of-the-Valley",
+      "Geranium",
+      "Red Berries"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Christina Aguilera Christina Aguilera by Night"
+    },
+    {
+      "name": "Gucci Gucci Eau de Parfum II"
+    },
+    {
+      "name": "Kenzo Kenzo Homme Marine"
+    },
+    {
+      "name": "Xerjoff Lira"
+    },
+    {
+      "name": "FOMO Fraglover's Tea"
+    },
+    {
+      "name": "Louis Vuitton L’Immensité"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "MAISON ASRAR Oh Honey!"
+    },
+    {
+      "name": "Dossier Citrus Tea"
+    },
+    {
+      "name": "Hermès L’Ambre des Merveilles"
+    },
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Tom Ford Neroli Portofino Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ralph",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Tommy Girl",
+      "brand": "Tommy Hilfiger"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "DKNY Be Delicious",
+      "brand": "Donna Karan"
+    },
+    {
+      "name": "Lady Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Daisy Eau So Fresh",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Nina",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Cheap & Chic I Love Love",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Romance",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Jimmy Choo Blossom",
+      "brand": "Jimmy Choo"
+    },
+    {
+      "name": "Boucheron Quatre",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Acqua di Gioia",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Born in Paradise",
+      "brand": "Escada"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Idôle",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Le Nectar de J Adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Momentos Libertad",
+      "brand": "Esika"
+    },
+    {
+      "name": "Big Pony 1 for Women",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Blue Cool Seduction for Women",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Queen of Seduction",
+      "brand": "Antonio Banderas"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 83.3333,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 4,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "I tried this at the supermarket. This is quite nice!, But I wanted to stay true to my fruity floral wish, but I think In future plans I will acquire this."
+  ]
+}

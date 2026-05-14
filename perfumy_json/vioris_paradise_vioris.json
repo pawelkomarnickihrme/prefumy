@@ -1,0 +1,213 @@
+{
+  "perfumeName": "Paradise Vioris",
+  "brand": "Vioris",
+  "description": "Paradise by Vioris is a Citrus Aromatic fragrance for women. Top notes are Herbal Notes, Grapefruit, Orange and Lemon; middle notes are Lily of the Valley, Lavender, Geranium, Jasmine and Cassis; base notes are Sandalwood, Cedar, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99591.jpg",
+  "rating": 4.33,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Herbal Notes",
+      "Grapefruit",
+      "Orange",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Lavender",
+      "Geranium",
+      "Jasmine",
+      "Cassis"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cedar",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Azzaro The Most Wanted"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "Benefit My place or yours Gina"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Montale Infinity"
+    },
+    {
+      "name": "Lush Shade"
+    },
+    {
+      "name": "Barbie Barbie Sirena"
+    },
+    {
+      "name": "ZARKOPERFUME MOLéCULE 234.38"
+    },
+    {
+      "name": "Yves Rocher Pur Desir de Rose"
+    },
+    {
+      "name": "Room 1015 Wavechild"
+    },
+    {
+      "name": "Yves Rocher Pivoine"
+    },
+    {
+      "name": "Patek Maison Luminous Ghost"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Celebrate Woman",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Suddenly Madame Glamour",
+      "brand": "Lidl"
+    },
+    {
+      "name": "White Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Lady Like",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Black Flower",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Shine",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Remember When",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Female",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Aromatics Elixir",
+      "brand": "Clinique"
+    },
+    {
+      "name": "Proud",
+      "brand": "Vioris"
+    },
+    {
+      "name": "My Vioris 13",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Happy Chopard Lemon Dulci",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Le Parfum",
+      "brand": "Elie Saab"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Animale",
+      "brand": "Animale"
+    },
+    {
+      "name": "Versense",
+      "brand": "Versace"
+    },
+    {
+      "name": "Bliss",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Lucky 13",
+      "brand": "Vioris"
+    },
+    {
+      "name": "Ayurveda",
+      "brand": "Tesori d'Oriente"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Un Jardin Sur Le Toit",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Eau de Rhubarbe Ecarlate",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Shantung",
+      "brand": "Etro"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

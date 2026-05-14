@@ -1,0 +1,124 @@
+{
+  "perfumeName": "Liberta Palazzo della Bellezza",
+  "brand": "Palazzo della Bellezza",
+  "description": "Liberta by Palazzo della Bellezza is a Oriental Floral fragrance for women. This is a new fragrance. Liberta was launched in 2024. Top note is Rose; middle notes are Jasmine and Violet; base note is Sandal.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90250.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Rose"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Sandal"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Amouage Love Tuberose"
+    },
+    {
+      "name": "Tom Ford Soleil Brûlant"
+    },
+    {
+      "name": "Chanel 1957 Eau de Parfum"
+    },
+    {
+      "name": "Toskovat' Age of Innocence"
+    },
+    {
+      "name": "Mugler A*Men Stellar"
+    },
+    {
+      "name": "Etat Libre d'Orange Exit The King"
+    },
+    {
+      "name": "Al-Rehab Superman"
+    },
+    {
+      "name": "Fragrance World Montera Instant Love"
+    },
+    {
+      "name": "Fragrance World Ace"
+    },
+    {
+      "name": "Afnan 9 PM Rebel"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Le Persona Whispering Kiss"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Trussardi Donna (2011)",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Aura Mugler",
+      "brand": "Mugler"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Lilac Love",
+      "brand": "Amouage"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 16.6667,
+    "spring": 100.0,
+    "summer": 16.6667,
+    "fall": 16.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 16.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

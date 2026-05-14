@@ -1,0 +1,250 @@
+{
+  "perfumeName": "Modern Charm Mary Kay",
+  "brand": "Mary Kay",
+  "description": "Modern Charm by Mary Kay is a Oriental Floral fragrance for women. Modern Charm was launched in 2018. The nose behind this fragrance is Hernan Fígoli. Top notes are Apple, Green Leaves and Melon; middle notes are Iris, Hyacinth and Jasmine; base notes are Patchouli, Amber and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.49656.jpg",
+  "rating": 4.0,
+  "ratingCount": 91,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Green Leaves",
+      "Melon"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Hyacinth",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amber",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Flavia Kiss Me for Women"
+    },
+    {
+      "name": "Xerjoff Torino24"
+    },
+    {
+      "name": "Amouage Jubilation 40 Man"
+    },
+    {
+      "name": "Le Labo Rose 31"
+    },
+    {
+      "name": "Maison Mataha Escapade Gourmande"
+    },
+    {
+      "name": "Serge Lutens Sa Majeste la Rose"
+    },
+    {
+      "name": "Roja Dove Elysium Noir"
+    },
+    {
+      "name": "Nasomatto Blamage"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Avon Today Tomorrow Always Radiance"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Floraïku One Umbrella for Two"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Ilía",
+      "brand": "Natura"
+    },
+    {
+      "name": "Elysée",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Exclusivo Floral",
+      "brand": "Natura"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Una Artisan",
+      "brand": "Natura"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Essencial Elixir",
+      "brand": "Natura"
+    },
+    {
+      "name": "Ilía Secreto",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Supreme",
+      "brand": "Natura"
+    },
+    {
+      "name": "Ange ou Demon",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Insensatez",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Glamour Secrets Black",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Eternity",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Floratta Red",
+      "brand": "O Boticário"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Miss Dior 2012",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Avon Luck La Vie",
+      "brand": "Avon"
+    },
+    {
+      "name": "Jimmy Choo",
+      "brand": "Jimmy Choo"
+    },
+    {
+      "name": "Chance Eau Fraiche",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Face a Face pour Femme",
+      "brand": "Faconnable"
+    },
+    {
+      "name": "Chance Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Daisy",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "Carven Le Parfum",
+      "brand": "Carven"
+    },
+    {
+      "name": "Morena Flor",
+      "brand": "Avon"
+    },
+    {
+      "name": "Pink Diamonds",
+      "brand": "Mary Kay"
+    },
+    {
+      "name": "Aqua Allegoria Flora Cherrysia",
+      "brand": "Guerlain"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 6,
+    "weak": 16,
+    "moderate": 31,
+    "longLasting": 14,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 43,
+    "moreFemale": 8,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 8,
+    "fair": 22,
+    "goodQuality": 12,
+    "excellentQuality": 9,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 44.6809,
+    "spring": 91.4894,
+    "summer": 53.1915,
+    "fall": 55.3191,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 46.8085,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 23,
+    "moderate": 38,
+    "strong": 9,
+    "enormous": 7,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Wow, years ago I bought this perfume and I had a horrible experience, the smell sickened me too much, it was very bad on my skin, I can't even explain it, a sickly sweet smell with a rancid background, on my clothes it wasn't like that, but on my skin it didn't work... I can't compare it to anything I've ever smelled in my life, I've never had such a bad experience with a perfume... The smell made me very ill, I had to wash a lot to get it off. I tried a sample the other day, to see if everything I felt the other time had changed, if it was an exaggeration in my head, but wow.... The same thing happened, luckily this time it came off more easily. He really isn't for me.",
+    "I got to know the scent of this perfume in August/23 and won it in December/23. It may sound crazy, but this perfume behaves differently in different seasons. In the heat, it seems to evaporate more quickly, projecting closer to the skin. The scent is rare, which makes it refined for me, like a rich woman! My favorite!",
+    "The top note of the melon is very sweet, it is as if you smell the ripe fruit, then a floral scent remains, which stands out in the jasmine, I immediately recognized the apple, it is very fresh, the duration is about 4 to 5 hours, that's the good part. Now the bad points, if you have ever made compost and have incorporated fruit peels, just that sweet and earthy smell that emanates the smell of compost (well done compost does not stink) is the one that remains in the background, I attribute it to Patchouli that I always find greenish and dry, in short, every time I go out to see my compost I remember this fragrance, very green and woody.",
+    "It's basically melon, mint and apple. It's an absolutely delicious scent and it stays linear with this chord for a long time. Then, as it settles on the skin, I feel a more sour green note, I can't tell what it is, maybe patchouli mixed with another note. I know there's no mint in the pyramid, but I'm sure it's in the middle of these green notes, because the scent is very unique and easily perceptible! It's a very fresh scent, but it's not at all silly. It's a perfume with personality and could well be someone's olfactory signature. I bought it in the dark, with a bit of fear, because its flanker (modern charm glam) is nice, but much more of the same, with a similar smell to LVEB. Anyway, what a happy purchase! I'm in love with this little bottle! To me, it smells like spring and summer days, when we bathe in the lake or pool and lie on the green, freshly cut grass to feel the rays of the sun!",
+    "It left me with a floral scent. There's a sharp citrus fruit note mixed with green notes and patchouli, and as soon as it calms down I can only perceive the iris. The iris is the star of this perfume, standing out from the flowers. It's a more serious, classic scent, perfect for those who love powdery scents. I didn't find it cloying, because the performance isn't scary. Great for formal settings and work. It stayed on for around 6 hours, and the projection is really close to the skin, looking like I've just applied a delicate, sweet-smelling talcum powder. It was a blind that worked.",
+    "My first Mary Kay perfume, blind buy. What a nice surprise! :) Fresh Cyprus, very green (and not \"pink\", as the bottle suggests). It's not expansive, I found it very comfortable and cheerful. Versatile. I can really feel the melon, which is very different and delicious in this fragrance. Very good hold, but intimate. It reminded me very much of Chance Eau Fraiche on my skin, which I wore for years. They're not dupes by any means, but the drydown is along the same lines... I love it! Update Jun-2021: I'm wearing it today, it's very cold, and it behaves very well! I no longer find it reminiscent of Chance EF, except for the chypre construction and nothing else. Modern Charm is slightly sweeter on my skin. It's different from the other chypres I know, casual, it doesn't look like any other. A delight at a great price.",
+    "My mother has this perfume and I've often stolen it from her lol I'm waiting for mine to arrive and I'm delighted with it! It's a chypre floral that reminds me a lot of coco mademoiselle and miss dior 2012 (it's not the same as either of the two mentioned, but it follows the same line and I think anyone who likes those will love this one from MK). It's a very elegant and delicate perfume, it projects reasonably, it doesn't bother anyone and it can be a good olfactory signature, it stayed on my skin for more than 8 hrs! I want to have a backup of it to keep!",
+    "I received a sample and was delighted. Chypre but with a creamy touch, the more time passes the better it gets. It's along the lines of Narciso Rodriguez, but it doesn't have all the talc of most of them. Durability and projection worthy of an Eau de Parfum. The presentation of the patchouli in this composition is outstanding! Anyone who tries it will be surprised!"
+  ]
+}
