@@ -1,0 +1,104 @@
+{
+  "perfumeName": "Eau de Bruyère Adam",
+  "brand": "Adam",
+  "description": "Eau de Bruyère by Adam is a Leather fragrance for men. Eau de Bruyère was launched in 1975.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76550.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Elie Saab Le Parfum Lumière"
+    },
+    {
+      "name": "Yves Saint Laurent Y Elixir"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Floral Street Chypre Sublime"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Marshmallow"
+    },
+    {
+      "name": "Dark Tales Floating Candles"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle"
+    },
+    {
+      "name": "Memo Paris Ithaque"
+    },
+    {
+      "name": "Tom Ford Tuscan Leather"
+    },
+    {
+      "name": "Riiffs Perfumes Privè Platinum Silver"
+    },
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Demeter",
+      "brand": "Lord s Jester"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

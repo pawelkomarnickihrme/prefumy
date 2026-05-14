@@ -1,0 +1,207 @@
+{
+  "perfumeName": "Shurooq Asgharali",
+  "brand": "Asgharali",
+  "description": "Shurooq by Asgharali is a fragrance for men. Top notes are Citruses, Pink Pepper and Hyacinth; middle notes are Orris Root, Pineapple, Jasmine and Sea Notes; base notes are Amber, Vanilla, Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56666.jpg",
+  "rating": 4.38,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Citruses",
+      "Pink Pepper",
+      "Hyacinth"
+    ],
+    "heartNotes": [
+      "Orris Root",
+      "Pineapple",
+      "Jasmine",
+      "Sea Notes"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla",
+      "Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Clive Christian Town & Country"
+    },
+    {
+      "name": "Miller Harris La Feuille"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Nasomatto Duro"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Vetyver"
+    },
+    {
+      "name": "Xerjoff Torino25"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "DedCool Xtra Milk"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir Absolu"
+    },
+    {
+      "name": "Xerjoff Ivory Route"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fleur du Mâle",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Tuscan Leather",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Five O'Clock Au Gingembre",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Bogart",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Cuir Mandarine",
+      "brand": "David Jourquin"
+    },
+    {
+      "name": "Oud",
+      "brand": "Asgharali"
+    },
+    {
+      "name": "Baheej",
+      "brand": "Asgharali"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Allure Homme",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Allure Homme Edition Blanche",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Faqat Lil Rijal",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Pour Monsieur",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Shadow Grey",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Tommy",
+      "brand": "Tommy Hilfiger"
+    },
+    {
+      "name": "Franck Olivier",
+      "brand": "Franck Olivier"
+    },
+    {
+      "name": "Eau d'Ikar",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Jamila",
+      "brand": "Swiss Arabian"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Oud Lavender",
+      "brand": "Ahmed Al Maghribi"
+    },
+    {
+      "name": "Erba Pura",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Accento",
+      "brand": "Xerjoff"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 83.3333,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 3,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

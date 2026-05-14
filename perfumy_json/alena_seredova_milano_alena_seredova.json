@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Milano Alena Seredova",
+  "brand": "Alena Seredova",
+  "description": "Milano by Alena Seredova is a fragrance for women. Top notes are Pear and Black Currant; middle notes are Jasmine, Iris and Orange Blossom; base notes are Praline, Patchouli, Tonka Bean and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70495.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Black Currant"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Iris",
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Praline",
+      "Patchouli",
+      "Tonka Bean",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "LoveShackFancy Secret Crush"
+    },
+    {
+      "name": "Mugler Angel"
+    },
+    {
+      "name": "Zara Caviar Bergamot"
+    },
+    {
+      "name": "L'Atelier Francais Des Matieres Vetiver de Pierre"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "PARIS CORNER Tiramisu Speculoos"
+    },
+    {
+      "name": "Bath & Body Works Vanilla Bean Noel"
+    },
+    {
+      "name": "Starbucks România EAU de PSL"
+    },
+    {
+      "name": "Playboy VIP (2023)"
+    },
+    {
+      "name": "Diptyque Eau Capitale Eau de Parfum"
+    },
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Sarah Baker Perfumes Pastel Rumours"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancome"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,125 @@
+{
+  "perfumeName": "Taerre Amuà",
+  "brand": "Amuà",
+  "description": "Taerre by Amuà is a fragrance for women and men. Taerre was launched in 2019. Top notes are Almond Blossom, Calabrian bergamot and Bitter Orange; middle notes are Wallflower, Fig, Licorice, Fennel and Juniper Berries; base notes are Labdanum and Oakmoss. \"Fresh and intense, dedicated to men and women with a bold and adventurous spirit, this fragrance embodies the fire element, the red of the living earth. It symbolizes physical strength, tenacity, pride, determination.A debut aimed at enhancing the energy of the Calabrian bergamot and the liveliness of the bitter orange, diluted by the solar brightness of the almond tree in bloom. The heart, a refined flowering of violets and syconia of Southern wild fig, blends with an incisive and harmonious bouquet of juniper berries and licorice root, to enhance the aromatic intensity of the wild fennel flower heads. At the end, soft touches of cistus resins and oak moss are felt.Designed for all those who are attracted by the uncontaminated breath of nature, a re-enactment of a world now dormant, from the return to the native Mother Earth.\" - a note from the brand.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.58833.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Almond Blossom",
+      "Calabrian bergamot",
+      "Bitter Orange"
+    ],
+    "heartNotes": [
+      "Wallflower",
+      "Fig",
+      "Licorice",
+      "Fennel",
+      "Juniper Berries"
+    ],
+    "baseNotes": [
+      "Labdanum",
+      "Oakmoss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "For Strange Women November"
+    },
+    {
+      "name": "TUMI Signature"
+    },
+    {
+      "name": "Lalique Lalique Pour Homme Equus"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "For Strange Women Siren"
+    },
+    {
+      "name": "Juliette Has A Gun Liquid Illusion"
+    },
+    {
+      "name": "Nishane Ani X"
+    },
+    {
+      "name": "Yves Saint Laurent Manifesto"
+    },
+    {
+      "name": "Ahmed Al Maghribi Kaaf"
+    },
+    {
+      "name": "Bvlgari Petits et Mamans"
+    },
+    {
+      "name": "Kayali Fragrances The Wedding Velvet Santal | 35"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Fior di Chinotto",
+      "brand": "Abaton"
+    },
+    {
+      "name": "Bizzarria",
+      "brand": "Santa Maria Novella"
+    },
+    {
+      "name": "Dammuso",
+      "brand": "Profumi di Pantelleria"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

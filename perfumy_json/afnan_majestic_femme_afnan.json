@@ -1,0 +1,101 @@
+{
+  "perfumeName": "Majestic Femme Afnan",
+  "brand": "Afnan",
+  "description": "Majestic Femme by Afnan is a fragrance for women. Majestic Femme was launched in 2014.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27371.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Issey Miyake L'eau d'Issey"
+    },
+    {
+      "name": "Henry Rose Boys of Summer"
+    },
+    {
+      "name": "Nemat International Amber Fragrance Oil"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Unlimited"
+    },
+    {
+      "name": "Maison IRFÉ Marshmallow Musk"
+    },
+    {
+      "name": "Parfums de Marly Athalia"
+    },
+    {
+      "name": "Noyz Sh**ty Day"
+    },
+    {
+      "name": "DedCool Mochi Milk"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Tabac Blond",
+      "brand": "Caron"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Disco Astrid",
+  "brand": "Astrid",
+  "description": "Disco by Astrid is a Citrus Aromatic fragrance for women. Disco was launched during the 1970's. Top notes are Lemon, Orange, Mint and Aldehydes; middle notes are Jasmine, Clover and Pine; base notes are Galbanum, Synthetic Civet and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55959.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Orange",
+      "Mint",
+      "Aldehydes"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Clover",
+      "Pine"
+    ],
+    "baseNotes": [
+      "Galbanum",
+      "Synthetic Civet",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jousset Parfums Pink Saffron"
+    },
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Louis Vuitton Matière Noire"
+    },
+    {
+      "name": "Zara Ancestral Papyrus"
+    },
+    {
+      "name": "Etat Libre d'Orange Tilda Swinton Like This"
+    },
+    {
+      "name": "Arabiyat Prestige Mahd Al Dhahab"
+    },
+    {
+      "name": "Kenzo Flower by Kenzo"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Initio Parfums Prives Blessed Baraka"
+    },
+    {
+      "name": "Juliette Has A Gun Musc Invisible"
+    },
+    {
+      "name": "Mancera Cedrat Boise"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Club de Nuit Bling",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Myth Bloom",
+      "brand": "Zlatan Ibrahimovic Parfums"
+    },
+    {
+      "name": "Versace Pour Femme Dylan Blue",
+      "brand": "Versace"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

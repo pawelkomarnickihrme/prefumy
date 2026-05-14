@@ -1,0 +1,107 @@
+{
+  "perfumeName": "Violetta Antica Erboristeria e Spezieria San Simone",
+  "brand": "Antica Erboristeria e Spezieria San Simone",
+  "description": "Violetta by Antica Erboristeria e Spezieria San Simone is a Floral Woody Musk fragrance for women. Top note is Anise; middle notes are Lily of the Valley, Violet and Iris; base notes are Heliotrope and Vetiver. A fresh and powdery scent built around a floral heart of Violet, Iris and Lily of the Valley, which opens with the pungent and sweet note of Anise and closes in a base of Vetiver and Heliotrope. A vintage classic of our days.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.101739.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Anise"
+    ],
+    "heartNotes": [
+      "Lily of the Valley",
+      "Violet",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Heliotrope",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rasasi Hawas Kobra"
+    },
+    {
+      "name": "Estée Lauder Bronze Goddess Nuit"
+    },
+    {
+      "name": "Heretic Parfum Nosferatu"
+    },
+    {
+      "name": "Matiere Premiere Encens Suave Extrait"
+    },
+    {
+      "name": "Xerjoff Lira"
+    },
+    {
+      "name": "Juicy Couture Viva la Juicy"
+    },
+    {
+      "name": "Bvlgari Bvlgari Man In Black"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Chanel Le Lion Eau de Parfum"
+    },
+    {
+      "name": "The Nue Co. Past Time"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Intense"
+    },
+    {
+      "name": "By Kilian Angel's Share On The Rocks"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

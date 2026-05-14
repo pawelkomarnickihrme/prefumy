@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Rawae'e Elite Al Wataniah",
+  "brand": "Al Wataniah",
+  "description": "Rawae'e Elite by Al Wataniah is a Aromatic fragrance for men. Rawae'e Elite was launched in 2021. Top notes are Lavender, Lemon and Rose; middle notes are Nutmeg and Geranium; base notes are Patchouli and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88600.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Lemon",
+      "Rose"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Statik Olfactive Home for the Holidays"
+    },
+    {
+      "name": "Boadicea the Victorious Blue Sapphire Supercharged"
+    },
+    {
+      "name": "Bvlgari Omnia Amethyste"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Van Py Rhum"
+    },
+    {
+      "name": "Narciso Rodriguez Musc Noir Rose For Her"
+    },
+    {
+      "name": "Régime des Fleurs Crushed Fruits"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Prada Luna Rossa Ocean"
+    },
+    {
+      "name": "Penhaligon's The Cut"
+    },
+    {
+      "name": "Risala Pista Kunafa"
+    },
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 3,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 4,
+    "male": 4,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 4,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 3,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

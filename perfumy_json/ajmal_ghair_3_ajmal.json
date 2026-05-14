@@ -1,0 +1,196 @@
+{
+  "perfumeName": "Ghair 3 Ajmal",
+  "brand": "Ajmal",
+  "description": "Ghair 3 by Ajmal is a Woody Spicy fragrance for women. Top notes are Fruity Notes and Spicy Notes; middle notes are Fruity Notes, Spicy Notes and Woody Notes; base notes are Spicy Notes, Woody Notes and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.15115.jpg",
+  "rating": 4.31,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Fruity Notes",
+      "Spicy Notes"
+    ],
+    "heartNotes": [
+      "Fruity Notes",
+      "Spicy Notes",
+      "Woody Notes"
+    ],
+    "baseNotes": [
+      "Spicy Notes",
+      "Woody Notes",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "Milano Fragranze Panettone"
+    },
+    {
+      "name": "Privezarah Aoud Desert"
+    },
+    {
+      "name": "Kenzo Flower Ikebana Mimosa"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Franck Boclet Cocaïne"
+    },
+    {
+      "name": "Mancera Aoud Lemon Mint"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Indecent Cherry"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Henry Rose Dave"
+    },
+    {
+      "name": "Lattafa Perfumes Affection"
+    },
+    {
+      "name": "Joop! Joop! Homme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Alf Lail o Lail",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Shalimar Ode a la Vanille Sur la Route du Mexique",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Tabac Rouge",
+      "brand": "Phaedon"
+    },
+    {
+      "name": "Bottega Veneta",
+      "brand": "Bottega Veneta"
+    },
+    {
+      "name": "The Library Collection Opus VI",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "24 Faubourg",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Perles De Lalique",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Banafsaj",
+      "brand": "Junaid Perfumes"
+    },
+    {
+      "name": "Zahra",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Shanaan",
+      "brand": "M. Micallef"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Boudoir",
+      "brand": "Vivienne Westwood"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Memoir Woman",
+      "brand": "Amouage"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Khalis Oudi Pure Oudi",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 40.0,
+    "summer": 80.0,
+    "fall": 20.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 6,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

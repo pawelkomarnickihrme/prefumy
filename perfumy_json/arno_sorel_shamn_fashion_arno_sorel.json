@@ -1,0 +1,212 @@
+{
+  "perfumeName": "Sham'n Fashion Arno Sorel",
+  "brand": "Arno Sorel",
+  "description": "Sham'n Fashion by Arno Sorel is a Floral Fruity fragrance for women. Top notes are Orange, Lemon and Mandarin Orange; middle notes are Peach, Plum, Rose, Jasmine, Violet and Lily-of-the-Valley; base notes are Patchouli, Sandalwood, Benzoin, Amber, Vanilla, Oakmoss and Musk. Sham'n Fashion is composed of melon, bergamot, violet, heliotrope, cedar and musk. It is available as 50 ml EDT.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.9058.jpg",
+  "rating": 3.44,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Peach",
+      "Plum",
+      "Rose",
+      "Jasmine",
+      "Violet",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Sandalwood",
+      "Benzoin",
+      "Amber",
+      "Vanilla",
+      "Oakmoss",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jaguar Jaguar Classic Black"
+    },
+    {
+      "name": "Frederic Malle En Passant"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Parfum"
+    },
+    {
+      "name": "Diptyque L'Eau Papier"
+    },
+    {
+      "name": "Czech & Speake Cuba Eau de Parfum"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Guerlain Tobacco Honey"
+    },
+    {
+      "name": "Romeo Gigli Romeo di Romeo Gigli"
+    },
+    {
+      "name": "Contes de Parfums Dubai (Anne Flipo)"
+    },
+    {
+      "name": "AMD Perfumes Oud Khas"
+    },
+    {
+      "name": "Moresque Regina"
+    },
+    {
+      "name": "Rogue Perfumery Flos Mortis"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Midnight Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "So Elixir",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Cristalle Eau Verte",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Quizas, Quizas, Quizas",
+      "brand": "Loewe"
+    },
+    {
+      "name": "Comme une Evidence",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Iris Noir",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Le Monde Est Beau",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Alabaster",
+      "brand": "Banana Republic"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Elle",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Dalistyle",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Le Roy Soleil",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Le Feu d'Issey",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Moment de Bonheur",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Miss Dior (2012)",
+      "brand": "Dior"
+    },
+    {
+      "name": "My Name",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chance Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Adorable",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Chance Parfum",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 4,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 12.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 5,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

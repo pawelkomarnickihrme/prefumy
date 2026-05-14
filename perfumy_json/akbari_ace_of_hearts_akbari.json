@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Ace of Hearts Akbari",
+  "brand": "Akbari",
+  "description": "Ace of Hearts by Akbari is a fragrance for women and men. Top notes are Ylang Ylang, Neroli, Lemon and Plum; middle notes are Jasmine, Cedar and Rose; base notes are Vanilla, Amber, Musk and Milk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87771.jpg",
+  "rating": 3.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Ylang Ylang",
+      "Neroli",
+      "Lemon",
+      "Plum"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Cedar",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Musk",
+      "Milk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Argos Fall of Phaeton"
+    },
+    {
+      "name": "Papillon Artisan Perfumes Anubis"
+    },
+    {
+      "name": "Tauer Perfumes 05 Incense Extreme"
+    },
+    {
+      "name": "Mugler Alien Goddess"
+    },
+    {
+      "name": "BDK Parfums Pas Сe Soir"
+    },
+    {
+      "name": "Aedes de Venustas Copal Azur"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Indecent Cherry"
+    },
+    {
+      "name": "Lush Scooby Snacks"
+    },
+    {
+      "name": "Chris Collins Lust Oud Delice"
+    },
+    {
+      "name": "Amouage Honour Man"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Intense"
+    },
+    {
+      "name": "Dior J'adore"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

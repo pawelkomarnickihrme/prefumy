@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Romantic Freesia A'pieu",
+  "brand": "A'pieu",
+  "description": "Romantic Freesia by A'pieu is a Floral fragrance for women. Romantic Freesia was launched in 2020. Top notes are Pear, Lemon, Orange, Lime and Tangerine; middle notes are Freesia, Rose and Lily-of-the-Valley; base notes are Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70240.jpg",
+  "rating": 4.0,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Lemon",
+      "Orange",
+      "Lime",
+      "Tangerine"
+    ],
+    "heartNotes": [
+      "Freesia",
+      "Rose",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "So...? Sweet Pea"
+    },
+    {
+      "name": "The Maker Lover"
+    },
+    {
+      "name": "Naomi Goodsir Corpus Equus"
+    },
+    {
+      "name": "Dumont Nitro Red Intensely"
+    },
+    {
+      "name": "Atelier Cologne Clémentine California"
+    },
+    {
+      "name": "The 7 Virtues Vanilla Woods"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Me Espresso"
+    },
+    {
+      "name": "Cartier Declaration Essence"
+    },
+    {
+      "name": "Arquiste Indigo Smoke"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion Pour Homme Parfum"
+    },
+    {
+      "name": "By Kilian Princess"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Sui Love",
+      "brand": "Anna Sui"
+    },
+    {
+      "name": "L'Eau par Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Chanel N°5 Eau Premiere",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Peony & Blush Suede",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Vanilla Fields",
+      "brand": "Coty"
+    },
+    {
+      "name": "Not A Perfume",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "Mon Jasmin Noir",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Blooming Fire",
+      "brand": "Orebella"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "White Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Skin",
+      "brand": "Clean"
+    },
+    {
+      "name": "La Fille de Berlin",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Blanche",
+      "brand": "Byredo"
+    },
+    {
+      "name": "L'Ombre Dans L'Eau Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Covet",
+      "brand": "Sarah Jessica Parker"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "English Pear Freesia",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Flora Gorgeous Gardenia",
+      "brand": "Gucci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 5,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 3,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 83.3333,
+    "fall": 16.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 83.3333,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

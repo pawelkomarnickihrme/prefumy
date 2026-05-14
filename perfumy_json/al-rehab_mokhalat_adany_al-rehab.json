@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Mokhalat Adany Al-Rehab",
+  "brand": "Al-Rehab",
+  "description": "Mokhalat Adany by Al-Rehab is a fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20050.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Aromatix X French Avenue Forbidden Fruit"
+    },
+    {
+      "name": "Bvlgari Omnia Amethyste"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "Parfums de Marly Valaya Exclusif"
+    },
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Frederic Malle Bigarade Concentree"
+    },
+    {
+      "name": "Xerjoff Shunkoin"
+    },
+    {
+      "name": "Riiffs Perfumes Seasons Drift"
+    },
+    {
+      "name": "Victoria's Secret Amber Romance"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Maison Martin Margiela Bubble Bath"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Aoud Purple Rose",
+      "brand": "Montale"
+    },
+    {
+      "name": "1889 Moulin Rouge",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "Paris",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 4,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

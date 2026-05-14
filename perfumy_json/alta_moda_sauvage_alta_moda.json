@@ -1,0 +1,136 @@
+{
+  "perfumeName": "Sauvage Alta Moda",
+  "brand": "Alta Moda",
+  "description": "Sauvage by Alta Moda is a Woody Aromatic fragrance for men. Sauvage was launched in 2019. Top notes are Truffle and Black Orchid; middle notes are Gourmand Accord and Plum; base note is Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82473.jpg",
+  "rating": 2.2,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Truffle",
+      "Black Orchid"
+    ],
+    "heartNotes": [
+      "Gourmand Accord",
+      "Plum"
+    ],
+    "baseNotes": [
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Viktor&Rolf Flowerbomb Extreme 2025"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Montblanc Patchouli Ink"
+    },
+    {
+      "name": "Lattafa Perfumes Ajwaa"
+    },
+    {
+      "name": "Juliette Has A Gun Miami Shake"
+    },
+    {
+      "name": "Aromatix X French Avenue Platine Blanc"
+    },
+    {
+      "name": "Maison Martin Margiela From the Garden"
+    },
+    {
+      "name": "Dior Sauvage Rare Blend"
+    },
+    {
+      "name": "Lattafa Perfumes Choco Overdose"
+    },
+    {
+      "name": "Versace Versace L'Homme"
+    },
+    {
+      "name": "Yusuf Bhai Nostalgia"
+    },
+    {
+      "name": "Nishane Hundred Silent Ways"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Noir de Noir",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Black Orchid Parfum",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Black Orchid Eau de Toilette 2023",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Fir Artemisia",
+      "brand": "Jo Malone London"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

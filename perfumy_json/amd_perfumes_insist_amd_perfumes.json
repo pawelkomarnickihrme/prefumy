@@ -1,0 +1,103 @@
+{
+  "perfumeName": "Insist AMD Perfumes",
+  "brand": "AMD Perfumes",
+  "description": "Insist by AMD Perfumes is a Floral Fruity Gourmand fragrance for women. This is a new fragrance. Insist was launched in 2024. Top notes are Pomegranate, Lemon and Citruses; middle notes are Black Orchid and Mahogany; base notes are Black Violet, Sweet Notes, Lotus and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91383.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Pomegranate",
+      "Lemon",
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Black Orchid",
+      "Mahogany"
+    ],
+    "baseNotes": [
+      "Black Violet",
+      "Sweet Notes",
+      "Lotus",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Yves Rocher Vanille Noire"
+    },
+    {
+      "name": "Al Absar Hiyam"
+    },
+    {
+      "name": "Ghalati Eternal Passion"
+    },
+    {
+      "name": "Guerlain Vétiver Fauve"
+    },
+    {
+      "name": "Nusuk Saher"
+    },
+    {
+      "name": "Testament London Tea On A Cruise"
+    },
+    {
+      "name": "Kayali Fragrances Yum Boujee Marshmallow | 81"
+    },
+    {
+      "name": "AXE Gold (Oud Wood and Dark Vanilla)"
+    },
+    {
+      "name": "L'Occitane en Provence Néroli & Orchidée"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Tom Ford Figue Érotique"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "I tried Insist today and honestly loved it! The mix of sweet and citrus is so nice"
+  ]
+}

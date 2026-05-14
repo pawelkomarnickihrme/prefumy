@@ -1,0 +1,230 @@
+{
+  "perfumeName": "Highness V Afnan",
+  "brand": "Afnan",
+  "description": "Highness V by Afnan is a Floral Fruity fragrance for women. Highness V was launched in 2021. Top notes are Fruits, Rose and Pink Pepper; middle notes are Tuberose, Ylang-Ylang, Rose and Jasmine; base notes are Musk, Amber and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78114.jpg",
+  "rating": 4.62,
+  "ratingCount": 21,
+  "notes": {
+    "topNotes": [
+      "Fruits",
+      "Rose",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Ylang-Ylang",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Michela Mezzetti Parfums Lick Me"
+    },
+    {
+      "name": "Mancera Velvet Vanilla"
+    },
+    {
+      "name": "Lattafa Perfumes Al Azal"
+    },
+    {
+      "name": "Diptyque Eau Capitale Eau de Parfum"
+    },
+    {
+      "name": "English Laundry Crown"
+    },
+    {
+      "name": "Atelier des Ors Lune Feline"
+    },
+    {
+      "name": "Nobile 1942 Il Colore del Vento"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium Over Red"
+    },
+    {
+      "name": "Filippo Sorcinelli Quickie and Coffee"
+    },
+    {
+      "name": "Anfar London Midnight Homme Intense"
+    },
+    {
+      "name": "Elizabeth Taylor White Diamonds"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Saint Honoré"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Bade'e Al Oud Amethyst",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Yara Moi",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Club de Nuit Woman",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Kismet Angel",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Shaghaf Oud Ahmar",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Opulent Red",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Junoon Noir",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Teriaq Intense",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Souvenir Floral Bouquet",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Ishq Al Shuyukh Gold",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Amber Oud Gold Edition",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Ameer Al Oudh Intense Oud",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Marfa",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Bade'e Al Oud Sublime",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Musamam White Intense",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Yara Tous",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Infini Rose",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Bade'e Al Oud Honor & Glory",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Amber Oud Ultra Violet",
+      "brand": "Al Haramain Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Marfa",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Secret",
+      "brand": "The Woods Collection"
+    },
+    {
+      "name": "Minerva",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Supreme Bouquet",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Twilight",
+      "brand": "The Woods Collection"
+    },
+    {
+      "name": "Heartless Helen",
+      "brand": "Penhaligon s"
+    },
+    {
+      "name": "Plein Soleil",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "L Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 8,
+    "eternal": 4,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 12,
+    "moreFemale": 3,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 7,
+    "goodQuality": 6,
+    "excellentQuality": 3,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 81.8182,
+    "summer": 100.0,
+    "fall": 90.9091,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 63.6364,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 6,
+    "strong": 3,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

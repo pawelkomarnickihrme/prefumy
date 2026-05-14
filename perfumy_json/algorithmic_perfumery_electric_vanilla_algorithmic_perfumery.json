@@ -1,0 +1,96 @@
+{
+  "perfumeName": "Electric Vanilla Algorithmic Perfumery",
+  "brand": "Algorithmic Perfumery",
+  "description": "Electric Vanilla by Algorithmic Perfumery is a fragrance for women and men. A delicious spicy flower for those with a sweet spot for vanilla scents.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87375.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Vulcan Feu"
+    },
+    {
+      "name": "Afnan Mystique Bouquet"
+    },
+    {
+      "name": "Le Labo Tonka 25"
+    },
+    {
+      "name": "Prada Infusion de Santal Chai"
+    },
+    {
+      "name": "Issey Miyake Le Sel d’Issey"
+    },
+    {
+      "name": "Khadlaj Perfumes Nafais Sharq"
+    },
+    {
+      "name": "Afnan Rare Carbon"
+    },
+    {
+      "name": "Marc Jacobs Daisy"
+    },
+    {
+      "name": "Armaf Club de Nuit White Imperiale"
+    },
+    {
+      "name": "Versace Rêve De Myrrhe"
+    },
+    {
+      "name": "Penhaligon's The Cut"
+    },
+    {
+      "name": "Matiere Premiere Crystal Saffron"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

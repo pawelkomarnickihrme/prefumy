@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Oudh Al Fakhama Al Musbah",
+  "brand": "Al Musbah",
+  "description": "Oudh Al Fakhama by Al Musbah is a Woody Floral Musk fragrance for men. Top notes are Lime, Orange and Fruity Notes; middle notes are Ylang-Ylang, Jasmine, Iris and Lily-of-the-Valley; base notes are Woody Notes, Ambergris, Raspberry and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27484.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Orange",
+      "Fruity Notes"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Jasmine",
+      "Iris",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Ambergris",
+      "Raspberry",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nusuk Fawah Midnight Edition"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Giardini Di Toscana Borabora"
+    },
+    {
+      "name": "Amouage Reflection 45 Man"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "French Avenue Grecia Rosa Extrait"
+    },
+    {
+      "name": "Coach Coach Blue"
+    },
+    {
+      "name": "Ramon Monegal Next To Me"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "d'Annam Pomelo Oolong"
+    },
+    {
+      "name": "Louis Vuitton Imagination"
+    },
+    {
+      "name": "Kayali Fragrances Fleur Majesty Rose Royale | 31"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Mon 002 Al Musbah",
+  "brand": "Al Musbah",
+  "description": "Mon 002 by Al Musbah is a fragrance for women and men. Mon 002 was launched in 2020. Top notes are Neroli and Orange; middle notes are Dark Chocolate, Vanilla and Red Fruits; base notes are Amber and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64413.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Neroli",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Dark Chocolate",
+      "Vanilla",
+      "Red Fruits"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Rituals Ritual of Karma"
+    },
+    {
+      "name": "Natura Essencial Atrai"
+    },
+    {
+      "name": "Xerjoff Nio"
+    },
+    {
+      "name": "L'Occitane en Provence Eau des Baux"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "Chanel Chance Eau Vive"
+    },
+    {
+      "name": "Phlur Missing Person"
+    },
+    {
+      "name": "Marc Jacobs Daisy Love Eau So Sweet"
+    },
+    {
+      "name": "Arielle Shoshana Sunday"
+    },
+    {
+      "name": "Colornoise Matcha Latte"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Bouquet | 27 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

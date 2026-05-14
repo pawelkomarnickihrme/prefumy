@@ -1,0 +1,174 @@
+{
+  "perfumeName": "Abyat Al Wataniah",
+  "brand": "Al Wataniah",
+  "description": "Abyat by Al Wataniah is a Floral fragrance for women. Abyat was launched in 2021. Top notes are Orange Blossom and Bergamot; middle note is Indian Jasmine; base note is White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88602.jpg",
+  "rating": 4.3,
+  "ratingCount": 20,
+  "notes": {
+    "topNotes": [
+      "Orange Blossom",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Indian Jasmine"
+    ],
+    "baseNotes": [
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Matiere Premiere Crystal Saffron"
+    },
+    {
+      "name": "Victoria's Secret Bare Vanilla"
+    },
+    {
+      "name": "Montblanc Black Meisterstuck"
+    },
+    {
+      "name": "Montblanc Explorer Platinum"
+    },
+    {
+      "name": "Dolce&Gabbana The One Gold"
+    },
+    {
+      "name": "Versace Crystal Noir Eau de Toilette"
+    },
+    {
+      "name": "Rabanne Invictus Legend"
+    },
+    {
+      "name": "Montblanc Vetiver Glacier"
+    },
+    {
+      "name": "Versace Crystal Noir"
+    },
+    {
+      "name": "Jo Malone London Scarlet Poppy Intense"
+    },
+    {
+      "name": "Matiere Premiere Vanilla Powder"
+    },
+    {
+      "name": "Montblanc Extreme Leather"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Essencial Supreme",
+      "brand": "Natura"
+    },
+    {
+      "name": "Chloé Eau de Parfum",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Idôle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Durrat Al Aroos",
+      "brand": "Al Wataniah"
+    },
+    {
+      "name": "Wonderful",
+      "brand": "We Pink"
+    },
+    {
+      "name": "Essencial Atrai",
+      "brand": "Natura"
+    },
+    {
+      "name": "Very Irresistible",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Midnight Bloom",
+      "brand": "Victoria's Secret"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "My Way",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Emaan",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Egeo Dolce",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Ameerati",
+      "brand": "Al Wataniah"
+    },
+    {
+      "name": "White Diamonds Parfum",
+      "brand": "Elizabeth Taylor"
+    },
+    {
+      "name": "White Diamonds Eau de Parfum",
+      "brand": "Elizabeth Taylor"
+    },
+    {
+      "name": "214 Sevilla Dorada",
+      "brand": "O Boticario"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 11,
+    "longLasting": 5,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 15,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 5,
+    "goodQuality": 9,
+    "excellentQuality": 4,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 100.0,
+    "summer": 90.0,
+    "fall": 20.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 90.0,
+    "night": 30.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 15,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "If cheap was a smell."
+  ]
+}

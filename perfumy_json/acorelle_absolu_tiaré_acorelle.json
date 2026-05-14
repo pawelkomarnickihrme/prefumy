@@ -1,0 +1,202 @@
+{
+  "perfumeName": "Absolu Tiaré Acorelle",
+  "brand": "Acorelle",
+  "description": "Absolu Tiaré by Acorelle is a Floral fragrance for women. Top notes are Mandarin Orange and Orange; middle notes are Tiare Flower, Jasmine and Ylang-Ylang; base note is Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.25180.jpg",
+  "rating": 3.9,
+  "ratingCount": 62,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Tiare Flower",
+      "Jasmine",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Alhambra Minérale"
+    },
+    {
+      "name": "Tauer Perfumes 05 Incense Extreme"
+    },
+    {
+      "name": "Gulf Orchid Sweet Heaven Ice"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Bath & Body Works Midnight Addiction"
+    },
+    {
+      "name": "Matiere Premiere Santal Austral"
+    },
+    {
+      "name": "Ajmal Jewel Of Kimberly"
+    },
+    {
+      "name": "BDK Parfums 312 Saint-Honoré"
+    },
+    {
+      "name": "Grimoire Parfums Nephilim"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gio"
+    },
+    {
+      "name": "Lattafa Perfumes Qaed Al Fursan"
+    },
+    {
+      "name": "Thomas Kosmala Nº4 Neon"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Versense",
+      "brand": "Versace"
+    },
+    {
+      "name": "Mon Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Prada Candy",
+      "brand": "Prada"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Terracotta Le Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Kenzo Amour",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Vanille Insensée",
+      "brand": "Atelier Cologne"
+    },
+    {
+      "name": "L'Heure Bleue Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Orchidée Vanille",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Murmure des Dieux",
+      "brand": "Une Nuit Nomade"
+    },
+    {
+      "name": "Fleur de Tiare",
+      "brand": "Adopt Parfums"
+    },
+    {
+      "name": "Nightgown",
+      "brand": "Solstice Scents"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 6,
+    "weak": 4,
+    "moderate": 7,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 9,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 4,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 11.7647,
+    "spring": 52.9412,
+    "summer": 94.1176,
+    "fall": 17.6471,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 5.88235,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 7,
+    "moderate": 8,
+    "strong": 3,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

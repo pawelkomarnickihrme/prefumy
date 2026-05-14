@@ -1,0 +1,107 @@
+{
+  "perfumeName": "Soir de Cannes Alan Bray",
+  "brand": "Alan Bray",
+  "description": "Soir de Cannes by Alan Bray is a Oriental Floral fragrance for women. The nose behind this fragrance is Alan Bray. Top notes are Mandarin Orange and Apple; middle notes are Jasmine and Patchouli; base notes are Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26756.jpg",
+  "rating": 3.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Juicy Couture Couture La La"
+    },
+    {
+      "name": "Fine'ry. Not Another Cherry"
+    },
+    {
+      "name": "Guess Guess Dare"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Givenchy Hot Couture"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Issey Miyake L'eau d'Issey"
+    },
+    {
+      "name": "Henry Rose Boys of Summer"
+    },
+    {
+      "name": "Nemat International Amber Fragrance Oil"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Unlimited"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Naseej Al Ward Afnan",
+  "brand": "Afnan",
+  "description": "Naseej Al Ward by Afnan is a Floral Fruity fragrance for women and men. Naseej Al Ward was launched in 2021. Top notes are Rose, Raspberry and Saffron; middle notes are Agarwood (Oud) and Patchouli; base notes are Rose, Musk and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78624.jpg",
+  "rating": 2.62,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Raspberry",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Agarwood (Oud)",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Rose",
+      "Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Asad Elixir"
+    },
+    {
+      "name": "Osmanli Oud Dolma Garden"
+    },
+    {
+      "name": "Paris Hilton Dazzle"
+    },
+    {
+      "name": "Prada Infusion de Vanille"
+    },
+    {
+      "name": "Molinard Habanita Eau de Parfum"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Vyrao Ludatrix"
+    },
+    {
+      "name": "By Kilian Love Eau Fraîche"
+    },
+    {
+      "name": "Zara Batman"
+    },
+    {
+      "name": "Fugazzi Goudh"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire Banoffi"
+    },
+    {
+      "name": "Imaginary Authors A City On Fire"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

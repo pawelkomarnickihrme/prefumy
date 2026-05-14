@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Black Cashmere AMORINO",
+  "brand": "AMORINO",
+  "description": "Black Cashmere by AMORINO is a Woody Aromatic fragrance for women and men. Top note is Rose; middle notes are Tonka Bean and Oud; base note is Musk. A fixed point in the realm of the senses. So seductive and frankly erotic. As a 30% concentration, thereby moving it into a category that's rare today: pure perfume.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89926.jpg",
+  "rating": 5.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Rose"
+    ],
+    "heartNotes": [
+      "Tonka Bean",
+      "Oud"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ahmed Al Maghribi Summer Oud"
+    },
+    {
+      "name": "Toskovat' Born Screaming"
+    },
+    {
+      "name": "Guerlain Rose Barbare"
+    },
+    {
+      "name": "Lattafa Perfumes Oudain"
+    },
+    {
+      "name": "Bortnikoff Spanish Honey"
+    },
+    {
+      "name": "Montblanc Femme Individuelle"
+    },
+    {
+      "name": "Sol de Janeiro Summer é Amor"
+    },
+    {
+      "name": "Nest Wild Poppy"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "DS&Durga I Don’t Know What"
+    },
+    {
+      "name": "Rasasi Hawas for Him"
+    },
+    {
+      "name": "Panier des Sens Precious Jasmine"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

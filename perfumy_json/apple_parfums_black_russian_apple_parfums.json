@@ -1,0 +1,137 @@
+{
+  "perfumeName": "Black Russian Apple Parfums",
+  "brand": "Apple Parfums",
+  "description": "Black Russian by Apple Parfums is a Oriental Fougere fragrance for men. Top notes are Lemon, Sage and Bergamot; middle notes are Praline, Tolu Balsam and Cardamom; base notes are Sandalwood, Patchouli and Black Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27023.jpg",
+  "rating": 3.0,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Sage",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Praline",
+      "Tolu Balsam",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Black Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "ÄRIÂZ Rizz"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Aqua Celestia Cologne Forte"
+    },
+    {
+      "name": "Elizabeth Arden White Tea Eau de Parfum"
+    },
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    },
+    {
+      "name": "Zara N°01 White Flower Posy"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Truefitt & Hill Sandalwood"
+    },
+    {
+      "name": "Capsule Parfums Troupe"
+    },
+    {
+      "name": "Le Labo The Noir 29"
+    },
+    {
+      "name": "Masque Milano Montecristo"
+    },
+    {
+      "name": "Oros Oros Donna"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Red Jeans",
+      "brand": "Versace"
+    },
+    {
+      "name": "Opium Eau de Parfum 2009",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Sexy Dance",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Mugler Cologne Fly Away",
+      "brand": "Mugler"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Black XS",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Cafe Black Label",
+      "brand": "Cafe Parfums"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

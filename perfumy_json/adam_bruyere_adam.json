@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Bruyere Adam",
+  "brand": "Adam",
+  "description": "Bruyere by Adam is a Leather fragrance for men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76512.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Y Elixir"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Floral Street Chypre Sublime"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Marshmallow"
+    },
+    {
+      "name": "Dark Tales Floating Candles"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle"
+    },
+    {
+      "name": "Memo Paris Ithaque"
+    },
+    {
+      "name": "Tom Ford Tuscan Leather"
+    },
+    {
+      "name": "Riiffs Perfumes Privè Platinum Silver"
+    },
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Guerlain L'instant Magic Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 33.3333,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

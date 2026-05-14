@@ -1,0 +1,234 @@
+{
+  "perfumeName": "Feroce Armaf",
+  "brand": "Armaf",
+  "description": "Feroce by Armaf is a Woody Aromatic fragrance for women and men. This is a new fragrance. Feroce was launched in 2024. Top notes are Lavender, Bergamot and Clary Sage; middle notes are Praline and Saffron; base notes are Agarwood, Oud, Cedarwood and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98712.jpg",
+  "rating": 4.21,
+  "ratingCount": 39,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Bergamot",
+      "Clary Sage"
+    ],
+    "heartNotes": [
+      "Praline",
+      "Saffron"
+    ],
+    "baseNotes": [
+      "Agarwood",
+      "Oud",
+      "Cedarwood",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme"
+    },
+    {
+      "name": "Kenzo Kenzo Homme Eau de Toilette Intense"
+    },
+    {
+      "name": "Ralph Lauren Polo Oud"
+    },
+    {
+      "name": "Issey Miyake Le Sel d’Issey"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Night Vision Eau de Parfum"
+    },
+    {
+      "name": "The Merchant of Venice Gyokuro"
+    },
+    {
+      "name": "Ralph Lauren Polo Red"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Azzaro Chrome"
+    },
+    {
+      "name": "Flavia Tangy Cherry"
+    },
+    {
+      "name": "Elie Saab Girl of Now"
+    },
+    {
+      "name": "Prada Prada Paradoxe"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Monarque",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Club de Nuit Precieux I",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Spectre Ghost",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Amber Oud Aqua Dubai",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Rugir",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Liquid Brun",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Hawas Black",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Khamrah Qahwa",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Mashrabya",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Vintage Radio",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Club de Nuit Blue Iconic",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Bade'e Al Oud Oud for Glory",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Aether",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Club de Nuit Intense Man Limited Edition Parfum",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Bottled Absolu",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Sauvage Elixir",
+      "brand": "Dior"
+    },
+    {
+      "name": "Club De Nuit Lionheart Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Spicebomb Extreme",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Haltane",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Shaghaf Oud Royale",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "An Equestrian Series Haydan",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Haramain Detour Eco",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Supremacy in Oud",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Bade e Al Oud Oud for Glory",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Atlantis Extrait",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Rhythm of Oud",
+      "brand": "Ajmal"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 8,
+    "longLasting": 20,
+    "eternal": 3,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 5,
+    "moreMale": 8,
+    "male": 20,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 4,
+    "fair": 7,
+    "goodQuality": 15,
+    "excellentQuality": 7,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 96.5517,
+    "spring": 72.4138,
+    "summer": 31.0345,
+    "fall": 89.6552,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 72.4138,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 8,
+    "strong": 21,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "I had this as partial for my husband and I really enjoy the scents…it smells sexy and eternal lasting…I would like to recommend this to all men if you want a compliment fragrance…this is it!",
+    "I’ve smelt PDM Haltane before and i really liked it, So i was looking for a dupe of it cuz it’s expensive and came across Armaf Féroce, And I will give an honest review. In the opening it may not really smell like haltane that much maybe 70-75% similar. After 5-10 minutes i couldn’t even spot the difference at first i was genuinely surprised for how similar it’s to Haltane only if you have smelt Haltane you would spot the difference, Haltane has some sharp oud or something that for me isn’t good like rubberish or tire-like smell but in Féroce it got rid of that smell and make the scent more smoother and easier to wear. But it doesn’t make a safe blind-buy, Performance wise i would say it has very good performance overall but it may need macerating for a two weeks. Overall it’s a very good fragrance for special occasions .",
+    "@pneuma333 My Eco is still maturing, I don't know how old were the samples of all three Armafs I received, three months, three weeks... who knows??? However, I did a simple test on two wrists and Al Haramain wins for now... hands down. The same is true for Detour Noir compared to Rugir from Armaf new line of PdM fragrance knockoffs. Zimaya Paragon is also currently better. The same with Fragrance World. Only Leyden by Maison Alhambra is rather below par. Of course, we'll check it again in a few months... because Armaf has just appeared on the market, it's fresh... so it will probably need time to mature. Then such a comparison will be more reliable. The price of these Armafs is so high (as for clones) that they should be compared with something similar in price. And here the closest is probably Orientica. I know the vast majority of Layton, Pegasus, Godolphin, Carlisle, Althair or Haltane clones... and in the so-called budget price range ($60-80) there are no better ones than Orientica. There is of course Alexandria, but their clones sometimes cost 70% of the original parfumes... and that's a joke. The entire Armaf series, including Feroce or Rugir, should undergo the so-called \"home maceration\"... at least half a year. And the same applies to perfumes from other Arabian brands - Al Haramain, Swiss Arabian, Afnan, Zimaya, Lattafa, Maison Alhambra, Khadlaj, Ajmal, Paris Corner, and so on, and so... I'm not saying that in 8 or 10 months Armaf fragrances won't become the best... but let's wait a few months first, see how they develop. Besides, Orientica itself also needs time, \"maturation\"... in the right conditions. To sum up - for now what I got in samples is average and definitely not worth the price. Detour Eco, similarly to Noir or Noir Intense (as PdM clones) are currently the best inspired fragrances in the price range of $25-30. Armaf is three times more expensive than them and in my opinion this is real paranoia. A terribly kitschy bottle (Detour is also terrible), opulence, like golden cages for falcons, indeed, one of the most kitschy Arabic bottles I've ever seen. Of course, I've seen much worse, but those weird ideas of Arab designers, those weird ideas cannot justify such a price. :)) It is the scent that should seduce us, scent is the most importal thing... the packaging should be just a worthy addition, but with humility, with unsophisticated elegance. Of course, I'm just only Eurocentric, that is my taste. Cya :)",
+    "Feroce Armaf is definitely a very value for money purchase for anyone. It is an alternative for PdM Haltane. Testing this side by side, Feroce on my right hands and arms 8 sprays, Haltane on my left forehand 2 sprays (I had a few sprays of ofg neo on the lower arm to compare it to haltane and Feroce also) The similarities, the closeness 90-95% there. Haltane is denser, heavier. Feroce on the nose is not as heavy dense as Haltane and seems to have slightly more bergamot and lavender. Haltane has a denser dose of saffron. Others are very very minor and only very experienced and sensitive noses can detect, or you have been using Haltane so often that you know it and it's scent development inside out, these peeps will be able to tell you on more differences. This Feroce doesn't even cost 5% of what Haltane costs in retail. For the record, Mustafa sold his at sgd$22 and that's like usd$16-17. The presentation is higher end Armaf presentation with a solid box, a card that tells you about the scent Feroce. The bottle is solid and heavy but there's no cap, spray head is open with a magnetic strap like a hand bag on the bottle. All bottles under this like are designed the same. The magnetic clip can be loose so not sure how anyone can carry this around using the strap as it loosens and come out from the magnetic slot easily. Will be a good display bottle on any shelves though. I'm very impressed with Feroce being a Haltane dupe/clone/alternative. A stronger heavier opening notes of Haltane making Feroce not as dense but the closeless of it definitely is there at least 85-95%. It's a new line and I also have the other 2 alternatives and I'm looking forward to test them.",
+    "Anyone able to give a comparison between this and Haramain Detour Eco?",
+    "This a must have !! Believe me when I say it, I recently tried at a store and it smells pretty similar as PDM Haltane only thing this one is sweeter and less of a mature scent compared to Haltane which is perfect!! I have a decant of PDM Haltane and sometimes it's hard to wear, I will buy this one just because of how close it is I will say around 90% close and so far I've tried Armaf Lion's Club Rugir and Monarque and those 2 are beast modes 8-10 hrs, this should be no different...",
+    "I’ve smelt PDM Haltane before and i really liked it, So i was looking for a dupe of it cuz it’s expensive and came across Armaf Féroce, And I will give an honest review. In the opening it may not really smell like haltane that much maybe 70-75% similar. After 5-10 minutes i couldn’t even spot the difference at first i was genuinely surprised for how similar it’s to Haltane only if you have smelt Haltane you would spot the difference, Haltane has some sharp oud or something that for me isn’t good like rubberish or tire-like smell but in Féroce it got rid of that smell and make the scent more smoother and easier to wear. But it doesn’t make a safe blind-buy, Performance wise i would say it has very good performance overall but it may need macerating for a two weeks. Overall it’s a very good fragrance for special occasions .",
+    "Feroce Armaf is definitely a very value for money purchase for anyone. It is an alternative for PdM Haltane. Testing this side by side, Feroce on my right hands and arms 8 sprays, Haltane on my left forehand 2 sprays (I had a few sprays of ofg neo on the lower arm to compare it to haltane and Feroce also) The similarities, the closeness 90-95% there. Haltane is denser, heavier. Feroce on the nose is not as heavy dense as Haltane and seems to have slightly more bergamot and lavender. Haltane has a denser dose of saffron. Others are very very minor and only very experienced and sensitive noses can detect, or you have been using Haltane so often that you know it and it's scent development inside out, these peeps will be able to tell you on more differences. This Feroce doesn't even cost 5% of what Haltane costs in retail. For the record, Mustafa sold his at sgd$22 and that's like usd$16-17. The presentation is higher end Armaf presentation with a solid box, a card that tells you about the scent Feroce. The bottle is solid and heavy but there's no cap, spray head is open with a magnetic strap like a hand bag on the bottle. All bottles under this like are designed the same. The magnetic clip can be loose so not sure how anyone can carry this around using the strap as it loosens and come out from the magnetic slot easily. Will be a good display bottle on any shelves though. I'm very impressed with Feroce being a Haltane dupe/clone/alternative. A stronger heavier opening notes of Haltane making Feroce not as dense but the closeless of it definitely is there at least 85-95%. It's a new line and I also have the other 2 alternatives and I'm looking forward to test them."
+  ]
+}

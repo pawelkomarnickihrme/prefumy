@@ -1,0 +1,231 @@
+{
+  "perfumeName": "Canvas Aqualis",
+  "brand": "Aqualis",
+  "description": "Canvas by Aqualis is a Floral fragrance for women and men. The nose behind this fragrance is Amandine Galliano. Top notes are Freesia, Pink Pepper, Ylang-Ylang and Bergamot; middle notes are Iris, Mimosa, Jasmine Sambac and Rose Oil; base notes are White Musk, Vanilla, Tonka Bean, Tobacco and Haitian Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61694.jpg",
+  "rating": 3.67,
+  "ratingCount": 43,
+  "notes": {
+    "topNotes": [
+      "Freesia",
+      "Pink Pepper",
+      "Ylang-Ylang",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Mimosa",
+      "Jasmine Sambac",
+      "Rose Oil"
+    ],
+    "baseNotes": [
+      "White Musk",
+      "Vanilla",
+      "Tonka Bean",
+      "Tobacco",
+      "Haitian Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Oud Satin"
+    },
+    {
+      "name": "Frederic Malle Acne Studios"
+    },
+    {
+      "name": "Al-Rehab Spanish Vanilla Concentrated Perfume Oil"
+    },
+    {
+      "name": "Lattafa Perfumes King Of Arabia"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Guess Guess By Marciano"
+    },
+    {
+      "name": "Christian Audigier Ed Hardy Love & Luck"
+    },
+    {
+      "name": "Montale Black Musk"
+    },
+    {
+      "name": "Juliette Has A Gun Not A Perfume"
+    },
+    {
+      "name": "Yves Saint Laurent Babycat"
+    },
+    {
+      "name": "Mauboussin Mauboussin Homme"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "La Danza delle Libellule",
+      "brand": "Nobile 1942"
+    },
+    {
+      "name": "Noir de Noir",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Memoir Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Bouquet Ideale",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Hermessence Ambre Narguile",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Tardes",
+      "brand": "Carner Barcelona"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Baccarat Rouge 540 Extrait de Parfum",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Interlude Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Ani",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Epic Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Lyric Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Dom Rosa",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "1888",
+      "brand": "Xerjoff"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Iris Ganache",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Chanel No 5 Eau Premiere 2015",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Pourpre d Automne",
+      "brand": "Maison Violet"
+    },
+    {
+      "name": "Caleche",
+      "brand": "Hermes"
+    },
+    {
+      "name": "Cerruti 1881 En Fleurs",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "Luxury",
+      "brand": "Mizensir"
+    },
+    {
+      "name": "Comete",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 7,
+    "longLasting": 5,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 8,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 4,
+    "fair": 6,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 36.3636,
+    "spring": 100.0,
+    "summer": 72.7273,
+    "fall": 72.7273,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 81.8182,
+    "night": 9.09091,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 12,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "how do we forgive ourselves all the things we did not become? ~ A white paper; a blank piece of canvas; untouched, unfiltered, representing a new life, new ways, a new calling.. do you dare touch it? So beautiful in its simplicity, in its cleanness.. yet it calls to be forged. To put art upon. A call for a new life. A life that is more you. @aqualislondon Canvas represents the canvas, the untold tale of simplistic beauty that needs to be tendered and adored; in order to transform with the help of You. With your direction, your skin and identity. Musky, powdery iris and freesia with vanilla create a sweet and floral, but very pristine and clean atmosphere - transcendent and serene. Canvas represent the beauty of a new piece, the stillness that need stirring up, the art that is yet to be done, the life that is yet to be lived - each of us add to that with our own charm and uniqueness that will make this canvas whole - and an unforgettable experience.",
+    "No association here with dishwater clean or dirty . A captivating scent and at the opening I smell freesia and I love that , unfortunately it does not stay that long and then the mimosa and violet takes over. After that the fragrance notes blend seamlessly and it is difficult to distinguish them. I do smell a distinct fragrance note and that is earth I think. A fragrance that looks dignified , pleasant I like it although I can't say the same about the price tag.",
+    "Very briefly: clean dishwater. That's what I thought when I smelled Canvas. But that doesn't do justice to this beautiful scent that just isn't up my alley. I smell a lot of clean musk and aldehydes. Now that I see what flowers are in it, I recognize the mimosa, freesia and Iris. Of the base notes, I only smell vanilla. She is too clean and musky for me, but I do smell the class of this fragrance and the beautiful floral nuances put into it. Especially the Iris is very beautiful!",
+    "Delightful Aqualis and the fourth fragrance of the brand in my collection - Canvas. Once upon a time I had Chanel's Premiere Five in a tall bottle, so when I applied Canvas, I felt the effect of deja vu... I felt as if Premiere had put on thin airy clothes made of luminous organza of champagne shade, fragrant with an elegant combination of lemon and vanilla shavings. Very delicate, feminine, without the fatty aldehydic penta notes. The fragrance is stunningly beautiful from top to bottom, but for me the base is particularly lovely.",
+    "Very beautiful flavor. I wanted to \"try\" Iris Ganache while wearing Canvas)). Ganache is now a day with fire and a roof, Canvas will be easier in this respect. Whether it sounds similar can only be determined by those who knew Iris Ganache too. I am a fan of irises, I love them all, in all combinations! And this fragrance is no exception!!! It's beautiful, almost intimate, but those around you can feel the plume)). To my sniff, iris here is not carrot, and I don't like in principle that conditionally someone decided that iris in perfumery is something (it doesn't matter what, the main thing is that Wittgenstein is satisfied: we call in perfumery iris something that is not iris and doesn't smell (!), but this conventional designation is clear to everyone)). The same with many other conventional (!) notes. Here iris is rather \"paper\". Well, where there is paper, there is canvas)). The fragrance is restrained, elegant, office-like, again, I like such things very much. According to my long-term observations, iris is not the most favorite note of perfumed people, and edible perfumes are in fashion now. Canvas is as non-edible as possible. That's good. Persistence I can not say what maximum, I have the opportunity to irrigate repeatedly, I do it every 4 hours, and Canvas with me always like new)."
+  ]
+}

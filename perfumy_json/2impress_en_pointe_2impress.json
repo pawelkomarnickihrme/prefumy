@@ -1,0 +1,107 @@
+{
+  "perfumeName": "En Pointe 2impress",
+  "brand": "2impress",
+  "description": "En Pointe by 2impress is a fragrance for women and men. En Pointe was launched during the 2022's. Top notes are Grapefruit, Bergamot and Pink Pepper; middle notes are Jasmine and French orange flower; base notes are Atlas Cedar, Vetiver and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87601.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Bergamot",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "French orange flower"
+    ],
+    "baseNotes": [
+      "Atlas Cedar",
+      "Vetiver",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Boadicea the Victorious Blue Sapphire Supercharged"
+    },
+    {
+      "name": "Bvlgari Omnia Amethyste"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Van Py Rhum"
+    },
+    {
+      "name": "Narciso Rodriguez Musc Noir Rose For Her"
+    },
+    {
+      "name": "Régime des Fleurs Crushed Fruits"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Prada Luna Rossa Ocean"
+    },
+    {
+      "name": "Penhaligon's The Cut"
+    },
+    {
+      "name": "Risala Pista Kunafa"
+    },
+    {
+      "name": "Tom Ford Eau d'Ombré Leather"
+    },
+    {
+      "name": "Bath & Body Works Dark Kiss"
+    },
+    {
+      "name": "Khadlaj Perfumes La Fede Brown Choco"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

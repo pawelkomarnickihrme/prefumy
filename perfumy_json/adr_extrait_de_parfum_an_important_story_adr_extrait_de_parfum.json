@@ -1,0 +1,129 @@
+{
+  "perfumeName": "An Important Story ADR Extrait de Parfum",
+  "brand": "ADR Extrait de Parfum",
+  "description": "An Important Story by ADR Extrait de Parfum is a fragrance for women and men. An Important Story was launched in 2023. Top notes are Feijoa Fruit, Bergamot, Cardamom and Rhubarb; middle notes are Jasmine, Pepper and Iris; base notes are Labdanum, Benzoin, Oakmoss, Vetiver, Styrax, Cedar and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82771.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Feijoa Fruit",
+      "Bergamot",
+      "Cardamom",
+      "Rhubarb"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Pepper",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Labdanum",
+      "Benzoin",
+      "Oakmoss",
+      "Vetiver",
+      "Styrax",
+      "Cedar",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jo Malone London Velvet Rose & Oud"
+    },
+    {
+      "name": "Victoria's Secret Bare Vanilla"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Acqua di Parma Acqua di Parma Colonia Assoluta"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "Jo Malone London Myrrh & Tonka"
+    },
+    {
+      "name": "Matiere Premiere Crystal Saffron"
+    },
+    {
+      "name": "Montblanc Black Meisterstuck"
+    },
+    {
+      "name": "Montblanc Explorer Platinum"
+    },
+    {
+      "name": "Dolce&Gabbana The One Gold"
+    },
+    {
+      "name": "Versace Crystal Noir Eau de Toilette"
+    },
+    {
+      "name": "Rabanne Invictus Legend"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Via Posillipo",
+      "brand": "ADR Extrait de Parfum"
+    },
+    {
+      "name": "Est.1932",
+      "brand": "ADR Extrait de Parfum"
+    },
+    {
+      "name": "Cafè Noir",
+      "brand": "ADR Extrait de Parfum"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 4,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 3,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

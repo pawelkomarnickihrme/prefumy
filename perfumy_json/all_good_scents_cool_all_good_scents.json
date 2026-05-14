@@ -1,0 +1,133 @@
+{
+  "perfumeName": "Cool All Good Scents",
+  "brand": "All Good Scents",
+  "description": "Cool by All Good Scents is a Citrus Aromatic fragrance for men. Cool was launched in 2014. The nose behind this fragrance is Rajiv Sheth. Top notes are Coriander, Green Notes and Mint; middle notes are Neroli, Geranium and Sea Notes; base notes are Cedar, Oakmoss and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.29623.jpg",
+  "rating": 3.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Coriander",
+      "Green Notes",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Neroli",
+      "Geranium",
+      "Sea Notes"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Oakmoss",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Memo Paris African Leather"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man"
+    },
+    {
+      "name": "Trussardi Primo"
+    },
+    {
+      "name": "Helan Fragranza Pandoro"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF L’Absolu"
+    },
+    {
+      "name": "Bentley Bentley for Men Intense"
+    },
+    {
+      "name": "Sorce Stuck on You"
+    },
+    {
+      "name": "Clean Whipped Cherry"
+    },
+    {
+      "name": "Serge Lutens La Fille Tour De Fer"
+    },
+    {
+      "name": "Issey Miyake L'Eau Majeure d'Issey"
+    },
+    {
+      "name": "Maison Mataha Escapade Gourmande"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Smooth",
+      "brand": "All Good Scents"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "UDV Blue",
+      "brand": "Ulric de Varens"
+    },
+    {
+      "name": "Premium Blend",
+      "brand": "Original Penguin"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 33.3333,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

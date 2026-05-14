@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Nº78 AlBidaa",
+  "brand": "AlBidaa",
+  "description": "Nº78 by AlBidaa is a Woody Spicy fragrance for women and men. Nº78 was launched in 2023.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83284.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bvlgari Sahare"
+    },
+    {
+      "name": "Versace Baby Rose Jeans"
+    },
+    {
+      "name": "Jessica McClintock Jessica McClintock"
+    },
+    {
+      "name": "Sorce 2 AM in Lafayette"
+    },
+    {
+      "name": "Lattafa Perfumes Liam Blue Shine"
+    },
+    {
+      "name": "Salvatore Ferragamo Incanto Shine"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    },
+    {
+      "name": "FOMO Eclat Noir"
+    },
+    {
+      "name": "Riiffs Perfumes Momento"
+    },
+    {
+      "name": "Heretic Parfum Nosferatu"
+    },
+    {
+      "name": "Le Monde Gourmand Côte des Palmes"
+    },
+    {
+      "name": "Van Cleef & Arpels Musc de Soie"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

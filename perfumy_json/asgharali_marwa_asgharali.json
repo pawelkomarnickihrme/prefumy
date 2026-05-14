@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Marwa Asgharali",
+  "brand": "Asgharali",
+  "description": "Marwa by Asgharali is a Floral Woody Musk fragrance for women and men. Marwa was launched in 2013. Top notes are Strawberry, Tarragon, Rosemary and Orange; middle note is Rose; base notes are Musk, Sandalwood and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67168.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Strawberry",
+      "Tarragon",
+      "Rosemary",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Louis Vuitton Pacific Chill"
+    },
+    {
+      "name": "Guerlain Néroli Outrenoir"
+    },
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Armaf Club de Nuit Precieux I"
+    },
+    {
+      "name": "Federico Cantelli Exclusive Collection Panettone Cioccolato"
+    },
+    {
+      "name": "Lolita Lempicka Lolita Lempicka"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Geoffrey Beene Grey Flannel"
+    },
+    {
+      "name": "Guerlain Angélique Noire"
+    },
+    {
+      "name": "Imaginary Authors Bull's Blood 2nd Edition"
+    },
+    {
+      "name": "Borghese Il Bacio"
+    },
+    {
+      "name": "Guerlain Vétiver Fauve"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

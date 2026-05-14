@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Airport Аэропорт Art Deco Perfumes",
+  "brand": "Art Deco Perfumes",
+  "description": "Airport Аэропорт by Art Deco Perfumes is a Aromatic Aquatic fragrance for women and men. Airport Аэропорт was launched in 2018. The nose behind this fragrance is Elina Arsenieva. Top notes are Mountain Air, Ozonic notes, Aldehydes, Water Notes and Green Notes; middle notes are Mango, Thyme, Lime, Apple, Rose and Jasmine; base notes are Agarwood (Oud) and Benzoin.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55648.jpg",
+  "rating": 4.33,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Mountain Air",
+      "Ozonic notes",
+      "Aldehydes",
+      "Water Notes",
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Mango",
+      "Thyme",
+      "Lime",
+      "Apple",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Benzoin"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Brioche Vanille"
+    },
+    {
+      "name": "Parfums de Marly Oriana"
+    },
+    {
+      "name": "Granado Esplendor"
+    },
+    {
+      "name": "Marc Jacobs Perfect Absolute"
+    },
+    {
+      "name": "Maison Martin Margiela When the Rain Stops"
+    },
+    {
+      "name": "Hermès H24"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Amouage Figment Man"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    },
+    {
+      "name": "Zadig & Voltaire This is Her"
+    },
+    {
+      "name": "Maison Martin Margiela Ideal One"
+    },
+    {
+      "name": "Phlur Not Your Baby"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "En Passant",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Turbulences",
+      "brand": "Revillon"
+    },
+    {
+      "name": "La Tulipe",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "L'Eau d'Hiver",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Hermessence Ambre Narguile",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Hiris",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Bigarade Concentree",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Basilico & Fellini",
+      "brand": "Vilhelm Parfumerie"
+    },
+    {
+      "name": "Eau d'Eden",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Dear Polly",
+      "brand": "Vilhelm Parfumerie"
+    },
+    {
+      "name": "Liaisons Dangereuses",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Les 4 Saisons: Automne",
+      "brand": "M. Micallef"
+    },
+    {
+      "name": "Poets of Berlin",
+      "brand": "Vilhelm Parfumerie"
+    },
+    {
+      "name": "La Vierge De Fer",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Tilda Swinton Like This",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Pulp",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Chat Perché",
+      "brand": "Goutal"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Clean Air",
+      "brand": "Clean"
+    },
+    {
+      "name": "Kaltio",
+      "brand": "Scent of Finland"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 75.0,
+    "summer": 75.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

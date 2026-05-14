@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Asdaaf Attar Asgharali",
+  "brand": "Asgharali",
+  "description": "Asdaaf Attar by Asgharali is a Floral Fruity fragrance for women. Top notes are Rose, Floral Notes and Saffron; middle note is Fruity Notes; base notes are Woody Notes and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22582.jpg",
+  "rating": 4.17,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Floral Notes",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Fruity Notes"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Arabiyat Prestige Nyla"
+    },
+    {
+      "name": "Atelier des Ors Novae Vanilla"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba Wood Intense"
+    },
+    {
+      "name": "Memo Paris Abu Dhabi"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Maison Alhambra Sceptre Malachite"
+    },
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Kayali Fragrances Eden Sparkling Lychee | 39 Eau de Parfum"
+    },
+    {
+      "name": "Maison Alhambra Delilah"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Very Valentino",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Zen",
+      "brand": "Shiseido"
+    },
+    {
+      "name": "Chanel No 5 Eau de Toilette",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Bois d'Iris",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Saharienne",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Quizas, Quizas, Quizas Pasion",
+      "brand": "Loewe"
+    },
+    {
+      "name": "Interlude Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Fidji Eau de Toilette",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Chanel No 5 Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Pleasures",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Oud Bouquet Eau de Parfum",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "My Name",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Alaïa",
+      "brand": "Alaia Paris"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Eros Pour Femme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Living Lalique",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Le Jardin de Monsieur Li",
+      "brand": "Hermès"
+    },
+    {
+      "name": "So French!",
+      "brand": "Eisenberg"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Al Areeq Silver",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Panther Pour Homme",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 25.0,
+    "summer": 25.0,
+    "fall": 25.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 25.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 3,
+    "enormous": 2,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

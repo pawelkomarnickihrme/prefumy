@@ -1,0 +1,212 @@
+{
+  "perfumeName": "Alyson 10th Avenue Karl Antony",
+  "brand": "10th Avenue Karl Antony",
+  "description": "Alyson by 10th Avenue Karl Antony is a Floral Fruity fragrance for women. Top notes are Peach, Cranberry and Raspberry; middle notes are Almond Blossom, Jasmine and Ylang-Ylang; base notes are White Honey, Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28732.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Cranberry",
+      "Raspberry"
+    ],
+    "heartNotes": [
+      "Almond Blossom",
+      "Jasmine",
+      "Ylang-Ylang"
+    ],
+    "baseNotes": [
+      "White Honey",
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Loree Rodkin Gothic II"
+    },
+    {
+      "name": "Tom Ford Noir Extreme"
+    },
+    {
+      "name": "Lush Turmeric Latte Perfume"
+    },
+    {
+      "name": "Maison Francis Kurkdjian APOM Pour Femme"
+    },
+    {
+      "name": "Sorce Ephemera"
+    },
+    {
+      "name": "Lush Super Fairy"
+    },
+    {
+      "name": "DedCool Milk"
+    },
+    {
+      "name": "Nishane Nefs"
+    },
+    {
+      "name": "Santa Maria Novella Acqua di Sicilia"
+    },
+    {
+      "name": "Alfred Ritchy Nassau"
+    },
+    {
+      "name": "Fragrance World Soir"
+    },
+    {
+      "name": "Santa Maria Novella Acqua Della Regina"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Voyage d'Hermes",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Intuition",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "M7",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "J'ai Osé",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Live Jazz",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Pi Fraiche",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Envy for Men",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Gucci Bloom Ambrosia di Fiori",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Sensi",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Ultraviolet",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Courreges in Blue",
+      "brand": "Courrèges"
+    },
+    {
+      "name": "Amarige",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Kaiak Aventura",
+      "brand": "Natura"
+    },
+    {
+      "name": "Basilico & Fellini",
+      "brand": "Vilhelm Parfumerie"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Elitis",
+      "brand": "Lomani"
+    },
+    {
+      "name": "Fleur Narcotique",
+      "brand": "Ex Nihilo"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Terra di Gioia",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Sensi",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Sensi Jewel",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "My Name",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Nu Eau de Toilette",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 75.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

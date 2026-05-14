@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Queen's Anglia Perfumery",
+  "brand": "Anglia Perfumery",
+  "description": "Queen's by Anglia Perfumery is a Floral fragrance for women. Top note is Green Notes; middle notes are Rose, Lily-of-the-Valley, Ylang-Ylang and Jasmine; base notes are Musk and Amber. This floral fragrance with fresh green top notes enlivened by a body of rose, muguet, jasmine and ylang is set against a warm background of musk and amber. A truly queenly fragrance.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18424.jpg",
+  "rating": 3.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Green Notes"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Lily-of-the-Valley",
+      "Ylang-Ylang",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Enigma Deux"
+    },
+    {
+      "name": "Armaf Club De Nuit Urban Elixir"
+    },
+    {
+      "name": "Chanel Gabrielle Essence"
+    },
+    {
+      "name": "Alyssa Ashley Musk"
+    },
+    {
+      "name": "Afnan 9 PM Rebel"
+    },
+    {
+      "name": "Al Wataniah Kayaan Classic"
+    },
+    {
+      "name": "Dior Dune Pour Homme"
+    },
+    {
+      "name": "Bvlgari Aqva Pour Homme Marine"
+    },
+    {
+      "name": "Serge Lutens Écrin de Fumée"
+    },
+    {
+      "name": "Nikos Sculpture Homme"
+    },
+    {
+      "name": "Dior Sauvage"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

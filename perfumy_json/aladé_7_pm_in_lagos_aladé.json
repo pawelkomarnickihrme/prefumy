@@ -1,0 +1,101 @@
+{
+  "perfumeName": "7 PM in Lagos Aladé",
+  "brand": "Aladé",
+  "description": "7 PM in Lagos by Aladé is a Floral fragrance for men. 7 PM in Lagos was launched in 2021. Top note is Geranium; middle notes are Lily and Musk; base note is Ambergris.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73414.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Geranium"
+    ],
+    "heartNotes": [
+      "Lily",
+      "Musk"
+    ],
+    "baseNotes": [
+      "Ambergris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison des Animaux Fragrances Bohème"
+    },
+    {
+      "name": "Dior Oud Ispahan"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "French Avenue Vulcan Feu"
+    },
+    {
+      "name": "Jo Malone London Vetiver & Golden Vanilla"
+    },
+    {
+      "name": "BMW Fragrances Bergamood"
+    },
+    {
+      "name": "Hermès Barénia Intense"
+    },
+    {
+      "name": "Kate Spade Walk On Air"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum Rouge Ultime"
+    },
+    {
+      "name": "Michael Malul London American Novelist"
+    },
+    {
+      "name": "Amouage Myths Woman"
+    },
+    {
+      "name": "Jo Malone London English Pear & Freesia"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Nike Blue",
+      "brand": "Nike"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

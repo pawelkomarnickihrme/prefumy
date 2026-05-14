@@ -1,0 +1,209 @@
+{
+  "perfumeName": "Orchidea Nera Oud Angelo Caroli",
+  "brand": "Angelo Caroli",
+  "description": "Orchidea Nera Oud by Angelo Caroli is a Floral fragrance for women and men. Orchidea Nera Oud was launched in 2018. Top notes are Vetiver, Orchid, Cypress and Bergamot; middle notes are Agarwood (Oud), Birch, Cinnamon and Cashmere Wood; base notes are Vanilla, Tonka Bean and Guaiac Wood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48913.jpg",
+  "rating": 3.9,
+  "ratingCount": 20,
+  "notes": {
+    "topNotes": [
+      "Vetiver",
+      "Orchid",
+      "Cypress",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Agarwood (Oud)",
+      "Birch",
+      "Cinnamon",
+      "Cashmere Wood"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Guaiac Wood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "FZOTIC Lampblack"
+    },
+    {
+      "name": "Bentley Bentley For Men Absolute"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "FZOTIC Room 237"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Night Vision Eau de Toilette"
+    },
+    {
+      "name": "Tabac Tabac Wild Ride"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Vyrao Witchy Woo"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Bjork and Berries White Forest"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Hundred Silent Ways",
+      "brand": "Nishane"
+    },
+    {
+      "name": "Encelade",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Acqua di Parma Blu Mediterraneo - Fico di Amalfi",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Pasha de Cartier Parfum",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Mon Nom est Rouge",
+      "brand": "Majda Bekkali"
+    },
+    {
+      "name": "Jasmin Exclusif",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Exoticoud",
+      "brand": "Jupilò"
+    },
+    {
+      "name": "Ajyal",
+      "brand": "The Spirit of Dubai"
+    },
+    {
+      "name": "Sugar Rum",
+      "brand": "Jupilò"
+    },
+    {
+      "name": "Marshoud 4 White",
+      "brand": "Atyab Al Marshoud"
+    },
+    {
+      "name": "Hardkor",
+      "brand": "Coreterno"
+    },
+    {
+      "name": "Forbidden Words Alfaaz-e-Mamnooah",
+      "brand": "Sasva"
+    },
+    {
+      "name": "Pangea",
+      "brand": "Extra Virgo"
+    },
+    {
+      "name": "Sacred Tobacco",
+      "brand": "Extra Virgo"
+    },
+    {
+      "name": "Opus XIV – Royal Tobacco",
+      "brand": "Amouage"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bal d Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Dark Orchid",
+      "brand": "Amouroud"
+    },
+    {
+      "name": "Say Yes",
+      "brand": "Agonist"
+    },
+    {
+      "name": "Vetiver Golden Vanilla",
+      "brand": "Jo Malone London"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 4,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 6,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 87.5,
+    "spring": 37.5,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 5,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "A nice scent for an evening out on the town."
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "perfumeName": "Santal Rouge Amberfig",
+  "brand": "Amberfig",
+  "description": "Santal Rouge by Amberfig is a Floral Fruity fragrance for women and men. Santal Rouge was launched in 2018. The nose behind this fragrance is David Magalhães. Top notes are Red Wine, Blood Orange, Pomelo and Pear; middle notes are Bourbon Geranium, Rose, Agarwood (Oud), Red Cedar and Honey; base notes are Sandalwood, Amber, Oakmoss, Amyris and Virginia Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52411.jpg",
+  "rating": 4.33,
+  "ratingCount": 18,
+  "notes": {
+    "topNotes": [
+      "Red Wine",
+      "Blood Orange",
+      "Pomelo",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Bourbon Geranium",
+      "Rose",
+      "Agarwood (Oud)",
+      "Red Cedar",
+      "Honey"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Amber",
+      "Oakmoss",
+      "Amyris",
+      "Virginia Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "ÄRIÂZ Rizz"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Aqua Celestia Cologne Forte"
+    },
+    {
+      "name": "Elizabeth Arden White Tea Eau de Parfum"
+    },
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    },
+    {
+      "name": "Zara N°01 White Flower Posy"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Truefitt & Hill Sandalwood"
+    },
+    {
+      "name": "Capsule Parfums Troupe"
+    },
+    {
+      "name": "Le Labo The Noir 29"
+    },
+    {
+      "name": "Masque Milano Montecristo"
+    },
+    {
+      "name": "Oros Oros Donna"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bittersweet",
+      "brand": "Amberfig"
+    },
+    {
+      "name": "Citron Noir",
+      "brand": "Amberfig"
+    },
+    {
+      "name": "Vive La Fête",
+      "brand": "Amberfig"
+    },
+    {
+      "name": "Chypre Clair",
+      "brand": "Condé Parfum"
+    },
+    {
+      "name": "Ambré Beige",
+      "brand": "Condé Parfum"
+    },
+    {
+      "name": "Iris Dark",
+      "brand": "Amberfig"
+    },
+    {
+      "name": "Cologne Bleue",
+      "brand": "Condé Parfum"
+    },
+    {
+      "name": "Boisée Rouge",
+      "brand": "Condé Parfum"
+    },
+    {
+      "name": "Fraîcheur d'Orange",
+      "brand": "Amberfig"
+    },
+    {
+      "name": "Jardin Jaune",
+      "brand": "Condé Parfum"
+    },
+    {
+      "name": "Santal Café",
+      "brand": "Amberfig"
+    },
+    {
+      "name": "Oudh",
+      "brand": "Amberfig"
+    },
+    {
+      "name": "Blue Cypress",
+      "brand": "Amberfig"
+    },
+    {
+      "name": "Tabac D'Or",
+      "brand": "Condé Parfum"
+    },
+    {
+      "name": "Bamboo & Green Tea",
+      "brand": "Amberfig"
+    },
+    {
+      "name": "Tabac Royal",
+      "brand": "Amberfig"
+    },
+    {
+      "name": "Vanille Bourbon",
+      "brand": "Condé Parfum"
+    },
+    {
+      "name": "Armani Code",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Precious Oud",
+      "brand": "Amberfig"
+    },
+    {
+      "name": "Café Massoïa",
+      "brand": "Amberfig"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dom Rosa",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "Missoni Eau de Toilette",
+      "brand": "Missoni"
+    },
+    {
+      "name": "One Man Show 24K Edition",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Colonia Ambra",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Malbec",
+      "brand": "O Boticario"
+    },
+    {
+      "name": "Triumph Of Bacchus",
+      "brand": "Argos"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 8,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 8,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 1,
+    "fair": 3,
+    "goodQuality": 3,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 87.5,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 87.5,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 62.5,
+    "night": 87.5,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 3,
+    "enormous": 11,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

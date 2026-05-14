@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Nº77 AlBidaa",
+  "brand": "AlBidaa",
+  "description": "Nº77 by AlBidaa is a Floral Woody Musk fragrance for women and men. Nº77 was launched in 2023.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83283.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Fugazzi Passionfroudh"
+    },
+    {
+      "name": "Rabanne 1 Million Parfum"
+    },
+    {
+      "name": "Prada Prada L'Homme"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Intensely"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Billie Eilish Eilish No 2"
+    },
+    {
+      "name": "Yves Saint Laurent La Nuit de l'Homme"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Parfum"
+    },
+    {
+      "name": "Tom Ford Noir Extreme"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Parfum"
+    },
+    {
+      "name": "Chanel 1957 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

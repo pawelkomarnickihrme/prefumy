@@ -1,0 +1,225 @@
+{
+  "perfumeName": "Rebel Antonio Visconti",
+  "brand": "Antonio Visconti",
+  "description": "Rebel by Antonio Visconti is a Oriental fragrance for women and men. The nose behind this fragrance is Antonio Visconti. Top notes are Patchouli, elemi, Heliotrope and Ylang-Ylang; middle notes are Patchouli, Opoponax, Cedar, Turkish Rose and Fruity Notes; base notes are Patchouli, Benzoin, Myrrh, Incense and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34549.jpg",
+  "rating": 4.41,
+  "ratingCount": 27,
+  "notes": {
+    "topNotes": [
+      "Patchouli",
+      "elemi",
+      "Heliotrope",
+      "Ylang-Ylang"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Opoponax",
+      "Cedar",
+      "Turkish Rose",
+      "Fruity Notes"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Benzoin",
+      "Myrrh",
+      "Incense",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Cuir Intense"
+    },
+    {
+      "name": "Xerjoff Deified Tony Iommi Parfum"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Montana Montana Black Edition"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    },
+    {
+      "name": "Creed Delphinus"
+    },
+    {
+      "name": "Guerlain Insolence Eau de Parfum"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Amber Infusion"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Jubilation 25 Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Five O'Clock Au Gingembre",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Tubereuse 3 Animale",
+      "brand": "Histoires de Parfums"
+    },
+    {
+      "name": "Putain des Palaces",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "John Galliano",
+      "brand": "John Galliano"
+    },
+    {
+      "name": "Les Exclusifs de Chanel 31 Rue Cambon",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Santal Majuscule",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "La Religieuse",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Back to Black",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Soir de Lune",
+      "brand": "Sisley"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Carnal Flower",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "08 Une Rose Chypree",
+      "brand": "Tauer Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Patchouli",
+      "brand": "M Micallef"
+    },
+    {
+      "name": "Les Exclusifs de Chanel Coromandel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Lord of Misrule",
+      "brand": "Lush"
+    },
+    {
+      "name": "Patchouli",
+      "brand": "Mazzolari"
+    },
+    {
+      "name": "Coromandel Eau de Parfum",
+      "brand": "Chanel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 6,
+    "longLasting": 5,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 87.5,
+    "spring": 25.0,
+    "summer": 12.5,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 62.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 8,
+    "strong": 5,
+    "enormous": 5,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "5/10",
+    "The typical patchouli incense blend. Patchouli, incense, myrrh, opoponax, benzoin, elami, and more doses of patchouli. It's salty and quite dark and never embodies or presents the rebellions in us, to me it represents that dark knight (not batman of course) but the Arabian dark knight on a black well armored horse at night under the mood light and in the middle of the Arabian Peninsula Sahara or desert, as you can smell his satin velvet black shiny cape, the horse hair, the armor, and the breeze of the desert at night. It is quite offensive on the patchouli as i mostly see the patchouli is quite dominant and conquering the blend. The other notes are there but they are barely detected. This is a good juice after all, so now it's another good one from this collection (beside Akaba).",
+    "I was lucky to get a decant of this from a wonderful member here. And I am IN LOVE! Does anyone know where to buy this?!? Does anyone have an unloved bottle they wish to swap or sell? I MUST have this in my collection!",
+    "The typical patchouli incense blend. Patchouli, incense, myrrh, opoponax, benzoin, elami, and more doses of patchouli. It's salty and quite dark and never embodies or presents the rebellions in us, to me it represents that dark knight (not batman of course) but the Arabian dark knight on a black well armored horse at night under the mood light and in the middle of the Arabian Peninsula Sahara or desert, as you can smell his satin velvet black shiny cape, the horse hair, the armor, and the breeze of the desert at night. It is quite offensive on the patchouli as i mostly see the patchouli is quite dominant and conquering the blend. The other notes are there but they are barely detected. This is a good juice after all, so now it's another good one from this collection (beside Akaba).",
+    "I was lucky to get a decant of this from a wonderful member here. And I am IN LOVE! Does anyone know where to buy this?!? Does anyone have an unloved bottle they wish to swap or sell? I MUST have this in my collection!",
+    "5/10"
+  ]
+}

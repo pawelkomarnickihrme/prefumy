@@ -1,0 +1,211 @@
+{
+  "perfumeName": "Amber Zest Ajmal",
+  "brand": "Ajmal",
+  "description": "Amber Zest by Ajmal is a fragrance for women and men. This is a new fragrance. Amber Zest was launched in 2024. Top notes are Geranium, Clary Sage, Lavender, Grapefruit and Bergamot; middle notes are Cashmere Wood, Saffron and Patchouli; base notes are Musk, Amber and Tonka Bean. Amber Zest by Ajmal is a seductive and enchanting perfume that opens with a refreshing accord of bergamot, grapefruit, lavender, clary sage, and geranium. The energetic citrusy opening leads to a warm and spicy heart of saffron and patchouli, complemented by the strength of cashmere wood. The base notes intertwine with alluring amber, musk, and the sweetness of tonka bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99267.jpg",
+  "rating": 4.11,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Geranium",
+      "Clary Sage",
+      "Lavender",
+      "Grapefruit",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Cashmere Wood",
+      "Saffron",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Chopard 1000 Miglia"
+    },
+    {
+      "name": "Dior Dior Homme Parfum 2025"
+    },
+    {
+      "name": "Masque Milano Montecristo"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "AXE Black"
+    },
+    {
+      "name": "Zara Hypnotic Vanilla"
+    },
+    {
+      "name": "Lattafa Perfumes Qaa'ed Intense"
+    },
+    {
+      "name": "Versace The Dreamer"
+    },
+    {
+      "name": "AXE Marine"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Diptyque L'Ombre dans l'Eau Solid Perfume"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Awake",
+      "brand": "Akro"
+    },
+    {
+      "name": "Maahir Black Edition",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Riflesso",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Ambre Pimente",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Raghba",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Moustache Eau de Parfum",
+      "brand": "Rochas"
+    },
+    {
+      "name": "Toy Boy",
+      "brand": "Moschino"
+    },
+    {
+      "name": "African Leather",
+      "brand": "Memo Paris"
+    },
+    {
+      "name": "Asad",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "9pm",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Verde",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Eternal Wood",
+      "brand": "Mancera"
+    },
+    {
+      "name": "This is Him",
+      "brand": "Zadig & Voltaire"
+    },
+    {
+      "name": "Riflesso Blue Vibe",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "L'Eau par Kenzo pour Homme",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Aoud Exclusif",
+      "brand": "Mancera"
+    },
+    {
+      "name": "I'm Not Going to Disturb You Homme",
+      "brand": "Yohji Yamamoto"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Haltane",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Oud for Greatness",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Oud Cannelle",
+      "brand": "La Closerie des Parfums"
+    },
+    {
+      "name": "Oud for Happiness",
+      "brand": "Initio Parfums Prives"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 2,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 3,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 4,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

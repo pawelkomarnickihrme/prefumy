@@ -1,0 +1,106 @@
+{
+  "perfumeName": "Salwa Asgharali",
+  "brand": "Asgharali",
+  "description": "Salwa by Asgharali is a Floral Fruity fragrance for women. Top notes are Apple, Grapefruit and Lemon; middle notes are Rose and Geranium; base notes are Musk and Moss.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22650.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Apple",
+      "Grapefruit",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Moss"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Dark Leather"
+    },
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Arabiyat Prestige Nyla"
+    },
+    {
+      "name": "Atelier des Ors Novae Vanilla"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba Wood Intense"
+    },
+    {
+      "name": "Memo Paris Abu Dhabi"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Ralph Lauren Polo 67"
+    },
+    {
+      "name": "Maison Alhambra Sceptre Malachite"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,139 @@
+{
+  "perfumeName": "Lovelily Accessorize",
+  "brand": "Accessorize",
+  "description": "Lovelily by Accessorize is a Floral Fruity fragrance for women. Lovelily was launched in 2016. The nose behind this fragrance is Beverley Bayne. Top notes are Raspberry, Orange and Bergamot; middle notes are Lily-of-the-Valley and Jasmine; base notes are Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.42248.jpg",
+  "rating": 3.67,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Salvador Dali Dali Parfum de Toilette"
+    },
+    {
+      "name": "Fragrance World Barakkat Satin Oud"
+    },
+    {
+      "name": "Afnan Supremacy Not Only Intense"
+    },
+    {
+      "name": "Diptyque Eau Duelle Eau de Toilette"
+    },
+    {
+      "name": "French Avenue Spectre Wraith"
+    },
+    {
+      "name": "Snif Hot Cakes"
+    },
+    {
+      "name": "Initio Parfums Prives Paragon"
+    },
+    {
+      "name": "Initio Parfums Prives Side Effect"
+    },
+    {
+      "name": "Lorenzo Pazzaglia Foresta Magica"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Lalique Amethyst"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Decadence",
+      "brand": "Marc Jacobs"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Gin Blossom",
+      "brand": "Love Toast"
+    },
+    {
+      "name": "Montauk",
+      "brand": "Bond No 9"
+    },
+    {
+      "name": "Mad Madame",
+      "brand": "Juliette Has A Gun"
+    },
+    {
+      "name": "James Bond 007 for Women",
+      "brand": "Eon Productions"
+    },
+    {
+      "name": "Pop",
+      "brand": "Stella McCartney"
+    },
+    {
+      "name": "Good Girl",
+      "brand": "Carolina Herrera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

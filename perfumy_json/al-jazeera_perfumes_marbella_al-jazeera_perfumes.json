@@ -1,0 +1,120 @@
+{
+  "perfumeName": "Marbella Al-Jazeera Perfumes",
+  "brand": "Al-Jazeera Perfumes",
+  "description": "Marbella by Al-Jazeera Perfumes is a Oriental Floral fragrance for women and men. Marbella was launched in 2021. The nose behind this fragrance is Fanny Bal. Top notes are Bergamot, Pear and Red Fruits; middle notes are Rose, Jasmine and Violet; base notes are Patchouli, Vanilla and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74386.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Pear",
+      "Red Fruits"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Argos Birth of Venus"
+    },
+    {
+      "name": "Victoria's Secret Tease Crème Cloud"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "Bath & Body Works Pink Obsessed"
+    },
+    {
+      "name": "Bath & Body Works Milk Bar Birthday Cake"
+    },
+    {
+      "name": "Vivamor Parfums Main Character"
+    },
+    {
+      "name": "Histoires de Parfums 1969 Parfum de Revolte"
+    },
+    {
+      "name": "Bath & Body Works Vanilla Ease"
+    },
+    {
+      "name": "Lattafa Perfumes Ajayeb Dubai"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Dumont Nitro Elixir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Semi Bespoke No 22",
+      "brand": "Roja Dove"
+    },
+    {
+      "name": "Attrape Reves",
+      "brand": "Louis Vuitton"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

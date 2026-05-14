@@ -25,5 +25,3 @@ yarn-error.log*
 /playwright/*
 next-env.d.ts
 tsconfig.tsbuildinfo
-.perfumy_json
-perfumy_json

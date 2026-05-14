@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Shaman Legend Arno Sorel",
+  "brand": "Arno Sorel",
+  "description": "Shaman Legend by Arno Sorel is a Aromatic Spicy fragrance for men. Top notes are Lemon, Mandarin Orange and Grapefruit; middle notes are Pepper, Artemisia and Cardamom; base notes are Thyme, Vanilla and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.23850.jpg",
+  "rating": 4.0,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Mandarin Orange",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Pepper",
+      "Artemisia",
+      "Cardamom"
+    ],
+    "baseNotes": [
+      "Thyme",
+      "Vanilla",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Sauvage Eau Forte"
+    },
+    {
+      "name": "Al-Rehab Spanish Vanilla Concentrated Perfume Oil"
+    },
+    {
+      "name": "SpongeBob Squarepants SpongeBob"
+    },
+    {
+      "name": "Victoria's Secret Glazed Vanilla & Dreamy"
+    },
+    {
+      "name": "Arabiyat Prestige Marwa"
+    },
+    {
+      "name": "Estée Lauder Youth-Dew"
+    },
+    {
+      "name": "Akro Crush"
+    },
+    {
+      "name": "Vilhelm Parfumerie Poets of Berlin"
+    },
+    {
+      "name": "Kayali Fragrances Oudgasm Chocolate Oud | 11"
+    },
+    {
+      "name": "Boy Smells Woodphoria (2025)"
+    },
+    {
+      "name": "Chloé Jasminum Sambac"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Shaman Gothic",
+      "brand": "Arno Sorel"
+    },
+    {
+      "name": "Shaman",
+      "brand": "Arno Sorel"
+    },
+    {
+      "name": "Ferre for Men",
+      "brand": "Gianfranco Ferre"
+    },
+    {
+      "name": "Solarissimo Marettimo",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Momentum Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Black Line",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Hitfire",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Cabana",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Athletic Man",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Ab Spirit Millionaire Oud Gourmand",
+      "brand": "Lomani"
+    },
+    {
+      "name": "Infinite Rush",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Shaman Mystic",
+      "brand": "Arno Sorel"
+    },
+    {
+      "name": "Hummer Black",
+      "brand": "Hummer"
+    },
+    {
+      "name": "Naeem",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Fleur d'Oranger",
+      "brand": "Solinotes"
+    },
+    {
+      "name": "Ambre",
+      "brand": "Solinotes"
+    },
+    {
+      "name": "Vanille",
+      "brand": "Solinotes"
+    },
+    {
+      "name": "Aromatic",
+      "brand": "Arno Sorel"
+    },
+    {
+      "name": "Sexual Fresh Pour Homme",
+      "brand": "Michel Germain"
+    },
+    {
+      "name": "Black Coffee",
+      "brand": "Monotheme Venezia"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Oumma",
+      "brand": "Stephane Humbert Lucas 777"
+    },
+    {
+      "name": "Only The Brave Iron Man",
+      "brand": "Diesel"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 60.0,
+    "summer": 60.0,
+    "fall": 80.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 5,
+    "strong": 4,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

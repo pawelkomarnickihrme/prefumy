@@ -1,0 +1,122 @@
+{
+  "perfumeName": "Via Posillipo ADR Extrait de Parfum",
+  "brand": "ADR Extrait de Parfum",
+  "description": "Via Posillipo by ADR Extrait de Parfum is a fragrance for women and men. Via Posillipo was launched in 2023. Top notes are Fig Leaf and Fig; middle notes are Coumarin and Coconut; base notes are Coconut Milk, Vanilla and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82765.jpg",
+  "rating": 3.83,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Fig Leaf",
+      "Fig"
+    ],
+    "heartNotes": [
+      "Coumarin",
+      "Coconut"
+    ],
+    "baseNotes": [
+      "Coconut Milk",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jo Malone London Velvet Rose & Oud"
+    },
+    {
+      "name": "Victoria's Secret Bare Vanilla"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Acqua di Parma Acqua di Parma Colonia Assoluta"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "Jo Malone London Myrrh & Tonka"
+    },
+    {
+      "name": "Matiere Premiere Crystal Saffron"
+    },
+    {
+      "name": "Montblanc Black Meisterstuck"
+    },
+    {
+      "name": "Montblanc Explorer Platinum"
+    },
+    {
+      "name": "Dolce&Gabbana The One Gold"
+    },
+    {
+      "name": "Versace Crystal Noir Eau de Toilette"
+    },
+    {
+      "name": "Rabanne Invictus Legend"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Est.1932",
+      "brand": "ADR Extrait de Parfum"
+    },
+    {
+      "name": "Cafè Noir",
+      "brand": "ADR Extrait de Parfum"
+    },
+    {
+      "name": "An Important Story",
+      "brand": "ADR Extrait de Parfum"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 3,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 75.0,
+    "summer": 75.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 4,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

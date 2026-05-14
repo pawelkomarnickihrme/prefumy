@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Studio Fuschia Armaf",
+  "brand": "Armaf",
+  "description": "Studio Fuschia by Armaf is a Floral fragrance for women. Studio Fuschia was launched in 2018. Top notes are Amalfi Lemon and Peony; middle notes are Jasmine and Litchi; base note is Pink Pepper.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.71162.jpg",
+  "rating": 4.17,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Amalfi Lemon",
+      "Peony"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Litchi"
+    ],
+    "baseNotes": [
+      "Pink Pepper"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Imaginary Authors Yesterday Haze"
+    },
+    {
+      "name": "Memoize London Magus"
+    },
+    {
+      "name": "Juicy Couture Viva la Juicy Gold Couture"
+    },
+    {
+      "name": "Celine Parade"
+    },
+    {
+      "name": "Chanel Antaeus"
+    },
+    {
+      "name": "Xerjoff Tony Iommi Monkey Special"
+    },
+    {
+      "name": "Burberry London for Men"
+    },
+    {
+      "name": "Studio Olfativo Pantanal"
+    },
+    {
+      "name": "Lattafa Perfumes Yara"
+    },
+    {
+      "name": "Kerosene Summer of 84"
+    },
+    {
+      "name": "Une Nuit Nomade Love At First Sight"
+    },
+    {
+      "name": "Tory Burch Cosmic Wood"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Couture Couture",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "My Burberry Black",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Cabotine",
+      "brand": "Grès"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Ex'cla-ma'tion",
+      "brand": "Coty"
+    },
+    {
+      "name": "Zara Black Amber",
+      "brand": "Zara"
+    },
+    {
+      "name": "Black Musk",
+      "brand": "The Body Shop"
+    },
+    {
+      "name": "Cheirosa '62",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Milk",
+      "brand": "Commodity"
+    },
+    {
+      "name": "Flowerbomb Ruby Orchid",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Prada Paradoxe",
+      "brand": "Prada"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Yes I Am Collector Edition",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Miracle So Magic",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Soft",
+      "brand": "Al Rehab"
+    },
+    {
+      "name": "Mon Paris",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Miracle Forever",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Bright Crystal Absolu",
+      "brand": "Versace"
+    },
+    {
+      "name": "Miracle Blossom",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Miracle Secret",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Bright Crystal Parfum",
+      "brand": "Versace"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

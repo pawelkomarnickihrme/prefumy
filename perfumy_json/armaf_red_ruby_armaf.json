@@ -1,0 +1,220 @@
+{
+  "perfumeName": "Red Ruby Armaf",
+  "brand": "Armaf",
+  "description": "Red Ruby by Armaf is a Oriental Floral fragrance for women. Top notes are Mandarin Orange, Bergamot and Lily-of-the-Valley; middle notes are Litchi and Tuberose; base notes are Vanilla, Musk and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27652.jpg",
+  "rating": 4.0,
+  "ratingCount": 147,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Bergamot",
+      "Lily-of-the-Valley"
+    ],
+    "heartNotes": [
+      "Litchi",
+      "Tuberose"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Musk",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Régime des Fleurs Rock River Melody"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Xerjoff Richwood"
+    },
+    {
+      "name": "Tom Ford Soleil Blanc"
+    },
+    {
+      "name": "Parfums de Marly Althaïr"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Infinite"
+    },
+    {
+      "name": "VÛRV Royce Black"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Salvador Dali Dali Parfum de Toilette"
+    },
+    {
+      "name": "Fragrance World Barakkat Satin Oud"
+    },
+    {
+      "name": "Afnan Supremacy Not Only Intense"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Coco Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "L'Instant de Guerlain",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Intense Cafe",
+      "brand": "Montale"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Noir Pour Femme",
+      "brand": "Tom Ford"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "The One Collector For Women",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "The One Desire",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "The One Essence",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "The One Royal Night",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Black Amber",
+      "brand": "Zara"
+    },
+    {
+      "name": "Marfa",
+      "brand": "Memo Paris"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 7,
+    "weak": 13,
+    "moderate": 35,
+    "longLasting": 20,
+    "eternal": 21,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 42,
+    "moreFemale": 5,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 3,
+    "fair": 8,
+    "goodQuality": 19,
+    "excellentQuality": 12,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 73.2143,
+    "spring": 60.7143,
+    "summer": 41.0714,
+    "fall": 85.7143,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 69.6429,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 21,
+    "moderate": 52,
+    "strong": 29,
+    "enormous": 61,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

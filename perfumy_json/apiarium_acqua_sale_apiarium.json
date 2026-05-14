@@ -1,0 +1,172 @@
+{
+  "perfumeName": "Acqua & Sale Apiarium",
+  "brand": "Apiarium",
+  "description": "Acqua & Sale by Apiarium is a fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91786.jpg",
+  "rating": 4.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Kayali Fragrances Maldives in a Bottle Ylang Coco | 20 Eau de Parfum"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Victoria's Secret Bare Sueded Vanilla"
+    },
+    {
+      "name": "Les Liquides Imaginaires Blanche Bête"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Fragrance World ALLURE COUTURE"
+    },
+    {
+      "name": "Lush Cardamom Coffee"
+    },
+    {
+      "name": "Roja Dove Parfum De La Nuit"
+    },
+    {
+      "name": "Lattafa Perfumes Shahd"
+    },
+    {
+      "name": "Fragrance Du Bois Rude Oud"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Mon Guerlain Eau de Parfum Intense",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Vanderbilt",
+      "brand": "Gloria Vanderbilt"
+    },
+    {
+      "name": "Bois d'Argent",
+      "brand": "Dior"
+    },
+    {
+      "name": "Tendre Madeleine",
+      "brand": "Laurence Dumont"
+    },
+    {
+      "name": "Narciso Rodriguez for Her Eau de Parfum",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Japanese Rituals",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Byzantium",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Manila Grace Eau Fraîche",
+      "brand": "Manila Grace"
+    },
+    {
+      "name": "Fruit de La Créativité",
+      "brand": "Grès"
+    },
+    {
+      "name": "Eau Parfumee au The Vert",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Matière Noire",
+      "brand": "Louis Vuitton"
+    },
+    {
+      "name": "Bois de Sauge",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Persian Dream",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Kyoto",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Angelic Vanilla",
+      "brand": "Zara"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 5,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 20.0,
+    "summer": 100.0,
+    "fall": 20.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

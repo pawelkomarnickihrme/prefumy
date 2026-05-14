@@ -1,0 +1,125 @@
+{
+  "perfumeName": "Tropical Al-Jazeera Perfumes",
+  "brand": "Al-Jazeera Perfumes",
+  "description": "Tropical by Al-Jazeera Perfumes is a Oriental Woody fragrance for women and men. Tropical was launched in 2018. The nose behind this fragrance is Fanny Bal. Top notes are Cypress, Ginger and Pink Pepper; middle notes are Tuberose, Jasmine and Olibanum; base notes are Ambroxan, Sandalwood, Vanilla and White Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75882.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Cypress",
+      "Ginger",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Jasmine",
+      "Olibanum"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Sandalwood",
+      "Vanilla",
+      "White Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Floris Elite"
+    },
+    {
+      "name": "Imaginary Authors The Soft Lawn: Edition 2.0"
+    },
+    {
+      "name": "Armaf Odyssey BA HA MAS"
+    },
+    {
+      "name": "Tom Ford Oud Wood Intense"
+    },
+    {
+      "name": "Naomi Goodsir Nuit de Bakélite"
+    },
+    {
+      "name": "Marissa Zappas The Sun Card"
+    },
+    {
+      "name": "Victorinox Swiss Army Swiss Army Altitude"
+    },
+    {
+      "name": "Portals Parfums Faerie Soirée"
+    },
+    {
+      "name": "WIDIAN London"
+    },
+    {
+      "name": ".Oddity Dead Air"
+    },
+    {
+      "name": "Portals Parfums Light Shower"
+    },
+    {
+      "name": "Initio Parfums Prives Addictive Vibration"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Onyx",
+      "brand": "Al Jazeera Perfumes"
+    },
+    {
+      "name": "Guilty Elixir de Parfum pour Homme",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Mambo",
+      "brand": "Mutis Nueva Granada"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

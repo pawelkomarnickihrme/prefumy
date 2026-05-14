@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Pure Violet A'pieu",
+  "brand": "A'pieu",
+  "description": "Pure Violet by A'pieu is a Oriental Floral fragrance for women. Pure Violet was launched in 2020. Top notes are Bellflower and Clover; middle notes are Lily-of-the-Valley, Rose Hip and Jasmine; base notes are Musk and White Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70239.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Bellflower",
+      "Clover"
+    ],
+    "heartNotes": [
+      "Lily-of-the-Valley",
+      "Rose Hip",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Musk",
+      "White Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Caviar Bergamot"
+    },
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Sarah Baker Perfumes Pastel Rumours"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "PARIS CORNER Tiramisu Speculoos"
+    },
+    {
+      "name": "Hilde Soliani Latte Freddo"
+    },
+    {
+      "name": "Francesca Bianchi The Code of Emotion"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue pour Homme"
+    },
+    {
+      "name": "Guerlain Habit Rouge Parfum"
+    },
+    {
+      "name": "Dior Sauvage"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle"
+    },
+    {
+      "name": "Guerlain Mon Guerlain Eau de Parfum Intense"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Idôle Aura",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

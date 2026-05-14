@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Lilas Royal Acqua Reale",
+  "brand": "Acqua Reale",
+  "description": "Lilas Royal by Acqua Reale is a Oriental Vanilla fragrance for women. The nose behind this fragrance is Jean-Marie Santantoni. Top notes are Licorice, Plum and Mandarin Orange; middle notes are Jasmine, Orris Root and Lilac; base notes are Vanilla, Amber, Sandalwood and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26997.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Licorice",
+      "Plum",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Orris Root",
+      "Lilac"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Sandalwood",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    },
+    {
+      "name": "Zara N°01 White Flower Posy"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Truefitt & Hill Sandalwood"
+    },
+    {
+      "name": "Capsule Parfums Troupe"
+    },
+    {
+      "name": "Le Labo The Noir 29"
+    },
+    {
+      "name": "Masque Milano Montecristo"
+    },
+    {
+      "name": "Oros Oros Donna"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gioia"
+    },
+    {
+      "name": "Roberto Cavalli Just Cavalli"
+    },
+    {
+      "name": "Montblanc Legend"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 3,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 33.3333,
+    "summer": 66.6667,
+    "fall": 33.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

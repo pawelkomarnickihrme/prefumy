@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Lovely Peony A'pieu",
+  "brand": "A'pieu",
+  "description": "Lovely Peony by A'pieu is a Floral fragrance for women. Lovely Peony was launched in 2020. Top note is Red Apple; middle notes are Peony, Carnation, Rose and Jasmine; base note is Suede.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70238.jpg",
+  "rating": 3.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Red Apple"
+    ],
+    "heartNotes": [
+      "Peony",
+      "Carnation",
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Suede"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tubbees Cookies & Cream"
+    },
+    {
+      "name": "Khadlaj Perfumes Titan"
+    },
+    {
+      "name": "Baruti Mono No Aware"
+    },
+    {
+      "name": "Lancôme La Vie est Belle L'Elixir"
+    },
+    {
+      "name": "Kyse Perfumes Frangipane al Pistacchio"
+    },
+    {
+      "name": "Calvin Klein Obsession for Men"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Gulf Orchid Mango Ice"
+    },
+    {
+      "name": "MAISON ASRAR Rosé Absolute"
+    },
+    {
+      "name": "Fantôme Astaroth"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Forte Rosa Rossa"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle Vanille Nude"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Peony Blush Suede",
+      "brand": "Jo Malone London"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

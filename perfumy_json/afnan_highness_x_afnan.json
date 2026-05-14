@@ -1,0 +1,225 @@
+{
+  "perfumeName": "Highness X Afnan",
+  "brand": "Afnan",
+  "description": "Highness X by Afnan is a Woody Spicy fragrance for men. Highness X was launched in 2021. Top notes are Tonka Bean, Black Currant and Bergamot; middle notes are Earthy Notes, Patchouli and Vetiver; base notes are Guaiac Wood, Spices and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78116.jpg",
+  "rating": 4.2,
+  "ratingCount": 46,
+  "notes": {
+    "topNotes": [
+      "Tonka Bean",
+      "Black Currant",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Earthy Notes",
+      "Patchouli",
+      "Vetiver"
+    ],
+    "baseNotes": [
+      "Guaiac Wood",
+      "Spices",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Bath & Body Works Winter Candy Apple"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Vanilla Dunes"
+    },
+    {
+      "name": "Lush Milky Bath"
+    },
+    {
+      "name": "Ard Al Zaafaran Midnight Oud"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir Absolu"
+    },
+    {
+      "name": "Clive Christian Iconic Feminine"
+    },
+    {
+      "name": "The 7 Virtues Santal Vanille"
+    },
+    {
+      "name": "Vince Camuto Divina"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "Tom Ford Costa Azzurra Acqua"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Highness III",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Supremacy Not Only Intense",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Supremacy in Oud",
+      "brand": "Afnan"
+    },
+    {
+      "name": "9pm",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Highness VI",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Insurrection II Wild",
+      "brand": "Reyane Tradition"
+    },
+    {
+      "name": "Ombré Leather (2018)",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Hawas for Him",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Turathi Blue",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Craze",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Mirsaal of Trust",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Gucci Guilty Absolute",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Tribute Blue",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Bade'e Al Oud Oud for Glory",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Club de Nuit Intense Man Parfum",
+      "brand": "Armaf"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Terroni",
+      "brand": "Orto Parisi"
+    },
+    {
+      "name": "Fortis",
+      "brand": "Les Liquides Imaginaires"
+    },
+    {
+      "name": "A Walk on Dirt Valar Series",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Thara Al Oud",
+      "brand": "Ard Al Zaafaran"
+    },
+    {
+      "name": "Treasure",
+      "brand": "Zimaya"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Bois et Cuir",
+      "brand": "Vertus"
+    },
+    {
+      "name": "Apex",
+      "brand": "Roja Dove"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 2,
+    "moderate": 7,
+    "longLasting": 21,
+    "eternal": 9,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 5,
+    "moreMale": 12,
+    "male": 24,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 5,
+    "overpriced": 2,
+    "fair": 17,
+    "goodQuality": 12,
+    "excellentQuality": 5,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 36.3636,
+    "summer": 18.1818,
+    "fall": 75.7576,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 15.1515,
+    "night": 66.6667,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 8,
+    "strong": 23,
+    "enormous": 5,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

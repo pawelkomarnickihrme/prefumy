@@ -1,0 +1,117 @@
+{
+  "perfumeName": "White ALT. Fragrances",
+  "brand": "ALT. Fragrances",
+  "description": "White by ALT. Fragrances is a fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87008.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Parfums de Marly Althaïr"
+    },
+    {
+      "name": "Rosendo Mateu Olfactive Expressions 1968"
+    },
+    {
+      "name": "Victoria's Secret Pink Honey"
+    },
+    {
+      "name": "Louis Vuitton Pacific Chill"
+    },
+    {
+      "name": "SweDoft Black Rose"
+    },
+    {
+      "name": "Bvlgari Bvlgari Man In Black"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Arabiyat Prestige Aariz"
+    },
+    {
+      "name": "Lattafa Perfumes Noble Blush"
+    },
+    {
+      "name": "Hugo Boss Alive Absolu"
+    },
+    {
+      "name": "Bvlgari Aqva Divina"
+    },
+    {
+      "name": "PARIS CORNER Khair Peach Delulu"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Rouge Smoking",
+      "brand": "BDK Parfums"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Blanche",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Schwarz",
+      "brand": "Rammstein"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

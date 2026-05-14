@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Attar Bashair Amouage",
+  "brand": "Amouage",
+  "description": "Attar Bashair by Amouage is a Oriental fragrance for women and men. Attar Bashair was launched in 2010.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69088.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "L'Atelier Parfum Dose of Rose"
+    },
+    {
+      "name": "d'Annam Pho Breakfast"
+    },
+    {
+      "name": "Byredo Animalique"
+    },
+    {
+      "name": "Stora Skuggan Monkeyflower"
+    },
+    {
+      "name": "Etat Libre d'Orange Exit The King"
+    },
+    {
+      "name": "Marc Jacobs Perfect"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion Intense"
+    },
+    {
+      "name": "Maison Crivelli Oud Stallion"
+    },
+    {
+      "name": "Nusuk Ana Al Awwal Golden"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Montale Arabians Tonka"
+    },
+    {
+      "name": "Maison Crivelli Safran Secret"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Spicebomb Extreme",
+      "brand": "Viktor&Rolf"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Love Deluxe",
+      "brand": "Derek Lam 10 Crosby"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

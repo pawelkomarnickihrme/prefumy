@@ -1,0 +1,150 @@
+{
+  "perfumeName": "Art&Nose Composition #1 Art&Nose",
+  "brand": "Art&Nose",
+  "description": "Art&Nose Composition #1 by Art&Nose is a Woody Spicy fragrance for women. This is a new fragrance. Art&Nose Composition #1 was launched in 2024. Top notes are Bergamot, Apple, Plum and Lemon; middle notes are Geranium, Carnation leaves, Carnation and Woodsy Notes; base notes are Vanilla, Amber and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90981.jpg",
+  "rating": 2.0,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Apple",
+      "Plum",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Carnation leaves",
+      "Carnation",
+      "Woodsy Notes"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Amber",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Tom Ford Figue Érotique"
+    },
+    {
+      "name": "Jinx Smells Rayong Fleur"
+    },
+    {
+      "name": "Zaharoff IBÈRÈ"
+    },
+    {
+      "name": "Maison Alhambra Megara"
+    },
+    {
+      "name": "AXE Dark Temptation"
+    },
+    {
+      "name": "Zaharoff Seamless Soul"
+    },
+    {
+      "name": "Ellis Brooklyn Bee"
+    },
+    {
+      "name": "Guerlain Mon Guerlain Eau de Parfum Intense"
+    },
+    {
+      "name": "Banana Republic Dark Cherry & Amber"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Chopard 1000 Miglia"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Desperado",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Don Leon",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Metallic Night",
+      "brand": "Emanuel Ungaro"
+    },
+    {
+      "name": "Wild and Hot",
+      "brand": "Vinci"
+    },
+    {
+      "name": "Admiral Posledniy Geroy",
+      "brand": "Sergio Nero"
+    },
+    {
+      "name": "Cruiser Extreme",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Pleasures Intense",
+      "brand": "Estee Lauder"
+    },
+    {
+      "name": "Dolce Gabbana Pour Homme Intenso",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 60.0,
+    "summer": 20.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 60.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

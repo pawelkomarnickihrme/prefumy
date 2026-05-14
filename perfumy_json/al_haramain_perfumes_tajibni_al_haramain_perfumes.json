@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Tajibni Al Haramain Perfumes",
+  "brand": "Al Haramain Perfumes",
+  "description": "Tajibni by Al Haramain Perfumes is a Floral Woody Musk fragrance for women. Top notes are Mandarin Orange and Aldehydes; middle notes are Cardamom, Patchouli and White Musk; base notes are Heliotrope, Amber and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26434.jpg",
+  "rating": 4.33,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Aldehydes"
+    ],
+    "heartNotes": [
+      "Cardamom",
+      "Patchouli",
+      "White Musk"
+    ],
+    "baseNotes": [
+      "Heliotrope",
+      "Amber",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Viktor&Rolf Spicebomb Dark Leather"
+    },
+    {
+      "name": "Le Falconé Perfumes Symphony Melody"
+    },
+    {
+      "name": "Natura Essencial Atrai"
+    },
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Armaf Odyssey Mandarin Sky"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 God of Fire"
+    },
+    {
+      "name": "Amouage Opus V – Woods Symphony"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "Louis Vuitton Les Sables Roses"
+    },
+    {
+      "name": "Sorce Strings of Light in the Forest"
+    },
+    {
+      "name": "Aesop Above Us, Steorra"
+    },
+    {
+      "name": "Philosophy Amazing Grace Snow Globe"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Dia Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Safwa",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Un Bois Vanille",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Laudano Nero",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Fate Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Herod",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Orchidée Vanille",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "L'Eau D'Ambre Extrême",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Alien Essence Absolue",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Philosykos Eau de Parfum",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Oud Satin Mood",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Angel Muse",
+      "brand": "Mugler"
+    },
+    {
+      "name": "The Taste of Fragrance Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Acqua di Parma Blu Mediterraneo - Fico di Amalfi",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Tuscan Leather",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "David Yurman Limited Edition",
+      "brand": "David Yurman"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 6,
+    "eternal": 3,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 75.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 75.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 5,
+    "strong": 2,
+    "enormous": 7,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

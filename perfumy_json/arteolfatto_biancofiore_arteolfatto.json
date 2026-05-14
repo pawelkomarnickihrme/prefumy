@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Biancofiore ArteOlfatto",
+  "brand": "ArteOlfatto",
+  "description": "Biancofiore by ArteOlfatto is a fragrance for women and men. Top notes are Bergamot and Coriander; middle notes are Jasmine, Ambrette (Musk Mallow) and Rose; base notes are Patchouli, Incense and White Woods.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39452.jpg",
+  "rating": 3.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Coriander"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Ambrette (Musk Mallow)",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Incense",
+      "White Woods"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Patek Maison Merakái Passion"
+    },
+    {
+      "name": "Phlur Strawberry Letter"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Ellis Brooklyn Guava Granita"
+    },
+    {
+      "name": "Carolina Herrera Bad Boy Extreme"
+    },
+    {
+      "name": "Ralph Lauren Polo Blue Parfum"
+    },
+    {
+      "name": "Prin Burmite Honey"
+    },
+    {
+      "name": "Mancera French Riviera"
+    },
+    {
+      "name": "Byredo Alto Astral"
+    },
+    {
+      "name": "Tom Ford Oud Wood"
+    },
+    {
+      "name": "Miller Harris L'Air de Rien"
+    },
+    {
+      "name": "Britney Spears Fantasy"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "White Patchouli",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

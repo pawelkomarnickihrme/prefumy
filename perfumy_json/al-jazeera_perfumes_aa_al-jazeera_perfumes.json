@@ -1,0 +1,104 @@
+{
+  "perfumeName": "AA Al-Jazeera Perfumes",
+  "brand": "Al-Jazeera Perfumes",
+  "description": "AA by Al-Jazeera Perfumes is a Floral Woody Musk fragrance for women and men. AA was launched in 2013.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.23831.jpg",
+  "rating": 4.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Vilhelm Parfumerie Poets of Berlin"
+    },
+    {
+      "name": "Kayali Fragrances Oudgasm Chocolate Oud | 11"
+    },
+    {
+      "name": "Boy Smells Woodphoria (2025)"
+    },
+    {
+      "name": "Chloé Jasminum Sambac"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Calvin Klein CK One Shock For Her"
+    },
+    {
+      "name": "Ariana Grande Thank U Next 2.0"
+    },
+    {
+      "name": "Zimaya Zahir Gold"
+    },
+    {
+      "name": "Louis Vuitton Météore"
+    },
+    {
+      "name": "Afnan 9am pour Femme"
+    },
+    {
+      "name": "Lush Lord of Misrule Body Spray"
+    },
+    {
+      "name": "Clive Christian Matsukita"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Epic Woman",
+      "brand": "Amouage"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 2,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

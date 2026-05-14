@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Alkindus No.1 Alkindus Fragrances",
+  "brand": "Alkindus Fragrances",
+  "description": "Alkindus No.1 by Alkindus Fragrances is a Aromatic Fougere fragrance for women and men. Alkindus No.1 was launched in 2021. Top note is Lavender; middle notes are Iris, Ambrette (Musk Mallow) and Pear; base notes are Cedar Needles and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.69250.jpg",
+  "rating": 4.75,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Ambrette (Musk Mallow)",
+      "Pear"
+    ],
+    "baseNotes": [
+      "Cedar Needles",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Maison Crivelli Patchouli Magnetik"
+    },
+    {
+      "name": "Henry Jacques Roi Sans Equipage"
+    },
+    {
+      "name": "BDK Parfums 312 Saint-Honoré"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Gisada Titanium"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Le Parfum"
+    },
+    {
+      "name": "Maison Crivelli Oud Maracujá"
+    },
+    {
+      "name": "L'Atelier Parfum Dose of Rose"
+    },
+    {
+      "name": "d'Annam Pho Breakfast"
+    },
+    {
+      "name": "Byredo Animalique"
+    },
+    {
+      "name": "Stora Skuggan Monkeyflower"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 50.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 25.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

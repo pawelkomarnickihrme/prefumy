@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Epic American Eagle",
+  "brand": "American Eagle",
+  "description": "Epic by American Eagle is a Aromatic Fruity fragrance for men. Epic was launched in 2012. Top notes are Mandarin Orange, Aldehydes, Lemon, Neroli, Green Leaves, Galbanum and Rhubarb; middle notes are Red Apple, Pear, Sandalwood, Vetiver and Patchouli; base notes are Tonka Bean, Moss, Myrrh and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.17762.jpg",
+  "rating": 4.1,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Aldehydes",
+      "Lemon",
+      "Neroli",
+      "Green Leaves",
+      "Galbanum",
+      "Rhubarb"
+    ],
+    "heartNotes": [
+      "Red Apple",
+      "Pear",
+      "Sandalwood",
+      "Vetiver",
+      "Patchouli"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Moss",
+      "Myrrh",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Bois D'Argent"
+    },
+    {
+      "name": "Lalique Terres Aromatiques"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Armaf Odyssey BA HA MAS"
+    },
+    {
+      "name": "Snif Naughty Nonna"
+    },
+    {
+      "name": "Joop! Wow!"
+    },
+    {
+      "name": "Tauer Perfumes L’Air du Désert Marocain Noir"
+    },
+    {
+      "name": "Rabanne 1 Million Royal"
+    },
+    {
+      "name": "PARIS CORNER Khair Felicity"
+    },
+    {
+      "name": "French Avenue Spectre Ghost"
+    },
+    {
+      "name": "Tom Ford Noir Extreme"
+    },
+    {
+      "name": "Elysian Sucre De Soie"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Nautica Voyage",
+      "brand": "Nautica"
+    },
+    {
+      "name": "The One for Men",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "London for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Fierce",
+      "brand": "Abercrombie & Fitch"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Legend",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Drakkar Noir",
+      "brand": "Guy Laroche"
+    },
+    {
+      "name": "Armani Code",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Vintage",
+      "brand": "John Varvatos"
+    },
+    {
+      "name": "Polo Black",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Avant Garde",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "CK One Shock For Him",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Versace Man Eau Fraiche",
+      "brand": "Versace"
+    },
+    {
+      "name": "Dreamer The Original Edition",
+      "brand": "Versace"
+    },
+    {
+      "name": "Allure Homme Sport",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Silver Mountain Water",
+      "brand": "Creed"
+    },
+    {
+      "name": "Millésime Impérial",
+      "brand": "Creed"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "My brother got this cologne the other day, and it's nothing special. It just smells like a teenager. The projection and longevity are both pretty atrocious, but I expected that."
+  ]
+}

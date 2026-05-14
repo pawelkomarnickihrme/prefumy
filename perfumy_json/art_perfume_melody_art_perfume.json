@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Melody ART Perfume",
+  "brand": "ART Perfume",
+  "description": "Melody by ART Perfume is a Oriental Floral fragrance for women and men. Melody was launched in 2023. Top notes are Damask Rose, Grapefruit and Egyptian balsam; middle notes are Honeysuckle, Vanilla and Fruits; base notes are Floral Notes, Resins, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84209.jpg",
+  "rating": 5.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Damask Rose",
+      "Grapefruit",
+      "Egyptian balsam"
+    ],
+    "heartNotes": [
+      "Honeysuckle",
+      "Vanilla",
+      "Fruits"
+    ],
+    "baseNotes": [
+      "Floral Notes",
+      "Resins",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giorgio Armani Cuir Nu"
+    },
+    {
+      "name": "Imaginary Authors Yesterday Haze"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Dukhan"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Camara Perfumes Contra For You"
+    },
+    {
+      "name": "Milestone Perfumes Haneen Rivera"
+    },
+    {
+      "name": "Juicy Couture Viva la Juicy"
+    },
+    {
+      "name": "Antonio Banderas Seduction in Black"
+    },
+    {
+      "name": "Khadlaj Perfumes Island"
+    },
+    {
+      "name": "Aramis Impeccable"
+    },
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Rihanna Rogue Man"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Realism",
+      "brand": "ART Perfume"
+    },
+    {
+      "name": "Visual",
+      "brand": "ART Perfume"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

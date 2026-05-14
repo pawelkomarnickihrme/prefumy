@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Casablanca Akbari",
+  "brand": "Akbari",
+  "description": "Casablanca by Akbari is a fragrance for women and men. Top notes are Cardamom, Saffron, Ginger and Orange Peel; middle notes are Patchouli and Cedar; base notes are Leather, Vetiver and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.87860.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Cardamom",
+      "Saffron",
+      "Ginger",
+      "Orange Peel"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Vetiver",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Aquolina Pink Sugar Body Mist"
+    },
+    {
+      "name": "Mugler Angel"
+    },
+    {
+      "name": "Zara Caviar Bergamot"
+    },
+    {
+      "name": "L'Atelier Francais Des Matieres Vetiver de Pierre"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "PARIS CORNER Tiramisu Speculoos"
+    },
+    {
+      "name": "Bath & Body Works Vanilla Bean Noel"
+    },
+    {
+      "name": "Starbucks România EAU de PSL"
+    },
+    {
+      "name": "Playboy VIP (2023)"
+    },
+    {
+      "name": "Diptyque Eau Capitale Eau de Parfum"
+    },
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Sarah Baker Perfumes Pastel Rumours"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "XJ 1861 Naxos",
+      "brand": "Xerjoff"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Dkhoon Leather",
+      "brand": "Dkhoon Emirates"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,108 @@
+{
+  "perfumeName": "IDEALVORSTELLUNG Art Brüt",
+  "brand": "Art Brüt",
+  "description": "IDEALVORSTELLUNG by Art Brüt is a Woody fragrance for women and men. This is a new fragrance. IDEALVORSTELLUNG was launched in 2024.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96284.jpg",
+  "rating": 3.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bond No 9 Good Oud"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Amber"
+    },
+    {
+      "name": "Tom Ford Oud Wood Intense"
+    },
+    {
+      "name": "Bath & Body Works Country Apple"
+    },
+    {
+      "name": "Phlur Vanilla Skin"
+    },
+    {
+      "name": "Bath & Body Works Plumeria"
+    },
+    {
+      "name": "Hilde Soliani Hot Milk"
+    },
+    {
+      "name": "Lattafa Perfumes Mohra Silky Rose"
+    },
+    {
+      "name": "Lattafa Perfumes Atlas"
+    },
+    {
+      "name": "Maison Alhambra Candid Tonight"
+    },
+    {
+      "name": "Versace Crystal Noir"
+    },
+    {
+      "name": "Neandertal Dark"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Instant Crush",
+      "brand": "Mancera"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 66.6667,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

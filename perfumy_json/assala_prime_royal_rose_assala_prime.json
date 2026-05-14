@@ -1,0 +1,130 @@
+{
+  "perfumeName": "Royal Rose Assala Prime",
+  "brand": "Assala Prime",
+  "description": "Royal Rose by Assala Prime is a Floral fragrance for women and men. This is a new fragrance. Royal Rose was launched in 2024. Top note is Lemon; middle notes are Rose and Jasmine; base notes are Ambroxan, Musk and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.99355.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Ambroxan",
+      "Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Kayali Fragrances Freedom Musk Latte | 41 Eau de Parfum"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Marlou Carnicure"
+    },
+    {
+      "name": "Renier Perfumes Havana Rain"
+    },
+    {
+      "name": "Argos Charon's Vail"
+    },
+    {
+      "name": "Azzaro The Most Wanted"
+    },
+    {
+      "name": "Atkinsons Midnight Scented Dream"
+    },
+    {
+      "name": "Hermès Barénia Intense"
+    },
+    {
+      "name": "Commodity Milk Orchid"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Santal | 34 Eau de Parfum"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Fine'ry. Smoke & Leather"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Royal Jasmine",
+      "brand": "Assala Prime"
+    },
+    {
+      "name": "Fakhama",
+      "brand": "Assala Prime"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Royal Jasmine",
+      "brand": "Assala Prime"
+    },
+    {
+      "name": "Gilded Age for Woman",
+      "brand": "Lonkoom Parfum"
+    },
+    {
+      "name": "Miss Dior Eau de Parfum 2021",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

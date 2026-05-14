@@ -1,0 +1,102 @@
+{
+  "perfumeName": "Super Scent for Men Al-Rehab",
+  "brand": "Al-Rehab",
+  "description": "Super Scent for Men by Al-Rehab is a Aromatic Green fragrance for men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20071.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Antonio Puig Quorum"
+    },
+    {
+      "name": "Versace Eros Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Eternal Oud"
+    },
+    {
+      "name": "Dries Van Noten Soie Malaquais"
+    },
+    {
+      "name": "Creed Aventus for Her"
+    },
+    {
+      "name": "Armaf Odyssey Mega Man"
+    },
+    {
+      "name": "Afnan Supremacy Collector's Edition Pour Homme"
+    },
+    {
+      "name": "Borsalino Black Iris"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Creed Virgin Island Water 2007"
+    },
+    {
+      "name": "Boadicea the Victorious Legend"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Zion",
+      "brand": "Alexandria Fragrances"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 5,
+    "enormous": 3,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

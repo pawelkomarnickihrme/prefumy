@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Olio Emozionale Angelo Caroli",
+  "brand": "Angelo Caroli",
+  "description": "Olio Emozionale by Angelo Caroli is a Oriental fragrance for women and men. Olio Emozionale was launched in 2016.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.37996.jpg",
+  "rating": 1.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "FZOTIC Lampblack"
+    },
+    {
+      "name": "Bentley Bentley For Men Absolute"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "FZOTIC Room 237"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Night Vision Eau de Toilette"
+    },
+    {
+      "name": "Tabac Tabac Wild Ride"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Vyrao Witchy Woo"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum"
+    },
+    {
+      "name": "Bjork and Berries White Forest"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

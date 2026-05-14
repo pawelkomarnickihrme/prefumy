@@ -1,0 +1,138 @@
+{
+  "perfumeName": "Gold Apple Anthology",
+  "brand": "Anthology",
+  "description": "Gold Apple by Anthology is a fragrance for men. Gold Apple was launched in 2023. Top note is Apple; middle note is Lemon; base note is Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88536.jpg",
+  "rating": 3.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Apple"
+    ],
+    "heartNotes": [
+      "Lemon"
+    ],
+    "baseNotes": [
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "BDK Parfums Gris Charnel Extrait"
+    },
+    {
+      "name": "Maison Alhambra Tonic Ice"
+    },
+    {
+      "name": "Snif Gentle Reminder"
+    },
+    {
+      "name": "Al-Rehab Choco Musk"
+    },
+    {
+      "name": "Atelier des Ors Novae Vanilla"
+    },
+    {
+      "name": "Creed Centaurus"
+    },
+    {
+      "name": "Laboratorio Olfattivo Vanagloria"
+    },
+    {
+      "name": "Parfums de Marly Valero"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Parfum"
+    },
+    {
+      "name": "Fragrance World Irish Coffee"
+    },
+    {
+      "name": "Demeter Fragrance Green Tea"
+    },
+    {
+      "name": "Rue Madam Paris Cotton Vanilla"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Boss Bottled",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Desperado",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Metallic Night",
+      "brand": "Emanuel Ungaro"
+    },
+    {
+      "name": "Admiral Posledniy Geroy",
+      "brand": "Sergio Nero"
+    },
+    {
+      "name": "Boss Bottled Tonic",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Don Leon",
+      "brand": "Faberlic"
+    },
+    {
+      "name": "Wild and Hot",
+      "brand": "Vinci"
+    },
+    {
+      "name": "Cruiser Extreme",
+      "brand": "Faberlic"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 4,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 2,
+    "male": 2,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 3,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 75.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

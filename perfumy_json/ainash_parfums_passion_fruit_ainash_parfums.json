@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Passion Fruit Ainash Parfums",
+  "brand": "Ainash Parfums",
+  "description": "Passion Fruit by Ainash Parfums is a Oriental Floral fragrance for women. Passion Fruit was launched in 2022. Top notes are Green Apple, Bergamot, Lemon, Patchouli and Pepper; middle notes are Musk, Rose and Sandalwood; base notes are Black Currant, Peach and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80218.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Green Apple",
+      "Bergamot",
+      "Lemon",
+      "Patchouli",
+      "Pepper"
+    ],
+    "heartNotes": [
+      "Musk",
+      "Rose",
+      "Sandalwood"
+    ],
+    "baseNotes": [
+      "Black Currant",
+      "Peach",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Energetically New York"
+    },
+    {
+      "name": "Jo Malone London Peony & Blush Suede"
+    },
+    {
+      "name": "Gucci Intense Oud"
+    },
+    {
+      "name": "Van Cleef & Arpels Bois d'Iris"
+    },
+    {
+      "name": "Jo Malone London Wood Sage & Sea Salt"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Mochiglow Grape Ramune"
+    },
+    {
+      "name": "Jo Malone London Vetiver & Golden Vanilla"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Parfums Berdoues Musc Blanc & Lin"
+    },
+    {
+      "name": "Kylie Cosmetics Sweet Éclair"
+    },
+    {
+      "name": "Armaf Odyssey Spectra"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Aventus for Her",
+      "brand": "Creed"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

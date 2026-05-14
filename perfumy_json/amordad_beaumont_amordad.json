@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Beaumont Amordad",
+  "brand": "Amordad",
+  "description": "Beaumont by Amordad is a Aromatic Fruity fragrance for women and men. Beaumont was launched in 2012. Top notes are Pineapple, Melon, Grapefruit, Juniper Berries and Mint; middle notes are Nutmeg, Incense and Pepper; base notes are Labdanum, Sandalwood, Musk, Oakmoss, Vetiver and Cedar. From the luxurious group, Beaumont, UNISEX was the first launch in 2012. This romantic fragrance was created especially for the summer. The scent is unisex as its name clears. Top notes are pineapple, melon, juniper mint and grapefruit. Middle notes are nutmeg, incense and pepper. And the base notes are labdanum, sandal wood, musk and vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22119.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Pineapple",
+      "Melon",
+      "Grapefruit",
+      "Juniper Berries",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Nutmeg",
+      "Incense",
+      "Pepper"
+    ],
+    "baseNotes": [
+      "Labdanum",
+      "Sandalwood",
+      "Musk",
+      "Oakmoss",
+      "Vetiver",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Etat Libre d'Orange The Afternoon of a Faun"
+    },
+    {
+      "name": "By Kilian Sacred Wood"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle Iris Absolu"
+    },
+    {
+      "name": "Louis Vuitton Rain Tea"
+    },
+    {
+      "name": "FZOTIC Corpse Reviver"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "Parfums de Marly Oriana"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Extreme"
+    },
+    {
+      "name": "Sorce Moon Magic"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Invictus",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Angel Muse",
+      "brand": "Mugler"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

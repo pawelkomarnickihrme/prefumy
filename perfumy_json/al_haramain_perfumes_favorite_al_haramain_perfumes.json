@@ -1,0 +1,204 @@
+{
+  "perfumeName": "Favorite Al Haramain Perfumes",
+  "brand": "Al Haramain Perfumes",
+  "description": "Favorite by Al Haramain Perfumes is a Oriental Spicy fragrance for men. Top notes are Tobacco, Sandalwood, Spicy Notes and Citruses; middle notes are Agarwood (Oud), Spruce, Cedar, Leather and Musk; base notes are Taif Rose, Spicy Notes and Geranium.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.36245.jpg",
+  "rating": 3.86,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Tobacco",
+      "Sandalwood",
+      "Spicy Notes",
+      "Citruses"
+    ],
+    "heartNotes": [
+      "Agarwood (Oud)",
+      "Spruce",
+      "Cedar",
+      "Leather",
+      "Musk"
+    ],
+    "baseNotes": [
+      "Taif Rose",
+      "Spicy Notes",
+      "Geranium"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bath & Body Works Covered In Roses"
+    },
+    {
+      "name": "Serge Lutens Ambre Sultan"
+    },
+    {
+      "name": "Prince Matchabelli Cachet"
+    },
+    {
+      "name": "Skylar Double Dates"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Juliette Has A Gun Vanilla Vibes"
+    },
+    {
+      "name": "Marc-Antoine Barrois Ganymede"
+    },
+    {
+      "name": "Guerlain Champs Elysees Eau de Toilette"
+    },
+    {
+      "name": "French Avenue Amber Empire"
+    },
+    {
+      "name": "Dior Fahrenheit 32"
+    },
+    {
+      "name": "Orto Parisi Boccanera"
+    },
+    {
+      "name": "Heretic Parfum Poltergeist"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Mystere",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Grey Vetiver",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Patchouli Magique",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Egoiste",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Rasikh",
+      "brand": "Junaid Perfumes"
+    },
+    {
+      "name": "Dali Parfum de Toilette",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Bogart",
+      "brand": "Jacques Bogart"
+    },
+    {
+      "name": "Jubilation XXV Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Gucci Guilty Absolute",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Cigar",
+      "brand": "Rémy Latour"
+    },
+    {
+      "name": "Only You",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Shades Wood",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Acqua di Gio",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Oscar de la Renta Pour Lui",
+      "brand": "Oscar de la Renta"
+    },
+    {
+      "name": "Patchouli d'Or",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Charlie",
+      "brand": "Revlon"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Bic Jour",
+      "brand": "Bic"
+    },
+    {
+      "name": "Emeraude Agar",
+      "brand": "Atelier Cologne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 2,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 80.0,
+    "spring": 60.0,
+    "summer": 40.0,
+    "fall": 40.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 5,
+    "moderate": 3,
+    "strong": 5,
+    "enormous": 2,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

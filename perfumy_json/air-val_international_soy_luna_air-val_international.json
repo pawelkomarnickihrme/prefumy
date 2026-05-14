@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Soy Luna Air-Val International",
+  "brand": "Air-Val International",
+  "description": "Soy Luna by Air-Val International is a Floral Fruity fragrance for women. Soy Luna was launched in 2016. Top notes are Mango, Passionfruit and Pineapple; middle notes are Mango, Blueberry and Rose; base notes are Musk, Sandalwood and Heliotrope.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.38523.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Mango",
+      "Passionfruit",
+      "Pineapple"
+    ],
+    "heartNotes": [
+      "Mango",
+      "Blueberry",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Heliotrope"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Bleu de Chanel"
+    },
+    {
+      "name": "Armaf Odyssey Artisto"
+    },
+    {
+      "name": "Tom Ford Black Orchid Reserve"
+    },
+    {
+      "name": "Kerosene Copper Skies"
+    },
+    {
+      "name": "Yves Saint Laurent Kouros"
+    },
+    {
+      "name": "Nasomatto Fantomas"
+    },
+    {
+      "name": "Jean Paul Gaultier Scandal Pour Homme Absolu"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Loewe Agua Drop"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Bourbon"
+    },
+    {
+      "name": "Armaf Odyssey Aqua Edition"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 33.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

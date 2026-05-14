@@ -1,0 +1,121 @@
+{
+  "perfumeName": "Professor Amado",
+  "brand": "Amado",
+  "description": "Professor by Amado is a fragrance for women and men. Professor was launched in 2023. The nose behind this fragrance is Christian Provenzano. Top notes are Bergamot, Ginger, Mandarin Orange, Black Currant and Saffron; middle notes are Magnolia, Moroccan Rose, Bulgarian Rose and Cashmere Wood; base notes are Sandalwood, Patchouli, Castoreum, Oakmoss, Vetiver, Amber, Tonka and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88405.jpg",
+  "rating": 2.6,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Ginger",
+      "Mandarin Orange",
+      "Black Currant",
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Magnolia",
+      "Moroccan Rose",
+      "Bulgarian Rose",
+      "Cashmere Wood"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Patchouli",
+      "Castoreum",
+      "Oakmoss",
+      "Vetiver",
+      "Amber",
+      "Tonka",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Laboratorio Olfattivo Tiglio Mirabilis"
+    },
+    {
+      "name": "Creed Silver Mountain Water"
+    },
+    {
+      "name": "Goldfield & Banks Australia Sunset Hour"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Dior Fahrenheit"
+    },
+    {
+      "name": "Jacques Fath Encens Copal"
+    },
+    {
+      "name": "Afnan Turathi Electric"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Rue Broca Théorème Matrix"
+    },
+    {
+      "name": "Azzaro Forever Wanted Elixir"
+    },
+    {
+      "name": "Jo Malone London Poppy & Barley"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 2,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 1,
+    "fair": 3,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 33.3333,
+    "fall": 33.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 66.6667,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 2,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "Amado Professor is an Eastern-style fragrance with a strong rose-heavy scent. It leans towards traditional floral blends, which might not be for everyone. The richness can feel overwhelming, and it’s definitely not an easygoing, everyday scent I dont recommend blind buying"
+  ]
+}

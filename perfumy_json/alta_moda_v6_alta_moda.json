@@ -1,0 +1,117 @@
+{
+  "perfumeName": "V6 Alta Moda",
+  "brand": "Alta Moda",
+  "description": "V6 by Alta Moda is a Woody Aromatic fragrance for men. Top notes are Orange Leaf, Neroli, Bergamot and Cedar; middle notes are Geranium, Hyacinth, Clary Sage and Cedar; base notes are Musk, Agarwood (Oud), Amber and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26812.jpg",
+  "rating": 4.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Orange Leaf",
+      "Neroli",
+      "Bergamot",
+      "Cedar"
+    ],
+    "heartNotes": [
+      "Geranium",
+      "Hyacinth",
+      "Clary Sage",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Agarwood (Oud)",
+      "Amber",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gioia"
+    },
+    {
+      "name": "Roberto Cavalli Just Cavalli"
+    },
+    {
+      "name": "Montblanc Legend"
+    },
+    {
+      "name": "Lattafa Perfumes Nebras Elixir"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Giorgio Armani Armani Code Parfum"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Unique'e Luxury Woud And Mood Absolute"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club"
+    },
+    {
+      "name": "Kayali Fragrances Oudgasm Vanilla Oud | 36 Eau de Parfum Intense"
+    },
+    {
+      "name": "Acqua di Parma Acqua di Parma Blu Mediterraneo - Mandorlo di Sicilia"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Versace Pour Homme",
+      "brand": "Versace"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

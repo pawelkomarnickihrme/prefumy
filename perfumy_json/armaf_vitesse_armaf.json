@@ -1,0 +1,235 @@
+{
+  "perfumeName": "Vitesse Armaf",
+  "brand": "Armaf",
+  "description": "Vitesse by Armaf is a Leather fragrance for men. Top notes are Pink Pepper, Tangerine, Bergamot and Lemon; middle notes are Mint, Nutmeg and Birch; base notes are Leather, Cedar, Patchouli and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50320.jpg",
+  "rating": 4.21,
+  "ratingCount": 14,
+  "notes": {
+    "topNotes": [
+      "Pink Pepper",
+      "Tangerine",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Mint",
+      "Nutmeg",
+      "Birch"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Cedar",
+      "Patchouli",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Juliette Has A Gun Musc Invisible"
+    },
+    {
+      "name": "Lush Sticky Dates"
+    },
+    {
+      "name": "Lush Chelsea Morning"
+    },
+    {
+      "name": "Versace Versace Woman"
+    },
+    {
+      "name": "Profumum Roma Confetto"
+    },
+    {
+      "name": "Parfums Dusita La Rhapsodie Noire"
+    },
+    {
+      "name": "Jovoy Paris Fire At Will"
+    },
+    {
+      "name": "Juliette Has A Gun Powder Love"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "House of BŌ Casa Blanca"
+    },
+    {
+      "name": "Stora Skuggan Monkeyflower"
+    },
+    {
+      "name": "Phlur Beach Skin"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bvlgari Man In Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Craze",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Asad",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Daarej pour Homme",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Burberry Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Obsession for Men",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Insurrection II Wild",
+      "brand": "Reyane Tradition"
+    },
+    {
+      "name": "Eternity For Men",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Armani Code Profumo",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Lalique Pour Homme",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Pi",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Image",
+      "brand": "Cerruti"
+    },
+    {
+      "name": "Versace Man",
+      "brand": "Versace"
+    },
+    {
+      "name": "Futura La Homme",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Chrome",
+      "brand": "Azzaro"
+    },
+    {
+      "name": "Individuel",
+      "brand": "Montblanc"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Gentlemen Only",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Just For You Pour Homme",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Bentley For Men Black Edition",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Animale for Men",
+      "brand": "Animale"
+    },
+    {
+      "name": "Vitesse Carbon",
+      "brand": "Armaf"
+    },
+    {
+      "name": "La Nuit de L Homme Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Rough Orange",
+      "brand": "Zara"
+    },
+    {
+      "name": "Blue Homme",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Dolce Gabbana Pour Homme Intenso",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Segno Success",
+      "brand": "Avon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 2,
+    "moderate": 4,
+    "longLasting": 6,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 4,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 87.5,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 62.5,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 6,
+    "moderate": 8,
+    "strong": 11,
+    "enormous": 4,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,105 @@
+{
+  "perfumeName": "Charming Jasmine A'pieu",
+  "brand": "A'pieu",
+  "description": "Charming Jasmine by A'pieu is a Floral fragrance for women. Charming Jasmine was launched in 2020. Top notes are Mandarin Orange, Neroli and Bergamot; middle notes are Jasmine, Lavender and Violet; base notes are Jasmine Tea and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70232.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Neroli",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Lavender",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Jasmine Tea",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Caviar Bergamot"
+    },
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Sarah Baker Perfumes Pastel Rumours"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "PARIS CORNER Tiramisu Speculoos"
+    },
+    {
+      "name": "Hilde Soliani Latte Freddo"
+    },
+    {
+      "name": "Francesca Bianchi The Code of Emotion"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue pour Homme"
+    },
+    {
+      "name": "Guerlain Habit Rouge Parfum"
+    },
+    {
+      "name": "Dior Sauvage"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle"
+    },
+    {
+      "name": "Guerlain Mon Guerlain Eau de Parfum Intense"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "L eau de Parfum",
+      "brand": "Cirque du Soleil"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

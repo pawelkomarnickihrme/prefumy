@@ -1,0 +1,226 @@
+{
+  "perfumeName": "Mignon Eau de Parfum Armaf",
+  "brand": "Armaf",
+  "description": "Mignon Eau de Parfum by Armaf is a fragrance for women. Top notes are Orange and Citron; middle notes are Lily, Rose, Honeysuckle and Jasmine; base notes are Vanilla, Sandalwood, Tonka Bean, Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77377.jpg",
+  "rating": 3.54,
+  "ratingCount": 13,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Citron"
+    ],
+    "heartNotes": [
+      "Lily",
+      "Rose",
+      "Honeysuckle",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Sandalwood",
+      "Tonka Bean",
+      "Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Pearfat Parfum I'll Never Learn"
+    },
+    {
+      "name": "Tom Ford Soleil Neige Parfum"
+    },
+    {
+      "name": "Creed Centaurus"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Al Haramain Perfumes Detour Noir Exclusif"
+    },
+    {
+      "name": "Valentino Valentino Uomo Born In Roma Coral Fantasy"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Nishane Deziro"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Extreme"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2011"
+    },
+    {
+      "name": "Lattafa Perfumes Velvet Oud"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fakhar Rose",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "brand": "Versace"
+    },
+    {
+      "name": "Hydrangea",
+      "brand": "J-Scent"
+    },
+    {
+      "name": "Prada La Femme Intense",
+      "brand": "Prada"
+    },
+    {
+      "name": "Peridot",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Love Tuberose",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Katarina Light Blue",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Nebras",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Velvet Rose",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Avant et Apres",
+      "brand": "Isabey"
+    },
+    {
+      "name": "Primavera a Firenze",
+      "brand": "I Profumi di Firenze"
+    },
+    {
+      "name": "Guess Seductive Noir Women",
+      "brand": "Guess"
+    },
+    {
+      "name": "Gucci Bloom Ambrosia di Fiori",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Fleurs de Citronnier",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Chypre Chrysantheme",
+      "brand": "Sultan Pasha Attars"
+    },
+    {
+      "name": "Azalea",
+      "brand": "Attar Collection"
+    },
+    {
+      "name": "Bade'e Al Oud Amethyst",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Moon Bloom",
+      "brand": "Hiram Green"
+    },
+    {
+      "name": "Salome'",
+      "brand": "Carla Fracci"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Q Donna",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Mirror Mirror Collection Miroir des Voluptes",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Nomad Pour Homme",
+      "brand": "Armaf"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Dolce Gabbana Pour Femme Intense",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Italiano Donna",
+      "brand": "Armaf"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 9,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 14,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 3,
+    "excellentQuality": 5,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 42.8571,
+    "summer": 14.2857,
+    "fall": 85.7143,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 42.8571,
+    "night": 85.7143,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 4,
+    "strong": 5,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "This perfume is brilliant for the price, i can't put my finger on exactly what it smells like, but it's giving me, CH good girl vibes, Paco Rabbane Black xs... Maybe even Black Opium. It's in that ballpark of a deep spicy warm scent I'm not picking up any of the citrus scents from this, I'm actually surprised that they are listed, I can definitely smell the base and mid notes. I blind bought this based on the notes It is right up my ally with the warm spicy woody scent so great purchase for me",
+    "Appetizing fragrance, rather sweet, fantastic parameters. Another pearl from Armaf. To my nose it is a box of chocolates.... In the first opening. I don't know what to compare it to because it is rather no clone. After about 6 h I smell like chocolate/chocolate dessert with rose? The price is encouraging, I'm lurking for Black."
+  ]
+}

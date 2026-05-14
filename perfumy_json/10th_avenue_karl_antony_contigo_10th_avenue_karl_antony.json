@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Contigo 10th Avenue Karl Antony",
+  "brand": "10th Avenue Karl Antony",
+  "description": "Contigo by 10th Avenue Karl Antony is a Woody Floral Musk fragrance for men. Top notes are Lemon, Cardamom, Pineapple and Apple; middle notes are Labdanum and Jasmine; base notes are Amber, Vanilla, Cedar and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28781.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Cardamom",
+      "Pineapple",
+      "Apple"
+    ],
+    "heartNotes": [
+      "Labdanum",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Vanilla",
+      "Cedar",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Goutal Ambre Fétiche"
+    },
+    {
+      "name": "Armaf Odyssey Go Mango"
+    },
+    {
+      "name": "Nobile 1942 Café Chantant"
+    },
+    {
+      "name": "Goutal Encens Flamboyant"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Eau de Toilette"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Renaissance"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "BDK Parfums Vanille Caviar"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "BORNTOSTANDOUT® Dirty Rice"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

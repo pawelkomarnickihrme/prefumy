@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Shamballa for Man Andre Sinan",
+  "brand": "Andre Sinan",
+  "description": "Shamballa for Man by Andre Sinan is a Woody Chypre fragrance for men. Top notes are Bergamot, Grapefruit, Lavender and Sage; middle notes are Cardamom and Juniper; base notes are Cedar, Sandalwood, Patchouli, Oakmoss, Labdanum and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21734.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Grapefruit",
+      "Lavender",
+      "Sage"
+    ],
+    "heartNotes": [
+      "Cardamom",
+      "Juniper"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Sandalwood",
+      "Patchouli",
+      "Oakmoss",
+      "Labdanum",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Essential Parfums Nice Bergamote Extrait"
+    },
+    {
+      "name": "Carolina Herrera 212 Men"
+    },
+    {
+      "name": "Burberry London for Men"
+    },
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Yves Rocher Homme Nature"
+    },
+    {
+      "name": "Tom Ford Ombré Leather (2018)"
+    },
+    {
+      "name": "Al Ambra Dubai Musk"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Beyond"
+    },
+    {
+      "name": "Diptyque Opsis"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Me Espresso"
+    },
+    {
+      "name": "Zara Incense Sunset"
+    },
+    {
+      "name": "Guerlain Rose Nacree du Desert"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 0.0
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

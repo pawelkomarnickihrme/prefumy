@@ -1,0 +1,207 @@
+{
+  "perfumeName": "The Sun Alchemist",
+  "brand": "Alchemist",
+  "description": "The Sun by Alchemist is a Aromatic Aquatic fragrance for women. The Sun was launched in 2022. Top notes are Bergamot and Lemon; middle notes are Marine notes and Grapefruit; base notes are Musk, Ambergris and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.83766.jpg",
+  "rating": 3.33,
+  "ratingCount": 45,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Marine notes",
+      "Grapefruit"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Ambergris",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Voux Elegante"
+    },
+    {
+      "name": "Amouage Opus XIV – Royal Tobacco"
+    },
+    {
+      "name": "French Avenue Vulcan Black Friday"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Tom Ford Tobacco Oud"
+    },
+    {
+      "name": "Imaginary Authors Memoirs Of A Trespasser"
+    },
+    {
+      "name": "French Avenue Moonstone Noire"
+    },
+    {
+      "name": "Nishane Safran Colognise"
+    },
+    {
+      "name": "Imaginary Authors A City On Fire"
+    },
+    {
+      "name": "Dolce&Gabbana Dolce&Gabbana Pour Homme (2012)"
+    },
+    {
+      "name": "Xerjoff Homme Anniversary"
+    },
+    {
+      "name": "Mancera Red Tobacco"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "La Belle de Russie",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Narciso Rodriguez Fleur Musc for Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Only You",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Moschino Funny!",
+      "brand": "Moschino"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Bottega Veneta",
+      "brand": "Bottega Veneta"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Злато Скифов (Or des Scythes)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Reveal",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "L'Instant Magic",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Angels' Share",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Versense",
+      "brand": "Versace"
+    },
+    {
+      "name": "Patchouli d'Or",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Trésor",
+      "brand": "Lancôme"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Light Blue",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Cheap Chic I Love Love",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Moschino Funny",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Light Blue Summer Vibes",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 8,
+    "moderate": 11,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 13,
+    "moreFemale": 3,
+    "unisex": 6,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 2,
+    "goodQuality": 13,
+    "excellentQuality": 8,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 19.0476,
+    "spring": 66.6667,
+    "summer": 85.7143,
+    "fall": 52.381,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 14.2857,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 10,
+    "moderate": 13,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

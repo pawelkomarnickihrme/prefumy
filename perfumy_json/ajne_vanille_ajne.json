@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Vanille Ajne",
+  "brand": "Ajne",
+  "description": "Vanille by Ajne is a Oriental Vanilla fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21529.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Alhambra Glacier Le Noir"
+    },
+    {
+      "name": "L'Artisan Parfumeur Contes du Levant"
+    },
+    {
+      "name": "Azzaro The Most Wanted Parfum"
+    },
+    {
+      "name": "Navitus Parfums Bake Me Happy"
+    },
+    {
+      "name": "Tom Ford Soleil Brûlant"
+    },
+    {
+      "name": "Jar Parfums Bolt of Lightning"
+    },
+    {
+      "name": "Elizabeth and James Nirvana Bourbon"
+    },
+    {
+      "name": "Nasomatto Narcotic Venus"
+    },
+    {
+      "name": "French Avenue Atlantis Extrait"
+    },
+    {
+      "name": "Tom Ford Cherry Smoke"
+    },
+    {
+      "name": "Diptyque Bois Corsé"
+    },
+    {
+      "name": "Les Liquides Imaginaires Âme Du Coeur"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "This is an earthy, woody, burnt-smelling vanilla. I would not really classify it as a vanilla scent though. To my nose it is mainly charred toast edges, maybe with a dash of vanilla extract."
+  ]
+}

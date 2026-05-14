@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Sea Breeze Asgharali",
+  "brand": "Asgharali",
+  "description": "Sea Breeze by Asgharali is a Floral Aquatic fragrance for women. Top notes are Green Notes, Aldehydes and Fruity Notes; middle notes are Floral Notes and Sea Notes; base notes are Woody Notes, Musk, Amber and Resins.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.22715.jpg",
+  "rating": 3.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Green Notes",
+      "Aldehydes",
+      "Fruity Notes"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Sea Notes"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Musk",
+      "Amber",
+      "Resins"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Lalique Amethyst"
+    },
+    {
+      "name": "Omanluxury Mariya"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Dark Leather"
+    },
+    {
+      "name": "Chloé Chloé Eau de Parfum"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "Moschino Toy Boy"
+    },
+    {
+      "name": "Arabiyat Prestige Nyla"
+    },
+    {
+      "name": "Atelier des Ors Novae Vanilla"
+    },
+    {
+      "name": "Lattafa Perfumes Raghba Wood Intense"
+    },
+    {
+      "name": "Memo Paris Abu Dhabi"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 33.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

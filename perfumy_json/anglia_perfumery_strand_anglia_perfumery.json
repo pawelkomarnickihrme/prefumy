@@ -1,0 +1,178 @@
+{
+  "perfumeName": "Strand Anglia Perfumery",
+  "brand": "Anglia Perfumery",
+  "description": "Strand by Anglia Perfumery is a Aromatic Spicy fragrance for men. Top notes are Lemon and Orange; middle notes are Lavender and Nutmeg; base note is Woodsy Notes. A warm woody accord with citrus top notes of lemon, orange and litsea leading to a warm floral heart of lavender enriched with spicy nutmeg on a woody base.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18440.jpg",
+  "rating": 4.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Woodsy Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "French Avenue Enigma Deux"
+    },
+    {
+      "name": "Armaf Club De Nuit Urban Elixir"
+    },
+    {
+      "name": "Chanel Gabrielle Essence"
+    },
+    {
+      "name": "Alyssa Ashley Musk"
+    },
+    {
+      "name": "Afnan 9 PM Rebel"
+    },
+    {
+      "name": "Al Wataniah Kayaan Classic"
+    },
+    {
+      "name": "Dior Dune Pour Homme"
+    },
+    {
+      "name": "Bvlgari Aqva Pour Homme Marine"
+    },
+    {
+      "name": "Serge Lutens Écrin de Fumée"
+    },
+    {
+      "name": "Nikos Sculpture Homme"
+    },
+    {
+      "name": "Dior Sauvage"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Mitsouko Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Sel Marin",
+      "brand": "James Heeley"
+    },
+    {
+      "name": "Original Musk",
+      "brand": "Kiehl's"
+    },
+    {
+      "name": "1270",
+      "brand": "Frapin"
+    },
+    {
+      "name": "Eau d'Hadrien",
+      "brand": "Goutal"
+    },
+    {
+      "name": "Arabie",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Patchouli Leaves",
+      "brand": "Montale"
+    },
+    {
+      "name": "Musc Ravageur",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "L'Heure Bleue Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Incense Pure",
+      "brand": "Sonoma Scent Studio"
+    },
+    {
+      "name": "Full Incense",
+      "brand": "Montale"
+    },
+    {
+      "name": "Voyage d'Hermes",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Ninfeo Mio",
+      "brand": "Goutal"
+    },
+    {
+      "name": "Neroli Cologne",
+      "brand": "Czech & Speake"
+    },
+    {
+      "name": "L'Eau du Navigateur",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Opoponax",
+      "brand": "Les Nereides"
+    },
+    {
+      "name": "Black Aoud",
+      "brand": "Montale"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Recedere Arpa Studios",
+  "brand": "Arpa Studios",
+  "description": "Recedere by Arpa Studios is a fragrance for women and men. Recedere was launched in 2023. Top notes are Licorice and plum; middle notes are Styrax and Neroli; base notes are Cedar, Moss and Wet Plaster.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88309.jpg",
+  "rating": 4.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Licorice",
+      "plum"
+    ],
+    "heartNotes": [
+      "Styrax",
+      "Neroli"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Moss",
+      "Wet Plaster"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    },
+    {
+      "name": "Dior Fahrenheit"
+    },
+    {
+      "name": "Jacques Fath Encens Copal"
+    },
+    {
+      "name": "Afnan Turathi Electric"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Rue Broca Théorème Matrix"
+    },
+    {
+      "name": "Azzaro Forever Wanted Elixir"
+    },
+    {
+      "name": "Jo Malone London Poppy & Barley"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "Prada Prada L'Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Jasmine Musc"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "The One for Men",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 50.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

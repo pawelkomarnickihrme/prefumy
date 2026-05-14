@@ -1,0 +1,131 @@
+{
+  "perfumeName": "My Cherry Apple Parfums",
+  "brand": "Apple Parfums",
+  "description": "My Cherry by Apple Parfums is a Floral Woody Musk fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27048.jpg",
+  "rating": 2.64,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "PARIS CORNER Khair Pistachio"
+    },
+    {
+      "name": "Hiram Green Slowdive"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "ÄRIÂZ Rizz"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Aqua Celestia Cologne Forte"
+    },
+    {
+      "name": "Elizabeth Arden White Tea Eau de Parfum"
+    },
+    {
+      "name": "Aromatix X French Avenue Teas Me"
+    },
+    {
+      "name": "Zara N°01 White Flower Posy"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Truefitt & Hill Sandalwood"
+    },
+    {
+      "name": "Capsule Parfums Troupe"
+    },
+    {
+      "name": "Le Labo The Noir 29"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Elvie",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Miracle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "White Linen",
+      "brand": "Estée Lauder"
+    },
+    {
+      "name": "Cotton Blossom",
+      "brand": "Solinotes"
+    },
+    {
+      "name": "Comme une Evidence",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Khaltat Night",
+      "brand": "Attar Collection"
+    },
+    {
+      "name": "Illusione for Her",
+      "brand": "Bottega Veneta"
+    },
+    {
+      "name": "Mémoire d’une Odeur",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Sensuous Stars",
+      "brand": "Estée Lauder"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Ricci Ricci",
+      "brand": "Nina Ricci"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

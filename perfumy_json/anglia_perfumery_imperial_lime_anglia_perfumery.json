@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Imperial Lime Anglia Perfumery",
+  "brand": "Anglia Perfumery",
+  "description": "Imperial Lime by Anglia Perfumery is a Citrus Aromatic fragrance for men. Top notes are Lime, Grapefruit and Lemon; middle notes are Clary Sage and Lavender; base notes are Moss, Musk and Patchouli. This traditional formula dates back to the 19th century. Refreshing citrus notes of lime, lemon and grapefruit combine with a heart of clary sage and lavender. The rich background comprises moss, patchouli and musk. A freshening and invigorating fragrance which leaves an intriguing impression of the West Indian Islands.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18430.jpg",
+  "rating": 4.22,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Lime",
+      "Grapefruit",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Clary Sage",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Moss",
+      "Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Valentino Valentino Uomo Born In Roma Yellow Dream"
+    },
+    {
+      "name": "Jean Paul Gaultier Fleur du Mâle"
+    },
+    {
+      "name": "Amouage Guidance 46"
+    },
+    {
+      "name": "Versace Eros Flame"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Night Vision Eau de Parfum"
+    },
+    {
+      "name": "Brioni Brioni Eau de Parfum Intense"
+    },
+    {
+      "name": "Donna Karan Cashmere & Palo Santo"
+    },
+    {
+      "name": "Maison Mataha Printemps Blanc"
+    },
+    {
+      "name": "Jacques Bogart One Man Show Oud Edition"
+    },
+    {
+      "name": "Adi Ale Van My Judgement Day - Elixirul Vecerniei"
+    },
+    {
+      "name": "La Rive Metaphor"
+    },
+    {
+      "name": "Cacharel Eden"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Cuba Cologne",
+      "brand": "Czech & Speake"
+    },
+    {
+      "name": "Knize Ten",
+      "brand": "Knize"
+    },
+    {
+      "name": "Yatagan",
+      "brand": "Caron"
+    },
+    {
+      "name": "Eau Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Bel Ami",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Van Cleef & Arpels pour Homme",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Aramis",
+      "brand": "Aramis"
+    },
+    {
+      "name": "Gentleman (1974)",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Tsar",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "No 88 Cologne",
+      "brand": "Czech & Speake"
+    },
+    {
+      "name": "Voyage d'Hermes",
+      "brand": "Hermès"
+    },
+    {
+      "name": "4711 Original Eau de Cologne",
+      "brand": "4711"
+    },
+    {
+      "name": "Paco Rabanne Pour Homme",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Dreamer The Original Edition",
+      "brand": "Versace"
+    },
+    {
+      "name": "Habit Rouge Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Joop! Homme",
+      "brand": "Joop!"
+    },
+    {
+      "name": "Pasha Cartier",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Pour Un Homme de Caron",
+      "brand": "Caron"
+    },
+    {
+      "name": "Antaeus",
+      "brand": "Chanel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "No 74 Victorian Lime",
+      "brand": "Taylor of Old Bond Street"
+    },
+    {
+      "name": "West Indian Lime Cologne",
+      "brand": "St Johns"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 4,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 60.0,
+    "summer": 60.0,
+    "fall": 20.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 5,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

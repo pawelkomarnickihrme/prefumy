@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Nero Donna Acqua di Baviera",
+  "brand": "Acqua di Baviera",
+  "description": "Nero Donna by Acqua di Baviera is a Oriental Floral fragrance for women. Nero Donna was launched during the 2010's. Top notes are Red Berries and Mandarin Orange; middle notes are Incense and Rose; base notes are Castoreum, Agarwood (Oud), Woodsy Notes, Guaiac Wood, Vanilla, Moss, Saffron and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50072.jpg",
+  "rating": 4.33,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Red Berries",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Incense",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Castoreum",
+      "Agarwood (Oud)",
+      "Woodsy Notes",
+      "Guaiac Wood",
+      "Vanilla",
+      "Moss",
+      "Saffron",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Camara Perfumes Velvet Candy"
+    },
+    {
+      "name": "The Merchant of Venice Venetian Jade"
+    },
+    {
+      "name": "Bath & Body Works Cinnamon Sugar Pretzel Cookie"
+    },
+    {
+      "name": "Arabiyat Prestige Nayel Her Majesty"
+    },
+    {
+      "name": "Mugler Angel Stellar"
+    },
+    {
+      "name": "Al Haramain Perfumes Détour Noir"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods"
+    },
+    {
+      "name": "Elizabeth Arden Green Tea"
+    },
+    {
+      "name": "Welton London Keemun Eau de Parfum"
+    },
+    {
+      "name": "Lush No Way To Say Goodbye"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "La Perla Possibilities"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Miss Dior Cherie",
+      "brand": "Dior"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Lalique Le Parfum",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Memoir Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Glow",
+      "brand": "Jennifer Lopez"
+    },
+    {
+      "name": "Virgin Island Water 2007",
+      "brand": "Creed"
+    },
+    {
+      "name": "La Petite Robe Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Eau des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Ysatis",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Pi",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    },
+    {
+      "name": "Gold Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Angélique Noire",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Tabu",
+      "brand": "Dana"
+    },
+    {
+      "name": "Premier Figuier Extreme",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "L'Eau d'Ambre",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "John Galliano",
+      "brand": "John Galliano"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Divin'Enfant",
+      "brand": "Etat Libre d'Orange"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Myrrh Tonka",
+      "brand": "Jo Malone London"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 5,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 50.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

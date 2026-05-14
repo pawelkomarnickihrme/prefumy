@@ -1,0 +1,207 @@
+{
+  "perfumeName": "Ambre Fruite Ajmal",
+  "brand": "Ajmal",
+  "description": "Ambre Fruite by Ajmal is a Leather fragrance for women and men. Ambre Fruite was launched in 2012. Top note is Grapefruit; middle notes are Black Pepper, Tonka Bean, Patchouli and Cinnamon; base notes are Amber and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.18134.jpg",
+  "rating": 3.92,
+  "ratingCount": 61,
+  "notes": {
+    "topNotes": [
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Black Pepper",
+      "Tonka Bean",
+      "Patchouli",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Novellista Rouge Privé"
+    },
+    {
+      "name": "Lattafa Perfumes Nebras"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum"
+    },
+    {
+      "name": "Heretic Parfum Dita Von Teese Scandalwood"
+    },
+    {
+      "name": "Clive Christian Blonde Amber"
+    },
+    {
+      "name": "Creed Centaurus"
+    },
+    {
+      "name": "Poesie Soft"
+    },
+    {
+      "name": "Salvatore Ferragamo Acqua Essenziale"
+    },
+    {
+      "name": "Britney Spears Fantasy"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Hez Parfums Jackson Square"
+    },
+    {
+      "name": "Bharara Faraó Ramsés I"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Velvet Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Angel Eau de Toilette",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Noir de Noir",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "La Tulipe",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Champs Elysees Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Alien Essence Absolue",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Miss Dior Blooming Bouquet",
+      "brand": "Dior"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Ambra Calabria",
+      "brand": "Nishane"
+    },
+    {
+      "name": "SOI",
+      "brand": "Dilis Parfum"
+    },
+    {
+      "name": "To Be",
+      "brand": "Police"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 2,
+    "longLasting": 13,
+    "eternal": 9,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 93.3333,
+    "spring": 73.3333,
+    "summer": 53.3333,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 73.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 16,
+    "strong": 8,
+    "enormous": 16,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

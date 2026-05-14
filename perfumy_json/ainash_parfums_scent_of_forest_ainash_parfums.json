@@ -1,0 +1,107 @@
+{
+  "perfumeName": "Scent of Forest Ainash Parfums",
+  "brand": "Ainash Parfums",
+  "description": "Scent of Forest by Ainash Parfums is a Leather fragrance for men. Scent of Forest was launched in 2023. Top notes are Bergamot and Orange; middle notes are Agarwood (Oud), Amyris and Coriander; base notes are Leather, Cedar, Sandalwood, Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80224.jpg",
+  "rating": 1.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Agarwood (Oud)",
+      "Amyris",
+      "Coriander"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Cedar",
+      "Sandalwood",
+      "Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Orto Parisi Boccanera"
+    },
+    {
+      "name": "Orto Parisi Seminalis"
+    },
+    {
+      "name": "Ex Nihilo Blue Talisman"
+    },
+    {
+      "name": "Khadlaj Perfumes Fursan White"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Vanille Couture"
+    },
+    {
+      "name": "Hekayat Attar GIGGLEPUFF"
+    },
+    {
+      "name": "Carolina Herrera Good Girl Blush"
+    },
+    {
+      "name": "Bath & Body Works Meet Me In Miami"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum Rouge"
+    },
+    {
+      "name": "The 7 Virtues Amber Vanilla"
+    },
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Hiram Green Shangri La Edition 2022"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Oud Eau de Parfum",
+      "brand": "Acqua di Parma"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

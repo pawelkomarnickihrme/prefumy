@@ -1,0 +1,129 @@
+{
+  "perfumeName": "Sincere Arcadia",
+  "brand": "Arcadia",
+  "description": "Sincere by Arcadia is a Woody fragrance for women and men. Sincere was launched in 2022. Top notes are Musk and Guaiac Wood; middle notes are Cedar and Olibanum; base note is Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.82681.jpg",
+  "rating": 4.0,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Musk",
+      "Guaiac Wood"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "Olibanum"
+    ],
+    "baseNotes": [
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Serge Lutens La Fille Tour De Fer"
+    },
+    {
+      "name": "5 Sens In Too Deep"
+    },
+    {
+      "name": "Tree Hut Sunkissed Poppy"
+    },
+    {
+      "name": "Rasasi Shaghaf Pour Homme"
+    },
+    {
+      "name": "Lattafa Perfumes Yara Tous"
+    },
+    {
+      "name": "Rasasi Hawas Kobra"
+    },
+    {
+      "name": "Dior J'adore"
+    },
+    {
+      "name": "Cuba Paris Cuba Gold"
+    },
+    {
+      "name": "Khadlaj Perfumes Cloud Candy"
+    },
+    {
+      "name": "Theodoros Kalotinis Almond Tart (Exclusive For Luckyscent)"
+    },
+    {
+      "name": "Sarah Baker Perfumes Tartan Cask"
+    },
+    {
+      "name": "Zimaya Reverie Aqua"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Vanille Exclusive",
+      "brand": "Mancera"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Umhh",
+      "brand": "Morph"
+    },
+    {
+      "name": "Matsukita",
+      "brand": "Clive Christian"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 66.6667,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

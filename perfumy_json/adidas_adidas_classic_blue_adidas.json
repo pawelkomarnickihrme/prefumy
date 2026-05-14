@@ -1,0 +1,234 @@
+{
+  "perfumeName": "Adidas Classic Blue Adidas",
+  "brand": "Adidas",
+  "description": "Adidas Classic Blue by Adidas is a Aromatic Fougere fragrance for men. Top notes are Lavender, Bergamot, Lemon and Mandarin Orange; middle notes are Rose, Cyclamen, Juniper, Jasmine, Petitgrain and Geranium; base notes are Musk, Moss, Cedar, Vetiver and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21827.jpg",
+  "rating": 2.88,
+  "ratingCount": 17,
+  "notes": {
+    "topNotes": [
+      "Lavender",
+      "Bergamot",
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Cyclamen",
+      "Juniper",
+      "Jasmine",
+      "Petitgrain",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Moss",
+      "Cedar",
+      "Vetiver",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rasasi Mukhallat Al Oudh"
+    },
+    {
+      "name": "Xerjoff 40 Knots"
+    },
+    {
+      "name": "Goutal Duel"
+    },
+    {
+      "name": "Geoffrey Beene Grey Flannel"
+    },
+    {
+      "name": "Aedes de Venustas Cierge De Lune"
+    },
+    {
+      "name": "Lancôme Trésor"
+    },
+    {
+      "name": "Diptyque Tam Dao Eau de Toilette"
+    },
+    {
+      "name": "Guy Laroche Drakkar Noir"
+    },
+    {
+      "name": "Aromatix X French Avenue Forbidden Fruit"
+    },
+    {
+      "name": "Rasasi La Yuqawam Homme"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Oud for Glory"
+    },
+    {
+      "name": "Lolita Lempicka Lolita Lempicka Au Masculin"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "L'Eau d'Issey Pour Homme",
+      "brand": "Issey Miyake"
+    },
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "L'Instant de Guerlain pour Homme",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dior Homme 2005",
+      "brand": "Dior"
+    },
+    {
+      "name": "Eau Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Polo",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Fahrenheit 32",
+      "brand": "Dior"
+    },
+    {
+      "name": "Fahrenheit Absolute",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dior Homme",
+      "brand": "Dior"
+    },
+    {
+      "name": "Dior Homme Sport 2012",
+      "brand": "Dior"
+    },
+    {
+      "name": "Bvlgari Man In Black",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "Vetiver",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "4711 Original Eau de Cologne",
+      "brand": "4711"
+    },
+    {
+      "name": "Bleu de Chanel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Acqua di Gio Essenza",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Aqva Amara",
+      "brand": "Bvlgari"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Zephyr",
+      "brand": "Samy Andraus Fragrances"
+    },
+    {
+      "name": "Kanion Classic",
+      "brand": "Pollena Ewa"
+    },
+    {
+      "name": "Egoiste Platinum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Musk Flame",
+      "brand": "Samy Andraus Fragrances"
+    },
+    {
+      "name": "Polo Sport",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Eros",
+      "brand": "Versace"
+    },
+    {
+      "name": "Forte Di Acqua",
+      "brand": "Samy Andraus Fragrances"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 5,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 80.0,
+    "summer": 100.0,
+    "fall": 40.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "I just got 2 bottles of the vintage juice..for all lovers of the barbershop/Fougère style...this a great one..vintage only...orange juice, blue cap and square bottle you wouldn't think that of a Adidas frangrance but its really good.",
+    "The vintage (amber juice, square bottle, blue cap) was the choice of Willie \"Mays\" Hayes in the movie Major League - it's sitting in the top of his locker after he peeks in and confirms he hasn't been cut at the end of spring training. Wish I'd had Willie's foresight and bought a bottle back then.",
+    "this review is ,like the others, for the vintage adidas with the orange juice and the blue cap, box blue and white. i had it few times ago and this is not the usual sport fragrance, it clearly cames from another age. it's a very masculine fragrance, spicy and a little bit dark. it could be the warm version of jazz by ysl, which is fresher and more refined. i can also detect something like leather,tobacco and oakmoss with a bit of soapy touch but it's only my impression. it can be hard to wear nowadays but for 15euro i was happy with that. performance just average. a very masculine and interesting vintage scent, if u find it for a reasonable price and u love the vintage stuff grab it! un profumo non banale. scent:7,5 long:7 sill:7 versatility:7 bottle:8 uniqueness: 8 my vote: 7,5 in one word: weird ps. the box contain a nice booklet with the all product range. i love this kind of stuff.",
+    "02/2016: This review is for the vintage juice from the 80s and early 90s. NOT the windex-blue synthetic reformulation in the picture. I just love this mossy, rich leathery (allthough no leather in the list) and very masculine fougére. It's rich, well constructed and stands on its own 'cause it just doesn't smell like any other fragrance out there, I think. The basenotes are predominant giving a delicious full-bodied approach from first spray, and the overall combo of notes leaves an impression of oakmoss/rich leather/sweet tobacco and a pleasant clean hint of soap. It is sooo good! So if you wanna try it out, go for the vintage amber-coloured juice in the clear square glass bottles and/or the dark navy blue deospray cans with gold lettering. German eBay has quite a few of them. It's expensive stuff though, EdT's and aftershaves easily going for 100$ or 70-80-90€ for 100ml... Worth it",
+    "02/2016: This review is for the vintage juice from the 80s and early 90s. NOT the windex-blue synthetic reformulation in the picture. I just love this mossy, rich leathery (allthough no leather in the list) and very masculine fougére. It's rich, well constructed and stands on its own 'cause it just doesn't smell like any other fragrance out there, I think. The basenotes are predominant giving a delicious full-bodied approach from first spray, and the overall combo of notes leaves an impression of oakmoss/rich leather/sweet tobacco and a pleasant clean hint of soap. It is sooo good! So if you wanna try it out, go for the vintage amber-coloured juice in the clear square glass bottles and/or the dark navy blue deospray cans with gold lettering. German eBay has quite a few of them. It's expensive stuff though, EdT's and aftershaves easily going for 100$ or 70-80-90€ for 100ml... Worth it",
+    "this review is ,like the others, for the vintage adidas with the orange juice and the blue cap, box blue and white. i had it few times ago and this is not the usual sport fragrance, it clearly cames from another age. it's a very masculine fragrance, spicy and a little bit dark. it could be the warm version of jazz by ysl, which is fresher and more refined. i can also detect something like leather,tobacco and oakmoss with a bit of soapy touch but it's only my impression. it can be hard to wear nowadays but for 15euro i was happy with that. performance just average. a very masculine and interesting vintage scent, if u find it for a reasonable price and u love the vintage stuff grab it! un profumo non banale. scent:7,5 long:7 sill:7 versatility:7 bottle:8 uniqueness: 8 my vote: 7,5 in one word: weird ps. the box contain a nice booklet with the all product range. i love this kind of stuff."
+  ]
+}

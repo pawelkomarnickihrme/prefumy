@@ -1,0 +1,131 @@
+{
+  "perfumeName": "Zagaria Aquaflor Firenze",
+  "brand": "Aquaflor Firenze",
+  "description": "Zagaria by Aquaflor Firenze is a Citrus Aromatic fragrance for women and men. The nose behind this fragrance is Sileno Cheloni. Top notes are Sweet Orange and Lemon; middle note is Orange Blossom; base note is Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.30065.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Sweet Orange",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Orange Blossom"
+    ],
+    "baseNotes": [
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Liu"
+    },
+    {
+      "name": "Penhaligon's The Impudent Cousin Matthew"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club Elixir"
+    },
+    {
+      "name": "Histoires de Parfums 1725"
+    },
+    {
+      "name": "Ex Nihilo Blue Talisman"
+    },
+    {
+      "name": "Valentino Valentino Donna Born In Roma Intense"
+    },
+    {
+      "name": "Maison Alhambra Decadent Wonder"
+    },
+    {
+      "name": "Davidoff Cool Water"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Le Parfum"
+    },
+    {
+      "name": "Burberry Oud Storm"
+    },
+    {
+      "name": "Xerjoff Erba Gold"
+    },
+    {
+      "name": "Memo Paris African Leather"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Derwish",
+      "brand": "Aquaflor Firenze"
+    },
+    {
+      "name": "Tobacco Mandarin",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 2,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

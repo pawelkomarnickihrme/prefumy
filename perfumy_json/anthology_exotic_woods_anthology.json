@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Exotic Woods Anthology",
+  "brand": "Anthology",
+  "description": "Exotic Woods by Anthology is a fragrance for women and men. Exotic Woods was launched in 2023. Top note is Peach; middle note is Amberwood; base note is Solar Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88540.jpg",
+  "rating": 3.2,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Peach"
+    ],
+    "heartNotes": [
+      "Amberwood"
+    ],
+    "baseNotes": [
+      "Solar Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Moth and Rabbit Perfumes The Lobster"
+    },
+    {
+      "name": "Molton Brown Wild Mint & Lavandin"
+    },
+    {
+      "name": "Givenchy Gentleman (2017)"
+    },
+    {
+      "name": "BDK Parfums Rouge Smoking"
+    },
+    {
+      "name": "Byredo Gypsy Water"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Le Monarque Le Monarque I"
+    },
+    {
+      "name": "Laboratorio Olfattivo Tiglio Mirabilis"
+    },
+    {
+      "name": "Creed Silver Mountain Water"
+    },
+    {
+      "name": "Goldfield & Banks Australia Sunset Hour"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Frederic Malle Portrait of a Lady"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 3,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 33.3333,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

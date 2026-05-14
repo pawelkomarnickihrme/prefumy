@@ -1,0 +1,118 @@
+{
+  "perfumeName": "Bihar Athena Fragrances",
+  "brand": "Athena Fragrances",
+  "description": "Bihar by Athena Fragrances is a Oriental Spicy fragrance for men. Bihar was launched in 2021. Top notes are Mint, Cinnamon, Pink Pepper and Cardamom; middle notes are Olibanum, Patchouli, Rose and Haitian Vetiver; base notes are Amber, Labdanum and Leather.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70768.jpg",
+  "rating": 3.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Mint",
+      "Cinnamon",
+      "Pink Pepper",
+      "Cardamom"
+    ],
+    "heartNotes": [
+      "Olibanum",
+      "Patchouli",
+      "Rose",
+      "Haitian Vetiver"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Labdanum",
+      "Leather"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Bath & Body Works Vanilla Romance"
+    },
+    {
+      "name": "Coty Wild Musk"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Yves Saint Laurent L'Homme"
+    },
+    {
+      "name": "Miu Miu Miutine"
+    },
+    {
+      "name": "Rasasi Hawas Kobra"
+    },
+    {
+      "name": "Britney Spears Hidden Fantasy"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    },
+    {
+      "name": "Nayaat Qahwa"
+    },
+    {
+      "name": "Khadlaj Perfumes Infini Absolute"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Dreams"
+    },
+    {
+      "name": "Soleil de Grâce Monarchy"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Enclave",
+      "brand": "Amouage"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

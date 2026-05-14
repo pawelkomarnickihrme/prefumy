@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Oriano Al-Rehab",
+  "brand": "Al-Rehab",
+  "description": "Oriano by Al-Rehab is a Floral Woody Musk fragrance for women. Oriano was launched in 2023. Top notes are Anise and Lemon; middle notes are Freesia and Violet; base notes are Musk and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90937.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Anise",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Freesia",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Paris – Venise"
+    },
+    {
+      "name": "Régime des Fleurs Cacti"
+    },
+    {
+      "name": "Lattafa Perfumes Eternal Oud"
+    },
+    {
+      "name": "Milano Fragranze Brera"
+    },
+    {
+      "name": "Lattafa Perfumes Liam"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Oud Satin Mood"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Zefiro"
+    },
+    {
+      "name": "Armaf King"
+    },
+    {
+      "name": "Anna Sui Violet Vibe"
+    },
+    {
+      "name": "Dossier Citrus Tea"
+    },
+    {
+      "name": "Afnan 9PM Elixir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "L Instant Magic",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "So Scandal",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

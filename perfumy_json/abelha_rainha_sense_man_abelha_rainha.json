@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Sense Man Abelha Rainha",
+  "brand": "Abelha Rainha",
+  "description": "Sense Man by Abelha Rainha is a Oriental Woody fragrance for men. Sense Man was launched in 2019. Top notes are Pomelo, Mandarin Orange and Mint; middle notes are Indian Spices, Cinnamon and Rose; base notes are Velvet, Leather, White Woods and Indonesian Patchouli Leaf.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61359.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Pomelo",
+      "Mandarin Orange",
+      "Mint"
+    ],
+    "heartNotes": [
+      "Indian Spices",
+      "Cinnamon",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Velvet",
+      "Leather",
+      "White Woods",
+      "Indonesian Patchouli Leaf"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lush Time of the Season"
+    },
+    {
+      "name": "Rasasi Hawas Elixir"
+    },
+    {
+      "name": "Jovoy Paris Remember Me"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Lattafa Perfumes Ramz Lattafa Silver"
+    },
+    {
+      "name": "Lush Chelsea Morning"
+    },
+    {
+      "name": "Anfar London Date Nights"
+    },
+    {
+      "name": "Amouage Overture Man"
+    },
+    {
+      "name": "Evody Parfums Cuir Blanc"
+    },
+    {
+      "name": "Lush The Bee's Knees"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Infinite"
+    },
+    {
+      "name": "Anfar 1950 Artisan Blu"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "1 Million",
+      "brand": "Rabanne"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

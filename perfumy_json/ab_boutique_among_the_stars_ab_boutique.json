@@ -1,0 +1,114 @@
+{
+  "perfumeName": "Among The Stars AB Boutique",
+  "brand": "AB Boutique",
+  "description": "Among The Stars by AB Boutique is a fragrance for women and men. Among The Stars was launched in 2022. Top notes are Black Currant, Sea Notes and Pink Pepper; middle notes are Jasmine, Cyclamen and Iris; base notes are Agarwood (Oud), Patchouli, Amber and Vanilla. Ahmed Albakaili is an Electrical Engineer with a passion for travel, perfumes, watches, and coffee. His journey with perfumes began in 2011, and by 2015, he started selling them online. In 2017, Ahmed opened a boutique specializing in niche perfumes, where he honed his expertise in oils and fragrances. After creating numerous perfumes, Ahmed began working on his private collection, \"AB Boutique,\" in 2022, commencing with \"Among The Stars.\"Top Notes: Black Currant, Marine Notes, Pink Pepper Middle Notes: Cyclamen, Iris, Jasmine, Rose Base Notes: Oud, Patchouli, Oriental, VanillaPerfume Narrative:Go beyond the world and explore a universe full of mystery.Like a blazing comet, cut through the darkness of patchouli and oud.Captivate 'em with a plethora of flower power like iris, jasmine and rose.Shine bright. Stand out. Be among the stars.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.80607.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Black Currant",
+      "Sea Notes",
+      "Pink Pepper"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Cyclamen",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "Patchouli",
+      "Amber",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Billie Eilish Eilish"
+    },
+    {
+      "name": "Maison Martin Margiela Afternoon Delight"
+    },
+    {
+      "name": "Phlur Missing Person"
+    },
+    {
+      "name": "Britney Spears Private Show"
+    },
+    {
+      "name": "Swiss Arabian Vanilla 01"
+    },
+    {
+      "name": "Creed Aventus"
+    },
+    {
+      "name": "Bogue Lita"
+    },
+    {
+      "name": "Bvlgari Splendida Magnolia Sensuel"
+    },
+    {
+      "name": "Creed Himalaya"
+    },
+    {
+      "name": "Marc Jacobs Daisy Wild"
+    },
+    {
+      "name": "Penhaligon's Luna"
+    },
+    {
+      "name": "Parfums de Marly Carios"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "unique and aromatic"
+  ]
+}

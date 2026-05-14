@@ -1,0 +1,190 @@
+{
+  "perfumeName": "Intime Luxe Arno Sorel",
+  "brand": "Arno Sorel",
+  "description": "Intime Luxe by Arno Sorel is a Floral Woody Musk fragrance for women. Top notes are Coriander and Lemon; middle notes are Ylang-Ylang, Jasmine and Vanilla; base notes are Cedar and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27522.jpg",
+  "rating": 3.33,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Coriander",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Jasmine",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Giorgio Armani Armani Eau de Cèdre"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "Issey Miyake L'Eau d'Issey Pour Homme Noir Ambre"
+    },
+    {
+      "name": "Marie Jeanne Elisa"
+    },
+    {
+      "name": "Nusuk Fawah Midnight Edition"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir"
+    },
+    {
+      "name": "Giardini Di Toscana Borabora"
+    },
+    {
+      "name": "Amouage Reflection 45 Man"
+    },
+    {
+      "name": "Gucci Flora Gorgeous Orchid"
+    },
+    {
+      "name": "French Avenue Grecia Rosa Extrait"
+    },
+    {
+      "name": "Coach Coach Blue"
+    },
+    {
+      "name": "Ramon Monegal Next To Me"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Idôle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Ange ou Demon",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Idylle",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Amethyst",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Dolce&Gabbana Pour Femme Intense",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Moschino Funny!",
+      "brand": "Moschino"
+    },
+    {
+      "name": "La Panthere",
+      "brand": "Cartier"
+    },
+    {
+      "name": "La Nuit Trésor",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Decadence",
+      "brand": "Marc Jacobs"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Chanel No 5 L'Eau",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Narciso Rodriguez Fleur Musc for Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Cristalle Eau Verte",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Champs Elysees Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "L'Eau par Kenzo",
+      "brand": "Kenzo"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 25.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 25.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 3,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

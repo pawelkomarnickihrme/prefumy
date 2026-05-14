@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Royal Asia Perfumes",
+  "brand": "Asia Perfumes",
+  "description": "Royal by Asia Perfumes is a Chypre fragrance for women and men. Royal was launched in 2022. Top notes are Violet, Lavender, Coriander and Bergamot; middle notes are Rose, Pink Pepper and Lily-of-the-Valley; base notes are Amber, Patchouli and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.73133.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Violet",
+      "Lavender",
+      "Coriander",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Pink Pepper",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Philosophy Fresh Cream Warm Cashmere"
+    },
+    {
+      "name": "Burberry Burberry Her"
+    },
+    {
+      "name": "Mind Games J'adoube"
+    },
+    {
+      "name": "Viktor&Rolf Flowerbomb Tiger Lily"
+    },
+    {
+      "name": "Rayhaan Lion"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    },
+    {
+      "name": "Chanel Bleu de Chanel L'Exclusif"
+    },
+    {
+      "name": "Ortigia Sicilia Aragona"
+    },
+    {
+      "name": "GUY FOX Jefe"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Guerlain Néroli Outrenoir"
+    },
+    {
+      "name": "Imaginary Authors Cape Heartache"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Tuxedo",
+      "brand": "Yves Saint Laurent"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 0.0
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

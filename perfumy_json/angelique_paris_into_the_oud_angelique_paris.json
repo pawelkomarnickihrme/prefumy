@@ -1,0 +1,130 @@
+{
+  "perfumeName": "Into The Oud Angelique Paris",
+  "brand": "Angelique Paris",
+  "description": "Into The Oud by Angelique Paris is a Woody Floral Musk fragrance for women and men. Into The Oud was launched in 2022. The nose behind this fragrance is Alberto Morillas. Top notes are Grapefruit, Bergamot, Green Notes, Wormwood and Cypress; middle notes are Cumin, Nutmeg, Violet, Saffron, Rose, Jasmine and Lily-of-the-Valley; base notes are Leather, Agarwood (Oud), Amber, Resins, Tonka Bean, Vanilla and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78274.jpg",
+  "rating": 3.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Grapefruit",
+      "Bergamot",
+      "Green Notes",
+      "Wormwood",
+      "Cypress"
+    ],
+    "heartNotes": [
+      "Cumin",
+      "Nutmeg",
+      "Violet",
+      "Saffron",
+      "Rose",
+      "Jasmine",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Leather",
+      "Agarwood (Oud)",
+      "Amber",
+      "Resins",
+      "Tonka Bean",
+      "Vanilla",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Juliette Has A Gun Juliette"
+    },
+    {
+      "name": "Zimaya Fatima Pink"
+    },
+    {
+      "name": "Tom Ford Lost Cherry"
+    },
+    {
+      "name": "Sospiro Perfumes Vibrato"
+    },
+    {
+      "name": "Rasasi Hawas Elixir"
+    },
+    {
+      "name": "Rabanne Phantom Parfum"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Renaissance"
+    },
+    {
+      "name": "Fragrance World Posh Malt"
+    },
+    {
+      "name": "Parfums de Coeur Skin Musk"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Amethyst"
+    },
+    {
+      "name": "Armaf Odyssey Homme White Edition"
+    },
+    {
+      "name": "Nemat International Vanilla Musk Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Oud Malaki",
+      "brand": "Chopard"
+    },
+    {
+      "name": "Halfeti",
+      "brand": "Penhaligon s"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

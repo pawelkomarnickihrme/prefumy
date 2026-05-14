@@ -1,0 +1,225 @@
+{
+  "perfumeName": "Primavera Acqua di Firenze",
+  "brand": "Acqua di Firenze",
+  "description": "Primavera by Acqua di Firenze is a Floral Woody Musk fragrance for women and men. Top notes are Lemon, Myrtle, Sweet Orange, Bay Leaf and Cypress; middle notes are Heliotrope, Rose, Jasmine, Iris, Violet, Broom, Pitosporum and Freesia; base notes are Sandalwood, Musk, Amber, Benzoin, Cashmeran and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56139.jpg",
+  "rating": 3.9,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Myrtle",
+      "Sweet Orange",
+      "Bay Leaf",
+      "Cypress"
+    ],
+    "heartNotes": [
+      "Heliotrope",
+      "Rose",
+      "Jasmine",
+      "Iris",
+      "Violet",
+      "Broom",
+      "Pitosporum",
+      "Freesia"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Amber",
+      "Benzoin",
+      "Cashmeran",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hermès Kelly Calèche"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Oud"
+    },
+    {
+      "name": "Lou De Pre Amber Flame"
+    },
+    {
+      "name": "Perris Monte Carlo Santal du Pacifique"
+    },
+    {
+      "name": "Borouj Modernity"
+    },
+    {
+      "name": "Snif Heal the Way by Alex Elle"
+    },
+    {
+      "name": "Serge Lutens Dans Le Bleu Qui Pétille"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum"
+    },
+    {
+      "name": "Armaf Club De Nuit Maleka"
+    },
+    {
+      "name": "The Unleashed Apothecary Musk Vernaculaire"
+    },
+    {
+      "name": "MAISON ASRAR Majesty"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Burberry Her",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Santal Kardamon",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "D&G Anthology La Roue de La Fortune 10",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Opium Orchidée de Chine",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Halfeti",
+      "brand": "Penhaligon's"
+    },
+    {
+      "name": "Kashaya",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Fresia",
+      "brand": "Santa Maria Novella"
+    },
+    {
+      "name": "Northern Cardinal",
+      "brand": "Zoologist Perfumes"
+    },
+    {
+      "name": "Majd Al Sultan",
+      "brand": "Asdaaf"
+    },
+    {
+      "name": "Open Sky",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Fils de Joie",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Cherry Syrup",
+      "brand": "Proad"
+    },
+    {
+      "name": "My Way",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Rossopompeiano",
+      "brand": "Agatho Parfum"
+    },
+    {
+      "name": "Ganymede",
+      "brand": "Marc-Antoine Barrois"
+    },
+    {
+      "name": "Magnolia Rosae",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Rosé All Daé",
+      "brand": "Gallagher Fragrances"
+    },
+    {
+      "name": "Le Participe Passé",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Moth",
+      "brand": "Zoologist Perfumes"
+    },
+    {
+      "name": "Do Son Eau de Parfum",
+      "brand": "Diptyque"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Iris de Syracuse",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Daarej pour Femme",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Envy Me 2",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Ginestra Broom",
+      "brand": "Santa Maria Novella"
+    },
+    {
+      "name": "Ghost Dream",
+      "brand": "Ghost"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 3,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 12.5,
+    "spring": 100.0,
+    "summer": 50.0,
+    "fall": 25.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 37.5,
+    "night": 12.5,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "vanillic floral that is so unique and pretty; hint of lemon, rose, lots of heliotrope, white musk, sandalwood, amber, violet, benzoin, cashmeran; cozy and a little powdery but not like baby powder, also sweet but not candied, also a bit peppery"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "perfumeName": "Rosa Al-Rehab",
+  "brand": "Al-Rehab",
+  "description": "Rosa by Al-Rehab is a fragrance for women.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20136.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Frederic Malle Carnal Flower Hair Mist"
+    },
+    {
+      "name": "Burberry Hero Parfum Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Fire On Ice"
+    },
+    {
+      "name": "Chabaud Maison de Parfum Lait Concentré"
+    },
+    {
+      "name": "Dolce&Gabbana The One for Men Eau de Parfum"
+    },
+    {
+      "name": "Burberry Hero Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Atheeri"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Mind Games Lionora"
+    },
+    {
+      "name": "Burberry Touch for Men"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Any thoughts on this one?"
+  ]
+}

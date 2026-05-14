@@ -1,0 +1,100 @@
+{
+  "perfumeName": "Qamar Al Musbah",
+  "brand": "Al Musbah",
+  "description": "Qamar by Al Musbah is a Woody Chypre fragrance for women and men. Top note is Saffron; middle notes are Floral Notes and Rose; base notes are Musk, Sandalwood, Vanilla, Amber and Woody Notes.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.27587.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Saffron"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Vanilla",
+      "Amber",
+      "Woody Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Allure Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Narciso Rodriguez for Him Bleu Noir"
+    },
+    {
+      "name": "Nest Balinese Coconut Perfume Oil"
+    },
+    {
+      "name": "Rouge Bunny Rouge Embers"
+    },
+    {
+      "name": "Atelier Cologne Cedrat Enivrant"
+    },
+    {
+      "name": "Hermès Terre d'Hermès"
+    },
+    {
+      "name": "Aramis Aramis"
+    },
+    {
+      "name": "James Heeley Cardinal"
+    },
+    {
+      "name": "Rabanne 1 Million"
+    },
+    {
+      "name": "Marie Jeanne ローズ シソ (Rose Shiso)"
+    },
+    {
+      "name": "Yves Saint Laurent Kouros"
+    },
+    {
+      "name": "Giorgio Armani Armani Eau de Cèdre"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 1,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

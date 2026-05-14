@@ -1,0 +1,253 @@
+{
+  "perfumeName": "Legesi Femme Armaf",
+  "brand": "Armaf",
+  "description": "Legesi Femme by Armaf is a Floral Fruity fragrance for women. Top notes are Peach, Lemon, Litchi and Bergamot; middle notes are Cinnamon, Apple, Jasmine and Lily-of-the-Valley; base notes are Cedar, Sandalwood and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.52266.jpg",
+  "rating": 3.7,
+  "ratingCount": 61,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Lemon",
+      "Litchi",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Cinnamon",
+      "Apple",
+      "Jasmine",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Sandalwood",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Pour Homme Summer Vibes"
+    },
+    {
+      "name": "Lanvin Avant Garde"
+    },
+    {
+      "name": "Les Liquides Imaginaires Beaute du Diable"
+    },
+    {
+      "name": "Bvlgari Baciami"
+    },
+    {
+      "name": "Better World Fragrance House Summer Mink"
+    },
+    {
+      "name": "Xerjoff XJ 1861 Naxos"
+    },
+    {
+      "name": "Bath & Body Works Inner Angel"
+    },
+    {
+      "name": "Rabanne 1 Million"
+    },
+    {
+      "name": "Guerlain L'Instant de Guerlain pour Homme EDP"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Caramel Dream"
+    },
+    {
+      "name": "Lush We Believe in Glinda"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Club de Nuit Woman",
+      "brand": "Armaf"
+    },
+    {
+      "name": "5th Avenue",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Nomade",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Obsession",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Prada La Femme",
+      "brand": "Prada"
+    },
+    {
+      "name": "Classique",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Khamrah",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Valentino Donna Born In Roma",
+      "brand": "Valentino"
+    },
+    {
+      "name": "Flower by Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "Club de Nuit Intense",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Dolce&Gabbana Pour Femme",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "DKNY Be Delicious",
+      "brand": "Donna Karan"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Guess for Women",
+      "brand": "Guess"
+    },
+    {
+      "name": "John Varvatos",
+      "brand": "John Varvatos"
+    },
+    {
+      "name": "Ed Hardy Women s EDT",
+      "brand": "Christian Audigier"
+    },
+    {
+      "name": "Art Du Parfum",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Blissful Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Rare Passion",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Modern Musk",
+      "brand": "Maison Alhambra"
+    },
+    {
+      "name": "Boucheron Quatre",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Burberry Her",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Inara White",
+      "brand": "Afnan"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 4,
+    "weak": 4,
+    "moderate": 22,
+    "longLasting": 5,
+    "eternal": 4,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 27,
+    "moreFemale": 3,
+    "unisex": 6,
+    "moreMale": 0,
+    "male": 2,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 17,
+    "excellentQuality": 15,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 18.5185,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 74.0741,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 37.037,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 11,
+    "moderate": 25,
+    "strong": 14,
+    "enormous": 4,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Very pleasant scent, I don't know why but I can feel Chloe Nomade vibes - maybe because of the woody notes. Beautiful fragrance for a bargain - bought my bottle for 13€",
+    "The top note is definitely woody followed by powdery. Sadly, the citrus notes arent so prominent which is what I hoped. It also does not last that long, maximum 6 hours. Overall, if you like woody musky but powdery fragrance then this is for you.",
+    "I like Legesi. I tested this for two days and I get the notes of cinnamon, jasmine, Sandalwood and lily-of-the-valley. It is a soft and floral with a hint of spice being dominant on skin and clothes. It is very unique to me, I’ve never smelt the combinations of these notes with other perfumes. It is not overpowering, doesn’t cause any headaches. I would say this is light but the scent lingers throughout the day and lasts about 4 hours before turning into a skin scent. I can still get whiffs of this on some parts on my clothes. On day two I over sprayed since I was not able to detect it as much being that I sprayed with a light hand. Even with over spraying it won’t last as long. Otherwise this is a nice fragrance, I will definitely layer it.",
+    "I was a little scared to give this a try since there was barely any reviews , but let me say this: THIS IS BEAUTIFUL FROM START TO FINISH! it smells expensive, I paid 24 dollars and they were well invested. Don’t listen to the negative reviews and definitely trust your instinct. This is fruity, woody, and fresh. It is not overpowering sweet at all, I dislike fragrances that stink like sugar, this smells like Peach with sandalwood and just wonderful. I definitely will be buying this again! I also find a similar note as Dylan Blue femme, it might be the peach and floral notes in them , am not saying that they are identical, am saying that they share the same Fresh out of the shower hype. Is just beautiful , 10/10 thanks ARMAF for taking the time and making beautiful scents at an affordable price 😘",
+    "Oh hell no. This is beyond terrible. This is so musky and the musk in here smells like body odor. I also get the cinnamon, and no don't think a sweet warm cinnamon kinda scent like in Herod by PDM or Angel's share by Kilian, but a straight up cinnamon powder mixed with an insane amount of musk making it the worst smelling perfume I've purchased so far. Decluttered on the same day it arrived.",
+    "I was pleasantly surprised by this one. Every time I wear this I get compliments. This is very fresh and clean without any soapiness. It’s bright and happy with the perfect amount of warmth to balance it out. I love Armaf fragrances for lasting power, and this lasts. Great daytime, go anywhere, office safe scent! Love it!",
+    "Wearing this in summer I get the lush fruity notes of peach, litchi and lemon, but they are smoothed out by the sandalwood and cedar, making this a more womanly evening concoction than the fruity notes would suggest. The cinnamon and jasmine show up in the drydown, creating a sensuality and golden glow that was unexpected and very delicious.",
+    "Floral and musky, good,, its not sweet, alike Sarah jessica parker lovely, but more floral, less musk, love it",
+    "I'm glad I didn't see the one bad review (that was recently removed) on Legesi until after I purchased and got home. I wouldn't have sampled it and missed out on an amazing fragrance. I went into the Fragrance Outlet yesterday in search of a new spring/summer perfume. I tried out several and wasn't impressed by any of them. When the lady sprayed Legesi I was extremely wowed by it's beauty, so I purchased this and another fragrance. I was out of state 4 hours from home and sprayed it on my arm. I couldn't stop sniffing it on the way home. My husband kept saying how nice it smelled as well. I never smelled anything disgusting, synthetic, sweaty or sour at all (as the removed review stated) nor did my husband. On our way home we stopped at my daughters house and she was blown away by how beautiful it smelled as well. She said \"you can leave that with me!\" As I said, I just purchased Legesi so I haven't analyzed the notes as of yet, I was just enjoying the beautiful fragrance for now. I will edit later with more detail about the notes, sillage and longevity. I can say this already though, I wont be getting anything disgusting, synthetic, sweaty or sour out of this beautiful fragrance. Legesi is definitely worth trying out.",
+    "I recently got this. I think I paid around 16 dollars for it. It is like a woody fruity fragrance. It’s good, I just didn’t expect the woody base to be as prominent as it is. Can’t think of anything to compare it to offhand. Looking at the notes you might think it would be very sweet but it’s not. It’s interesting... like a cedar-ish peach I guess, if that’s a thing. I think I just made that up.",
+    "I was a little scared to give this a try since there was barely any reviews , but let me say this: THIS IS BEAUTIFUL FROM START TO FINISH! it smells expensive, I paid 24 dollars and they were well invested. Don’t listen to the negative reviews and definitely trust your instinct. This is fruity, woody, and fresh. It is not overpowering sweet at all, I dislike fragrances that stink like sugar, this smells like Peach with sandalwood and just wonderful. I definitely will be buying this again! I also find a similar note as Dylan Blue femme, it might be the peach and floral notes in them , am not saying that they are identical, am saying that they share the same Fresh out of the shower hype. Is just beautiful , 10/10 thanks ARMAF for taking the time and making beautiful scents at an affordable price 😘",
+    "Wearing this in summer I get the lush fruity notes of peach, litchi and lemon, but they are smoothed out by the sandalwood and cedar, making this a more womanly evening concoction than the fruity notes would suggest. The cinnamon and jasmine show up in the drydown, creating a sensuality and golden glow that was unexpected and very delicious.",
+    "I was pleasantly surprised by this one. Every time I wear this I get compliments. This is very fresh and clean without any soapiness. It’s bright and happy with the perfect amount of warmth to balance it out. I love Armaf fragrances for lasting power, and this lasts. Great daytime, go anywhere, office safe scent! Love it!",
+    "I like Legesi. I tested this for two days and I get the notes of cinnamon, jasmine, Sandalwood and lily-of-the-valley. It is a soft and floral with a hint of spice being dominant on skin and clothes. It is very unique to me, I’ve never smelt the combinations of these notes with other perfumes. It is not overpowering, doesn’t cause any headaches. I would say this is light but the scent lingers throughout the day and lasts about 4 hours before turning into a skin scent. I can still get whiffs of this on some parts on my clothes. On day two I over sprayed since I was not able to detect it as much being that I sprayed with a light hand. Even with over spraying it won’t last as long. Otherwise this is a nice fragrance, I will definitely layer it.",
+    "The top note is definitely woody followed by powdery. Sadly, the citrus notes arent so prominent which is what I hoped. It also does not last that long, maximum 6 hours. Overall, if you like woody musky but powdery fragrance then this is for you.",
+    "I recently got this. I think I paid around 16 dollars for it. It is like a woody fruity fragrance. It’s good, I just didn’t expect the woody base to be as prominent as it is. Can’t think of anything to compare it to offhand. Looking at the notes you might think it would be very sweet but it’s not. It’s interesting... like a cedar-ish peach I guess, if that’s a thing. I think I just made that up.",
+    "Oh hell no. This is beyond terrible. This is so musky and the musk in here smells like body odor. I also get the cinnamon, and no don't think a sweet warm cinnamon kinda scent like in Herod by PDM or Angel's share by Kilian, but a straight up cinnamon powder mixed with an insane amount of musk making it the worst smelling perfume I've purchased so far. Decluttered on the same day it arrived."
+  ]
+}

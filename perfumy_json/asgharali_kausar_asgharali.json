@@ -1,0 +1,112 @@
+{
+  "perfumeName": "Kausar Asgharali",
+  "brand": "Asgharali",
+  "description": "Kausar by Asgharali is a Floral Fruity Gourmand fragrance for women. Kausar was launched in 2014. Top notes are Black Currant, Rose and Bergamot; middle notes are Jasmine and Peach; base notes are Amber, Patchouli and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28486.jpg",
+  "rating": 2.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Black Currant",
+      "Rose",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Peach"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Patchouli",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Tom Ford Oud Wood Parfum"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '62"
+    },
+    {
+      "name": "Givenchy Noctambule"
+    },
+    {
+      "name": "Maison Crivelli Oud Cadenza"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Maison Crivelli Patchouli Magnetik"
+    },
+    {
+      "name": "d'Annam Monsoon Tea"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Nettare di Sole"
+    },
+    {
+      "name": "Courrèges Slogan"
+    },
+    {
+      "name": "Dior Sauvage Elixir"
+    },
+    {
+      "name": "Parfums de Marly Valaya"
+    },
+    {
+      "name": "Afnan Rare Reef"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Spring Reign",
+      "brand": "Katy Perry"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

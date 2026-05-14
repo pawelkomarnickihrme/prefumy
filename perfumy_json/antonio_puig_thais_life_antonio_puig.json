@@ -1,0 +1,205 @@
+{
+  "perfumeName": "Thais Life Antonio Puig",
+  "brand": "Antonio Puig",
+  "description": "Thais Life by Antonio Puig is a Floral Green fragrance for women. Top notes are Geranium, Green Grass and Lemon; middle notes are Violet, Carnation and Hyacinth; base notes are Amber, Tonka Bean and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19449.jpg",
+  "rating": 4.25,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Geranium",
+      "Green Grass",
+      "Lemon"
+    ],
+    "heartNotes": [
+      "Violet",
+      "Carnation",
+      "Hyacinth"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Tonka Bean",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nicolai Parfumeur Createur Riviera Verbena"
+    },
+    {
+      "name": "Jacques Fath Musc Couture"
+    },
+    {
+      "name": "Creed Virgin Island Water"
+    },
+    {
+      "name": "Rayhaan Rayhaan Elixir"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Parfum"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau"
+    },
+    {
+      "name": "Bvlgari Aqva Pour Homme"
+    },
+    {
+      "name": "Azzaro Azzaro Sport"
+    },
+    {
+      "name": "Azzaro The Most Wanted"
+    },
+    {
+      "name": "Lattafa Perfumes Ishq Al Shuyukh Silver"
+    },
+    {
+      "name": "Fragrance World TABAC N' COKE"
+    },
+    {
+      "name": "Prada Paradigme"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eden",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Champs Elysees Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "J'Adore Voile de Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Jaipur Bracelet",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Opium Eau de Parfum 2009",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Feerie",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Diesel Zero Plus Feminine",
+      "brand": "Diesel"
+    },
+    {
+      "name": "Marina De Bourbon",
+      "brand": "Princesse Marina De Bourbon"
+    },
+    {
+      "name": "Versace Pour Femme",
+      "brand": "Versace"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Tumulte",
+      "brand": "Christian Lacroix"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Miss Dior Cherie Blooming Bouquet 2007",
+      "brand": "Dior"
+    },
+    {
+      "name": "Miss Dior (2012)",
+      "brand": "Dior"
+    },
+    {
+      "name": "Baiser Vole",
+      "brand": "Cartier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Un Jardin a Paris",
+      "brand": "Jean Couturier"
+    },
+    {
+      "name": "Dream Big",
+      "brand": "Benetton"
+    },
+    {
+      "name": "Always Belong",
+      "brand": "Celine Dion"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 3,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

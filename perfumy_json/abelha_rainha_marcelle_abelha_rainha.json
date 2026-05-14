@@ -1,0 +1,212 @@
+{
+  "perfumeName": "Marcelle Abelha Rainha",
+  "brand": "Abelha Rainha",
+  "description": "Marcelle by Abelha Rainha is a Floral Fruity fragrance for women. Marcelle was launched in 2018. Top note is Pear; middle note is Jasmine; base notes are Hazelnut and Sandalowood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.61356.jpg",
+  "rating": 4.5,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Pear"
+    ],
+    "heartNotes": [
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Hazelnut",
+      "Sandalowood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Being Frenshe Palo Santo Sage Oil"
+    },
+    {
+      "name": "Initio Parfums Prives Can't Get Enough"
+    },
+    {
+      "name": "d'Annam Matcha Soft Serve"
+    },
+    {
+      "name": "Cerchi Nell’Acqua Risolatte"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Intense"
+    },
+    {
+      "name": "BDK Parfums Velvet Tonka"
+    },
+    {
+      "name": "Spiritica LYNCH aka smoked styrax"
+    },
+    {
+      "name": "Dior Dior Homme Sport 2021"
+    },
+    {
+      "name": "Guerlain Spiritueuse Double Vanille"
+    },
+    {
+      "name": "Nishane Nanshe"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Aura"
+    },
+    {
+      "name": "PARIS CORNER Confidential"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Una Artisan",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Supreme",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Masculino",
+      "brand": "Natura"
+    },
+    {
+      "name": "Pur Blanca Noite",
+      "brand": "Avon"
+    },
+    {
+      "name": "Elysée",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Prelude S.",
+      "brand": "Eudora"
+    },
+    {
+      "name": "Isolda Cajueiro",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Ange ou Demon",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Bem Me Quero",
+      "brand": "Phebo"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Far Away Infinity",
+      "brand": "Avon"
+    },
+    {
+      "name": "214 Golden Gardênia",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Essencial Exclusivo Floral",
+      "brand": "Natura"
+    },
+    {
+      "name": "Make Me Fever Gold",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Índia Misteriosa",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Limão Siciliano",
+      "brand": "Phebo"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Woman by Ralph Lauren",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Glam",
+      "brand": "Mahogany"
+    },
+    {
+      "name": "Acucena",
+      "brand": "Avatim"
+    },
+    {
+      "name": "Louise",
+      "brand": "Odorata"
+    },
+    {
+      "name": "Biografia Assinatura",
+      "brand": "Natura"
+    },
+    {
+      "name": "Marcelle Fantasy",
+      "brand": "Abelha Rainha"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 7,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 3,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 83.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 33.3333,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 5,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

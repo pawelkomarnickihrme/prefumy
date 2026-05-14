@@ -1,0 +1,211 @@
+{
+  "perfumeName": "Pina Colada Apple Parfums",
+  "brand": "Apple Parfums",
+  "description": "Pina Colada by Apple Parfums is a Citrus Aromatic fragrance for women. Pina Colada was launched in 2009. Top notes are Lotus and Lilac; middle notes are Mint, Citruses and Pepper; base notes are Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.26849.jpg",
+  "rating": 3.45,
+  "ratingCount": 22,
+  "notes": {
+    "topNotes": [
+      "Lotus",
+      "Lilac"
+    ],
+    "heartNotes": [
+      "Mint",
+      "Citruses",
+      "Pepper"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Masque Milano Montecristo"
+    },
+    {
+      "name": "Oros Oros Donna"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Eau de Parfum"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Gioia"
+    },
+    {
+      "name": "Roberto Cavalli Just Cavalli"
+    },
+    {
+      "name": "Montblanc Legend"
+    },
+    {
+      "name": "Lattafa Perfumes Nebras Elixir"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Giorgio Armani Armani Code Parfum"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Unique'e Luxury Woud And Mood Absolute"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Laguna",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Crystal Noir",
+      "brand": "Versace"
+    },
+    {
+      "name": "Bright Crystal",
+      "brand": "Versace"
+    },
+    {
+      "name": "Halloween",
+      "brand": "Halloween"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Enigma",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Lacoste Pour Femme",
+      "brand": "Lacoste Fragrances"
+    },
+    {
+      "name": "Красная Москва (Red Moscow)",
+      "brand": "Новая Заря (The New Dawn)"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Fluo",
+      "brand": "Masaki Matsushima"
+    },
+    {
+      "name": "Marry Me",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Deep Red",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Dalistyle",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Sweet Candy Strawberry Kiss",
+      "brand": "Christine Lavoisier Parfums"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Lady Million",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "L Eau par Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Sankai",
+      "brand": "Bi es"
+    },
+    {
+      "name": "Zahrat Hawai",
+      "brand": "Al Rehab"
+    },
+    {
+      "name": "D G Anthology L Imperatrice 3",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Eve Truth",
+      "brand": "Avon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 7,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 9,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

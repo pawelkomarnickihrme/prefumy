@@ -1,0 +1,119 @@
+{
+  "perfumeName": "Rouge 1667",
+  "brand": "1667",
+  "description": "Rouge by 1667 is a Oriental Woody fragrance for women and men. Rouge was launched in 2021. Top note is Bergamot; middle note is Saffron; base note is Ambergris. A bright, and suave fragrance cushioned with a rich and luxurious amber base.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67729.jpg",
+  "rating": 4.0,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Saffron"
+    ],
+    "baseNotes": [
+      "Ambergris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "DedCool Xtra Milk"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir Absolu"
+    },
+    {
+      "name": "Xerjoff Ivory Route"
+    },
+    {
+      "name": "Orebella Nightcap"
+    },
+    {
+      "name": "Amphora Parfum Virginal"
+    },
+    {
+      "name": "Khadlaj Perfumes Karus Secret Musk"
+    },
+    {
+      "name": "Chanel Chanel No 5 L'Eau"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "Toskovat' F2"
+    },
+    {
+      "name": "Ugo Charron Umema"
+    },
+    {
+      "name": "Parfums de Marly Delina"
+    },
+    {
+      "name": "Glossier You"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Le Male",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Eilish No 3",
+      "brand": "Billie Eilish"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 2,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

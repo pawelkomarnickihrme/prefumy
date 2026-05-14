@@ -1,0 +1,236 @@
+{
+  "perfumeName": "L'Original Andree Putman",
+  "brand": "Andree Putman",
+  "description": "L'Original by Andree Putman is a fragrance for women and men. L'Original was launched in 2015.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.33884.jpg",
+  "rating": 4.3,
+  "ratingCount": 69,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Michael Kors Michael Kors Pour Homme"
+    },
+    {
+      "name": "Guerlain Shalimar Eau de Parfum"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "G Parfums Cocporn"
+    },
+    {
+      "name": "Le Labo Poudre D’Orient"
+    },
+    {
+      "name": "The Body Shop White Musk"
+    },
+    {
+      "name": "Chanel Comète"
+    },
+    {
+      "name": "Zara Supreme Vanilla"
+    },
+    {
+      "name": "Burberry Burberry Her Elixir de Parfum"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Chanel Allure Sensuelle Eau de Toilette"
+    },
+    {
+      "name": "Nest Indigo"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "02 L'Air du Desert Marocain",
+      "brand": "Tauer Perfumes"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Comme des Garcons Series 3 Incense: Kyoto",
+      "brand": "Comme des Garcons"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Timbuktu",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Tilda Swinton Like This",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Bois Farine",
+      "brand": "L'Artisan Parfumeur"
+    },
+    {
+      "name": "Gypsy Water",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Santal 33",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Mojave Ghost",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Dia Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Tonka Imperiale",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Fathom V",
+      "brand": "BeauFort London"
+    },
+    {
+      "name": "Ormonde Woman",
+      "brand": "Ormonde Jayne"
+    },
+    {
+      "name": "Feminité du Bois",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "La Vierge De Fer",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Preparation Parfumee",
+      "brand": "Andree Putman"
+    },
+    {
+      "name": "Navegar",
+      "brand": "L Artisan Parfumeur"
+    },
+    {
+      "name": "Eau de Lierre Eau de Toilette",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Giorgio Blue",
+      "brand": "Giorgio Beverly Hills"
+    },
+    {
+      "name": "06 Amanu",
+      "brand": "Odin"
+    },
+    {
+      "name": "Wash Me In The Water",
+      "brand": "4160 Tuesdays"
+    },
+    {
+      "name": "French Lover",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Giorgio Beverly Hills Blue",
+      "brand": "Giorgio Beverly Hills"
+    },
+    {
+      "name": "L Eau Papier",
+      "brand": "Diptyque"
+    },
+    {
+      "name": "Opus 1870",
+      "brand": "Penhaligon s"
+    },
+    {
+      "name": "Mood Indigo",
+      "brand": "Moth and Rabbit Perfumes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 13,
+    "moderate": 10,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 10,
+    "moreMale": 1,
+    "male": 5,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 3,
+    "overpriced": 0,
+    "fair": 6,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 26.9231,
+    "spring": 88.4615,
+    "summer": 80.7692,
+    "fall": 46.1538,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 30.7692,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 15,
+    "moderate": 8,
+    "strong": 6,
+    "enormous": 9,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "With this I have a mashup of notes already heard. The clarity of Aventus, with Penhaligon's pepper, dissolved in angelica Eau d'hiver. It has a very similar side to it. The Eau d'hiver is a little more ...contemplative. A fragrance of the skin from the first minute, pleasant, safe, simple and unisex. Perfect for thoroughly washing your face early in the morning. A pepper that does not harm your eyes. Confirm... For a greater cloud you will have to fill the sink to the brim. And do not rinse and dry. It smells like an optimistic \"good morning\".",
+    "Weak as f*, but interesting. \"Pepper\" here means pink pepper, somewhat in between just painted new wooden furniture and bean sprout, decorated by aquatic hint, as well as an imaginary greenness. Faint floral floats by like a phantom. You won't be able to over-spray it even if you want to. There is something elusive about it, like a word you forget once you spell it out. No matter how much you apply, it just diffuses into void the second you put it on.",
+    "Light, soft scent. Smells like dirt, grass, and water. Earthy and refreshing.",
+    "Got a sample of this from Twisted Lily. Out of the vial it's super weak, with terrible sillage. It gives me the overall impression of a very slight pepperiness, like a weaker CdG Black Pepper or Montale Intense Pepper. Also has some aquatic notes going on",
+    "Imagine a vine of citrus fresh and ripe ripped straight out of the ground and washed off. Not cut open or anything. Very very natural ripe and earth smell. Pass",
+    "Of all the collections at pitti in september this was probably my favourite, and this along with the tan d'epices were the stand outs. L'original opens with a lovely soft, woodsy pepper and I also detect a slight galbanum-like bitterness although it is not listed as an ingredient. The drydown/heart continues the woodsy pepper in the same manner; gentle and soft, close to the skin with a freshness perhaps provided by the water lily? It feels like a very autumnal/winter fragrance, for cloudy covered days and thoughts of woodland walks and fallen leaves. Very natural and wearable- recommended!",
+    "Light, soft scent. Smells like dirt, grass, and water. Earthy and refreshing.",
+    "Got a sample of this from Twisted Lily. Out of the vial it's super weak, with terrible sillage. It gives me the overall impression of a very slight pepperiness, like a weaker CdG Black Pepper or Montale Intense Pepper. Also has some aquatic notes going on",
+    "With this I have a mashup of notes already heard. The clarity of Aventus, with Penhaligon's pepper, dissolved in angelica Eau d'hiver. It has a very similar side to it. The Eau d'hiver is a little more ...contemplative. A fragrance of the skin from the first minute, pleasant, safe, simple and unisex. Perfect for thoroughly washing your face early in the morning. A pepper that does not harm your eyes. Confirm... For a greater cloud you will have to fill the sink to the brim. And do not rinse and dry. It smells like an optimistic \"good morning\".",
+    "Imagine a vine of citrus fresh and ripe ripped straight out of the ground and washed off. Not cut open or anything. Very very natural ripe and earth smell. Pass"
+  ]
+}

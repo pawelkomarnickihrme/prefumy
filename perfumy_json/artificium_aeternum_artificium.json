@@ -1,0 +1,197 @@
+{
+  "perfumeName": "Aeternum Artificium",
+  "brand": "Artificium",
+  "description": "Aeternum by Artificium is a fragrance for women and men. This is a new fragrance. Aeternum was launched in 2024. Top notes are Mandarin Orange, Grapefruit, Immortelle and Lavender; middle notes are Blackcurrant, Jasmine and Brandy; base notes are Pink Pepper, Galbanum, Vanilla, Oakmoss, Juniper, Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97411.jpg",
+  "rating": 4.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Mandarin Orange",
+      "Grapefruit",
+      "Immortelle",
+      "Lavender"
+    ],
+    "heartNotes": [
+      "Blackcurrant",
+      "Jasmine",
+      "Brandy"
+    ],
+    "baseNotes": [
+      "Pink Pepper",
+      "Galbanum",
+      "Vanilla",
+      "Oakmoss",
+      "Juniper",
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Diptyque Do Son Eau de Parfum"
+    },
+    {
+      "name": "Le Labo Another 13"
+    },
+    {
+      "name": "Orebella Window2Soul"
+    },
+    {
+      "name": "Clinique Aromatics Elixir"
+    },
+    {
+      "name": "Toskovat' Inexcusable Evil"
+    },
+    {
+      "name": "Snif Hot Cakes"
+    },
+    {
+      "name": "Al Haramain Perfumes L'Aventure Fraiche"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Me Espresso"
+    },
+    {
+      "name": "Calvin Klein Reveal"
+    },
+    {
+      "name": "The Body Shop Pink Grapefruit"
+    },
+    {
+      "name": "Rogue Perfumery Le Canotier"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Bouquet | 27 Eau de Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Turmeric Latte Perfume",
+      "brand": "Lush"
+    },
+    {
+      "name": "Coeur de Safran",
+      "brand": "Artificium"
+    },
+    {
+      "name": "Milky No Way",
+      "brand": "Fascent"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Tyger Tyger",
+      "brand": "Francesca Bianchi"
+    },
+    {
+      "name": "Sticky Fingers",
+      "brand": "Francesca Bianchi"
+    },
+    {
+      "name": "Amber Teutonic",
+      "brand": "DS&Durga"
+    },
+    {
+      "name": "État de Grace",
+      "brand": "Grès"
+    },
+    {
+      "name": "Encre Noire A L'Extreme",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Lord of Misrule",
+      "brand": "Lush"
+    },
+    {
+      "name": "Cardamom Coffee",
+      "brand": "Lush"
+    },
+    {
+      "name": "Legno di Guajaco",
+      "brand": "Tesori d'Oriente"
+    },
+    {
+      "name": "Infuse",
+      "brand": "Akro"
+    },
+    {
+      "name": "Wild",
+      "brand": "Van De Zotte"
+    },
+    {
+      "name": "Liam",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Bade'e Al Oud Honor & Glory",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Safwaan L'autre Musk",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Summer Hammer",
+      "brand": "Lorenzo Pazzaglia"
+    },
+    {
+      "name": "Montevenere",
+      "brand": "Narcisse Taormina"
+    },
+    {
+      "name": "L'Eau de Merzhin",
+      "brand": "Anatole Lebreton"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

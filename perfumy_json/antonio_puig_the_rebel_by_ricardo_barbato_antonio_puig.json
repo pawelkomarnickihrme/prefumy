@@ -1,0 +1,117 @@
+{
+  "perfumeName": "The Rebel by Ricardo Barbato Antonio Puig",
+  "brand": "Antonio Puig",
+  "description": "The Rebel by Ricardo Barbato by Antonio Puig is a Oriental Woody fragrance for men. The Rebel by Ricardo Barbato was launched in 2017. Top notes are Ozonic notes and Grapefruit; middle notes are Black Pepper and Cinnamon; base notes are Sandalowood and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.62830.jpg",
+  "rating": 3.8,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Ozonic notes",
+      "Grapefruit"
+    ],
+    "heartNotes": [
+      "Black Pepper",
+      "Cinnamon"
+    ],
+    "baseNotes": [
+      "Sandalowood",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Energetically New York"
+    },
+    {
+      "name": "Jo Malone London Peony & Blush Suede"
+    },
+    {
+      "name": "Gucci Intense Oud"
+    },
+    {
+      "name": "Van Cleef & Arpels Bois d'Iris"
+    },
+    {
+      "name": "Jo Malone London Wood Sage & Sea Salt"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Mochiglow Grape Ramune"
+    },
+    {
+      "name": "Jo Malone London Vetiver & Golden Vanilla"
+    },
+    {
+      "name": "Parfums de Marly Layton"
+    },
+    {
+      "name": "Parfums Berdoues Musc Blanc & Lin"
+    },
+    {
+      "name": "Kylie Cosmetics Sweet Éclair"
+    },
+    {
+      "name": "Armaf Odyssey Spectra"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Miura Lamborghini",
+      "brand": "Automobili Lamborghini"
+    },
+    {
+      "name": "Ferrari Black",
+      "brand": "Ferrari"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 4,
+    "male": 1,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 3,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 25.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 25.0,
+    "night": 75.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

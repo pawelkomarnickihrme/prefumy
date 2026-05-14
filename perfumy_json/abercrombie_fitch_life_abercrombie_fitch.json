@@ -1,0 +1,113 @@
+{
+  "perfumeName": "Life Abercrombie & Fitch",
+  "brand": "Abercrombie & Fitch",
+  "description": "Life by Abercrombie & Fitch is a Oriental Floral fragrance for women. Life was launched in 2023.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88081.jpg",
+  "rating": 4.33,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Brunello Cucinelli Brunello Cucinelli Pour Homme"
+    },
+    {
+      "name": "Jil Sander Earth"
+    },
+    {
+      "name": "Naomi Goodsir Bois d'Ascese"
+    },
+    {
+      "name": "Byredo Bal d'Afrique Absolu"
+    },
+    {
+      "name": "Casati Purple"
+    },
+    {
+      "name": "Nishane Shem"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud Azraq"
+    },
+    {
+      "name": "Xerjoff Goetheplatz (Frankfurt Exclusive)"
+    },
+    {
+      "name": "Jo Malone London Yuzu Zest Cologne"
+    },
+    {
+      "name": "Zara Fashionably London"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "Initio Parfums Prives Side Effect"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Sizzling Vanilla",
+      "brand": "Victoria s Secret"
+    },
+    {
+      "name": "Lifetime Women",
+      "brand": "s Oliver"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 75.0,
+    "summer": 75.0,
+    "fall": 50.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Chic Cashmere A'pieu",
+  "brand": "A'pieu",
+  "description": "Chic Cashmere by A'pieu is a Woody Aromatic fragrance for women. Chic Cashmere was launched in 2020. Top notes are Bergamot and Orange; middle notes are Peppermint, Jasmine and Ginger; base notes are Cedar, Nutmeg and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.70243.jpg",
+  "rating": 3.5,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Peppermint",
+      "Jasmine",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Nutmeg",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Zara Caviar Bergamot"
+    },
+    {
+      "name": "Phlur Father Figure"
+    },
+    {
+      "name": "Sarah Baker Perfumes Pastel Rumours"
+    },
+    {
+      "name": "Montblanc Explorer"
+    },
+    {
+      "name": "PARIS CORNER Tiramisu Speculoos"
+    },
+    {
+      "name": "Hilde Soliani Latte Freddo"
+    },
+    {
+      "name": "Francesca Bianchi The Code of Emotion"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue pour Homme"
+    },
+    {
+      "name": "Guerlain Habit Rouge Parfum"
+    },
+    {
+      "name": "Dior Sauvage"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle"
+    },
+    {
+      "name": "Guerlain Mon Guerlain Eau de Parfum Intense"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 50.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

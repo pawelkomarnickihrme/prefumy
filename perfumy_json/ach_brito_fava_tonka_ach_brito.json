@@ -1,0 +1,99 @@
+{
+  "perfumeName": "Fava Tonka Ach. Brito",
+  "brand": "Ach. Brito",
+  "description": "Fava Tonka by Ach. Brito is a Oriental Vanilla fragrance for women and men. Fava Tonka was launched in 2023.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.89130.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Montblanc Legend Eau de Parfum"
+    },
+    {
+      "name": "Penhaligon's Terrible Teddy"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Pride Edition"
+    },
+    {
+      "name": "Moth and Rabbit Perfumes Melancholia"
+    },
+    {
+      "name": "Oakcha Night Whispers"
+    },
+    {
+      "name": "Elyon Dubai Aria"
+    },
+    {
+      "name": "Goldfield & Banks Australia Silky Woods Elixir"
+    },
+    {
+      "name": "Dior New Look 2024"
+    },
+    {
+      "name": "Nishane Hundred Silent Ways"
+    },
+    {
+      "name": "Essential Parfums The Musc"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 3,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 2,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 25.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 75.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

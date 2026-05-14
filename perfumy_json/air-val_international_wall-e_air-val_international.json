@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Wall-E Air-Val International",
+  "brand": "Air-Val International",
+  "description": "Wall-E by Air-Val International is a fragrance for women and men. Wall-E was launched during the 2000's. Top notes are Bergamot, Lemon, Orange, Lemon Verbena and Rosemary; middle notes are Lavender, Neroli and Lily-of-the-Valley; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19603.jpg",
+  "rating": 2.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Lemon",
+      "Orange",
+      "Lemon Verbena",
+      "Rosemary"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Neroli",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Dior Addict Eau de Parfum (2014)"
+    },
+    {
+      "name": "Azzaro Azzaro Sport Eau de Toilette"
+    },
+    {
+      "name": "Armaf Club de Nuit Precieux I"
+    },
+    {
+      "name": "Nicolai Parfumeur Createur Riviera Verbena"
+    },
+    {
+      "name": "Jacques Fath Musc Couture"
+    },
+    {
+      "name": "Creed Virgin Island Water"
+    },
+    {
+      "name": "Rayhaan Rayhaan Elixir"
+    },
+    {
+      "name": "Giorgio Armani Emporio Armani Stronger With You Parfum"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau"
+    },
+    {
+      "name": "Bvlgari Aqva Pour Homme"
+    },
+    {
+      "name": "Azzaro The Most Wanted"
+    },
+    {
+      "name": "Lattafa Perfumes Ishq Al Shuyukh Silver"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

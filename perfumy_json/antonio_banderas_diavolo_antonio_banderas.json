@@ -1,0 +1,209 @@
+{
+  "perfumeName": "Diavolo Antonio Banderas",
+  "brand": "Antonio Banderas",
+  "description": "Diavolo by Antonio Banderas is a Oriental fragrance for women. Diavolo was launched during the 2000's. Top notes are Green Leaves, Mandarin Orange and Violet Leaves; middle notes are Cinammon, Jasmine and Rose; base notes are Sandalwood, Moss and Natural Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.34007.jpg",
+  "rating": 3.55,
+  "ratingCount": 62,
+  "notes": {
+    "topNotes": [
+      "Green Leaves",
+      "Mandarin Orange",
+      "Violet Leaves"
+    ],
+    "heartNotes": [
+      "Cinammon",
+      "Jasmine",
+      "Rose"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Moss",
+      "Natural Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Nasomatto Blamage"
+    },
+    {
+      "name": "Tom Ford Vanilla"
+    },
+    {
+      "name": "Avon Today Tomorrow Always Radiance"
+    },
+    {
+      "name": "Dior Dior Homme Parfum"
+    },
+    {
+      "name": "Floraïku One Umbrella for Two"
+    },
+    {
+      "name": "Geparlys Parfums Bleu Royal"
+    },
+    {
+      "name": "Rabanne Million Gold For Her"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '68"
+    },
+    {
+      "name": "Ralph Lauren Polo"
+    },
+    {
+      "name": "Nos Republic Moon Child"
+    },
+    {
+      "name": "Estée Lauder Bronze Goddess Nuit"
+    },
+    {
+      "name": "Khadlaj Perfumes Nuha Vanilla Pearl"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Anais Anais",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Shalimar Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Lolita Lempicka",
+      "brand": "Lolita Lempicka"
+    },
+    {
+      "name": "Womanity",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Hypnôse",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "J'adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Laguna",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Essencial Oud",
+      "brand": "Natura"
+    },
+    {
+      "name": "Roberto Cavalli Eau de Parfum",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Ma Chérie",
+      "brand": "O Boticário"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "La Panthere",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Belle d'Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Diavolo So Sexy per Donna",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Opera III",
+      "brand": "Roberto Capucci"
+    },
+    {
+      "name": "Duende",
+      "brand": "Jesus Del Pozo"
+    },
+    {
+      "name": "Horizon",
+      "brand": "Davidoff"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 5,
+    "weak": 5,
+    "moderate": 15,
+    "longLasting": 8,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 12,
+    "moreFemale": 2,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 3,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 2,
+    "fair": 5,
+    "goodQuality": 5,
+    "excellentQuality": 3,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 92.0,
+    "summer": 48.0,
+    "fall": 84.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 52.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 9,
+    "moderate": 20,
+    "strong": 10,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

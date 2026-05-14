@@ -1,0 +1,114 @@
+{
+  "perfumeName": "A One Al Haramain Perfumes",
+  "brand": "Al Haramain Perfumes",
+  "description": "A One by Al Haramain Perfumes is a fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19934.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Y Le Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Dynasty"
+    },
+    {
+      "name": "Armaf Odyssey Tyrant Special Edition"
+    },
+    {
+      "name": "Ariana Grande Wicked For Good – Glinda Bubbly Pink"
+    },
+    {
+      "name": "Armaf Club de Nuit Sillage"
+    },
+    {
+      "name": "Creed Queen of Silk"
+    },
+    {
+      "name": "PARIS CORNER Tiramisu Speculoos"
+    },
+    {
+      "name": "Maison Crivelli Oud Stallion"
+    },
+    {
+      "name": "Bvlgari Tygar"
+    },
+    {
+      "name": "Dolce&Gabbana Velvet Infusion"
+    },
+    {
+      "name": "Dior Dior Addict Eau de Parfum (2014)"
+    },
+    {
+      "name": "Azzaro Azzaro Sport Eau de Toilette"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Lapidus Pour Homme Gold Extreme",
+      "brand": "Ted Lapidus"
+    },
+    {
+      "name": "Musk Tahara Yemeni",
+      "brand": "Abdul Karim Al Faransi"
+    },
+    {
+      "name": "Jaguar Classic",
+      "brand": "Jaguar"
+    },
+    {
+      "name": "Beauty",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 50.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

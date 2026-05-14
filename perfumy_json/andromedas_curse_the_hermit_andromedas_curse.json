@@ -1,0 +1,104 @@
+{
+  "perfumeName": "The Hermit Andromeda's Curse",
+  "brand": "Andromeda's Curse",
+  "description": "The Hermit by Andromeda's Curse is a Aromatic Green fragrance for women. The Hermit was launched in 2021.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78650.jpg",
+  "rating": 4.27,
+  "ratingCount": 11,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Rabanne Pure XS"
+    },
+    {
+      "name": "Arabiyat Sugar Toffee Ganache"
+    },
+    {
+      "name": "Avon Wild Country For Her"
+    },
+    {
+      "name": "Lattafa Perfumes Asad Elixir"
+    },
+    {
+      "name": "Osmanli Oud Dolma Garden"
+    },
+    {
+      "name": "Paris Hilton Dazzle"
+    },
+    {
+      "name": "Prada Infusion de Vanille"
+    },
+    {
+      "name": "Molinard Habanita Eau de Parfum"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male"
+    },
+    {
+      "name": "Vyrao Ludatrix"
+    },
+    {
+      "name": "By Kilian Love Eau Fraîche"
+    },
+    {
+      "name": "Zara Batman"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 5,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 4,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 20.0,
+    "summer": 20.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 40.0,
+    "night": 80.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

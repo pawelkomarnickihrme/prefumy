@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Nazrah Astre d'Orient",
+  "brand": "Astre d'Orient",
+  "description": "Nazrah by Astre d'Orient is a Floral Fruity fragrance for women. Nazrah was launched in 2022. Top notes are Tangerine and Orange; middle notes are Jasmine, Lily-of-the-Valley, Orange Blossom, Rose and Black Pepper; base notes are Amber, Cedar and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78571.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Tangerine",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Jasmine",
+      "Lily-of-the-Valley",
+      "Orange Blossom",
+      "Rose",
+      "Black Pepper"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Cedar",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Amouage Interlude Man"
+    },
+    {
+      "name": "Imaginary Authors A Whiff of Wafflecone"
+    },
+    {
+      "name": "Prada Prada Paradoxe Virtual Flower"
+    },
+    {
+      "name": "Dior Eau Sauvage"
+    },
+    {
+      "name": "d'Annam Sakura Snow"
+    },
+    {
+      "name": "Maison Matine Faire Le Mur"
+    },
+    {
+      "name": "Valentino Valentino Uomo Intense 2021"
+    },
+    {
+      "name": "Marissa Zappas Maggie the Cat is Alive! I’m Alive!"
+    },
+    {
+      "name": "Jovoy Paris Ha Long Bay"
+    },
+    {
+      "name": "Rasasi Hawas Ice"
+    },
+    {
+      "name": "Lattafa Perfumes Mashrabya"
+    },
+    {
+      "name": "Rasasi Hawas Elixir"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

@@ -1,0 +1,134 @@
+{
+  "perfumeName": "Oh! Brasil for Him Arno Sorel",
+  "brand": "Arno Sorel",
+  "description": "Oh! Brasil for Him by Arno Sorel is a Woody Floral Musk fragrance for men. Top notes are Lemon and Bergamot; middle notes are Apple, Jasmine and Ginger; base notes are Musk, Amber and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.23847.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Apple",
+      "Jasmine",
+      "Ginger"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Sauvage Eau Forte"
+    },
+    {
+      "name": "Al-Rehab Spanish Vanilla Concentrated Perfume Oil"
+    },
+    {
+      "name": "SpongeBob Squarepants SpongeBob"
+    },
+    {
+      "name": "Victoria's Secret Glazed Vanilla & Dreamy"
+    },
+    {
+      "name": "Arabiyat Prestige Marwa"
+    },
+    {
+      "name": "Estée Lauder Youth-Dew"
+    },
+    {
+      "name": "Akro Crush"
+    },
+    {
+      "name": "Vilhelm Parfumerie Poets of Berlin"
+    },
+    {
+      "name": "Kayali Fragrances Oudgasm Chocolate Oud | 11"
+    },
+    {
+      "name": "Boy Smells Woodphoria (2025)"
+    },
+    {
+      "name": "Chloé Jasminum Sambac"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Roadster Sport Speedometer Limited Edition",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Light Blue pour Homme",
+      "brand": "Dolce Gabbana"
+    },
+    {
+      "name": "Roadster",
+      "brand": "Cartier"
+    },
+    {
+      "name": "Tommy Brights",
+      "brand": "Tommy Hilfiger"
+    },
+    {
+      "name": "Rock",
+      "brand": "La Rive"
+    },
+    {
+      "name": "Acqua di Gio Essenza",
+      "brand": "Giorgio Armani"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 80.0,
+    "summer": 100.0,
+    "fall": 20.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

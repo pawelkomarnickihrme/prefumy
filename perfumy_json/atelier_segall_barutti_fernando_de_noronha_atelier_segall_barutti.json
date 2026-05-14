@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Fernando de Noronha Atelier Segall & Barutti",
+  "brand": "Atelier Segall & Barutti",
+  "description": "Fernando de Noronha by Atelier Segall & Barutti is a Aromatic fragrance for women and men. Fernando de Noronha was launched in 2022. The nose behind this fragrance is Tzivia Segall. Top notes are Sicilian Lemon, Basil, Cilantro, Pink Pepper and Pokan; middle notes are Mountain Air, Sage, Juniper, Brazilian Rosewood, Sea Salt and Pine; base notes are Java vetiver oil, Moss, Suede, Saffron, Cedar, Musk and Vanilla Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.76875.jpg",
+  "rating": 4.4,
+  "ratingCount": 5,
+  "notes": {
+    "topNotes": [
+      "Sicilian Lemon",
+      "Basil",
+      "Cilantro",
+      "Pink Pepper",
+      "Pokan"
+    ],
+    "heartNotes": [
+      "Mountain Air",
+      "Sage",
+      "Juniper",
+      "Brazilian Rosewood",
+      "Sea Salt",
+      "Pine"
+    ],
+    "baseNotes": [
+      "Java vetiver oil",
+      "Moss",
+      "Suede",
+      "Saffron",
+      "Cedar",
+      "Musk",
+      "Vanilla Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Le Couvent Maison de Parfum Heliaca"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue pour Homme"
+    },
+    {
+      "name": "Courrèges Rose de Courreges"
+    },
+    {
+      "name": "Rituals Maharaja d'Or"
+    },
+    {
+      "name": "Valentino Valentino Donna Born in Roma Green Stravaganza"
+    },
+    {
+      "name": "Tiziana Terenzi Kirke Overdose"
+    },
+    {
+      "name": "M. Micallef Ylang in Gold"
+    },
+    {
+      "name": "Jo Malone London Ginger Biscuit Cologne (2023)"
+    },
+    {
+      "name": "Akro Dark"
+    },
+    {
+      "name": "D’ORSAY Holy Berry"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "Coach Coach Wild Rose"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Brooksfield",
+      "brand": "Atelier Segall & Barutti"
+    },
+    {
+      "name": "Le Tabac Oud",
+      "brand": "Atelier Segall & Barutti"
+    },
+    {
+      "name": "Cyprus",
+      "brand": "Atelier Segall & Barutti"
+    },
+    {
+      "name": "24K",
+      "brand": "Atelier Segall & Barutti"
+    },
+    {
+      "name": "Olympéa",
+      "brand": "Rabanne"
+    },
+    {
+      "name": "Homem Tato",
+      "brand": "Natura"
+    },
+    {
+      "name": "Ekos Alma",
+      "brand": "Natura"
+    },
+    {
+      "name": "Vanilla & Orange",
+      "brand": "Atelier Segall & Barutti"
+    },
+    {
+      "name": "Acqua Profumata",
+      "brand": "Atelier Segall & Barutti"
+    },
+    {
+      "name": "Bangkok",
+      "brand": "Atelier Segall & Barutti"
+    },
+    {
+      "name": "Vetivert Herbè",
+      "brand": "Atelier Segall & Barutti"
+    },
+    {
+      "name": "Essencial Oud Vanilla",
+      "brand": "Natura"
+    },
+    {
+      "name": "Essencial Oud Pimenta",
+      "brand": "Natura"
+    },
+    {
+      "name": "Far Away Royale",
+      "brand": "Avon"
+    },
+    {
+      "name": "#004 Falling Water",
+      "brand": "L’envie Parfums"
+    },
+    {
+      "name": "Vanilla Française",
+      "brand": "Atelier Segall & Barutti"
+    },
+    {
+      "name": "Absinto",
+      "brand": "Água de Cheiro"
+    },
+    {
+      "name": "Amor Amor",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Fleur du Mâle",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 3,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,101 @@
+{
+  "perfumeName": "Wave Anucci",
+  "brand": "Anucci",
+  "description": "Wave by Anucci is a Citrus Aromatic fragrance for men. Wave was launched in 1990.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.102093.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ariana Grande Cloud Body Mist"
+    },
+    {
+      "name": "Carner Barcelona Latin Lover"
+    },
+    {
+      "name": "Armaf Club de Nuit Untold"
+    },
+    {
+      "name": "Aerin Mediterranean Honeysuckle"
+    },
+    {
+      "name": "Frederic Malle Iris Poudre"
+    },
+    {
+      "name": "Fragrance World Lush Cherry"
+    },
+    {
+      "name": "Ellis Brooklyn Apres"
+    },
+    {
+      "name": "Diptyque Fleur de Peau Eau de Toilette"
+    },
+    {
+      "name": "CONCRETED Sesame Shower"
+    },
+    {
+      "name": "Jul et Mad Paris Stairway To Heaven"
+    },
+    {
+      "name": "Lattafa Perfumes Victoria"
+    },
+    {
+      "name": "Britney Spears Candied Fantasy"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Trekking",
+      "brand": "Avon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 0
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 50.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0
+  },
+  "review": []
+}

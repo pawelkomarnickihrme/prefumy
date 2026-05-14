@@ -1,0 +1,203 @@
+{
+  "perfumeName": "Innamorata Angelo Caroli",
+  "brand": "Angelo Caroli",
+  "description": "Innamorata by Angelo Caroli is a Floral Fruity fragrance for women and men. Innamorata was launched in 2016. Top notes are Orange, Petitgrain, Grapefruit and Sicilian Lemon; middle notes are Cyclamen, Lavender, Violet, Rose and Geranium; base notes are Tonka Bean and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.35361.jpg",
+  "rating": 3.84,
+  "ratingCount": 25,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Petitgrain",
+      "Grapefruit",
+      "Sicilian Lemon"
+    ],
+    "heartNotes": [
+      "Cyclamen",
+      "Lavender",
+      "Violet",
+      "Rose",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Imaginary Authors Slow Explosions"
+    },
+    {
+      "name": "Paris Hilton Electrify"
+    },
+    {
+      "name": "Creed Oud Zarian"
+    },
+    {
+      "name": "FZOTIC Lampblack"
+    },
+    {
+      "name": "Bentley Bentley For Men Absolute"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Eau de Parfum"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah"
+    },
+    {
+      "name": "FZOTIC Room 237"
+    },
+    {
+      "name": "Viktor&Rolf Spicebomb Night Vision Eau de Toilette"
+    },
+    {
+      "name": "Tabac Tabac Wild Ride"
+    },
+    {
+      "name": "French Avenue Liquid Brun"
+    },
+    {
+      "name": "Vyrao Witchy Woo"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Lira",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Rossopompeiano",
+      "brand": "Agatho Parfum"
+    },
+    {
+      "name": "Acqua di Parma Blu Mediterraneo - Fico di Amalfi",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Guidance",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Armani Mania",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Memoirs Of A Trespasser",
+      "brand": "Imaginary Authors"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Acqua di Parma Blu Mediterraneo - Mandorlo di Sicilia",
+      "brand": "Acqua di Parma"
+    },
+    {
+      "name": "Narciso Poudree",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Messy Sexy Just Rolled out of Bed",
+      "brand": "What We Do Is Secret"
+    },
+    {
+      "name": "Coromandel Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Lipstick Rose",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Love Don't Be Shy",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Pure Mariposa",
+      "brand": "Ramon Monegal"
+    },
+    {
+      "name": "Psychedelic Love",
+      "brand": "Initio Parfums Prives"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Chevignon Heritage for Women",
+      "brand": "Chevignon"
+    },
+    {
+      "name": "Dolce Gabbana Pour Femme",
+      "brand": "Dolce Gabbana"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 3,
+    "longLasting": 5,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 8,
+    "moreFemale": 1,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 6,
+    "fair": 4,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 100.0,
+    "summer": 70.0,
+    "fall": 70.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 80.0,
+    "night": 40.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 7,
+    "strong": 3,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

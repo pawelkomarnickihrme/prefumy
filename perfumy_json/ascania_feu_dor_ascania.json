@@ -1,0 +1,207 @@
+{
+  "perfumeName": "Feu d'Or Ascania",
+  "brand": "Ascania",
+  "description": "Feu d'Or by Ascania is a Floral fragrance for women. Feu d'Or was launched in 2004. Top notes are Magnolia, Melon, Pear, Peach, Bergamot and Mandarin Orange; middle notes are Tuberose, Lily-of-the-Valley, Jasmine, Violet and Plum; base notes are Musk, Blackberry, Vanilla and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84705.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Magnolia",
+      "Melon",
+      "Pear",
+      "Peach",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heartNotes": [
+      "Tuberose",
+      "Lily-of-the-Valley",
+      "Jasmine",
+      "Violet",
+      "Plum"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Blackberry",
+      "Vanilla",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Crivelli Ambre Chromatique"
+    },
+    {
+      "name": "Lattafa Perfumes Queen Of Arabia"
+    },
+    {
+      "name": "Dolce&Gabbana D&G Anthology La Force 11"
+    },
+    {
+      "name": "Caudalie Fleur de Vigne"
+    },
+    {
+      "name": "Kenzo Kenzo Amour Le Parfum"
+    },
+    {
+      "name": "Maison Crivelli Cuir InfraRouge"
+    },
+    {
+      "name": "BellaVita Ocean Man"
+    },
+    {
+      "name": "By Kilian Rolling in Love"
+    },
+    {
+      "name": "PARIS CORNER Khair Fusion"
+    },
+    {
+      "name": "Fragrance World Varakh Gold"
+    },
+    {
+      "name": "Lattafa Perfumes Teriaq Intense"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Honor & Glory"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Weekend for Women",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Hayati",
+      "brand": "Attar Collection"
+    },
+    {
+      "name": "Weekend",
+      "brand": "Ascania"
+    },
+    {
+      "name": "7th Avenue",
+      "brand": "Ascania"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Quelques Notes d’Amour",
+      "brand": "Yves Rocher"
+    },
+    {
+      "name": "Elegantnost",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Cocaïne",
+      "brand": "Franck Boclet"
+    },
+    {
+      "name": "Aqua Allegoria Herba Fresca",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Листья томата и черной смородины - Tomato and Black Currant Leaves",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Imari Fantasy",
+      "brand": "Avon"
+    },
+    {
+      "name": "Perry",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "HerStory",
+      "brand": "Avon"
+    },
+    {
+      "name": "Inner Sun",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Черная смородина и мята - Black currant and Mint",
+      "brand": "Brocard"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "J adore",
+      "brand": "Dior"
+    },
+    {
+      "name": "J adore L Or 2023",
+      "brand": "Dior"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

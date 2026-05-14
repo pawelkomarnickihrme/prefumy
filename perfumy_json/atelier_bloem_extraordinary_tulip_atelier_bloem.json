@@ -1,0 +1,227 @@
+{
+  "perfumeName": "Extraordinary Tulip Atelier Bloem",
+  "brand": "Atelier Bloem",
+  "description": "Extraordinary Tulip by Atelier Bloem is a Floral Woody Musk fragrance for women and men. Top notes are Ivy, Freesia and Bergamot; middle notes are Tulip, Water Jasmine and Violet; base notes are Woody Notes, Vetiver, Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55890.jpg",
+  "rating": 3.88,
+  "ratingCount": 24,
+  "notes": {
+    "topNotes": [
+      "Ivy",
+      "Freesia",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Tulip",
+      "Water Jasmine",
+      "Violet"
+    ],
+    "baseNotes": [
+      "Woody Notes",
+      "Vetiver",
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent Libre"
+    },
+    {
+      "name": "Louis Vuitton Matière Noire"
+    },
+    {
+      "name": "Zara Ancestral Papyrus"
+    },
+    {
+      "name": "Etat Libre d'Orange Tilda Swinton Like This"
+    },
+    {
+      "name": "Arabiyat Prestige Mahd Al Dhahab"
+    },
+    {
+      "name": "Kenzo Flower by Kenzo"
+    },
+    {
+      "name": "Ted Lapidus Lapidus Pour Homme"
+    },
+    {
+      "name": "Initio Parfums Prives Blessed Baraka"
+    },
+    {
+      "name": "Juliette Has A Gun Musc Invisible"
+    },
+    {
+      "name": "Mancera Cedrat Boise"
+    },
+    {
+      "name": "Ralph Lauren Polo Blue"
+    },
+    {
+      "name": "Chloé Nomade Nuit d’Egypte"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Black Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    },
+    {
+      "name": "Mon Paris",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Orchidée Vanille",
+      "brand": "Van Cleef & Arpels"
+    },
+    {
+      "name": "Angel Muse",
+      "brand": "Mugler"
+    },
+    {
+      "name": "D&G Anthology L'Imperatrice 3",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Bibliothèque",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Lost Cherry",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Aqua Allegoria Lys Soleia",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Santal Majuscule",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "L'Eau Couture",
+      "brand": "Elie Saab"
+    },
+    {
+      "name": "Nomade",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Ombré Leather (2018)",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Spiritueuse Double Vanille",
+      "brand": "Guerlain"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "High Line",
+      "brand": "Bond No 9"
+    },
+    {
+      "name": "Tulip Silk",
+      "brand": "Gallagher Fragrances"
+    },
+    {
+      "name": "La Tulipe",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Bal d Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Sculpture Delicate Fleur",
+      "brand": "Nikos"
+    },
+    {
+      "name": "Pure White Linen",
+      "brand": "Estee Lauder"
+    },
+    {
+      "name": "Supra Floral",
+      "brand": "Mugler"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 2,
+    "moderate": 2,
+    "longLasting": 6,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 5,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 2,
+    "fair": 1,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 10.0,
+    "spring": 100.0,
+    "summer": 40.0,
+    "fall": 10.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 70.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": [
+    "This fragrance is pretty magical. It may seem simple, but I think it's ingenious. On the opening, you get a very green floral scent, almost like you're getting the entire story behind the bouquet; you can smell the leaves, the fresh-cut stems, the cool water in the vase, the tulip bulbs. I would say it's a perfect spring fragrance, a very wet and organic scent, beautifully composed. The opening reads a tiny bit lactonic on my skin; this may be due to the amber. I was surprised by this note, given the greenness and freshness of this floral, but the very mild milkiness wasn't unwelcome. This perfume becomes a little sweeter on the skin with time. The greenness fades away a bit, and you're left with the sweeter, denser floral scent. I would describe this as a green, fresh, dewy floral, even with the amber notes. Even though it opens very green, I wouldn't say it's sharp at all; it's a very smooth, round, green, watery opening. This is overall a lovely fragrance, better than I expected, and a safe blind buy for tulip lovers.",
+    "Smells like sour green apples (real apples, not an artificial “green apple” scent like you’d find in candy and sodas) mixed with dirt and the petrichor smell after it rains, plus a big dose of pretty florals in the background.",
+    "This is one of those fragrances that you have to allow it to work it’s magic before you cast your opinions. When first sprayed, it’s screams woody men’s cologne. However after 30 minutes or so, it converts into this wonderful fragrance which then becomes absolutely pleasing on the nose. You actually start to smell tulips which seems to have been dipped in citrus sparkling water which then dries down to have this musky vetiver aroma. This lasted about 5-7 hours whilst becoming a close to the skin scent in the last hour. I wouldn’t have bought this by the smell of the first spray, however the dry down is amazing allowed me to invest and commit to a bottle.",
+    "This fragrance is pretty magical. It may seem simple, but I think it's ingenious. On the opening, you get a very green floral scent, almost like you're getting the entire story behind the bouquet; you can smell the leaves, the fresh-cut stems, the cool water in the vase, the tulip bulbs. I would say it's a perfect spring fragrance, a very wet and organic scent, beautifully composed. The opening reads a tiny bit lactonic on my skin; this may be due to the amber. I was surprised by this note, given the greenness and freshness of this floral, but the very mild milkiness wasn't unwelcome. This perfume becomes a little sweeter on the skin with time. The greenness fades away a bit, and you're left with the sweeter, denser floral scent. I would describe this as a green, fresh, dewy floral, even with the amber notes. Even though it opens very green, I wouldn't say it's sharp at all; it's a very smooth, round, green, watery opening. This is overall a lovely fragrance, better than I expected, and a safe blind buy for tulip lovers."
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "perfumeName": "Perfume Oasis Armaf",
+  "brand": "Armaf",
+  "description": "Perfume Oasis by Armaf is a Floral Fruity fragrance for women and men. This is a new fragrance. Perfume Oasis was launched in 2024. Top notes are Peach, Pineapple, Bergamot, Pear and Plum; middle notes are Cashmere Wood, Violet Leaves, Freesia and Jasmine; base notes are Agarwood, Sandalwood, Amber, Vanilla and Musk. Perfume Oasis is a versatile scent suitable for any occasion. Its fruity and floral elements make it perfect for daytime wear, while its seductive base of sandalwood and aromatic musk make it an excellent choice for evening events and special occasions. Whether it's spring, summer, autumn, or winter, this fragrance is a timeless addition to your collection, promising a tropical fragrance that lingers across seasons.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.92893.jpg",
+  "rating": 4.52,
+  "ratingCount": 23,
+  "notes": {
+    "topNotes": [
+      "Peach",
+      "Pineapple",
+      "Bergamot",
+      "Pear",
+      "Plum"
+    ],
+    "heartNotes": [
+      "Cashmere Wood",
+      "Violet Leaves",
+      "Freesia",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Agarwood",
+      "Sandalwood",
+      "Amber",
+      "Vanilla",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Navitus Parfums Baklava Royale"
+    },
+    {
+      "name": "Juliette Has A Gun Ode To Dullness"
+    },
+    {
+      "name": "Rasasi Hawas Fire"
+    },
+    {
+      "name": "Ulrich Lang Lethe"
+    },
+    {
+      "name": "Les Indemodables Vanille Havane"
+    },
+    {
+      "name": "Billie Eilish Your Turn II"
+    },
+    {
+      "name": "Xerjoff Louis XV 1722 Rosé"
+    },
+    {
+      "name": "Horace Vintage Vanilla"
+    },
+    {
+      "name": "Billie Eilish Your Turn"
+    },
+    {
+      "name": "Arabiyat Prestige Al Noor"
+    },
+    {
+      "name": "Dior Fahrenheit Le Parfum"
+    },
+    {
+      "name": "Pantheon Roma Anniversario"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Desert Star",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Liquid Brun",
+      "brand": "French Avenue"
+    },
+    {
+      "name": "Sehr",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Khamrah Qahwa",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Liam",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Arabian Sky",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Desert Rose",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Club de Nuit Oud",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Club de Nuit Untold",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Club de Nuit Sillage",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Rifaaqat",
+      "brand": "PARIS CORNER"
+    },
+    {
+      "name": "Mashrabya",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Teriaq Intense",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Club De Nuit Urban Elixir",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Desert Breeze",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Eclaire",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Khamrah Dukhan",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "9 PM Rebel",
+      "brand": "Afnan"
+    },
+    {
+      "name": "Ameer Al Oudh Intense Oud",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Turathi Blue",
+      "brand": "Afnan"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Erba Pura",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Amber Oud Gold Edition",
+      "brand": "Al Haramain Perfumes"
+    },
+    {
+      "name": "Kirke",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Club de Nuit Oud",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Versace Man Eau Fraiche Extreme",
+      "brand": "Versace"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 6,
+    "longLasting": 11,
+    "eternal": 4,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 6,
+    "moreFemale": 7,
+    "unisex": 12,
+    "moreMale": 6,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 1,
+    "goodQuality": 14,
+    "excellentQuality": 5,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 60.0,
+    "spring": 93.3333,
+    "summer": 86.6667,
+    "fall": 93.3333,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 86.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 5,
+    "strong": 11,
+    "enormous": 3,
+    "mostVoted": "strong"
+  },
+  "review": [
+    "Armaf Perfume Oasis Just got a sample of this. It’s very fruity at the opening, sweet but fresh. I can smell the woody notes right at the beginning. The Oud is really soft here. As it starts to dry down, I can notice the amber and the musk more, mixed up with the jasmine and the powdery notes. It settles in a sweet, fruity and a bit spicy fresh, a bit aquatic and quite rounded scent. I think it would be a good scent for spring/summer if you like that profile of fruity/fresh and slightly musky/woody and a bit of Oud.",
+    "En mi opinión no me párese nada unisex Es para mujer totalmente huele mucho al jazmin el durazno y la madera me da un tono como a una señora de buena clase refinada sexy con buen estilo propio fresca y deja su aroma muy proyectado Para señora muy bien 10 de 10 Para hombre ni lo pienses",
+    "Great fragrance. A blast in your face fruity punch scent that has a strong personality. It is just a great fun scent to wear and will get you compliments and leave its mark wherever you go. Impressive longevity esp if you spray on clothes. Worthy addition to anyone's collection and a decent price. It has a similar DNA to Armaf Club De Nuit Oud, with perhaps less of the oud note.",
+    "According to ArahiWorld this is like Erba Pura and Bitter Beach had a baby. @Spencescents - well... considering the Arabic perfumes dupe mainly all the most popular and trendy scents there is a high chance that this WILL actually smell like Bitter Peach and Erba Pura. You sound a bit childish.",
+    "Once again just vote thumbs down on all the smells like frags to push them to the back and outa the way. Just cuz u think u know the notes doesn't mean it's gonna be Tom Ford bitter peach. F@cking children.....",
+    "Great fragrance. A blast in your face fruity punch scent that has a strong personality. It is just a great fun scent to wear and will get you compliments and leave its mark wherever you go. Impressive longevity esp if you spray on clothes. Worthy addition to anyone's collection and a decent price. It has a similar DNA to Armaf Club De Nuit Oud, with perhaps less of the oud note.",
+    "Armaf Perfume Oasis Just got a sample of this. It’s very fruity at the opening, sweet but fresh. I can smell the woody notes right at the beginning. The Oud is really soft here. As it starts to dry down, I can notice the amber and the musk more, mixed up with the jasmine and the powdery notes. It settles in a sweet, fruity and a bit spicy fresh, a bit aquatic and quite rounded scent. I think it would be a good scent for spring/summer if you like that profile of fruity/fresh and slightly musky/woody and a bit of Oud.",
+    "En mi opinión no me párese nada unisex Es para mujer totalmente huele mucho al jazmin el durazno y la madera me da un tono como a una señora de buena clase refinada sexy con buen estilo propio fresca y deja su aroma muy proyectado Para señora muy bien 10 de 10 Para hombre ni lo pienses"
+  ]
+}

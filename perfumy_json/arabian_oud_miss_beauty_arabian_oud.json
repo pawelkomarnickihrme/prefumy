@@ -1,0 +1,124 @@
+{
+  "perfumeName": "Miss Beauty Arabian Oud",
+  "brand": "Arabian Oud",
+  "description": "Miss Beauty by Arabian Oud is a Floral Fruity fragrance for women. Top notes are Passionfruit, Bergamot and Neroli; middle notes are Floral Notes and Lavender; base notes are Cedar, Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.21632.jpg",
+  "rating": 3.67,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Passionfruit",
+      "Bergamot",
+      "Neroli"
+    ],
+    "heartNotes": [
+      "Floral Notes",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Cedar",
+      "Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Bleu de Chanel Parfum"
+    },
+    {
+      "name": "Diptyque L'Eau Papier"
+    },
+    {
+      "name": "Czech & Speake Cuba Eau de Parfum"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Guerlain Tobacco Honey"
+    },
+    {
+      "name": "Romeo Gigli Romeo di Romeo Gigli"
+    },
+    {
+      "name": "Contes de Parfums Dubai (Anne Flipo)"
+    },
+    {
+      "name": "AMD Perfumes Oud Khas"
+    },
+    {
+      "name": "Moresque Regina"
+    },
+    {
+      "name": "Hugo Boss Boss Bottled Triumph Elixir"
+    },
+    {
+      "name": "Rogue Perfumery Flos Mortis"
+    },
+    {
+      "name": "Nasomatto Duro"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Honour Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Tilleul",
+      "brand": "D’ORSAY"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "MOON 14 Pink",
+      "brand": "Arabian Oud"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 66.6667,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

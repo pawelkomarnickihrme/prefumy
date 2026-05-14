@@ -1,0 +1,103 @@
+{
+  "perfumeName": "Fofa! Abelha Rainha",
+  "brand": "Abelha Rainha",
+  "description": "Fofa! by Abelha Rainha is a Floral Fruity fragrance for women. Fofa! was launched in 2010. Top notes are Bergamot, Wild Strawberry, Raspberry and Blackberry; middle notes are Grapes, Peony and Lily-of-the-Valley; base notes are Sandalwood, Musk, Amber and Tonka Bean.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.74261.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Wild Strawberry",
+      "Raspberry",
+      "Blackberry"
+    ],
+    "heartNotes": [
+      "Grapes",
+      "Peony",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Musk",
+      "Amber",
+      "Tonka Bean"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Amouage Jubilation 40 Man"
+    },
+    {
+      "name": "Lattafa Perfumes Asad"
+    },
+    {
+      "name": "Zara Batman"
+    },
+    {
+      "name": "Lattafa Perfumes Fakhar Black"
+    },
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Yves Saint Laurent Y Eau de Toilette"
+    },
+    {
+      "name": "Lattafa Perfumes Peace & Love"
+    },
+    {
+      "name": "Issey Miyake Pleats Please"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Maison Alhambra III L'Impressio"
+    },
+    {
+      "name": "Bohoboco Magic Mushrooms"
+    },
+    {
+      "name": "Giardini Di Toscana Bianco Latte"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {},
+  "timeOfDay": {},
+  "sillage": {
+    "intimate": 0,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

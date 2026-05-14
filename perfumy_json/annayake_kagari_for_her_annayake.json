@@ -1,0 +1,232 @@
+{
+  "perfumeName": "Kagari For Her Annayake",
+  "brand": "Annayake",
+  "description": "Kagari For Her by Annayake is a fragrance for women. Kagari For Her was launched in 2023. Top notes are Ginger, Mandarin Orange and Pear; middle notes are Orange Blossom, Neroli and Heliotrope; base notes are Vanilla, Tonka Bean, Patchouli and Praline.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.84051.jpg",
+  "rating": 4.03,
+  "ratingCount": 39,
+  "notes": {
+    "topNotes": [
+      "Ginger",
+      "Mandarin Orange",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Orange Blossom",
+      "Neroli",
+      "Heliotrope"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Tonka Bean",
+      "Patchouli",
+      "Praline"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Fragrance World Posh Malt"
+    },
+    {
+      "name": "Parfums de Coeur Skin Musk"
+    },
+    {
+      "name": "Lattafa Perfumes Bade'e Al Oud Amethyst"
+    },
+    {
+      "name": "Armaf Odyssey Homme White Edition"
+    },
+    {
+      "name": "Nemat International Vanilla Musk Eau de Parfum"
+    },
+    {
+      "name": "Amouage Guidance"
+    },
+    {
+      "name": "Akro Smoke"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '40"
+    },
+    {
+      "name": "The 7 Virtues Cherry Ambition"
+    },
+    {
+      "name": "By / Rosie Jane Leila Lou"
+    },
+    {
+      "name": "Maison Alhambra Kismet Magic"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Dior Addict",
+      "brand": "Dior"
+    },
+    {
+      "name": "Pure Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Black Opium Over Red",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Goddess",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Organza",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "L'Interdit Eau de Parfum",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Mon Guerlain Eau de Parfum Intense",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Dolce Vita",
+      "brand": "Dior"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Bouquet Ideale",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Aqua Allegoria Pamplelune",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Un Jardin Sur La Lagune",
+      "brand": "Hermès"
+    },
+    {
+      "name": "CK One",
+      "brand": "Calvin Klein"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Armani Code for Women",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Armani Code Ultimate Femme",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Trouble",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Deep Red",
+      "brand": "Hugo Boss"
+    },
+    {
+      "name": "Vanira Moorea",
+      "brand": "Parfums Berdoues"
+    },
+    {
+      "name": "About That Night",
+      "brand": "La Perla"
+    },
+    {
+      "name": "Myrrh Tonka",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "L Interdit Eau de Parfum Rouge",
+      "brand": "Givenchy"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 9,
+    "longLasting": 4,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 13,
+    "moreFemale": 7,
+    "unisex": 3,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 7,
+    "goodQuality": 4,
+    "excellentQuality": 2,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 81.25,
+    "spring": 87.5,
+    "summer": 37.5,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 93.75,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 12,
+    "strong": 4,
+    "enormous": 2,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "Vivid scent, reminds me of flames. The main axis is neroli, ginger and vanilla. Softening it, orange blossom, pear, mandarin. Deepening it patchouli and tonka bean. Adding mystery - heliotrope and praline. The sillage feels substantial. For 6 hours it is vivid, then it calms down but still has its moments. The dry-down is subtle, feminine and pretty.",
+    "It forced me to buy it, spending my last money. Suddenly found, fell in love with this masterpiece, bought. My wallet cries, even if they're not extremely expensive, but the aroma... M A S T E R P I E C E",
+    "Bought blind and no regrets, nice price for a 100ml! A nice soft floral powdery scent, you can smell every fragrance note and the patchouli in not overpowering. You can really smell the heliotrope which makes the powder and also smells a bit like almond, the combination with the orange blossom and neroli makes it nice floral. Once it dries completely you can smell the vanilla, tonka bean, praline and patchouli. If you like powdery scents then this is definitely recommended. The sillage is not bad yet definitely perceptible for over 6 hours, but I don't care to re-spray regularly.",
+    "Vivid scent, reminds me of flames. The main axis is neroli, ginger and vanilla. Softening it, orange blossom, pear, mandarin. Deepening it patchouli and tonka bean. Adding mystery - heliotrope and praline. The sillage feels substantial. For 6 hours it is vivid, then it calms down but still has its moments. The dry-down is subtle, feminine and pretty.",
+    "It forced me to buy it, spending my last money. Suddenly found, fell in love with this masterpiece, bought. My wallet cries, even if they're not extremely expensive, but the aroma... M A S T E R P I E C E"
+  ]
+}

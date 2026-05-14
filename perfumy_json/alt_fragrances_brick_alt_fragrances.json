@@ -1,0 +1,117 @@
+{
+  "perfumeName": "Brick ALT. Fragrances",
+  "brand": "ALT. Fragrances",
+  "description": "Brick by ALT. Fragrances is a fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.86971.jpg",
+  "rating": 3.38,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Givenchy Gentleman Eau de Parfum Boisée"
+    },
+    {
+      "name": "Maison Martin Margiela Under The Lemon Tree"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "La Perla Let The Dance Begin"
+    },
+    {
+      "name": "Arabiyat Prestige Marwa"
+    },
+    {
+      "name": "Tom Ford Tobacco Vanille"
+    },
+    {
+      "name": "Halloween Halloween Man Mystery"
+    },
+    {
+      "name": "Le Labo Another 13"
+    },
+    {
+      "name": "Subversive Scents by The Rolling Stones RS No.9"
+    },
+    {
+      "name": "By Kilian Roses on Ice"
+    },
+    {
+      "name": "Armaf Odyssey Mega Man"
+    },
+    {
+      "name": "Kerosene Blackmail"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Y Eau de Parfum",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Executive",
+      "brand": "ALT. Fragrances"
+    },
+    {
+      "name": "Cherry Smash",
+      "brand": "ALT. Fragrances"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Tuscan Leather",
+      "brand": "Tom Ford"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 2,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 2,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 75.0,
+    "spring": 0.0,
+    "summer": 25.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 50.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

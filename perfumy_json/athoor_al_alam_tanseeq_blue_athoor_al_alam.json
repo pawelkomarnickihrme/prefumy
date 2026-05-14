@@ -1,0 +1,109 @@
+{
+  "perfumeName": "Tanseeq Blue Athoor Al Alam",
+  "brand": "Athoor Al Alam",
+  "description": "Tanseeq Blue by Athoor Al Alam is a Floral Aquatic fragrance for men. This is a new fragrance. Tanseeq Blue was launched in 2024. Top notes are Sea Notes and Blackcurrant; middle notes are Transparent Flowers, Seaweed and Nutmeg; base notes are Woodsy Notes and Musk. A Fresh Ocean Breeze Intertwined With Sweet Blackcurrant And A Hint Of Floral Transparency, Finishing With A Subtle Musky And Woody Undertone.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.98894.jpg",
+  "rating": 4.25,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Sea Notes",
+      "Blackcurrant"
+    ],
+    "heartNotes": [
+      "Transparent Flowers",
+      "Seaweed",
+      "Nutmeg"
+    ],
+    "baseNotes": [
+      "Woodsy Notes",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Dior Fahrenheit"
+    },
+    {
+      "name": "Jacques Fath Encens Copal"
+    },
+    {
+      "name": "Afnan Turathi Electric"
+    },
+    {
+      "name": "By Kilian Angels' Share"
+    },
+    {
+      "name": "Rue Broca Théorème Matrix"
+    },
+    {
+      "name": "Azzaro Forever Wanted Elixir"
+    },
+    {
+      "name": "Jo Malone London Poppy & Barley"
+    },
+    {
+      "name": "Rasasi Hawas Atlantis"
+    },
+    {
+      "name": "Prada Prada L'Homme"
+    },
+    {
+      "name": "Narciso Rodriguez Jasmine Musc"
+    },
+    {
+      "name": "Dior Tobacolor"
+    },
+    {
+      "name": "Nasomatto Narcotic Venus"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 3,
+    "eternal": 1,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 75.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 75.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

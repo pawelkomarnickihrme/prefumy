@@ -1,0 +1,249 @@
+{
+  "perfumeName": "Ego Antonio Maretti",
+  "brand": "Antonio Maretti",
+  "description": "Ego by Antonio Maretti is a Oriental fragrance for men. Ego was launched in 2022. The nose behind this fragrance is Cristian Calabro. Top note is Bergamot; middle notes are Cloves, Cacao and Lavender; base notes are Patchouli, Vanilla and Labdanum.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.75965.jpg",
+  "rating": 3.78,
+  "ratingCount": 60,
+  "notes": {
+    "topNotes": [
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Cloves",
+      "Cacao",
+      "Lavender"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Vanilla",
+      "Labdanum"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Marc-Antoine Barrois Tilia"
+    },
+    {
+      "name": "MAISON ASRAR Vanilla Seduction"
+    },
+    {
+      "name": "Imaginary Authors Untamable"
+    },
+    {
+      "name": "Grès Cabotine Turquoise"
+    },
+    {
+      "name": "Jessica Simpson Fancy Nights"
+    },
+    {
+      "name": "Dame Perfumery Pineapple Musk"
+    },
+    {
+      "name": "Xerjoff Yacht Club de Monaco"
+    },
+    {
+      "name": "Rayhaan Terra"
+    },
+    {
+      "name": "Zara Gourmand Coffee"
+    },
+    {
+      "name": "Clive Christian Town & Country"
+    },
+    {
+      "name": "Miller Harris La Feuille"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "London for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Tobacco",
+      "brand": "Franck Boclet"
+    },
+    {
+      "name": "Eau Sauvage",
+      "brand": "Dior"
+    },
+    {
+      "name": "Fahrenheit",
+      "brand": "Dior"
+    },
+    {
+      "name": "Tartufo",
+      "brand": "Brocard"
+    },
+    {
+      "name": "Opium Pour Homme",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Terre d'Hermès",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Bois Impérial",
+      "brand": "Essential Parfums"
+    },
+    {
+      "name": "J'ose",
+      "brand": "Eisenberg"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Moustache Eau de Parfum",
+      "brand": "Rochas"
+    },
+    {
+      "name": "I'm Not Going to Disturb You Homme",
+      "brand": "Yohji Yamamoto"
+    },
+    {
+      "name": "L’Homme Idéal Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Toy Boy",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Bespoke",
+      "brand": "Hackett London"
+    },
+    {
+      "name": "Free d'Homme",
+      "brand": "CoSTUME NATIONAL"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Stone For Him",
+      "brand": "Replay"
+    },
+    {
+      "name": "Cuir Mandarine",
+      "brand": "David Jourquin"
+    },
+    {
+      "name": "Epic Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Breath Of God",
+      "brand": "Lush"
+    },
+    {
+      "name": "Rococo",
+      "brand": "The Merchant of Venice"
+    },
+    {
+      "name": "Cashmere",
+      "brand": "Luigi Borrelli"
+    },
+    {
+      "name": "Black Perfecto by La Petite Robe Noire Eau de Toilette Florale",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Burdel",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "Victory Cologne",
+      "brand": "President Trump"
+    },
+    {
+      "name": "Patchouli Magique",
+      "brand": "Nouvelle Etoile Novaa Zara"
+    },
+    {
+      "name": "Just Cavalli Wild Heart for Him",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Ombre Indigo",
+      "brand": "Olfactive Studio"
+    },
+    {
+      "name": "Iris Fauve",
+      "brand": "Atelier des Ors"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 3,
+    "weak": 8,
+    "moderate": 17,
+    "longLasting": 9,
+    "eternal": 6,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 11,
+    "moreMale": 21,
+    "male": 16,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 5,
+    "overpriced": 11,
+    "fair": 14,
+    "goodQuality": 13,
+    "excellentQuality": 4,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 72.4138,
+    "spring": 24.1379,
+    "summer": 24.1379,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 51.7241,
+    "night": 75.8621,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 8,
+    "moderate": 27,
+    "strong": 7,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": [
+    "The whole Mareti line, which is 50 ml, is pretty mediocre for me. In the spirit of modern new-make luxury. Nothing really catches my eye. All four perfumes are secondary. Ego for me is only cloves and spices, + vanilla there somewhere in the distance. Not bad, but some kind of flat and monotonous sound for the whole time (three-four hours), then fading away works for a couple more hours, leaving the same generally the same base that in the middle. As if it lacks sourness or something woody and spicy. In my opinion, the flavor is very age-appropriate. And it is definitely not an uncle in an expensive car with expensive watches and an expensive suit. For me it's boring."
+  ]
+}

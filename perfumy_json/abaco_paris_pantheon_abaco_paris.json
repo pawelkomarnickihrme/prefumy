@@ -1,0 +1,108 @@
+{
+  "perfumeName": "Pantheon Abaco Paris",
+  "brand": "Abaco Paris",
+  "description": "Pantheon by Abaco Paris is a Woody fragrance for women and men. Pantheon was launched during the 2020's. The nose behind this fragrance is Nejla Barbir.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90316.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "Maison Tahité – Officine Creative Profumi Vanextasy"
+    },
+    {
+      "name": "Chanel Antaeus"
+    },
+    {
+      "name": "Une Nuit Nomade Chemin D'Amande"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male"
+    },
+    {
+      "name": "Ex Nihilo Atlas Fever"
+    },
+    {
+      "name": "Lush Sticky Dates"
+    },
+    {
+      "name": "Nautica Nautica Voyage"
+    },
+    {
+      "name": "Memo Paris Italian Leather"
+    },
+    {
+      "name": "Montblanc Legend Spirit"
+    },
+    {
+      "name": "Régime des Fleurs Willows"
+    },
+    {
+      "name": "Prada Paradigme"
+    },
+    {
+      "name": "Fragrance Du Bois Sirène"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Santal 33",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Sandalwood Temple",
+      "brand": "Sana Jardin"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

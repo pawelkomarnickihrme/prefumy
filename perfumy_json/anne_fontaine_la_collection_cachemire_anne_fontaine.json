@@ -1,0 +1,203 @@
+{
+  "perfumeName": "La Collection Cachemire Anne Fontaine",
+  "brand": "Anne Fontaine",
+  "description": "La Collection Cachemire by Anne Fontaine is a Floral Fruity fragrance for women. La Collection Cachemire was launched in 2011. Top notes are Lilac, Mandarin Orange and Peach; middle notes are Patchouli and Geranium; base notes are Red Pepper and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.24747.jpg",
+  "rating": 4.0,
+  "ratingCount": 15,
+  "notes": {
+    "topNotes": [
+      "Lilac",
+      "Mandarin Orange",
+      "Peach"
+    ],
+    "heartNotes": [
+      "Patchouli",
+      "Geranium"
+    ],
+    "baseNotes": [
+      "Red Pepper",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ralph Lauren Ralph's Club New York"
+    },
+    {
+      "name": "Revlon Fire & Ice"
+    },
+    {
+      "name": "Mugler Alien"
+    },
+    {
+      "name": "PARIS CORNER North Stag Expressions IV QUATRE"
+    },
+    {
+      "name": "Guerlain Vanille Planifolia Extrait 21"
+    },
+    {
+      "name": "Phlur Beach Skin"
+    },
+    {
+      "name": "Poesie Amaterasu"
+    },
+    {
+      "name": "Jo Malone London Wild Bluebell"
+    },
+    {
+      "name": "Zoologist Perfumes Bat Edition 2020"
+    },
+    {
+      "name": "Lattafa Perfumes Vintage Radio"
+    },
+    {
+      "name": "Mugler A*Men Pure Tonka"
+    },
+    {
+      "name": "Khadlaj Perfumes Peach Velvet"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Noa",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Poeme",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "La Collection Soie",
+      "brand": "Anne Fontaine"
+    },
+    {
+      "name": "Vanderbilt",
+      "brand": "Gloria Vanderbilt"
+    },
+    {
+      "name": "Cheap & Chic I Love Love",
+      "brand": "Moschino"
+    },
+    {
+      "name": "John Galliano",
+      "brand": "John Galliano"
+    },
+    {
+      "name": "LouLou",
+      "brand": "Cacharel"
+    },
+    {
+      "name": "Kenzo Jungle L'Elephant",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Agent Provocateur Maitresse",
+      "brand": "Agent Provocateur"
+    },
+    {
+      "name": "Little Black Dress",
+      "brand": "Avon"
+    },
+    {
+      "name": "Dune",
+      "brand": "Dior"
+    },
+    {
+      "name": "Angel Schlesser Femme",
+      "brand": "Angel Schlesser"
+    },
+    {
+      "name": "Perles De Lalique",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Chergui",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Dali Parfum de Toilette",
+      "brand": "Salvador Dali"
+    },
+    {
+      "name": "Far Away",
+      "brand": "Avon"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Gucci Guilty",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Emir",
+      "brand": "M Micallef"
+    },
+    {
+      "name": "Difference Women",
+      "brand": "s Oliver"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 83.3333,
+    "summer": 33.3333,
+    "fall": 83.3333,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 83.3333,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 3,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,172 @@
+{
+  "perfumeName": "Art d'Amour Armaf",
+  "brand": "Armaf",
+  "description": "Art d'Amour by Armaf is a Chypre Floral fragrance for women. Top notes are Orange, Bergamot, Lemon, Litchi and Pear; middle notes are Rose, Fruity Notes and Jasmine; base notes are Tonka Bean, Patchouli, Musk and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.77871.jpg",
+  "rating": 3.67,
+  "ratingCount": 12,
+  "notes": {
+    "topNotes": [
+      "Orange",
+      "Bergamot",
+      "Lemon",
+      "Litchi",
+      "Pear"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Fruity Notes",
+      "Jasmine"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Patchouli",
+      "Musk",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Portals Parfums The Contortionist"
+    },
+    {
+      "name": "Maison Alhambra Lovely Chèrie"
+    },
+    {
+      "name": "Xerjoff Torino25"
+    },
+    {
+      "name": "Essential Parfums Bois Impérial"
+    },
+    {
+      "name": "Reef Perfumes Titan"
+    },
+    {
+      "name": "Louis Vuitton Moon Tale"
+    },
+    {
+      "name": "Ralph Lauren Romance"
+    },
+    {
+      "name": "EIGHT & BOB Le Pari d'Honfleur"
+    },
+    {
+      "name": "Louis Vuitton Ombre Nomade"
+    },
+    {
+      "name": "Guerlain Épices Exquises"
+    },
+    {
+      "name": "Alkemia Perfumes Chocolat Noir"
+    },
+    {
+      "name": "Roja Dove Burlington 1819"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Club de Nuit Intense",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Nomade",
+      "brand": "Chloé"
+    },
+    {
+      "name": "Club de Nuit White Imperiale",
+      "brand": "Armaf"
+    },
+    {
+      "name": "Soft",
+      "brand": "Al-Rehab"
+    },
+    {
+      "name": "Viva la Juicy Gold Couture",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Ansaam Gold",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "London for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Guilty Pour Homme",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Haya",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancome"
+    },
+    {
+      "name": "Delina",
+      "brand": "Parfums de Marly"
+    },
+    {
+      "name": "Pi",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Very Good Girl",
+      "brand": "Carolina Herrera"
+    },
+    {
+      "name": "King",
+      "brand": "Bharara"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 5,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 5,
+    "moreFemale": 3,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 2,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 6,
+    "excellentQuality": 2,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 50.0,
+    "spring": 100.0,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 4,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

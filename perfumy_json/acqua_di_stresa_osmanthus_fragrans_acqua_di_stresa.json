@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Osmanthus Fragrans Acqua di Stresa",
+  "brand": "Acqua di Stresa",
+  "description": "Osmanthus Fragrans by Acqua di Stresa is a Floral Fruity fragrance for women. Top notes are Osmanthus and Pomegranate; middle notes are Rose, Camellia, Jasmine and Hyacinth; base notes are Musk and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28900.jpg",
+  "rating": 3.26,
+  "ratingCount": 35,
+  "notes": {
+    "topNotes": [
+      "Osmanthus",
+      "Pomegranate"
+    ],
+    "heartNotes": [
+      "Rose",
+      "Camellia",
+      "Jasmine",
+      "Hyacinth"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Versace Bright Crystal"
+    },
+    {
+      "name": "Guerlain Pêche Mirage"
+    },
+    {
+      "name": "Phlur Cashmere Skin"
+    },
+    {
+      "name": "Kayali Fragrances Yum Boujee Marshmallow | 81"
+    },
+    {
+      "name": "Fragrance World Creme of Clouds"
+    },
+    {
+      "name": "Philosophy Amazing Grace"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '71"
+    },
+    {
+      "name": "Maison Alhambra Monocline 02"
+    },
+    {
+      "name": "Fine'ry. Magnetic Candy"
+    },
+    {
+      "name": "Bentley Bentley for Men Intense"
+    },
+    {
+      "name": "Profumum Roma Confetto"
+    },
+    {
+      "name": "Chloé Magnolia Alba"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Shalimar Parfum Initial",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Narciso Rodriguez For Her",
+      "brand": "Narciso Rodriguez"
+    },
+    {
+      "name": "Magie Noire",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Un Jardin Sur Le Toit",
+      "brand": "Hermès"
+    },
+    {
+      "name": "24 Faubourg",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Angel",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Chance Eau Tendre",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Chamade",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Mitsouko Eau de Toilette",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Jicky",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Les Exclusifs de Chanel Coromandel",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Nuit de Cellophane",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Samsara Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Les Exclusifs de Chanel Beige",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Kelly Calèche",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Mitsouko Eau de Parfum",
+      "brand": "Guerlain"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Eau des Merveilles",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Un Jardin Sur Le Nil",
+      "brand": "Hermès"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Epic",
+      "brand": "Blackglama"
+    },
+    {
+      "name": "Inle",
+      "brand": "Memo Paris"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 2,
+    "moderate": 6,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 1,
+    "unisex": 4,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 2,
+    "fair": 2,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "overpriced"
+  },
+  "season": {
+    "winter": 12.5,
+    "spring": 81.25,
+    "summer": 68.75,
+    "fall": 37.5,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 18.75,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 8,
+    "strong": 2,
+    "enormous": 8,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

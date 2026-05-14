@@ -1,0 +1,106 @@
+{
+  "perfumeName": "Jowara Asgharali",
+  "brand": "Asgharali",
+  "description": "Jowara by Asgharali is a Floral Woody Musk fragrance for women and men. Jowara was launched in 2013. Top notes are Flowers and Fruity Notes; middle note is Woodsy Notes; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.67173.jpg",
+  "rating": 5.0,
+  "ratingCount": 2,
+  "notes": {
+    "topNotes": [
+      "Flowers",
+      "Fruity Notes"
+    ],
+    "heartNotes": [
+      "Woodsy Notes"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Byredo De Los Santos"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Zadig & Voltaire This is Him"
+    },
+    {
+      "name": "Arquiste Nocturnality"
+    },
+    {
+      "name": "Roja Dove Amber Aoud"
+    },
+    {
+      "name": "Aromatix X French Avenue Magnetiq"
+    },
+    {
+      "name": "Givenchy Ysatis"
+    },
+    {
+      "name": "Essential Parfums Velvet Iris"
+    },
+    {
+      "name": "Tubbees Cookies & Cream"
+    },
+    {
+      "name": "Tom Ford White Suede"
+    },
+    {
+      "name": "Mango Oud Organza"
+    },
+    {
+      "name": "Amouage Reflection Man"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

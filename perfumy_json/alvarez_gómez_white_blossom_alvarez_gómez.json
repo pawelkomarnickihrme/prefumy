@@ -1,0 +1,116 @@
+{
+  "perfumeName": "White Blossom Alvarez Gómez",
+  "brand": "Alvarez Gómez",
+  "description": "White Blossom by Alvarez Gómez is a Floral Green fragrance for women and men.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.20417.jpg",
+  "rating": 4.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [],
+    "heartNotes": [],
+    "baseNotes": []
+  },
+  "similarPerfumes": [
+    {
+      "name": "The Dua Brand Moon of Nordic Nights"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Vanilla Dunes"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Elixir"
+    },
+    {
+      "name": "Etat Libre d'Orange Rien Intense Incense"
+    },
+    {
+      "name": "Jean Paul Gaultier Scandal Pour Homme Absolu"
+    },
+    {
+      "name": "Sora Dora Jany"
+    },
+    {
+      "name": "Atelier des Ors Rose Omeyyade Vintage"
+    },
+    {
+      "name": "Diptyque Lazulio"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Uomo"
+    },
+    {
+      "name": "PARIS CORNER Emir Vanilla and Roses"
+    },
+    {
+      "name": "Mugler Mugler Cologne"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Camelia",
+      "brand": "Corine de Farme"
+    },
+    {
+      "name": "Cinema",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Narcotic Venus",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Miu Miu Fleur D Argent",
+      "brand": "Miu Miu"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 100.0,
+    "fall": 100.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 0.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,193 @@
+{
+  "perfumeName": "Whatever It Takes Lucy Liu Apple Beauty",
+  "brand": "Apple Beauty",
+  "description": "Whatever It Takes Lucy Liu by Apple Beauty is a Chypre Floral fragrance for women. Whatever It Takes Lucy Liu was launched in 2013. Top notes are Pear, Hyacinth and Jasmine; middle notes are Apricot, Osmanthus and Lily-of-the-Valley; base notes are Musk, Patchouli, Sandalwood and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.58975.jpg",
+  "rating": 3.5,
+  "ratingCount": 4,
+  "notes": {
+    "topNotes": [
+      "Pear",
+      "Hyacinth",
+      "Jasmine"
+    ],
+    "heartNotes": [
+      "Apricot",
+      "Osmanthus",
+      "Lily-of-the-Valley"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Patchouli",
+      "Sandalwood",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Ffern Spring 24"
+    },
+    {
+      "name": "Jovoy Paris Fire At Will"
+    },
+    {
+      "name": "Czech & Speake No 88 Cologne"
+    },
+    {
+      "name": "Byredo Bal d'Afrique"
+    },
+    {
+      "name": "Valentino Born in Roma Extradose Donna"
+    },
+    {
+      "name": "Atelier des Ors Novae Vanilla"
+    },
+    {
+      "name": "BellaVita White Oud"
+    },
+    {
+      "name": "Roja Dove Apex Parfum"
+    },
+    {
+      "name": "For Strange Women November"
+    },
+    {
+      "name": "TUMI Signature"
+    },
+    {
+      "name": "Lalique Lalique Pour Homme Equus"
+    },
+    {
+      "name": "Lattafa Perfumes Angham"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Eau des Merveilles Bleue",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Santal Blush",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Liaisons Dangereuses",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Eclat d’Arpège",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "London",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Classic",
+      "brand": "Banana Republic"
+    },
+    {
+      "name": "Set Sail Martinique",
+      "brand": "Tommy Bahama"
+    },
+    {
+      "name": "Reb'l Fleur",
+      "brand": "Rihanna"
+    },
+    {
+      "name": "Peace, Love and Juicy Couture",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Violet Eyes",
+      "brand": "Elizabeth Taylor"
+    },
+    {
+      "name": "Couture Couture",
+      "brand": "Juicy Couture"
+    },
+    {
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden"
+    },
+    {
+      "name": "James Bond 007 for Women",
+      "brand": "Eon Productions"
+    },
+    {
+      "name": "Premier Jour",
+      "brand": "Nina Ricci"
+    },
+    {
+      "name": "Mambo for Woman",
+      "brand": "Liz Claiborne"
+    },
+    {
+      "name": "Plus Plus Feminine",
+      "brand": "Diesel"
+    },
+    {
+      "name": "Rosewood",
+      "brand": "Banana Republic"
+    },
+    {
+      "name": "Set Sail St. Barts for Women",
+      "brand": "Tommy Bahama"
+    },
+    {
+      "name": "Lucky Number 6",
+      "brand": "Liz Claiborne"
+    },
+    {
+      "name": "Gardenia",
+      "brand": "Elizabeth Taylor"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "moreFemale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 33.3333,
+    "spring": 66.6667,
+    "summer": 66.6667,
+    "fall": 66.6667,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

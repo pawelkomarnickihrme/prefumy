@@ -1,0 +1,200 @@
+{
+  "perfumeName": "Creator ARgENTUM",
+  "brand": "ARgENTUM",
+  "description": "Creator by ARgENTUM is a fragrance for women and men. Creator was launched in 2022. The nose behind this fragrance is Delphine Thierry. Top notes are Bitter Orange and Bergamot; middle notes are Osmanthus, Davana and Apricot; base notes are Ceylon Cinnamon, Benzoin and Iris. A whimsical wave of fuzzy osmanthus enriched with spicy cumin, bitter orange and davana, sinks gently into a base of soft suede, powdery iris and sweetly suave benzoin.Notes: Osmanthus Flower Apricot Note, Cinnamon Bark from Ceylon, Bitter Orange Oil Velvet suede, Iris, Davana Oil (organic), Italian Bergamot, Cumin Seed Oil, Benzoin",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.79389.jpg",
+  "rating": 4.4,
+  "ratingCount": 10,
+  "notes": {
+    "topNotes": [
+      "Bitter Orange",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Osmanthus",
+      "Davana",
+      "Apricot"
+    ],
+    "baseNotes": [
+      "Ceylon Cinnamon",
+      "Benzoin",
+      "Iris"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Initio Parfums Prives Power Self"
+    },
+    {
+      "name": "Armaf Odyssey Artisto"
+    },
+    {
+      "name": "Kayali Fragrances Freedom Musk Matcha | 45 Eau de Parfum"
+    },
+    {
+      "name": "La Rive Angel Cat Sugar Melon"
+    },
+    {
+      "name": "Yves Saint Laurent Babycat"
+    },
+    {
+      "name": "Pomellato 67 Artemisia"
+    },
+    {
+      "name": "Ormonde Jayne Sakura"
+    },
+    {
+      "name": "Aerin Rose de Grasse Rouge"
+    },
+    {
+      "name": "Nishane Ani X"
+    },
+    {
+      "name": "Risala Elite Empire Arza"
+    },
+    {
+      "name": "Chanel Bleu de Chanel Eau de Parfum"
+    },
+    {
+      "name": "Ex Nihilo Honoré Delights"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Iris des Champs",
+      "brand": "Houbigant"
+    },
+    {
+      "name": "Teint de Neige",
+      "brand": "Lorenzo Villoresi"
+    },
+    {
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Slow Dance",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Lacura",
+      "brand": "Mendittorosa"
+    },
+    {
+      "name": "Iris Dragées",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Erawan",
+      "brand": "Parfums Dusita"
+    },
+    {
+      "name": "Psychedelic Love",
+      "brand": "Initio Parfums Prives"
+    },
+    {
+      "name": "Dolce Amalfi",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Velvet Rose & Oud",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "By the Fireplace",
+      "brand": "Maison Martin Margiela"
+    },
+    {
+      "name": "Velvet Orchid",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "The Dark Side",
+      "brand": "Francesca Bianchi"
+    },
+    {
+      "name": "Blanc Sada",
+      "brand": "L'Entropiste"
+    },
+    {
+      "name": "Oh Mon Dieu!",
+      "brand": "L'Objet"
+    },
+    {
+      "name": "Heaven Can Wait",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Borabora",
+      "brand": "Giardini Di Toscana"
+    },
+    {
+      "name": "Un Jardin à Cythère",
+      "brand": "Hermès"
+    },
+    {
+      "name": "Ex Votos",
+      "brand": "House of Matriarch"
+    },
+    {
+      "name": "[urban petunia]",
+      "brand": "SKLVA"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Daim Blond",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Elixir des Merveilles",
+      "brand": "Hermes"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 1,
+    "unisex": 3,
+    "moreMale": 2,
+    "male": 1,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 66.6667,
+    "spring": 100.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 83.3333,
+    "night": 66.6667,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 3,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

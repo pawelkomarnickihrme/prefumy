@@ -1,0 +1,123 @@
+{
+  "perfumeName": "Tango Asia Perfumes",
+  "brand": "Asia Perfumes",
+  "description": "Tango by Asia Perfumes is a Oriental Vanilla fragrance for women and men. This is a new fragrance. Tango was launched in 2024. Top notes are Vanilla Orchid and Jasmine; middle notes are Brown sugar and Tonka Bean; base notes are Amber, Amberwood, Musk and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.97098.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Vanilla Orchid",
+      "Jasmine"
+    ],
+    "heartNotes": [
+      "Brown sugar",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Amber",
+      "Amberwood",
+      "Musk",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Avon Musk + Mineralis"
+    },
+    {
+      "name": "Prada Prada L'Homme"
+    },
+    {
+      "name": "Etat Libre d'Orange You Or Someone Like You"
+    },
+    {
+      "name": "Profumum Roma Auriga"
+    },
+    {
+      "name": "Adamo Parfum Tawakkul"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium"
+    },
+    {
+      "name": "Dior Dior Homme Intense 2025"
+    },
+    {
+      "name": "ŌURTE CRISPY PORN"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle Vanille Nude"
+    },
+    {
+      "name": "Hermès Un Jardin Sur Le Nil"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Vanilla 28",
+      "brand": "Kayali Fragrances"
+    },
+    {
+      "name": "Hanae Mori",
+      "brand": "Hanae Mori"
+    },
+    {
+      "name": "Marshmallow",
+      "brand": "Calgon"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 1,
+    "longLasting": 2,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 4,
+    "moreFemale": 1,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 40.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 60.0,
+    "night": 100.0,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 2,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

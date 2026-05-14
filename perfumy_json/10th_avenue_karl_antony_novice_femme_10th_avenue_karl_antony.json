@@ -1,0 +1,201 @@
+{
+  "perfumeName": "Novice Femme 10th Avenue Karl Antony",
+  "brand": "10th Avenue Karl Antony",
+  "description": "Novice Femme by 10th Avenue Karl Antony is a Floral Fruity Gourmand fragrance for women. Top notes are Lemon, Tangerine and Green Grass; middle notes are Freesia, Sweet Notes, Peach and Red Apple; base notes are Sandalwood, Cedar, Patchouli, Raspberry, Vanilla and Sugar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.28747.jpg",
+  "rating": 3.43,
+  "ratingCount": 7,
+  "notes": {
+    "topNotes": [
+      "Lemon",
+      "Tangerine",
+      "Green Grass"
+    ],
+    "heartNotes": [
+      "Freesia",
+      "Sweet Notes",
+      "Peach",
+      "Red Apple"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Cedar",
+      "Patchouli",
+      "Raspberry",
+      "Vanilla",
+      "Sugar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Loree Rodkin Gothic II"
+    },
+    {
+      "name": "Tom Ford Noir Extreme"
+    },
+    {
+      "name": "Lush Turmeric Latte Perfume"
+    },
+    {
+      "name": "Maison Francis Kurkdjian APOM Pour Femme"
+    },
+    {
+      "name": "Sorce Ephemera"
+    },
+    {
+      "name": "Lush Super Fairy"
+    },
+    {
+      "name": "DedCool Milk"
+    },
+    {
+      "name": "Nishane Nefs"
+    },
+    {
+      "name": "Santa Maria Novella Acqua di Sicilia"
+    },
+    {
+      "name": "Alfred Ritchy Nassau"
+    },
+    {
+      "name": "Fragrance World Soir"
+    },
+    {
+      "name": "Santa Maria Novella Acqua Della Regina"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Pur Blanca",
+      "brand": "Avon"
+    },
+    {
+      "name": "Elvie",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "L'Eau par Kenzo",
+      "brand": "Kenzo"
+    },
+    {
+      "name": "Cinéma",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "In Red",
+      "brand": "Armand Basi"
+    },
+    {
+      "name": "Cheap & Chic I Love Love",
+      "brand": "Moschino"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Tomorrow",
+      "brand": "Avon"
+    },
+    {
+      "name": "Datura Noir",
+      "brand": "Serge Lutens"
+    },
+    {
+      "name": "Rumeur 2 Rose",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Treselle",
+      "brand": "Avon"
+    },
+    {
+      "name": "Midsummer Woman",
+      "brand": "Oriflame"
+    },
+    {
+      "name": "Intime",
+      "brand": "Arno Sorel"
+    },
+    {
+      "name": "Orchid Powder",
+      "brand": "Montale"
+    },
+    {
+      "name": "Soleil Blanc",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Moonlight in Heaven",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "My Name",
+      "brand": "Trussardi"
+    },
+    {
+      "name": "Her Golden Secret",
+      "brand": "Antonio Banderas"
+    },
+    {
+      "name": "Christina Aguilera by Night",
+      "brand": "Christina Aguilera"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "To Be Woman",
+      "brand": "Police"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 0,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 40.0,
+    "spring": 80.0,
+    "summer": 80.0,
+    "fall": 80.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 1,
+    "moderate": 1,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

@@ -1,0 +1,225 @@
+{
+  "perfumeName": "Santal Ajmal",
+  "brand": "Ajmal",
+  "description": "Santal by Ajmal is a Woody fragrance for women and men. Santal was launched in 2019. Top notes are Saffron, Nutmeg and Ginger; middle notes are Gurjan balsam, Sandalwood and Cedar; base notes are Agarwood (Oud), White Amber and Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56395.jpg",
+  "rating": 4.34,
+  "ratingCount": 79,
+  "notes": {
+    "topNotes": [
+      "Saffron",
+      "Nutmeg",
+      "Ginger"
+    ],
+    "heartNotes": [
+      "Gurjan balsam",
+      "Sandalwood",
+      "Cedar"
+    ],
+    "baseNotes": [
+      "Agarwood (Oud)",
+      "White Amber",
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Hilde Soliani Drink Cocco"
+    },
+    {
+      "name": "Salvatore Ferragamo F by Ferragamo Black"
+    },
+    {
+      "name": "Henry Rose Dave"
+    },
+    {
+      "name": "Le Labo Santal 33"
+    },
+    {
+      "name": "Nasomatto Fantomas"
+    },
+    {
+      "name": "Xyrena Scam (The First Unscented Perfume)"
+    },
+    {
+      "name": "Tom Ford Azure Lime"
+    },
+    {
+      "name": "Lush Dirty"
+    },
+    {
+      "name": "Carolina Herrera La Bomba"
+    },
+    {
+      "name": "Lattafa Perfumes Afeef"
+    },
+    {
+      "name": "Rasasi Hawas Black"
+    },
+    {
+      "name": "Dolce&Gabbana Light Blue Pour Homme Summer Vibes"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Encre Noire",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Tonka",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Saffron",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Memoir Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Reflection Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Interlude Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Red Tobacco",
+      "brand": "Mancera"
+    },
+    {
+      "name": "Etruscan Water",
+      "brand": "Francesca Bianchi"
+    },
+    {
+      "name": "Dior Homme Parfum",
+      "brand": "Dior"
+    },
+    {
+      "name": "Incense",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Oud Wood",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Black Afgano",
+      "brand": "Nasomatto"
+    },
+    {
+      "name": "Gucci Guilty Absolute",
+      "brand": "Gucci"
+    },
+    {
+      "name": "Myths Man",
+      "brand": "Amouage"
+    },
+    {
+      "name": "Encre Noire A L'Extreme",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Dior Homme Intense 2011",
+      "brand": "Dior"
+    },
+    {
+      "name": "Memoir Woman",
+      "brand": "Amouage"
+    },
+    {
+      "name": "The Black Knight",
+      "brand": "Francesca Bianchi"
+    },
+    {
+      "name": "Amber",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Ambre Sultan",
+      "brand": "Serge Lutens"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Tonka",
+      "brand": "Ajmal"
+    },
+    {
+      "name": "Cuirs",
+      "brand": "Carner Barcelona"
+    },
+    {
+      "name": "Eucalyptus 20",
+      "brand": "Le Labo"
+    },
+    {
+      "name": "Star Oud",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Lumiere Du Desert",
+      "brand": "Choix"
+    },
+    {
+      "name": "Bresil Sorriso Sincero",
+      "brand": "L Occitane Au Bresil"
+    },
+    {
+      "name": "DUSK And Then",
+      "brand": "Zara"
+    },
+    {
+      "name": "Amir One",
+      "brand": "Ajmal"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 1,
+    "weak": 3,
+    "moderate": 6,
+    "longLasting": 22,
+    "eternal": 18,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 24,
+    "moreMale": 15,
+    "male": 9,
+    "mostVoted": "unisex"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 6,
+    "fair": 25,
+    "goodQuality": 8,
+    "excellentQuality": 5,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 78.125,
+    "summer": 28.125,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 87.5,
+    "night": 90.625,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 4,
+    "moderate": 15,
+    "strong": 25,
+    "enormous": 10,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

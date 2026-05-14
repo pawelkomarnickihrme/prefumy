@@ -1,0 +1,233 @@
+{
+  "perfumeName": "All You Need Is Passion Armaf",
+  "brand": "Armaf",
+  "description": "All You Need Is Passion by Armaf is a Chypre Floral fragrance for women. Top notes are Black Currant, Pear, Pink Pepper and Bergamot; middle notes are Ylang-Ylang, Jasmine, Mimosa, Neroli and Tuberose; base notes are Tonka Bean, Hazelnut, Vetiver and Patchouli.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.64463.jpg",
+  "rating": 4.33,
+  "ratingCount": 42,
+  "notes": {
+    "topNotes": [
+      "Black Currant",
+      "Pear",
+      "Pink Pepper",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Ylang-Ylang",
+      "Jasmine",
+      "Mimosa",
+      "Neroli",
+      "Tuberose"
+    ],
+    "baseNotes": [
+      "Tonka Bean",
+      "Hazelnut",
+      "Vetiver",
+      "Patchouli"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "House of Brandt Guava Sorbet"
+    },
+    {
+      "name": "Lattafa Perfumes Yara"
+    },
+    {
+      "name": "Khadlaj Perfumes Island Dreams"
+    },
+    {
+      "name": "Bon Parfumeur 502 Iris Cartagena"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Ahmed Al Maghribi Kaaf"
+    },
+    {
+      "name": "Francesca Bianchi Sticky Fingers"
+    },
+    {
+      "name": "Khadlaj Perfumes Azure Velvet"
+    },
+    {
+      "name": "House of Brandt London Fog"
+    },
+    {
+      "name": "Frederic Malle Musc Ravageur"
+    },
+    {
+      "name": "Original Penguin Ice Blue"
+    },
+    {
+      "name": "Régime des Fleurs Chloë Sevigny Little Flower"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Cheirosa '62",
+      "brand": "Sol de Janeiro"
+    },
+    {
+      "name": "Shaghaf Oud",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "Signature",
+      "brand": "Montblanc"
+    },
+    {
+      "name": "Yara",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Alien",
+      "brand": "Mugler"
+    },
+    {
+      "name": "The One",
+      "brand": "Dolce&Gabbana"
+    },
+    {
+      "name": "Midnight Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Hypnotic Poison",
+      "brand": "Dior"
+    },
+    {
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent"
+    },
+    {
+      "name": "Cloud",
+      "brand": "Ariana Grande"
+    },
+    {
+      "name": "Euphoria",
+      "brand": "Calvin Klein"
+    },
+    {
+      "name": "Si",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Fancy",
+      "brand": "Jessica Simpson"
+    },
+    {
+      "name": "Burberry Brit",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Raghba",
+      "brand": "Lattafa Perfumes"
+    },
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Casablanca",
+      "brand": "Swiss Arabian"
+    },
+    {
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme"
+    },
+    {
+      "name": "Flowerbomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "Fakhar Rose",
+      "brand": "Lattafa Perfumes"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Si Passione",
+      "brand": "Giorgio Armani"
+    },
+    {
+      "name": "Gemma di Paradiso",
+      "brand": "Roberto Cavalli"
+    },
+    {
+      "name": "Sexy Secret",
+      "brand": "Jean Marc Paris"
+    },
+    {
+      "name": "Lalique Le Parfum",
+      "brand": "Lalique"
+    },
+    {
+      "name": "Meow",
+      "brand": "Katy Perry"
+    },
+    {
+      "name": "Pyrus",
+      "brand": "Pour Toujours"
+    },
+    {
+      "name": "Scandal",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Bonfire Bash",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Woman by Ralph Lauren",
+      "brand": "Ralph Lauren"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 8,
+    "longLasting": 7,
+    "eternal": 2,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 18,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 1,
+    "male": 1,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 2,
+    "fair": 7,
+    "goodQuality": 8,
+    "excellentQuality": 5,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 95.0,
+    "spring": 95.0,
+    "summer": 80.0,
+    "fall": 95.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 85.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 5,
+    "strong": 13,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

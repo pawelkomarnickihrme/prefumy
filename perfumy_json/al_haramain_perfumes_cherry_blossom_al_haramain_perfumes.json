@@ -1,0 +1,111 @@
+{
+  "perfumeName": "Cherry Blossom Al Haramain Perfumes",
+  "brand": "Al Haramain Perfumes",
+  "description": "Cherry Blossom by Al Haramain Perfumes is a Floral fragrance for women and men. Cherry Blossom was launched in 2022. Top notes are Rose, Bergamot and Orange Blossom; middle notes are Cedarwood, Musk and Vanilla; base notes are Musk, Sandalwood and Vanilla.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.90946.jpg",
+  "rating": 1.67,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Rose",
+      "Bergamot",
+      "Orange Blossom"
+    ],
+    "heartNotes": [
+      "Cedarwood",
+      "Musk",
+      "Vanilla"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Sandalwood",
+      "Vanilla"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Roja Dove Oceania"
+    },
+    {
+      "name": "Bentley Bentley for Men Intense"
+    },
+    {
+      "name": "Zadig & Voltaire This is Her"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth"
+    },
+    {
+      "name": "Azzaro Forever Wanted Elixir"
+    },
+    {
+      "name": "PARIS CORNER Pinkling"
+    },
+    {
+      "name": "Liis Rose Struck"
+    },
+    {
+      "name": "Zara Vibrant Leather Saline"
+    },
+    {
+      "name": "Sabrina Carpenter Sweet Tooth Caramel Dream"
+    },
+    {
+      "name": "Dior Gris Dior"
+    },
+    {
+      "name": "By Kilian Love Eau Fraîche"
+    },
+    {
+      "name": "Diptyque L'Eau Papier"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 2,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 1,
+    "overpriced": 1,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 0,
+    "mostVoted": "priceTooHigh"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "spring"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

@@ -1,0 +1,150 @@
+{
+  "perfumeName": "Cocktail AMD Perfumes",
+  "brand": "AMD Perfumes",
+  "description": "Cocktail by AMD Perfumes is a Woody Spicy fragrance for men. This is a new fragrance. Cocktail was launched in 2024. Top note is Cognac; middle notes are Tonka Bean, Cinnamon and Oak; base notes are Vanilla, Praline and Sandalwood.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.91393.jpg",
+  "rating": 5.0,
+  "ratingCount": 1,
+  "notes": {
+    "topNotes": [
+      "Cognac"
+    ],
+    "heartNotes": [
+      "Tonka Bean",
+      "Cinnamon",
+      "Oak"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Praline",
+      "Sandalwood"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Xyrena Sneakerhead"
+    },
+    {
+      "name": "Chris Collins Savant Manhattan Cherry"
+    },
+    {
+      "name": "Givenchy L'Interdit Eau de Parfum Rouge"
+    },
+    {
+      "name": "Nishane Ani"
+    },
+    {
+      "name": "Creed Viking"
+    },
+    {
+      "name": "Al Ambra Dubai Musk"
+    },
+    {
+      "name": "Hermès Barénia Intense"
+    },
+    {
+      "name": "Hiram Green Moon Bloom"
+    },
+    {
+      "name": "Pascal Morabito Or Boreal"
+    },
+    {
+      "name": "Hermès Rouge Hermes Eau Delicate"
+    },
+    {
+      "name": "Zoologist Perfumes Macaque Yuzu Edition"
+    },
+    {
+      "name": "Universal Flowering MONA"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [
+    {
+      "name": "Funeral Home",
+      "brand": "Demeter Fragrance"
+    },
+    {
+      "name": "Pride Edition Man",
+      "brand": "Bruno Banani"
+    },
+    {
+      "name": "Le Male Pride Collector",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Polo Red Pride Edition",
+      "brand": "Ralph Lauren"
+    },
+    {
+      "name": "Rainbow",
+      "brand": "Ciclo Cosmeticos"
+    },
+    {
+      "name": "Le Male Pride Edition",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Accento Overdose Pride Edition",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Love Always Wins",
+      "brand": "Bath Body Works"
+    },
+    {
+      "name": "Le Male Pride 2024",
+      "brand": "Jean Paul Gaultier"
+    },
+    {
+      "name": "Classique Pride 2024",
+      "brand": "Jean Paul Gaultier"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 100.0,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "enormous"
+  },
+  "review": []
+}

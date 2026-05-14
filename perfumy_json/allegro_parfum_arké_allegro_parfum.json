@@ -1,0 +1,116 @@
+{
+  "perfumeName": "Arké Allegro Parfum",
+  "brand": "Allegro Parfum",
+  "description": "Arké by Allegro Parfum is a fragrance for women and men. Arké was launched in 2019. Top notes are Bergamot, Cumin and Milk; middle notes are Lavender, Jasmine, Rose and Iris; base notes are Sandalwood, Tonka Bean, Patchouli, Vanilla, Vetiver, Amber and Civet. The story of our origins and the depth of the roots that link us to our history begin with the fruity notes of bergamot softened by the scent of milk, continuing with the fresh and flowery heart evoking memories of summer holidays, the heat of the sun, the smell of lavender, rose and jasmine, closing with an intense and intoxicating background of sandalwood, patchouli, amber and vanilla telling stories of far-away and mysterious lands. A 40% ex-tract balanced in its complexity and immediate in its perception which envelopes and intoxicates without loosing its lightness and authenticity.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88027.jpg",
+  "rating": null,
+  "ratingCount": null,
+  "notes": {
+    "topNotes": [
+      "Bergamot",
+      "Cumin",
+      "Milk"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Jasmine",
+      "Rose",
+      "Iris"
+    ],
+    "baseNotes": [
+      "Sandalwood",
+      "Tonka Bean",
+      "Patchouli",
+      "Vanilla",
+      "Vetiver",
+      "Amber",
+      "Civet"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Carolina Herrera 212"
+    },
+    {
+      "name": "Lattafa Perfumes Eclaire"
+    },
+    {
+      "name": "Lattafa Perfumes Khamrah Qahwa"
+    },
+    {
+      "name": "Mancera Xplicit Vanilla"
+    },
+    {
+      "name": "Jinkoh Store Ambre Noir"
+    },
+    {
+      "name": "Kenzo Cèdre Secret"
+    },
+    {
+      "name": "Xerjoff P.33 Blank Page Edition"
+    },
+    {
+      "name": "Guerlain Aqua Allegoria Forte Bosca Vanilla"
+    },
+    {
+      "name": "PARIS CORNER Marshmallow Blush"
+    },
+    {
+      "name": "Memo Paris Flam"
+    },
+    {
+      "name": "Chanel Bleu de Chanel"
+    },
+    {
+      "name": "Armaf Odyssey Revolution"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "longLasting"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 0,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 100.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "winter"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 100.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 1,
+    "enormous": 0,
+    "mostVoted": "strong"
+  },
+  "review": []
+}

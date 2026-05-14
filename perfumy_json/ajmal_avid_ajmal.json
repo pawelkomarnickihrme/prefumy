@@ -1,0 +1,195 @@
+{
+  "perfumeName": "Avid Ajmal",
+  "brand": "Ajmal",
+  "description": "Avid by Ajmal is a Citrus fragrance for men. Avid was launched in 2016. Top notes are Mint, Lime and Orange; middle notes are Cedar and Watermelon; base notes are Patchouli and Amber.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78550.jpg",
+  "rating": 4.44,
+  "ratingCount": 9,
+  "notes": {
+    "topNotes": [
+      "Mint",
+      "Lime",
+      "Orange"
+    ],
+    "heartNotes": [
+      "Cedar",
+      "Watermelon"
+    ],
+    "baseNotes": [
+      "Patchouli",
+      "Amber"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Guerlain Shalimar L'Essence"
+    },
+    {
+      "name": "Ella K Parfums Reflet Sur L'Okavango"
+    },
+    {
+      "name": "By Kilian Angels' Share Paradis"
+    },
+    {
+      "name": "Bortnikoff Vesna Cologne"
+    },
+    {
+      "name": "Abercrombie & Fitch Away Weekend Woman"
+    },
+    {
+      "name": "Stéphane Humbert Lucas 777 Pink Boa"
+    },
+    {
+      "name": "DedCool Fragrance 01 Taunt"
+    },
+    {
+      "name": "Chloé Chloé Le Parfum"
+    },
+    {
+      "name": "Initio Parfums Prives Oud for Greatness"
+    },
+    {
+      "name": "Miller et Bertaux Menta y Menta"
+    },
+    {
+      "name": "Dior Cruise Collection Escale Aux Marquises"
+    },
+    {
+      "name": "4711 4711 Acqua Colonia Intense Pure Breeze Of Himalaya"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Prada Amber Pour Homme (Prada Man)",
+      "brand": "Prada"
+    },
+    {
+      "name": "Bentley for Men Intense",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Hawas for Him",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    },
+    {
+      "name": "Bentley For Men Absolute",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Arpege Pour Homme",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "Pi",
+      "brand": "Givenchy"
+    },
+    {
+      "name": "Bvlgari Pour Homme Soir",
+      "brand": "Bvlgari"
+    },
+    {
+      "name": "London for Men",
+      "brand": "Burberry"
+    },
+    {
+      "name": "Lanvin L'Homme",
+      "brand": "Lanvin"
+    },
+    {
+      "name": "A*Men Pure Malt",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Aventus",
+      "brand": "Creed"
+    },
+    {
+      "name": "A*Men Pure Havane",
+      "brand": "Mugler"
+    },
+    {
+      "name": "Custom",
+      "brand": "Alfred Dunhill"
+    },
+    {
+      "name": "Spicebomb",
+      "brand": "Viktor&Rolf"
+    },
+    {
+      "name": "24 Gold",
+      "brand": "24"
+    },
+    {
+      "name": "Bentley for Men",
+      "brand": "Bentley"
+    },
+    {
+      "name": "Odah Al Abiad",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Egra Men",
+      "brand": "Rasasi"
+    },
+    {
+      "name": "Fahrenheit Le Parfum",
+      "brand": "Dior"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Blue Seduction",
+      "brand": "Antonio Banderas"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 3,
+    "longLasting": 1,
+    "eternal": 0,
+    "mostVoted": "moderate"
+  },
+  "gender": {
+    "female": 0,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 1,
+    "male": 3,
+    "mostVoted": "male"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 1,
+    "goodQuality": 0,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 71.4286,
+    "summer": 100.0,
+    "fall": 14.2857,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 71.4286,
+    "night": 14.2857,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 0,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

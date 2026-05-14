@@ -1,0 +1,225 @@
+{
+  "perfumeName": "Elixiris Aemium",
+  "brand": "Aemium",
+  "description": "Elixiris by Aemium is a Chypre Floral fragrance for women and men. Elixiris was launched in 2021. Top notes are Raspberry, Almond and Bergamot; middle notes are Iris, Rose and Heliotrope; base notes are Vanilla, Patchouli and Cedar.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.65695.jpg",
+  "rating": 3.69,
+  "ratingCount": 16,
+  "notes": {
+    "topNotes": [
+      "Raspberry",
+      "Almond",
+      "Bergamot"
+    ],
+    "heartNotes": [
+      "Iris",
+      "Rose",
+      "Heliotrope"
+    ],
+    "baseNotes": [
+      "Vanilla",
+      "Patchouli",
+      "Cedar"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Yves Saint Laurent MYSLF Le Parfum"
+    },
+    {
+      "name": "Chabaud Maison de Parfum Ile Mythique"
+    },
+    {
+      "name": "Rochas Moustache Eau de Parfum"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle Intense"
+    },
+    {
+      "name": "Louis Vuitton Cosmic Cloud"
+    },
+    {
+      "name": "Billie Eilish Eilish"
+    },
+    {
+      "name": "Glossier You Fleur"
+    },
+    {
+      "name": "Montale White Musk"
+    },
+    {
+      "name": "Fragrance Du Bois Minuit et Demi"
+    },
+    {
+      "name": "Louis Vuitton Attrape-Rêves"
+    },
+    {
+      "name": "Guerlain Fève Gourmande"
+    },
+    {
+      "name": "Atralia Sugar Mallow"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Portrait of a Lady",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Nova Espero",
+      "brand": "Aemium"
+    },
+    {
+      "name": "Rolling in Love",
+      "brand": "By Kilian"
+    },
+    {
+      "name": "Blooming Summer",
+      "brand": "Aemium"
+    },
+    {
+      "name": "Porpora",
+      "brand": "Tiziana Terenzi"
+    },
+    {
+      "name": "L'Eau d'Hiver",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Gaya",
+      "brand": "Anfas"
+    },
+    {
+      "name": "Sunplosion",
+      "brand": "Simone Andreoli"
+    },
+    {
+      "name": "Baccarat Rouge 540 Extrait de Parfum",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "Attaquer le Soleil Marquis de Sade",
+      "brand": "Etat Libre d'Orange"
+    },
+    {
+      "name": "Bal d'Afrique",
+      "brand": "Byredo"
+    },
+    {
+      "name": "Gozo",
+      "brand": "Jeroboam"
+    },
+    {
+      "name": "Hespereden",
+      "brand": "Aemium"
+    },
+    {
+      "name": "Wood Sage & Sea Salt",
+      "brand": "Jo Malone London"
+    },
+    {
+      "name": "Pikovaya Dama 2018",
+      "brand": "Xerjoff"
+    },
+    {
+      "name": "Trouble",
+      "brand": "Boucheron"
+    },
+    {
+      "name": "Encens Asakusa",
+      "brand": "L'Orchestre Parfum"
+    },
+    {
+      "name": "Cuir Kora",
+      "brand": "L'Orchestre Parfum"
+    },
+    {
+      "name": "Hili",
+      "brand": "WIDIAN"
+    },
+    {
+      "name": "Amber Absolutely",
+      "brand": "Fort & Manle"
+    }
+  ],
+  "remindsMePerfumes": [
+    {
+      "name": "Mula Mula Rouge Extreme",
+      "brand": "Byron Parfums"
+    },
+    {
+      "name": "Lipstick Rose",
+      "brand": "Frederic Malle"
+    },
+    {
+      "name": "Putain des Palaces",
+      "brand": "Etat Libre d Orange"
+    },
+    {
+      "name": "Noir",
+      "brand": "Tom Ford"
+    },
+    {
+      "name": "Misia Eau de Parfum",
+      "brand": "Chanel"
+    },
+    {
+      "name": "Oud Satin Mood Extrait de Parfum",
+      "brand": "Maison Francis Kurkdjian"
+    },
+    {
+      "name": "D600",
+      "brand": "Carner Barcelona"
+    },
+    {
+      "name": "Essence Rare",
+      "brand": "Roja Dove"
+    }
+  ],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 3,
+    "moderate": 2,
+    "longLasting": 0,
+    "eternal": 1,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 1,
+    "unisex": 1,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 1,
+    "fair": 3,
+    "goodQuality": 0,
+    "excellentQuality": 1,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 83.3333,
+    "spring": 66.6667,
+    "summer": 0.0,
+    "fall": 100.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 66.6667,
+    "night": 83.3333,
+    "mostVoted": "night"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 2,
+    "strong": 0,
+    "enormous": 1,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

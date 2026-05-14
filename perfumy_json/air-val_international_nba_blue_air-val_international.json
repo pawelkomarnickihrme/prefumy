@@ -1,0 +1,118 @@
+{
+  "perfumeName": "NBA Blue Air-Val International",
+  "brand": "Air-Val International",
+  "description": "NBA Blue by Air-Val International is a Aromatic Fougere fragrance for men. Top notes are Watery Notes, Tea, Green Apple, Bitter Orange and Spicy Notes; middle notes are Lavender, Cedar and Tonka Bean; base notes are Musk, Oakmoss and Vetiver.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.19600.jpg",
+  "rating": 3.5,
+  "ratingCount": 8,
+  "notes": {
+    "topNotes": [
+      "Watery Notes",
+      "Tea",
+      "Green Apple",
+      "Bitter Orange",
+      "Spicy Notes"
+    ],
+    "heartNotes": [
+      "Lavender",
+      "Cedar",
+      "Tonka Bean"
+    ],
+    "baseNotes": [
+      "Musk",
+      "Oakmoss",
+      "Vetiver"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Phlur Mood Ring"
+    },
+    {
+      "name": "Armaf Odyssey Mega Man"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa '71"
+    },
+    {
+      "name": "Zara Vibrant Leather Eau de Parfum"
+    },
+    {
+      "name": "By Kilian Moonlight in Heaven"
+    },
+    {
+      "name": "Burberry Goddess"
+    },
+    {
+      "name": "Louis Vuitton L’Immensité"
+    },
+    {
+      "name": "Laboratorio Olfattivo Underground Vibes"
+    },
+    {
+      "name": "Lush Super Milk"
+    },
+    {
+      "name": "Areej Le Doré Agar de Noir"
+    },
+    {
+      "name": "Goutal Sables"
+    },
+    {
+      "name": "Commodity Milk Orchid"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Cool Water",
+      "brand": "Davidoff"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 2,
+    "weak": 1,
+    "moderate": 2,
+    "longLasting": 1,
+    "eternal": 1,
+    "mostVoted": "veryWeak"
+  },
+  "gender": {
+    "female": 1,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 2,
+    "male": 2,
+    "mostVoted": "moreMale"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 2,
+    "excellentQuality": 3,
+    "mostVoted": "excellentQuality"
+  },
+  "season": {
+    "winter": 20.0,
+    "spring": 60.0,
+    "summer": 80.0,
+    "fall": 60.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 20.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 3,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "moderate"
+  },
+  "review": []
+}

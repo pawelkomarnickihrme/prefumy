@@ -1,0 +1,114 @@
+{
+  "perfumeName": "If...You Are Love American Eagle",
+  "brand": "American Eagle",
+  "description": "If...You Are Love by American Eagle is a fragrance for women. Top note is Italian Lemon; middle note is Sea Salt; base note is Musk.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.78693.jpg",
+  "rating": 4.0,
+  "ratingCount": 3,
+  "notes": {
+    "topNotes": [
+      "Italian Lemon"
+    ],
+    "heartNotes": [
+      "Sea Salt"
+    ],
+    "baseNotes": [
+      "Musk"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Chanel Chanel No 5 L'Eau"
+    },
+    {
+      "name": "Dolce&Gabbana Devotion"
+    },
+    {
+      "name": "Toskovat' F2"
+    },
+    {
+      "name": "Ugo Charron Umema"
+    },
+    {
+      "name": "Parfums de Marly Delina"
+    },
+    {
+      "name": "Glossier You"
+    },
+    {
+      "name": "Miller Harris Rêverie de Bergamote"
+    },
+    {
+      "name": "Dark Tales NSFRTÅ"
+    },
+    {
+      "name": "Carolina Herrera Good Girl"
+    },
+    {
+      "name": "Prada Infusion d'Iris Cèdre"
+    },
+    {
+      "name": "Maison Francis Kurkdjian Grand Soir"
+    },
+    {
+      "name": "Prada Luna Rossa Ocean Le Parfum"
+    }
+  ],
+  "recommendedPerfumes": [
+    {
+      "name": "Fantasy",
+      "brand": "Britney Spears"
+    },
+    {
+      "name": "Vince Camuto",
+      "brand": "Vince Camuto"
+    }
+  ],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 1,
+    "moderate": 1,
+    "longLasting": 0,
+    "eternal": 0,
+    "mostVoted": "weak"
+  },
+  "gender": {
+    "female": 2,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 0,
+    "goodQuality": 1,
+    "excellentQuality": 1,
+    "mostVoted": "goodQuality"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 66.6667,
+    "summer": 100.0,
+    "fall": 0.0,
+    "mostVoted": "summer"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 0.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 2,
+    "moderate": 0,
+    "strong": 0,
+    "enormous": 0,
+    "mostVoted": "intimate"
+  },
+  "review": []
+}

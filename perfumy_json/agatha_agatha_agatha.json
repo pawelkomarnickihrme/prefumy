@@ -1,0 +1,110 @@
+{
+  "perfumeName": "Agatha Agatha",
+  "brand": "Agatha",
+  "description": "Agatha by Agatha is a Floral Fruity fragrance for women. Top notes are Jasmine and Tuberose; middle notes are Spicy Notes, Passionfruit and Persimmon; base notes are Myrrh, Amber and Woodsy Notes. AGATHA, the signature fragrance of Agatha Brown, is a uniquely splendid fragrance that surrounds a woman in a heavenly scent dominated by top notes of night blooming jasmine and French tuberose. This divine floral is cherished by the woman of elegance, glamour, and supreme sophistication, and the mid notes of spicy persimmon and passion fruit add a playful seductiveness. The passionate undertones of exotic and strange woods, amber, and myrrh add richness to this long lasting exquisite beauty that lingers on and on and becomes more beautiful as the day progresses. This original fragrance is for the woman who does not want to smell like the rest of the crowd.",
+  "mainImageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.7030.jpg",
+  "rating": 4.33,
+  "ratingCount": 6,
+  "notes": {
+    "topNotes": [
+      "Jasmine",
+      "Tuberose"
+    ],
+    "heartNotes": [
+      "Spicy Notes",
+      "Passionfruit",
+      "Persimmon"
+    ],
+    "baseNotes": [
+      "Myrrh",
+      "Amber",
+      "Woodsy Notes"
+    ]
+  },
+  "similarPerfumes": [
+    {
+      "name": "Olympic Orchids Artisan Perfumes Golden Cattleya"
+    },
+    {
+      "name": "BeauFort London Sirenide"
+    },
+    {
+      "name": "Carolina Herrera Herrera Tuberose"
+    },
+    {
+      "name": "Chanel Chanel No 5 Eau de Parfum"
+    },
+    {
+      "name": "Mabelle O'Rama Lunar Dust"
+    },
+    {
+      "name": "Riiffs Perfumes Momento"
+    },
+    {
+      "name": "Alkemia Perfumes Salome"
+    },
+    {
+      "name": "Universal Flowering Holy Hell"
+    },
+    {
+      "name": "Versace Eros"
+    },
+    {
+      "name": "Jivago Jivago 7 Notes"
+    },
+    {
+      "name": "Roja Dove Harry Potter Burlington 1819 Limited Edition"
+    },
+    {
+      "name": "Liz Claiborne Curve Crush"
+    }
+  ],
+  "recommendedPerfumes": [],
+  "remindsMePerfumes": [],
+  "pros": [],
+  "cons": [],
+  "longevity": {
+    "veryWeak": 0,
+    "weak": 0,
+    "moderate": 0,
+    "longLasting": 0,
+    "eternal": 2,
+    "mostVoted": "eternal"
+  },
+  "gender": {
+    "female": 3,
+    "moreFemale": 0,
+    "unisex": 0,
+    "moreMale": 0,
+    "male": 0,
+    "mostVoted": "female"
+  },
+  "valueForMoney": {
+    "priceTooHigh": 0,
+    "overpriced": 0,
+    "fair": 2,
+    "goodQuality": 1,
+    "excellentQuality": 0,
+    "mostVoted": "fair"
+  },
+  "season": {
+    "winter": 0.0,
+    "spring": 0.0,
+    "summer": 0.0,
+    "fall": 50.0,
+    "mostVoted": "fall"
+  },
+  "timeOfDay": {
+    "day": 100.0,
+    "night": 50.0,
+    "mostVoted": "day"
+  },
+  "sillage": {
+    "intimate": 0,
+    "moderate": 0,
+    "strong": 2,
+    "enormous": 1,
+    "mostVoted": "strong"
+  },
+  "review": []
+}
