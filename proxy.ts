@@ -1,6 +1,7 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { getToken } from "next-auth/jwt";
 import { guestRegex, isDevelopmentEnvironment } from "./lib/constants";
+import { isLocale, pickLocale } from "./lib/i18n/config";
 
 export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
@@ -13,13 +14,36 @@ export async function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
+  const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+  const firstSegment = pathname.split("/")[1] ?? "";
+  const hasLocalePrefix = isLocale(firstSegment);
+  const isApi = pathname.startsWith("/api/");
+  const looksLikeAsset = /\.[a-zA-Z0-9]{1,8}$/.test(pathname);
+
+  if (looksLikeAsset) {
+    return NextResponse.next();
+  }
+
+  if (!(hasLocalePrefix || isApi)) {
+    const locale = pickLocale({
+      acceptLanguage: request.headers.get("accept-language"),
+      country:
+        request.headers.get("x-vercel-ip-country") ??
+        request.headers.get("cf-ipcountry"),
+    });
+    const target = new URL(
+      `${base}/${locale}${pathname === "/" ? "" : pathname}${request.nextUrl.search}`,
+      request.url
+    );
+    return NextResponse.redirect(target, 308);
+  }
+
   const token = await getToken({
     req: request,
     secret: process.env.AUTH_SECRET,
     secureCookie: !isDevelopmentEnvironment,
   });
-
-  const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
   if (!token) {
     const redirectUrl = encodeURIComponent(new URL(request.url).pathname);
@@ -31,8 +55,13 @@ export async function proxy(request: NextRequest) {
 
   const isGuest = guestRegex.test(token?.email ?? "");
 
-  if (token && !isGuest && ["/login", "/register"].includes(pathname)) {
-    return NextResponse.redirect(new URL(`${base}/`, request.url));
+  if (token && !isGuest && hasLocalePrefix) {
+    const rest = pathname.slice(firstSegment.length + 1) || "/";
+    if (rest === "/login" || rest === "/register") {
+      return NextResponse.redirect(
+        new URL(`${base}/${firstSegment}`, request.url)
+      );
+    }
   }
 
   return NextResponse.next();
@@ -40,12 +69,6 @@ export async function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
-    "/",
-    "/chat/:id",
-    "/api/:path*",
-    "/login",
-    "/register",
-
     "/((?!_next/static|_next/image|favicon.ico|sitemap.xml|robots.txt).*)",
   ],
 };

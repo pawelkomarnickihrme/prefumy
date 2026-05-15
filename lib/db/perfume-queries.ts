@@ -51,6 +51,23 @@ export type PerfumeSearchResult = {
 // irrelevant blockbuster outrank a strong semantic hit.
 const POPULARITY_WEIGHT = 0.05;
 
+// Strip concentration / edition qualifiers so different concentrations of the
+// same fragrance (e.g. "Bleu de Chanel EDT" vs "Bleu de Chanel Parfum") collapse
+// to the same key. Year and flanker tokens stay — they're genuinely different
+// fragrances, not just different juices of the same one.
+const VARIANT_TOKEN_PATTERN =
+  /\b(eau\s+de\s+(parfum|toilette|cologne|fraiche|fraîche)|eau\s+fraiche|eau\s+fraîche|edp|edt|edc|parfum|cologne|extrait|elixir|absolu|absolute|intense|concentr(e|é|ée|ee))\b/gi;
+
+function variantKey(name: string, brand: string | null): string {
+  const stripped = name
+    .toLowerCase()
+    .replace(VARIANT_TOKEN_PATTERN, " ")
+    .replace(/[^\p{L}\p{N}\s]/gu, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  return `${(brand ?? "").toLowerCase().trim()}|${stripped}`;
+}
+
 // Hybrid retrieval: semantic vector search over the catalog, narrowed by
 // optional structured filters (brand / gender / required notes). Users think
 // in categories, so the SQL filters matter as much as the embedding ranking.
@@ -81,6 +98,11 @@ export async function searchPerfumes({
     filters.push(arrayOverlaps(perfume.allNotes, notes));
   }
 
+  // Over-fetch so that after collapsing concentration variants we still have
+  // enough candidates to honor the requested limit.
+  const targetLimit = Math.min(limit, 20);
+  const fetchLimit = Math.min(targetLimit * 4, 40);
+
   const rows = await db
     .select({
       slug: perfume.slug,
@@ -103,9 +125,23 @@ export async function searchPerfumes({
         : gt(similarity, 0.1)
     )
     .orderBy(desc(score))
-    .limit(Math.min(limit, 20));
+    .limit(fetchLimit);
 
-  return rows;
+  const seen = new Set<string>();
+  const deduped: PerfumeSearchResult[] = [];
+  for (const row of rows) {
+    const key = variantKey(row.name, row.brand);
+    if (seen.has(key)) {
+      continue;
+    }
+    seen.add(key);
+    deduped.push(row);
+    if (deduped.length >= targetLimit) {
+      break;
+    }
+  }
+
+  return deduped;
 }
 
 export type PerfumeDetailsResult = {

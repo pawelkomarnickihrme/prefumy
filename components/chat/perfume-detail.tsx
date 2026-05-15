@@ -71,7 +71,8 @@ function VoteBars({ items }: { items: { label: string; pct: number }[] }) {
           <div
             className="h-1.5 overflow-hidden rounded-full"
             style={{
-              background: "color-mix(in oklab, var(--foreground) 8%, transparent)",
+              background:
+                "color-mix(in oklab, var(--foreground) 8%, transparent)",
             }}
           >
             <div
@@ -92,13 +93,7 @@ function VoteBars({ items }: { items: { label: string; pct: number }[] }) {
   );
 }
 
-function PillList({
-  items,
-  tone,
-}: {
-  items: string[];
-  tone: "pos" | "neg";
-}) {
+function PillList({ items, tone }: { items: string[]; tone: "pos" | "neg" }) {
   return (
     <ul className="flex flex-col gap-1.5">
       {items.map((it, i) => (
@@ -108,7 +103,7 @@ function PillList({
               "mt-1.5 h-1 w-3 shrink-0 rounded-full",
               tone === "pos"
                 ? "bg-[var(--gold,currentColor)]"
-                : "bg-muted-foreground/40",
+                : "bg-muted-foreground/40"
             )}
           />
           <span className="text-foreground/90">{it}</span>
@@ -175,7 +170,7 @@ export function PerfumeDetail({
       details.sillage ||
       details.timeOfDay ||
       details.season ||
-      details.valueForMoney,
+      details.valueForMoney
   );
   const hasNotes = Boolean(details.topNotes && details.topNotes.length > 0);
 
@@ -270,7 +265,7 @@ export function PerfumeDetail({
                   <Star
                     className={cn(
                       "size-3.5 fill-current",
-                      n <= Math.round(details.rating ?? 0) ? "" : "opacity-30",
+                      n <= Math.round(details.rating ?? 0) ? "" : "opacity-30"
                     )}
                     key={n}
                   />
@@ -302,61 +297,61 @@ export function PerfumeDetail({
         <div
           className={cn(
             "grid gap-5 border-b border-border p-4 md:p-5",
-            hasNotes ? "md:grid-cols-[1fr_320px]" : "md:grid-cols-1",
+            hasNotes ? "md:grid-cols-[1fr_320px]" : "md:grid-cols-1"
           )}
         >
           <div className="grid gap-4 sm:grid-cols-2">
             {pros.length > 0 && (
-            <div className="flex flex-col gap-2.5 rounded-xl border border-border bg-background/40 p-4">
-              <div className="flex items-center gap-2">
-                <span
-                  className="grid size-6 place-items-center rounded-md font-bold"
-                  style={{
-                    background:
-                      "color-mix(in oklab, var(--gold, currentColor) 15%, transparent)",
-                    color: "var(--gold, currentColor)",
-                  }}
-                >
-                  +
-                </span>
-                <h3 className="font-serif text-[16px]">Zalety</h3>
+              <div className="flex flex-col gap-2.5 rounded-xl border border-border bg-background/40 p-4">
+                <div className="flex items-center gap-2">
+                  <span
+                    className="grid size-6 place-items-center rounded-md font-bold"
+                    style={{
+                      background:
+                        "color-mix(in oklab, var(--gold, currentColor) 15%, transparent)",
+                      color: "var(--gold, currentColor)",
+                    }}
+                  >
+                    +
+                  </span>
+                  <h3 className="font-serif text-[16px]">Zalety</h3>
+                </div>
+                <PillList items={pros} tone="pos" />
               </div>
-              <PillList items={pros} tone="pos" />
-            </div>
-          )}
-          {cons.length > 0 && (
-            <div className="flex flex-col gap-2.5 rounded-xl border border-border bg-background/40 p-4">
-              <div className="flex items-center gap-2">
-                <span className="grid size-6 place-items-center rounded-md bg-muted font-bold text-muted-foreground">
-                  −
-                </span>
-                <h3 className="font-serif text-[16px]">Wady</h3>
+            )}
+            {cons.length > 0 && (
+              <div className="flex flex-col gap-2.5 rounded-xl border border-border bg-background/40 p-4">
+                <div className="flex items-center gap-2">
+                  <span className="grid size-6 place-items-center rounded-md bg-muted font-bold text-muted-foreground">
+                    −
+                  </span>
+                  <h3 className="font-serif text-[16px]">Wady</h3>
+                </div>
+                <PillList items={cons} tone="neg" />
               </div>
-              <PillList items={cons} tone="neg" />
-            </div>
-          )}
+            )}
           </div>
 
           {hasNotes && (
-          <aside className="flex flex-col gap-3 rounded-xl border border-border bg-background/40 p-4">
-            <h3 className="font-serif text-[16px]">Piramida nut</h3>
-            <div className="flex flex-col items-center gap-2">
-              <div className="w-[88%] truncate rounded-full border border-border bg-card px-3 py-1.5 text-center text-[12px] text-foreground">
-                {details.topNotes?.join(" · ")}
+            <aside className="flex flex-col gap-3 rounded-xl border border-border bg-background/40 p-4">
+              <h3 className="font-serif text-[16px]">Piramida nut</h3>
+              <div className="flex flex-col items-center gap-2">
+                <div className="w-[88%] truncate rounded-full border border-border bg-card px-3 py-1.5 text-center text-[12px] text-foreground">
+                  {details.topNotes?.join(" · ")}
+                </div>
+                <div className="w-[72%] truncate rounded-full border border-border bg-card px-3 py-1.5 text-center text-[12px] text-foreground">
+                  {details.heartNotes?.join(" · ")}
+                </div>
+                <div className="w-[56%] truncate rounded-full border border-border bg-card px-3 py-1.5 text-center text-[12px] text-foreground">
+                  {details.baseNotes?.join(" · ")}
+                </div>
               </div>
-              <div className="w-[72%] truncate rounded-full border border-border bg-card px-3 py-1.5 text-center text-[12px] text-foreground">
-                {details.heartNotes?.join(" · ")}
+              <div className="flex justify-between pt-1 text-[10px] uppercase tracking-wider text-muted-foreground">
+                <span>Top</span>
+                <span>Serce</span>
+                <span>Baza</span>
               </div>
-              <div className="w-[56%] truncate rounded-full border border-border bg-card px-3 py-1.5 text-center text-[12px] text-foreground">
-                {details.baseNotes?.join(" · ")}
-              </div>
-            </div>
-            <div className="flex justify-between pt-1 text-[10px] uppercase tracking-wider text-muted-foreground">
-              <span>Top</span>
-              <span>Serce</span>
-              <span>Baza</span>
-            </div>
-          </aside>
+            </aside>
           )}
         </div>
       )}

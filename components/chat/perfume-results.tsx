@@ -3,8 +3,128 @@
 import type { UseChatHelpers } from "@ai-sdk/react";
 import { ChevronRight, Loader2, Star } from "lucide-react";
 import { useState } from "react";
-import { cn } from "@/lib/utils";
+import { useLocale } from "@/hooks/use-locale";
 import type { ChatMessage } from "@/lib/types";
+import { cn } from "@/lib/utils";
+
+type Copy = {
+  top: string;
+  heart: string;
+  base: string;
+  match: string;
+  loadingReviews: string;
+  seeDetails: string;
+  recommendations: string;
+  items: (n: number) => string;
+  clickHint: string;
+  noResults: string;
+  tellMeMore: (label: string, slug: string) => string;
+  ratingLocale: string;
+};
+
+const COPY: Record<string, Copy> = {
+  en: {
+    top: "Top",
+    heart: "Heart",
+    base: "Base",
+    match: "match",
+    loadingReviews: "Loading reviews…",
+    seeDetails: "See details",
+    recommendations: "Recommendations",
+    items: (n) => `${n} ${n === 1 ? "item" : "items"}`,
+    clickHint:
+      "Click a card to see reviews, the note pyramid and community votes.",
+    noResults: "No matching perfumes found.",
+    tellMeMore: (label, slug) =>
+      `Tell me more about ${label} — what do the reviews and comments say about it? Share the pros, cons and best season. (slug: ${slug})`,
+    ratingLocale: "en",
+  },
+  pl: {
+    top: "Top",
+    heart: "Serce",
+    base: "Baza",
+    match: "dopasowanie",
+    loadingReviews: "Ładuję recenzje…",
+    seeDetails: "Zobacz szczegóły",
+    recommendations: "Rekomendacje",
+    items: (n) => `${n} ${n === 1 ? "pozycja" : n < 5 ? "pozycje" : "pozycji"}`,
+    clickHint:
+      "Kliknij kartę aby zobaczyć recenzje, piramidę nut i głosy społeczności.",
+    noResults: "Nie znaleziono pasujących perfum.",
+    tellMeMore: (label, slug) =>
+      `Opowiedz mi więcej o ${label} — co mówią recenzje i komentarze? Podziel się plusami, minusami i najlepszym sezonem. (slug: ${slug})`,
+    ratingLocale: "pl",
+  },
+  de: {
+    top: "Top",
+    heart: "Herz",
+    base: "Basis",
+    match: "Übereinstimmung",
+    loadingReviews: "Lade Bewertungen…",
+    seeDetails: "Details ansehen",
+    recommendations: "Empfehlungen",
+    items: (n) => `${n} ${n === 1 ? "Eintrag" : "Einträge"}`,
+    clickHint:
+      "Klicke auf eine Karte für Bewertungen, Duftpyramide und Community-Stimmen.",
+    noResults: "Keine passenden Parfums gefunden.",
+    tellMeMore: (label, slug) =>
+      `Erzähl mir mehr über ${label} — was sagen die Bewertungen und Kommentare? Teile Vor- und Nachteile sowie die beste Saison. (slug: ${slug})`,
+    ratingLocale: "de",
+  },
+  fr: {
+    top: "Tête",
+    heart: "Cœur",
+    base: "Fond",
+    match: "correspondance",
+    loadingReviews: "Chargement des avis…",
+    seeDetails: "Voir les détails",
+    recommendations: "Recommandations",
+    items: (n) => `${n} ${n === 1 ? "résultat" : "résultats"}`,
+    clickHint:
+      "Cliquez sur une carte pour voir les avis, la pyramide olfactive et les votes de la communauté.",
+    noResults: "Aucun parfum correspondant trouvé.",
+    tellMeMore: (label, slug) =>
+      `Parle-moi davantage de ${label} — que disent les avis et les commentaires ? Partage les avantages, inconvénients et la meilleure saison. (slug: ${slug})`,
+    ratingLocale: "fr",
+  },
+  es: {
+    top: "Salida",
+    heart: "Corazón",
+    base: "Fondo",
+    match: "coincidencia",
+    loadingReviews: "Cargando reseñas…",
+    seeDetails: "Ver detalles",
+    recommendations: "Recomendaciones",
+    items: (n) => `${n} ${n === 1 ? "resultado" : "resultados"}`,
+    clickHint:
+      "Haz clic en una tarjeta para ver reseñas, la pirámide olfativa y los votos de la comunidad.",
+    noResults: "No se encontraron perfumes que coincidan.",
+    tellMeMore: (label, slug) =>
+      `Cuéntame más sobre ${label} — ¿qué dicen las reseñas y comentarios? Comparte ventajas, desventajas y la mejor temporada. (slug: ${slug})`,
+    ratingLocale: "es",
+  },
+  it: {
+    top: "Testa",
+    heart: "Cuore",
+    base: "Fondo",
+    match: "corrispondenza",
+    loadingReviews: "Caricamento recensioni…",
+    seeDetails: "Vedi dettagli",
+    recommendations: "Consigli",
+    items: (n) => `${n} ${n === 1 ? "risultato" : "risultati"}`,
+    clickHint:
+      "Clicca su una scheda per vedere recensioni, piramide olfattiva e voti della community.",
+    noResults: "Nessun profumo corrispondente trovato.",
+    tellMeMore: (label, slug) =>
+      `Raccontami di più su ${label} — cosa dicono recensioni e commenti? Condividi pro, contro e stagione migliore. (slug: ${slug})`,
+    ratingLocale: "it",
+  },
+};
+
+function useCopy(): Copy {
+  const locale = useLocale();
+  return COPY[locale] ?? COPY.en;
+}
 
 // ─── Types ──────────────────────────────────────────────────────────────
 type PerfumeResult = {
@@ -37,7 +157,11 @@ function BottleArt({
   size?: "sm" | "md" | "lg";
 }) {
   const dims =
-    size === "lg" ? { w: 160, h: 230 } : size === "sm" ? { w: 64, h: 96 } : { w: 96, h: 128 };
+    size === "lg"
+      ? { w: 160, h: 230 }
+      : size === "sm"
+        ? { w: 64, h: 96 }
+        : { w: 96, h: 128 };
   return (
     <div
       aria-label={`${brand ?? ""} ${name}`}
@@ -111,13 +235,7 @@ function BottleArt({
 }
 
 // ─── Note row ───────────────────────────────────────────────────────────
-function NoteRow({
-  label,
-  notes,
-}: {
-  label: string;
-  notes: string[] | null;
-}) {
+function NoteRow({ label, notes }: { label: string; notes: string[] | null }) {
   if (!notes || notes.length === 0) {
     return null;
   }
@@ -137,11 +255,13 @@ function PerfumeCard({
   onSelect,
   isPending,
   isDisabled,
+  copy,
 }: {
   perfume: PerfumeResult;
   onSelect: (perfume: PerfumeResult) => void;
   isPending: boolean;
   isDisabled: boolean;
+  copy: Copy;
 }) {
   return (
     <button
@@ -151,7 +271,7 @@ function PerfumeCard({
         "hover:-translate-y-0.5 hover:bg-accent/50 hover:shadow-[var(--shadow-float)]",
         "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
         "disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0 disabled:hover:bg-card disabled:hover:shadow-none",
-        "aria-busy:cursor-wait",
+        "aria-busy:cursor-wait"
       )}
       disabled={isDisabled}
       onClick={() => onSelect(perfume)}
@@ -185,7 +305,7 @@ function PerfumeCard({
               {perfume.rating.toFixed(1)}
               {perfume.ratingCount ? (
                 <span className="font-normal text-muted-foreground/80">
-                  ({perfume.ratingCount.toLocaleString("pl")})
+                  ({perfume.ratingCount.toLocaleString(copy.ratingLocale)})
                 </span>
               ) : null}
             </span>
@@ -199,9 +319,9 @@ function PerfumeCard({
         )}
 
         <div className="flex flex-col gap-0.5">
-          <NoteRow label="Top" notes={perfume.topNotes} />
-          <NoteRow label="Serce" notes={perfume.heartNotes} />
-          <NoteRow label="Baza" notes={perfume.baseNotes} />
+          <NoteRow label={copy.top} notes={perfume.topNotes} />
+          <NoteRow label={copy.heart} notes={perfume.heartNotes} />
+          <NoteRow label={copy.base} notes={perfume.baseNotes} />
         </div>
 
         <div className="mt-auto flex flex-wrap items-center gap-2 pt-1">
@@ -215,16 +335,16 @@ function PerfumeCard({
               className="h-1.5 w-1.5 rounded-full"
               style={{ background: "var(--gold, currentColor)" }}
             />
-            {`${Math.round(perfume.similarity * 100)}% dopasowanie`}
+            {`${Math.round(perfume.similarity * 100)}% ${copy.match}`}
           </span>
           {isPending ? (
             <span className="ml-auto inline-flex items-center gap-1.5 text-[11px] font-medium text-foreground">
               <Loader2 className="size-3 animate-spin" />
-              Ładuję recenzje…
+              {copy.loadingReviews}
             </span>
           ) : (
             <span className="ml-auto inline-flex items-center gap-1 whitespace-nowrap text-[11.5px] font-medium text-muted-foreground/80 transition-colors group-hover:text-foreground">
-              Zobacz szczegóły <ChevronRight className="size-3" />
+              {copy.seeDetails} <ChevronRight className="size-3" />
             </span>
           )}
         </div>
@@ -241,6 +361,8 @@ export function PerfumeResults({
   output: PerfumeSearchOutput;
   sendMessage: UseChatHelpers<ChatMessage>["sendMessage"];
 }) {
+  const copy = useCopy();
+
   if ("error" in output) {
     return (
       <div className="rounded-lg border border-red-200 bg-red-50 p-3 text-[13px] text-red-500 dark:bg-red-950/50">
@@ -252,20 +374,28 @@ export function PerfumeResults({
   if (output.results.length === 0) {
     return (
       <div className="rounded-lg border border-border bg-card/40 p-3 text-[13px] text-muted-foreground">
-        {output.message ?? "Nie znaleziono pasujących perfum."}
+        {output.message ?? copy.noResults}
       </div>
     );
   }
 
-  return <PerfumeList results={output.results} sendMessage={sendMessage} />;
+  return (
+    <PerfumeList
+      copy={copy}
+      results={output.results}
+      sendMessage={sendMessage}
+    />
+  );
 }
 
 function PerfumeList({
   results,
   sendMessage,
+  copy,
 }: {
   results: PerfumeResult[];
   sendMessage: UseChatHelpers<ChatMessage>["sendMessage"];
+  copy: Copy;
 }) {
   const [pendingSlug, setPendingSlug] = useState<string | null>(null);
 
@@ -283,7 +413,7 @@ function PerfumeList({
       parts: [
         {
           type: "text",
-          text: `Tell me more about ${label} — what do the reviews and comments say about it? Share the pros, cons and best season. (slug: ${perfume.slug})`,
+          text: copy.tellMeMore(label, perfume.slug),
         },
       ],
     });
@@ -294,10 +424,10 @@ function PerfumeList({
       <div className="flex items-center justify-between px-1">
         <div className="flex items-center gap-2 whitespace-nowrap">
           <span className="text-[10.5px] uppercase tracking-[0.18em] text-muted-foreground">
-            Rekomendacje
+            {copy.recommendations}
           </span>
           <span className="text-[11px] text-muted-foreground/70">
-            {results.length} pozycji
+            {copy.items(results.length)}
           </span>
         </div>
       </div>
@@ -305,6 +435,7 @@ function PerfumeList({
       <div className="flex flex-col gap-2.5">
         {results.map((perfume) => (
           <PerfumeCard
+            copy={copy}
             isDisabled={pendingSlug !== null}
             isPending={pendingSlug === perfume.slug}
             key={perfume.slug}
@@ -316,7 +447,7 @@ function PerfumeList({
 
       <div className="px-1 pt-1">
         <span className="text-[11px] text-muted-foreground/70">
-          Kliknij kartę aby zobaczyć recenzje, piramidę nut i głosy społeczności.
+          {copy.clickHint}
         </span>
       </div>
     </div>

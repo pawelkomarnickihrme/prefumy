@@ -1,22 +1,32 @@
 import { ArrowLeftIcon } from "lucide-react";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { SparklesIcon, VercelIcon } from "@/components/chat/icons";
 import { Preview } from "@/components/chat/preview";
+import { isLocale } from "@/lib/i18n/config";
+import { getDictionary } from "@/lib/i18n/dictionaries";
 
-export default function AuthLayout({
+export default async function AuthLayout({
   children,
+  params,
 }: {
   children: React.ReactNode;
+  params: Promise<{ locale: string }>;
 }) {
+  const { locale } = await params;
+  if (!isLocale(locale)) {
+    notFound();
+  }
+  const dict = getDictionary(locale);
   return (
     <div className="flex h-dvh w-screen bg-sidebar">
       <div className="flex w-full flex-col bg-background p-8 xl:w-[600px] xl:shrink-0 xl:rounded-r-2xl xl:border-r xl:border-border/40 md:p-16">
         <Link
           className="flex w-fit items-center gap-1.5 text-[13px] text-muted-foreground transition-colors hover:text-foreground"
-          href="/"
+          href={`/${locale}`}
         >
           <ArrowLeftIcon className="size-3.5" />
-          Back
+          {dict.auth.back}
         </Link>
         <div className="mx-auto flex w-full max-w-md flex-1 flex-col justify-center gap-10">
           <div className="flex flex-col gap-2">
@@ -30,7 +40,7 @@ export default function AuthLayout({
 
       <div className="hidden flex-1 flex-col overflow-hidden pl-12 xl:flex">
         <div className="flex items-center gap-1.5 pt-8 text-[13px] text-muted-foreground/50">
-          Powered by
+          {dict.auth.poweredBy}
           <VercelIcon size={14} />
           <span className="font-medium text-muted-foreground">AI Gateway</span>
         </div>

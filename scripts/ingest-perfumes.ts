@@ -107,9 +107,7 @@ async function main() {
   const client = postgres(process.env.POSTGRES_URL, { max: 1 });
   const db = drizzle(client);
 
-  const existingRows = await db
-    .select({ slug: perfume.slug })
-    .from(perfume);
+  const existingRows = await db.select({ slug: perfume.slug }).from(perfume);
   const existing = new Set(existingRows.map((r) => r.slug));
   console.log(`Already ingested: ${existing.size}`);
 

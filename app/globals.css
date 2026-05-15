@@ -514,11 +514,11 @@ textarea:focus-visible {
    Po dodaniu attr `data-palette` całość przejmie nowy zestaw zmiennych.
    ───────────────────────────────────────────────────────────────────────── */
 
-  /* Dodatkowa zmienna: --gold (akcent ekskluzywny — złoto/mosiądz/miedź).
+/* Dodatkowa zmienna: --gold (akcent ekskluzywny — złoto/mosiądz/miedź).
    Komponenty PerfumeResults / PerfumeDetail używają tej zmiennej. */
 
-  /* ═══ NOIR & GOLD ════════════════════════════════════════════════════ */
-  [data-palette="noir"][data-mode="dark"],
+/* ═══ NOIR & GOLD ════════════════════════════════════════════════════ */
+[data-palette="noir"][data-mode="dark"],
 [data-palette="noir"]:not([data-mode="light"]) {
   --background: oklch(0.13 0.005 60);
   --foreground: oklch(0.94 0.012 80);
@@ -569,7 +569,7 @@ textarea:focus-visible {
 }
 
 /* ═══ BORDEAUX & BRASS ═══════════════════════════════════════════════ */
-  [data-palette="bordeaux"][data-mode="dark"],
+[data-palette="bordeaux"][data-mode="dark"],
 [data-palette="bordeaux"]:not([data-mode="light"]) {
   --background: oklch(0.17 0.045 18);
   --foreground: oklch(0.95 0.015 70);
@@ -620,7 +620,7 @@ textarea:focus-visible {
 }
 
 /* ═══ CHAMPAGNE ══════════════════════════════════════════════════════ */
-  [data-palette="champagne"][data-mode="light"],
+[data-palette="champagne"][data-mode="light"],
 [data-palette="champagne"]:not([data-mode="dark"]) {
   --background: oklch(0.965 0.01 82);
   --foreground: oklch(0.18 0.01 60);
@@ -671,7 +671,7 @@ textarea:focus-visible {
 }
 
 /* ═══ MIDNIGHT & COPPER ══════════════════════════════════════════════ */
-  [data-palette="midnight"][data-mode="dark"],
+[data-palette="midnight"][data-mode="dark"],
 [data-palette="midnight"]:not([data-mode="light"]) {
   --background: oklch(0.165 0.03 265);
   --foreground: oklch(0.94 0.015 85);

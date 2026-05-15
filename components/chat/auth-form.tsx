@@ -1,5 +1,8 @@
+"use client";
+
 import Form from "next/form";
 
+import { useDictionary } from "@/lib/i18n/provider";
 import { Input } from "../ui/input";
 import { Label } from "../ui/label";
 
@@ -14,11 +17,12 @@ export function AuthForm({
   children: React.ReactNode;
   defaultEmail?: string;
 }) {
+  const dict = useDictionary();
   return (
     <Form action={action} className="flex flex-col gap-4">
       <div className="flex flex-col gap-2">
         <Label className="font-normal text-muted-foreground" htmlFor="email">
-          Email
+          {dict.auth.email}
         </Label>
         <Input
           autoComplete="email"
@@ -35,7 +39,7 @@ export function AuthForm({
 
       <div className="flex flex-col gap-2">
         <Label className="font-normal text-muted-foreground" htmlFor="password">
-          Password
+          {dict.auth.password}
         </Label>
         <Input
           className="h-10 rounded-lg border-border/50 bg-muted/50 text-sm transition-colors focus:border-foreground/20 focus:bg-muted"

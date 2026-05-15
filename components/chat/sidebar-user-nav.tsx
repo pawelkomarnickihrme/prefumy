@@ -50,9 +50,7 @@ export function SidebarUserNav({ user }: { user: User }) {
 
   // Read the palette set by the pre-hydration script in app/layout.tsx.
   useEffect(() => {
-    setPalette(
-      document.documentElement.getAttribute("data-palette") ?? "noir"
-    );
+    setPalette(document.documentElement.getAttribute("data-palette") ?? "noir");
   }, []);
 
   // Keep data-mode (which drives the palette CSS) in sync with next-themes.
