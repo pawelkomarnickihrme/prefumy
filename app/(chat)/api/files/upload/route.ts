@@ -44,6 +44,19 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: errorMessage }, { status: 400 });
     }
 
+    if (!process.env.BLOB_READ_WRITE_TOKEN) {
+      console.error(
+        "BLOB_READ_WRITE_TOKEN is not configured for this deployment."
+      );
+      return NextResponse.json(
+        {
+          error:
+            "File storage is not configured. Add BLOB_READ_WRITE_TOKEN to environment variables.",
+        },
+        { status: 500 }
+      );
+    }
+
     const filename = (formData.get("file") as File).name;
     const safeName = filename.replace(/[^a-zA-Z0-9._-]/g, "_");
     const fileBuffer = await file.arrayBuffer();
@@ -51,15 +64,26 @@ export async function POST(request: Request) {
     try {
       const data = await put(`${safeName}`, fileBuffer, {
         access: "public",
+        addRandomSuffix: true,
       });
 
       return NextResponse.json(data);
-    } catch (_error) {
-      return NextResponse.json({ error: "Upload failed" }, { status: 500 });
+    } catch (error) {
+      console.error("Vercel Blob upload failed:", error);
+      return NextResponse.json(
+        {
+          error: error instanceof Error ? error.message : "Upload failed",
+        },
+        { status: 500 }
+      );
     }
-  } catch (_error) {
+  } catch (error) {
+    console.error("File upload route error:", error);
     return NextResponse.json(
-      { error: "Failed to process request" },
+      {
+        error:
+          error instanceof Error ? error.message : "Failed to process request",
+      },
       { status: 500 }
     );
   }

@@ -125,8 +125,27 @@ const PurePreviewMessage = ({
 
     if (type === "tool-searchPerfumes") {
       const { toolCallId, state } = part;
+      // When the model is identifying a single perfume from a user's photo
+      // it follows up with `getPerfumeDetails`, which renders the full
+      // perfume card. Skip the list UI here so the user sees one focused
+      // view instead of a list-of-one above the detail.
+      const isIdentifyMode =
+        "input" in part &&
+        (part.input as { mode?: string } | undefined)?.mode === "identify";
 
       if (state === "output-available") {
+        if (isIdentifyMode) {
+          return (
+            <div
+              className="flex h-[calc(13px*1.65)] items-center text-[13px] leading-[1.65]"
+              key={toolCallId}
+            >
+              <Shimmer className="font-medium" duration={1}>
+                Identifying perfume from photo…
+              </Shimmer>
+            </div>
+          );
+        }
         return (
           <div className="w-full" key={toolCallId}>
             <PerfumeResults output={part.output} sendMessage={sendMessage} />
@@ -137,14 +156,16 @@ const PurePreviewMessage = ({
       // In production we hide the raw tool-call preview — the user only sees
       // reasoning ("thinking") and the final result. A loading line keeps the
       // UI from looking frozen while the search runs.
-      if (isProduction) {
+      if (isProduction || isIdentifyMode) {
         return (
           <div
             className="flex h-[calc(13px*1.65)] items-center text-[13px] leading-[1.65]"
             key={toolCallId}
           >
             <Shimmer className="font-medium" duration={1}>
-              Searching the perfume catalogue…
+              {isIdentifyMode
+                ? "Identifying perfume from photo…"
+                : "Searching the perfume catalogue…"}
             </Shimmer>
           </div>
         );

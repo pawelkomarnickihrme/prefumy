@@ -617,6 +617,11 @@ function PureAttachmentsButton({
         event.preventDefault();
         fileInputRef.current?.click();
       }}
+      title={
+        hasVision
+          ? "Attach a photo (e.g. of a perfume bottle to identify it)"
+          : "Select a vision-capable model to attach photos"
+      }
       variant="ghost"
     >
       <PaperclipIcon size={14} style={{ width: 14, height: 14 }} />

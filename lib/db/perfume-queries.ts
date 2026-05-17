@@ -9,6 +9,7 @@ import {
   eq,
   gt,
   ilike,
+  not,
   type SQL,
   sql,
 } from "drizzle-orm";
@@ -25,6 +26,7 @@ export type PerfumeSearchParams = {
   brand?: string;
   gender?: "women" | "men" | "unisex";
   notes?: string[];
+  excludeNames?: string[];
   limit?: number;
 };
 
@@ -59,6 +61,7 @@ export async function searchPerfumes({
   brand,
   gender,
   notes,
+  excludeNames,
   limit = 5,
 }: PerfumeSearchParams): Promise<PerfumeSearchResult[]> {
   const { embedding } = await embed({
@@ -79,6 +82,19 @@ export async function searchPerfumes({
   }
   if (notes && notes.length > 0) {
     filters.push(arrayOverlaps(perfume.allNotes, notes));
+  }
+  // When the user asks for fragrances similar to a reference perfume, the LLM
+  // passes the reference name(s) here so all variants (EDT/EDP/Parfum,
+  // limited editions, reissues) are excluded — otherwise semantic similarity
+  // surfaces them as the top results since their descriptions and notes are
+  // nearly identical to the reference.
+  if (excludeNames && excludeNames.length > 0) {
+    for (const name of excludeNames) {
+      const trimmed = name.trim();
+      if (trimmed) {
+        filters.push(not(ilike(perfume.name, `%${trimmed}%`)));
+      }
+    }
   }
 
   const rows = await db
