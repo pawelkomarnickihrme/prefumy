@@ -16,6 +16,7 @@
     "db:check": "drizzle-kit check",
     "db:up": "drizzle-kit up",
     "db:export": "npx tsx scripts/export-perfumes.ts",
+    "smoke": "npx tsx --conditions=react-server scripts/smoke.ts",
     "test": "export PLAYWRIGHT=True && pnpm exec playwright test"
   },
   "dependencies": {

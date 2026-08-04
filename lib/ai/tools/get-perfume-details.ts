@@ -38,6 +38,14 @@ export const getPerfumeDetails = tool({
         heartNotes: result.heartNotes,
         baseNotes: result.baseNotes,
         reviews: result.comments,
+        pros: result.pros,
+        cons: result.cons,
+        longevity: result.longevity,
+        sillage: result.sillage,
+        season: result.season,
+        timeOfDay: result.timeOfDay,
+        valueForMoney: result.valueForMoney,
+        votes: result.votes,
       };
     } catch (error) {
       return {

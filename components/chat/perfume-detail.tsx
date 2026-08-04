@@ -19,21 +19,20 @@ export type PerfumeDetailsOutput = {
   rating: number | null;
   ratingCount: number | null;
   reviews: string[];
-  // Optional — present only if the detail tool is enriched with them.
-  pros?: string[];
-  cons?: string[];
+  // Null whenever the catalog has no community data for this perfume — those
+  // sections are simply not rendered.
+  pros?: string[] | null;
+  cons?: string[] | null;
   longevity?: string | null;
   sillage?: string | null;
   season?: string | null;
   timeOfDay?: string | null;
   valueForMoney?: string | null;
-  // Optional vote breakdowns (jeśli tool je zwróci jako rozbity:
-  //   votes: { longevity?: { label: string; pct: number }[], sillage?: ..., season?: ... }
   votes?: {
     longevity?: { label: string; pct: number }[];
     sillage?: { label: string; pct: number }[];
     season?: { label: string; pct: number }[];
-  };
+  } | null;
   // Optional notes (jeśli detail tool dołoży piramidę nut)
   topNotes?: string[] | null;
   heartNotes?: string[] | null;
