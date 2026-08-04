@@ -112,8 +112,62 @@ export const perfume = pgTable("Perfume", {
   embedding: vector("embedding", { dimensions: 1536 }),
   // Community-sourced review comments, moved out of the ~94k-file
   // perfumy_json/ dir so production doesn't read files at request time.
-  // Populated by scripts/ingest-perfumes.ts and backfill-perfume-comments.ts.
+  // Populated by scripts/export-perfumes.ts.
   comments: text("comments").array(),
+  // Full payload mirrored from perfumy_json/ — populated by
+  // scripts/export-perfumes.ts so the runtime never reads the catalog files.
+  similarPerfumes: json("similarPerfumes").$type<{ name: string }[]>(),
+  recommendedPerfumes: json("recommendedPerfumes").$type<
+    { name: string; brand?: string }[]
+  >(),
+  remindsMePerfumes: json("remindsMePerfumes").$type<
+    { name: string; brand?: string }[]
+  >(),
+  pros: text("pros").array(),
+  cons: text("cons").array(),
+  longevity: json("longevity").$type<{
+    veryWeak?: number;
+    weak?: number;
+    moderate?: number;
+    longLasting?: number;
+    eternal?: number;
+    mostVoted?: string;
+  }>(),
+  genderVotes: json("genderVotes").$type<{
+    female?: number;
+    moreFemale?: number;
+    unisex?: number;
+    moreMale?: number;
+    male?: number;
+    mostVoted?: string;
+  }>(),
+  valueForMoney: json("valueForMoney").$type<{
+    priceTooHigh?: number;
+    overpriced?: number;
+    fair?: number;
+    goodQuality?: number;
+    excellentQuality?: number;
+    mostVoted?: string;
+  }>(),
+  season: json("season").$type<{
+    winter?: number;
+    spring?: number;
+    summer?: number;
+    fall?: number;
+    mostVoted?: string;
+  }>(),
+  timeOfDay: json("timeOfDay").$type<{
+    day?: number;
+    night?: number;
+    mostVoted?: string;
+  }>(),
+  sillage: json("sillage").$type<{
+    intimate?: number;
+    moderate?: number;
+    strong?: number;
+    enormous?: number;
+    mostVoted?: string;
+  }>(),
   createdAt: timestamp("createdAt").notNull().defaultNow(),
 });
 

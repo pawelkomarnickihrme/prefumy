@@ -15,8 +15,7 @@
     "db:pull": "drizzle-kit pull",
     "db:check": "drizzle-kit check",
     "db:up": "drizzle-kit up",
-    "db:ingest": "npx tsx scripts/ingest-perfumes.ts",
-    "db:backfill-comments": "npx tsx scripts/backfill-perfume-comments.ts",
+    "db:export": "npx tsx scripts/export-perfumes.ts",
     "test": "export PLAYWRIGHT=True && pnpm exec playwright test"
   },
   "dependencies": {
