@@ -9,6 +9,8 @@ import {
   ThumbsDown,
   ThumbsUp,
 } from "lucide-react";
+import { VOTE_LABELS } from "@/lib/i18n";
+import { useLocale, useTranslate } from "@/lib/i18n-context";
 import { cn } from "@/lib/utils";
 
 // ─── Types — shape z lib/ai/tools/get-perfume-details.ts ───────────────
@@ -20,7 +22,8 @@ export type PerfumeDetailsOutput = {
   ratingCount: number | null;
   reviews: string[];
   // Null whenever the catalog has no community data for this perfume — those
-  // sections are simply not rendered.
+  // sections are simply not rendered. The vote fields carry catalog keys
+  // ("longLasting", "winter"), translated here via VOTE_LABELS.
   pros?: string[] | null;
   cons?: string[] | null;
   longevity?: string | null;
@@ -29,9 +32,9 @@ export type PerfumeDetailsOutput = {
   timeOfDay?: string | null;
   valueForMoney?: string | null;
   votes?: {
-    longevity?: { label: string; pct: number }[];
-    sillage?: { label: string; pct: number }[];
-    season?: { label: string; pct: number }[];
+    longevity?: { key: string; pct: number }[];
+    sillage?: { key: string; pct: number }[];
+    season?: { key: string; pct: number }[];
   } | null;
   // Optional notes (jeśli detail tool dołoży piramidę nut)
   topNotes?: string[] | null;
@@ -58,15 +61,26 @@ function StatPill({ label, value }: { label: string; value: string | null }) {
   );
 }
 
-function VoteBars({ items }: { items: { label: string; pct: number }[] }) {
+function VoteBars({
+  items,
+  block,
+}: {
+  items: { key: string; pct: number }[];
+  block: "longevity" | "sillage" | "season";
+}) {
+  const locale = useLocale();
+  const labels = VOTE_LABELS[locale][block];
+
   return (
     <div className="flex flex-col gap-1.5">
       {items.map((it) => (
         <div
           className="grid grid-cols-[120px_1fr_36px] items-center gap-2.5 text-[12px]"
-          key={it.label}
+          key={it.key}
         >
-          <span className="truncate text-muted-foreground">{it.label}</span>
+          <span className="truncate text-muted-foreground">
+            {labels[it.key] ?? it.key}
+          </span>
           <div
             className="h-1.5 overflow-hidden rounded-full"
             style={{
@@ -118,6 +132,8 @@ function PillList({
 }
 
 function ReviewCard({ text, i }: { text: string; i: number }) {
+  const t = useTranslate();
+
   return (
     <article className="flex flex-col gap-2 rounded-xl border border-border bg-card p-3.5">
       <header className="flex items-center gap-2">
@@ -125,10 +141,10 @@ function ReviewCard({ text, i }: { text: string; i: number }) {
           {String.fromCharCode(65 + (i % 26))}
         </span>
         <span className="text-[12px] text-muted-foreground">
-          Anonimowa recenzja
+          {t("detail.anonymousReview")}
         </span>
         <span className="text-[11px] text-muted-foreground/60">
-          · zweryfikowany zakup
+          {t("detail.verifiedPurchase")}
         </span>
         <div
           className="ml-auto flex items-center gap-1"
@@ -146,7 +162,7 @@ function ReviewCard({ text, i }: { text: string; i: number }) {
           className="inline-flex items-center gap-1 text-[11.5px] text-muted-foreground hover:text-foreground"
           type="button"
         >
-          <ThumbsUp className="size-3" /> pomocne
+          <ThumbsUp className="size-3" /> {t("detail.helpful")}
         </button>
         <button
           className="inline-flex items-center gap-1 text-[11.5px] text-muted-foreground hover:text-foreground"
@@ -167,6 +183,9 @@ export function PerfumeDetail({
   details: PerfumeDetailsOutput;
   onBack?: () => void;
 }) {
+  const t = useTranslate();
+  const locale = useLocale();
+  const labels = VOTE_LABELS[locale];
   const pros = details.pros ?? [];
   const cons = details.cons ?? [];
   const hasStats = Boolean(
@@ -209,26 +228,26 @@ export function PerfumeDetail({
                 onClick={onBack}
                 type="button"
               >
-                <ChevronLeft className="size-3" /> Wróć do listy
+                <ChevronLeft className="size-3" /> {t("detail.back")}
               </button>
             )}
             <div className="ml-auto flex items-center gap-1">
               <button
-                aria-label="Zapisz"
+                aria-label={t("detail.save")}
                 className="grid size-8 place-items-center rounded-md border border-border bg-card hover:bg-accent"
                 type="button"
               >
                 <Heart className="size-3.5" />
               </button>
               <button
-                aria-label="Wishlist"
+                aria-label={t("detail.wishlist")}
                 className="grid size-8 place-items-center rounded-md border border-border bg-card hover:bg-accent"
                 type="button"
               >
                 <Bookmark className="size-3.5" />
               </button>
               <button
-                aria-label="Udostępnij"
+                aria-label={t("detail.share")}
                 className="grid size-8 place-items-center rounded-md border border-border bg-card hover:bg-accent"
                 type="button"
               >
@@ -277,7 +296,9 @@ export function PerfumeDetail({
               </div>
               {details.ratingCount ? (
                 <span className="text-[12px] text-muted-foreground">
-                  z {details.ratingCount.toLocaleString("pl")} opinii
+                  {t("detail.ratingCount", {
+                    n: details.ratingCount.toLocaleString(locale),
+                  })}
                 </span>
               ) : null}
             </div>
@@ -288,11 +309,34 @@ export function PerfumeDetail({
       {/* Quick stats */}
       {hasStats && (
         <div className="grid grid-cols-2 gap-2 border-b border-border p-4 md:grid-cols-5 md:p-5">
-          <StatPill label="Trwałość" value={details.longevity ?? null} />
-          <StatPill label="Sillage" value={details.sillage ?? null} />
-          <StatPill label="Pora" value={details.timeOfDay ?? null} />
-          <StatPill label="Sezon" value={details.season ?? null} />
-          <StatPill label="Wartość" value={details.valueForMoney ?? null} />
+          <StatPill
+            label={t("detail.longevity")}
+            value={
+              details.longevity ? labels.longevity[details.longevity] : null
+            }
+          />
+          <StatPill
+            label={t("detail.sillage")}
+            value={details.sillage ? labels.sillage[details.sillage] : null}
+          />
+          <StatPill
+            label={t("detail.timeOfDay")}
+            value={
+              details.timeOfDay ? labels.timeOfDay[details.timeOfDay] : null
+            }
+          />
+          <StatPill
+            label={t("detail.season")}
+            value={details.season ? labels.season[details.season] : null}
+          />
+          <StatPill
+            label={t("detail.value")}
+            value={
+              details.valueForMoney
+                ? labels.valueForMoney[details.valueForMoney]
+                : null
+            }
+          />
         </div>
       )}
 
@@ -318,7 +362,7 @@ export function PerfumeDetail({
                 >
                   +
                 </span>
-                <h3 className="font-serif text-[16px]">Zalety</h3>
+                <h3 className="font-serif text-[16px]">{t("detail.pros")}</h3>
               </div>
               <PillList items={pros} tone="pos" />
             </div>
@@ -329,7 +373,7 @@ export function PerfumeDetail({
                 <span className="grid size-6 place-items-center rounded-md bg-muted font-bold text-muted-foreground">
                   −
                 </span>
-                <h3 className="font-serif text-[16px]">Wady</h3>
+                <h3 className="font-serif text-[16px]">{t("detail.cons")}</h3>
               </div>
               <PillList items={cons} tone="neg" />
             </div>
@@ -338,7 +382,9 @@ export function PerfumeDetail({
 
           {hasNotes && (
           <aside className="flex flex-col gap-3 rounded-xl border border-border bg-background/40 p-4">
-            <h3 className="font-serif text-[16px]">Piramida nut</h3>
+            <h3 className="font-serif text-[16px]">
+              {t("detail.notesPyramid")}
+            </h3>
             <div className="flex flex-col items-center gap-2">
               <div className="w-[88%] truncate rounded-full border border-border bg-card px-3 py-1.5 text-center text-[12px] text-foreground">
                 {details.topNotes?.join(" · ")}
@@ -351,9 +397,9 @@ export function PerfumeDetail({
               </div>
             </div>
             <div className="flex justify-between pt-1 text-[10px] uppercase tracking-wider text-muted-foreground">
-              <span>Top</span>
-              <span>Serce</span>
-              <span>Baza</span>
+              <span>{t("detail.notesTop")}</span>
+              <span>{t("detail.notesHeart")}</span>
+              <span>{t("detail.notesBase")}</span>
             </div>
           </aside>
           )}
@@ -364,31 +410,31 @@ export function PerfumeDetail({
       {details.votes && (
         <div className="flex flex-col gap-5 border-b border-border p-4 md:p-5">
           <h3 className="font-serif text-[15px] italic text-foreground">
-            Co mówią ludzie
+            {t("detail.peopleSay")}
           </h3>
           <div className="grid gap-5 md:grid-cols-3">
             {details.votes.longevity && (
               <div className="flex flex-col gap-2">
                 <h4 className="text-[12px] uppercase tracking-[0.14em] text-muted-foreground">
-                  Trwałość
+                  {t("detail.longevity")}
                 </h4>
-                <VoteBars items={details.votes.longevity} />
+                <VoteBars block="longevity" items={details.votes.longevity} />
               </div>
             )}
             {details.votes.sillage && (
               <div className="flex flex-col gap-2">
                 <h4 className="text-[12px] uppercase tracking-[0.14em] text-muted-foreground">
-                  Sillage
+                  {t("detail.sillage")}
                 </h4>
-                <VoteBars items={details.votes.sillage} />
+                <VoteBars block="sillage" items={details.votes.sillage} />
               </div>
             )}
             {details.votes.season && (
               <div className="flex flex-col gap-2">
                 <h4 className="text-[12px] uppercase tracking-[0.14em] text-muted-foreground">
-                  Najlepszy sezon
+                  {t("detail.bestSeason")}
                 </h4>
-                <VoteBars items={details.votes.season} />
+                <VoteBars block="season" items={details.votes.season} />
               </div>
             )}
           </div>
@@ -399,7 +445,9 @@ export function PerfumeDetail({
       {details.reviews.length > 0 && (
         <div className="flex flex-col gap-3 p-4 md:p-5">
           <div className="flex items-center justify-between">
-            <h3 className="font-serif text-[20px]">Recenzje społeczności</h3>
+            <h3 className="font-serif text-[20px]">
+              {t("detail.communityReviews")}
+            </h3>
           </div>
           <div className="grid gap-3 md:grid-cols-2">
             {details.reviews.slice(0, 6).map((r, i) => (

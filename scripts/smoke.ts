@@ -76,12 +76,26 @@ async function main() {
     rich.comments.join("").length <= 4000,
     "comment sample exceeds the character budget"
   );
+  // Catalog keys, never display strings — the UI translates them per locale.
+  const isVoteKey = (value: string) => /^[a-z][a-zA-Z]*$/.test(value);
   for (const bars of Object.values(rich.votes ?? {})) {
     assert.ok(bars.length > 0, "empty vote block should have been dropped");
     const total = bars.reduce((sum, b) => sum + b.pct, 0);
     assert.ok(
       Math.abs(total - 100) <= 2,
       `vote percentages sum to ${total}, expected ~100`
+    );
+    for (const bar of bars) {
+      assert.ok(
+        isVoteKey(bar.key),
+        `"${bar.key}" looks like a label, not a catalog key`
+      );
+    }
+  }
+  for (const value of [rich.longevity, rich.sillage, rich.season]) {
+    assert.ok(
+      value === null || isVoteKey(value),
+      `"${value}" looks like a label, not a catalog key`
     );
   }
 

@@ -24,6 +24,8 @@ import {
   SidebarMenuItem,
 } from "@/components/ui/sidebar";
 import { guestRegex } from "@/lib/constants";
+import { LOCALE_NAMES, LOCALES } from "@/lib/i18n";
+import { setLocaleCookie, useLocale, useTranslate } from "@/lib/i18n-context";
 import { LoaderIcon } from "./icons";
 import { toast } from "./toast";
 
@@ -44,6 +46,8 @@ const PALETTES = [
 
 export function SidebarUserNav({ user }: { user: User }) {
   const router = useRouter();
+  const t = useTranslate();
+  const locale = useLocale();
   const { data, status } = useSession();
   const { setTheme, resolvedTheme } = useTheme();
   const [palette, setPalette] = useState("noir");
@@ -99,7 +103,7 @@ export function SidebarUserNav({ user }: { user: User }) {
                   }}
                 />
                 <span className="truncate text-[13px]" data-testid="user-email">
-                  {isGuest ? "Guest" : user?.email}
+                  {isGuest ? t("user.guest") : user?.email}
                 </span>
                 <ChevronUp className="ml-auto size-3.5 text-sidebar-foreground/50" />
               </SidebarMenuButton>
@@ -117,11 +121,13 @@ export function SidebarUserNav({ user }: { user: User }) {
                 setTheme(resolvedTheme === "dark" ? "light" : "dark")
               }
             >
-              {`Toggle ${resolvedTheme === "light" ? "dark" : "light"} mode`}
+              {resolvedTheme === "light"
+                ? t("user.toggleDark")
+                : t("user.toggleLight")}
             </DropdownMenuItem>
             <DropdownMenuSub>
               <DropdownMenuSubTrigger className="text-[13px]">
-                Palette
+                {t("user.palette")}
               </DropdownMenuSubTrigger>
               <DropdownMenuSubContent>
                 <DropdownMenuRadioGroup
@@ -140,6 +146,32 @@ export function SidebarUserNav({ user }: { user: User }) {
                 </DropdownMenuRadioGroup>
               </DropdownMenuSubContent>
             </DropdownMenuSub>
+            <DropdownMenuSub>
+              <DropdownMenuSubTrigger className="text-[13px]">
+                {t("user.language")}
+              </DropdownMenuSubTrigger>
+              <DropdownMenuSubContent>
+                <DropdownMenuRadioGroup
+                  onValueChange={(value) => {
+                    setLocaleCookie(value as (typeof LOCALES)[number]);
+                    // The locale is read server-side in app/layout.tsx, so the
+                    // page has to come back from the server to switch.
+                    router.refresh();
+                  }}
+                  value={locale}
+                >
+                  {LOCALES.map((code) => (
+                    <DropdownMenuRadioItem
+                      className="cursor-pointer text-[13px]"
+                      key={code}
+                      value={code}
+                    >
+                      {LOCALE_NAMES[code]}
+                    </DropdownMenuRadioItem>
+                  ))}
+                </DropdownMenuRadioGroup>
+              </DropdownMenuSubContent>
+            </DropdownMenuSub>
             <DropdownMenuSeparator />
             <DropdownMenuItem asChild data-testid="user-nav-item-auth">
               <button
@@ -149,7 +181,7 @@ export function SidebarUserNav({ user }: { user: User }) {
                     toast({
                       type: "error",
                       description:
-                        "Checking authentication status, please try again!",
+                        t("user.authChecking"),
                     });
 
                     return;
@@ -165,7 +197,7 @@ export function SidebarUserNav({ user }: { user: User }) {
                 }}
                 type="button"
               >
-                {isGuest ? "Login to your account" : "Sign out"}
+                {isGuest ? t("user.login") : t("user.signOut")}
               </button>
             </DropdownMenuItem>
           </DropdownMenuContent>

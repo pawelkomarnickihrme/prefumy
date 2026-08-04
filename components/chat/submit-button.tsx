@@ -4,6 +4,7 @@ import { useFormStatus } from "react-dom";
 
 import { LoaderIcon } from "@/components/chat/icons";
 
+import { useTranslate } from "@/lib/i18n-context";
 import { Button } from "../ui/button";
 
 export function SubmitButton({
@@ -14,6 +15,7 @@ export function SubmitButton({
   isSuccessful: boolean;
 }) {
   const { pending } = useFormStatus();
+  const t = useTranslate();
 
   return (
     <Button
@@ -31,7 +33,7 @@ export function SubmitButton({
       )}
 
       <output aria-live="polite" className="sr-only">
-        {pending || isSuccessful ? "Loading" : "Submit form"}
+        {pending || isSuccessful ? t("auth.loading") : t("auth.submitForm")}
       </output>
     </Button>
   );

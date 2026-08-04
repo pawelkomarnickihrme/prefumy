@@ -1,4 +1,5 @@
 import { geolocation, ipAddress } from "@vercel/functions";
+import { cookies } from "next/headers";
 import {
   convertToModelMessages,
   createUIMessageStream,
@@ -23,6 +24,7 @@ import { getLanguageModel } from "@/lib/ai/providers";
 import { getPerfumeDetails } from "@/lib/ai/tools/get-perfume-details";
 import { searchPerfumes } from "@/lib/ai/tools/search-perfumes";
 import { isProductionEnvironment } from "@/lib/constants";
+import { LOCALE_COOKIE, parseLocale } from "@/lib/i18n";
 import {
   createStreamId,
   deleteChatById,
@@ -160,6 +162,7 @@ export async function POST(request: Request) {
       latitude,
       city,
       country,
+      locale: parseLocale((await cookies()).get(LOCALE_COOKIE)?.value),
     };
 
     if (message?.role === "user") {

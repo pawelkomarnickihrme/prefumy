@@ -1,6 +1,22 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { getToken } from "next-auth/jwt";
 import { guestRegex, isDevelopmentEnvironment } from "./lib/constants";
+import { LOCALE_COOKIE, parseLocale } from "./lib/i18n";
+
+// Seeds the UI language from the browser's Accept-Language on the first visit
+// and never touches it again — the switcher in the sidebar owns it from then
+// on. Geolocation is deliberately not used: a country says where someone is,
+// not what they read.
+function seedLocale(response: NextResponse, request: NextRequest): NextResponse {
+  if (!request.cookies.has(LOCALE_COOKIE)) {
+    response.cookies.set(
+      LOCALE_COOKIE,
+      parseLocale(request.headers.get("accept-language")),
+      { path: "/", maxAge: 31_536_000, sameSite: "lax" }
+    );
+  }
+  return response;
+}
 
 export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
@@ -35,7 +51,7 @@ export async function proxy(request: NextRequest) {
     return NextResponse.redirect(new URL(`${base}/`, request.url));
   }
 
-  return NextResponse.next();
+  return seedLocale(NextResponse.next(), request);
 }
 
 export const config = {

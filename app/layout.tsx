@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
+import { cookies } from "next/headers";
 import { Cormorant_Garamond, Geist, Geist_Mono } from "next/font/google";
+import { Suspense } from "react";
 import { ThemeProvider } from "@/components/theme-provider";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { DEFAULT_LOCALE, LOCALE_COOKIE, parseLocale } from "@/lib/i18n";
+import { LocaleProvider } from "@/lib/i18n-context";
 
 import "./globals.css";
 import { SessionProvider } from "next-auth/react";
@@ -74,6 +78,14 @@ const THEME_COLOR_SCRIPT = `\
   updateThemeColor();
 })();`;
 
+// Reading the cookie is uncached, so with cacheComponents it has to sit behind
+// its own Suspense boundary — otherwise every static route (/_not-found and
+// friends) refuses to prerender. LocaleProvider syncs <html lang> client-side.
+async function Locale({ children }: { children: React.ReactNode }) {
+  const locale = parseLocale((await cookies()).get(LOCALE_COOKIE)?.value);
+  return <LocaleProvider locale={locale}>{children}</LocaleProvider>;
+}
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -82,7 +94,7 @@ export default function RootLayout({
   return (
     <html
       className={`${geist.variable} ${geistMono.variable} ${serif.variable}`}
-      lang="en"
+      lang={DEFAULT_LOCALE}
       suppressHydrationWarning
     >
       <head>
@@ -109,7 +121,11 @@ export default function RootLayout({
           <SessionProvider
             basePath={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/api/auth`}
           >
-            <TooltipProvider>{children}</TooltipProvider>
+            <Suspense fallback={null}>
+              <Locale>
+                <TooltipProvider>{children}</TooltipProvider>
+              </Locale>
+            </Suspense>
           </SessionProvider>
         </ThemeProvider>
       </body>

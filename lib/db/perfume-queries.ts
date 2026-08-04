@@ -156,7 +156,10 @@ export async function searchPerfumes({
   });
 }
 
-export type VoteBar = { label: string; pct: number };
+// `key` is the catalog's own vote key ("longLasting", "winter"). The payload
+// stays language-neutral: the UI renders it through VOTE_LABELS in lib/i18n,
+// and the model describes it in whatever language the conversation is in.
+export type VoteBar = { key: string; pct: number };
 
 export type PerfumeDetailsResult = {
   slug: string;
@@ -190,38 +193,20 @@ export type PerfumeDetailsResult = {
 const MAX_COMMENTS = 12;
 const MAX_COMMENT_CHARS = 4000;
 
-// The catalog stores vote blocks keyed in English; the UI is Polish.
-const VOTE_LABELS = {
-  longevity: {
-    veryWeak: "Bardzo słaba",
-    weak: "Słaba",
-    moderate: "Umiarkowana",
-    longLasting: "Długotrwała",
-    eternal: "Wieczna",
-  },
-  sillage: {
-    intimate: "Intymny",
-    moderate: "Umiarkowany",
-    strong: "Silny",
-    enormous: "Ogromny",
-  },
-  season: {
-    winter: "Zima",
-    spring: "Wiosna",
-    summer: "Lato",
-    fall: "Jesień",
-  },
-  timeOfDay: {
-    day: "Dzień",
-    night: "Noc",
-  },
-  valueForMoney: {
-    priceTooHigh: "Za drogie",
-    overpriced: "Przepłacone",
-    fair: "Uczciwa cena",
-    goodQuality: "Dobra jakość",
-    excellentQuality: "Świetna jakość",
-  },
+// The vote options each block can carry, in display order. Keys match the
+// catalog's own naming and the VOTE_LABELS table in lib/i18n.
+const VOTE_KEYS = {
+  longevity: ["veryWeak", "weak", "moderate", "longLasting", "eternal"],
+  sillage: ["intimate", "moderate", "strong", "enormous"],
+  season: ["winter", "spring", "summer", "fall"],
+  timeOfDay: ["day", "night"],
+  valueForMoney: [
+    "priceTooHigh",
+    "overpriced",
+    "fair",
+    "goodQuality",
+    "excellentQuality",
+  ],
 } as const;
 
 type VoteBlock = Record<string, unknown> | null | undefined;
@@ -232,25 +217,25 @@ type VoteBlock = Record<string, unknown> | null | undefined;
 // of drawing empty bars, and the model has nothing to invent from.
 function voteBars(
   block: VoteBlock,
-  labels: Record<string, string>
+  keys: readonly string[]
 ): VoteBar[] | null {
   if (!block) {
     return null;
   }
-  const counts = Object.keys(labels).map((key) => Number(block[key]) || 0);
+  const counts = keys.map((key) => Number(block[key]) || 0);
   const total = counts.reduce((sum, n) => sum + n, 0);
   if (total <= 0) {
     return null;
   }
-  return Object.values(labels).map((label, i) => ({
-    label,
+  return keys.map((key, i) => ({
+    key,
     pct: Math.round((counts[i] / total) * 100),
   }));
 }
 
-function topVote(block: VoteBlock, labels: Record<string, string>): string | null {
+function topVote(block: VoteBlock, keys: readonly string[]): string | null {
   const key = block?.mostVoted;
-  return typeof key === "string" ? (labels[key] ?? null) : null;
+  return typeof key === "string" && keys.includes(key) ? key : null;
 }
 
 function sampleComments(comments: string[] | null): string[] {
@@ -305,9 +290,9 @@ export async function getPerfumeDetailsBySlug(
   }
 
   const votes = {
-    longevity: voteBars(row.longevity, VOTE_LABELS.longevity),
-    sillage: voteBars(row.sillage, VOTE_LABELS.sillage),
-    season: voteBars(row.season, VOTE_LABELS.season),
+    longevity: voteBars(row.longevity, VOTE_KEYS.longevity),
+    sillage: voteBars(row.sillage, VOTE_KEYS.sillage),
+    season: voteBars(row.season, VOTE_KEYS.season),
   };
 
   return {
@@ -324,11 +309,11 @@ export async function getPerfumeDetailsBySlug(
     comments: sampleComments(row.comments),
     pros: row.pros?.length ? row.pros : null,
     cons: row.cons?.length ? row.cons : null,
-    longevity: topVote(row.longevity, VOTE_LABELS.longevity),
-    sillage: topVote(row.sillage, VOTE_LABELS.sillage),
-    season: topVote(row.season, VOTE_LABELS.season),
-    timeOfDay: topVote(row.timeOfDay, VOTE_LABELS.timeOfDay),
-    valueForMoney: topVote(row.valueForMoney, VOTE_LABELS.valueForMoney),
+    longevity: topVote(row.longevity, VOTE_KEYS.longevity),
+    sillage: topVote(row.sillage, VOTE_KEYS.sillage),
+    season: topVote(row.season, VOTE_KEYS.season),
+    timeOfDay: topVote(row.timeOfDay, VOTE_KEYS.timeOfDay),
+    valueForMoney: topVote(row.valueForMoney, VOTE_KEYS.valueForMoney),
     votes: Object.values(votes).some(Boolean)
       ? {
           ...(votes.longevity && { longevity: votes.longevity }),

@@ -3,6 +3,7 @@
 import type { UseChatHelpers } from "@ai-sdk/react";
 import { ChevronRight, Loader2, Star } from "lucide-react";
 import { useState } from "react";
+import { useLocale, useTranslate } from "@/lib/i18n-context";
 import { cn } from "@/lib/utils";
 import type { ChatMessage } from "@/lib/types";
 
@@ -143,6 +144,9 @@ function PerfumeCard({
   isPending: boolean;
   isDisabled: boolean;
 }) {
+  const t = useTranslate();
+  const locale = useLocale();
+
   return (
     <button
       aria-busy={isPending}
@@ -185,7 +189,7 @@ function PerfumeCard({
               {perfume.rating.toFixed(1)}
               {perfume.ratingCount ? (
                 <span className="font-normal text-muted-foreground/80">
-                  ({perfume.ratingCount.toLocaleString("pl")})
+                  ({perfume.ratingCount.toLocaleString(locale)})
                 </span>
               ) : null}
             </span>
@@ -199,9 +203,9 @@ function PerfumeCard({
         )}
 
         <div className="flex flex-col gap-0.5">
-          <NoteRow label="Top" notes={perfume.topNotes} />
-          <NoteRow label="Serce" notes={perfume.heartNotes} />
-          <NoteRow label="Baza" notes={perfume.baseNotes} />
+          <NoteRow label={t("detail.notesTop")} notes={perfume.topNotes} />
+          <NoteRow label={t("detail.notesHeart")} notes={perfume.heartNotes} />
+          <NoteRow label={t("detail.notesBase")} notes={perfume.baseNotes} />
         </div>
 
         <div className="mt-auto flex flex-wrap items-center gap-2 pt-1">
@@ -215,16 +219,16 @@ function PerfumeCard({
               className="h-1.5 w-1.5 rounded-full"
               style={{ background: "var(--gold, currentColor)" }}
             />
-            {`${Math.round(perfume.similarity * 100)}% dopasowanie`}
+            {t("results.match", { n: Math.round(perfume.similarity * 100) })}
           </span>
           {isPending ? (
             <span className="ml-auto inline-flex items-center gap-1.5 text-[11px] font-medium text-foreground">
               <Loader2 className="size-3 animate-spin" />
-              Ładuję recenzje…
+              {t("results.loadingReviews")}
             </span>
           ) : (
             <span className="ml-auto inline-flex items-center gap-1 whitespace-nowrap text-[11.5px] font-medium text-muted-foreground/80 transition-colors group-hover:text-foreground">
-              Zobacz szczegóły <ChevronRight className="size-3" />
+              {t("results.viewDetails")} <ChevronRight className="size-3" />
             </span>
           )}
         </div>
@@ -241,10 +245,12 @@ export function PerfumeResults({
   output: PerfumeSearchOutput;
   sendMessage: UseChatHelpers<ChatMessage>["sendMessage"];
 }) {
+  const t = useTranslate();
+
   if ("error" in output) {
     return (
       <div className="rounded-lg border border-red-200 bg-red-50 p-3 text-[13px] text-red-500 dark:bg-red-950/50">
-        Perfume search failed: {output.error}
+        {t("results.searchFailed")} {output.error}
       </div>
     );
   }
@@ -252,7 +258,7 @@ export function PerfumeResults({
   if (output.results.length === 0) {
     return (
       <div className="rounded-lg border border-border bg-card/40 p-3 text-[13px] text-muted-foreground">
-        {output.message ?? "Nie znaleziono pasujących perfum."}
+        {output.message ?? t("results.empty")}
       </div>
     );
   }
@@ -267,6 +273,7 @@ function PerfumeList({
   results: PerfumeResult[];
   sendMessage: UseChatHelpers<ChatMessage>["sendMessage"];
 }) {
+  const t = useTranslate();
   const [pendingSlug, setPendingSlug] = useState<string | null>(null);
 
   const handleSelect = (perfume: PerfumeResult) => {
@@ -283,7 +290,7 @@ function PerfumeList({
       parts: [
         {
           type: "text",
-          text: `Tell me more about ${label} — what do the reviews and comments say about it? Share the pros, cons and best season. (slug: ${perfume.slug})`,
+          text: t("results.tellMeMore", { label, slug: perfume.slug }),
         },
       ],
     });
@@ -316,7 +323,7 @@ function PerfumeList({
 
       <div className="px-1 pt-1">
         <span className="text-[11px] text-muted-foreground/70">
-          Kliknij kartę aby zobaczyć recenzje, piramidę nut i głosy społeczności.
+          {t("results.hint")}
         </span>
       </div>
     </div>

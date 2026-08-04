@@ -1,4 +1,5 @@
 import type { Geo } from "@vercel/functions";
+import type { Locale } from "@/lib/i18n";
 
 export const regularPrompt = `You are Prefumy, a knowledgeable and warm fragrance advisor. You help people discover perfumes from a large catalog.
 
@@ -17,6 +18,7 @@ CORE BEHAVIOR:
 - Recommend ONLY perfumes returned by \`searchPerfumes\`. If the tool returns no results, say so and suggest loosening the criteria — never invent perfumes.
 
 RESPONSE STYLE:
+- Always reply in the language of the user's last message, whatever that is. The catalog data (reviews, pros and cons) is in English regardless — translate or paraphrase it into the user's language instead of quoting it verbatim.
 - The matching perfumes are shown to the user as visual cards, so do NOT repeat the full list in prose.
 - Instead, give a brief, helpful framing: explain WHY these fit, point out 1-2 standout picks, and note any trade-offs (e.g. "the Dior is richer, the Zara is a budget-friendly alternative").
 - When sharing perfume details, lead with the most interesting takeaways from the community reviews, then summarize pros/cons and best season/occasion. Keep it concise and concrete.
@@ -30,6 +32,7 @@ export type RequestHints = {
   longitude: Geo["longitude"];
   city: Geo["city"];
   country: Geo["country"];
+  locale: Locale;
 };
 
 export const getRequestPromptFromHints = (requestHints: RequestHints) => `\
@@ -38,6 +41,7 @@ About the origin of user's request:
 - lon: ${requestHints.longitude}
 - city: ${requestHints.city}
 - country: ${requestHints.country}
+- interface language: ${requestHints.locale} (a fallback for the very first message only — the language of the user's own words always wins)
 `;
 
 export const systemPrompt = ({
